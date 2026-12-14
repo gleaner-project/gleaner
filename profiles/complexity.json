@@ -1,0 +1,318 @@
+{
+ "field": "complexity",
+ "name": "Computational complexity and pseudorandomness",
+ "arxiv": [
+  "cs.CC"
+ ],
+ "scope": "Circuit and communication complexity, derandomisation, expanders and extractors, probabilistically checkable proofs, polynomial methods.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [
+   "Theorems in computational complexity theory",
+   "Pseudorandomness"
+  ],
+  "titles": 23
+ },
+ "review": {
+  "ok": 14,
+  "reword": 11,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Structural complexity",
+   "need": "The Boolean satisfiability problem SAT is NP-complete under polynomial-time many-one reductions.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Structural complexity",
+   "need": "For time-constructible f, DTIME(f(n)) is strictly contained in DTIME(f(n) log f(n)) for multitape TMs, per Hennie–Stearns; more precisely, DTIME(o(f(n)/log f(n))) is strictly contained in DTIME(f(n)).",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Hartmanis–Stearns hierarchy needs a log-factor gap; the stated version with f vs f log f is not the standard theorem.",
+    "before": "For any time-constructible function f(n), DTIME(f(n)) is strictly contained in DTIME(f(n) log f(n))."
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Structural complexity",
+   "need": "For any space-constructible function s(n) >= log n, NSPACE(s(n)) is contained in DSPACE(s(n)^2).",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Structural complexity",
+   "need": "Toda's theorem: PH is contained in P^#P.",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is correct but should cite Toda; keep as stated.",
+    "before": "The polynomial hierarchy PH is contained in P^#P, the class of languages decidable in polynomial time with access to a #P oracle."
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Circuit complexity",
+   "need": "Huang's theorem: s(f) >= sqrt(deg(f)).",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct, but should be attributed to Huang; it is true.",
+    "before": "For every Boolean function f: {0,1}^n -> {0,1}, the sensitivity s(f) is at least the square root of the degree deg(f) of f as a real multilinear polynomial."
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Circuit complexity",
+   "need": "For sufficiently large n, almost all Boolean functions on n variables require Boolean circuits of size at least 2^n / (2n).",
+   "source": "Shannon, The synthesis of two-terminal switching circuits",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Circuit complexity",
+   "need": "For any k-DNF formula F and a random restriction rho that leaves each variable unset independently with probability p, the probability that F|_rho cannot be computed by a decision tree of depth s is at most (5pk)^s.",
+   "source": "Hastad, Computational Limitations of Small-Depth Circuits",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Circuit complexity",
+   "need": "For distinct primes p and q, MOD_q requires exponential-size constant-depth circuits with AND, OR, NOT and MOD_p gates (Razborov–Smolensky).",
+   "source": "Smolensky, Algebraic methods in the theory of lower bounds for Boolean circuit complexity",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is correct but size bound is 2^{n^{Omega(1/d)}} at depth d, not fixed exponential.",
+    "before": "For any distinct primes p and q, the MOD_q function on n variables requires exponential-size constant-depth circuits with AND, OR, NOT, and MOD_p gates."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Circuit complexity",
+   "need": "If NP is contained in P/poly, then the polynomial hierarchy collapses to its second level Sigma_2^P.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Communication complexity",
+   "need": "For any Boolean function f: X x Y -> {0,1}, the deterministic two-party communication complexity D(f) is at least log2(rank(M_f)), where M_f is the communication matrix of f over any field.",
+   "source": "Mehlhorn and Schmidt, Las Vegas is better than determinism in VLSI and distributed computing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Communication complexity",
+   "need": "By Yao's minimax principle, R^pub_eps(f) = max over mu of D^mu_eps(f) (public-coin randomized complexity).",
+   "source": "Yao, Probabilistic computations: Toward a unified measure of complexity",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Equality holds for public-coin complexity.",
+    "before": "For any Boolean function f and error parameter eps in (0, 1/2), the randomized communication complexity R_eps(f) equals the maximum over all input distributions mu of the distributional communication complexity D_eps^mu(f)."
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Communication complexity",
+   "need": "For public-coin protocols, R_eps(f) >= D^mu_eps(f) >= log2((1 - 2*eps)/disc_mu(f)).",
+   "source": "Kushilevitz and Nisan, Communication Complexity",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs public-coin model and the distributional step.",
+    "before": "For any Boolean function f, input distribution mu, and error parameter eps in (0, 1/2), the randomized communication complexity R_eps(f) is at least log2((1 - 2*eps) / disc_mu(f)), where disc_mu(f) is the discrepancy of f under mu."
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Derandomisation and pseudorandomness",
+   "need": "If one-way functions exist, then pseudorandom generators exist.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Derandomisation and pseudorandomness",
+   "need": "If there exists a language in E = DTIME(2^O(n)) that requires Boolean circuits of size 2^Omega(n), then BPP = P.",
+   "source": "Impagliazzo and Wigderson, P = BPP if E requires exponential circuits",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Derandomisation and pseudorandomness",
+   "need": "Valiant–Vazirani: there is a randomized polynomial-time reduction from SAT to USAT, mapping unsatisfiable formulas to unsatisfiable ones and satisfiable ones to uniquely satisfiable with probability at least 1/poly(n).",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "USAT promise is zero or exactly one solution, and success probability is only inverse polynomial.",
+    "before": "There is a randomized polynomial-time reduction from SAT to USAT, the promise problem of deciding whether a Boolean formula has zero or at least one satisfying assignment."
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Derandomisation and pseudorandomness",
+   "need": "If H is a family of pairwise independent hash functions from {0,1}^n to {0,1}^m and X is a random variable on {0,1}^n with min-entropy at least k, then for h chosen uniformly from H, the distribution (h, h(X)) is eps-close in statistical distance to the uniform distribution whenever m <= k - 2*log2(1/eps).",
+   "source": "Impagliazzo, Levin, and Luby, Pseudo-random generation from one-way functions",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Expanders and extractors",
+   "need": "For any d-regular graph G on n vertices with second largest eigenvalue in absolute value lambda, and any vertex subsets S and T, the number of edges e(S, T) between S and T satisfies |e(S, T) - d*|S|*|T|/n| <= lambda * sqrt(|S|*|T|).",
+   "source": "Alon and Spencer, The Probabilistic Method",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Expanders and extractors",
+   "need": "Cheeger–Alon–Milman: (d - lambda_2)/2 <= h(G) <= sqrt(2*d*(d - lambda_2)).",
+   "source": "Alon and Milman, lambda_1, isoperimetric inequalities for graphs, and superconcentrators",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Inequality directions were swapped between h and the spectral gap.",
+    "before": "For any d-regular graph G with edge expansion h(G) and second largest eigenvalue lambda_2, the spectral gap satisfies h(G)/2 <= d - lambda_2 <= 2*sqrt(2*d*h(G))."
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Expanders and extractors",
+   "need": "For any d-regular graph on n vertices, the second largest eigenvalue lambda_2 satisfies lambda_2 >= 2*sqrt(d - 1) - o_n(1) as n tends to infinity.",
+   "source": "Nilli, On the second eigenvalue of a graph",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Expanders and extractors",
+   "need": "The probability that a t-step walk with stationary start stays in S with |S|=mu*n is at most (mu + lambda/d)^t... precisely, at most sqrt(mu)*(mu + (1-mu)*lambda/d)^t.",
+   "source": "Ajtai, Komlos, and Szemeredi, Deterministic simulation in LOGSPACE",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Standard bound requires stationary start and has a different form.",
+    "before": "For a t-step random walk on a d-regular graph on n vertices with second largest eigenvalue in absolute value lambda, the probability that the walk stays entirely within a subset S of size mu*n is at most (mu + lambda/d)^t."
+   }
+  },
+  {
+   "id": "F1",
+   "area": "Probabilistically checkable proofs",
+   "need": "NP equals PCP(O(log n), O(1)), the class of languages with probabilistically checkable proofs using O(log n) random bits and O(1) query bits.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "F2",
+   "area": "Probabilistically checkable proofs",
+   "need": "Raz's parallel repetition theorem: if val(G) <= 1 - eps with answer size s, then val(G^k) <= (1 - eps^c)^(k/log s) for a universal constant c.",
+   "source": "Raz, A parallel repetition theorem",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Exponent on eps stated imprecisely; Holenstein gives eps^3 with a constant.",
+    "before": "For any two-prover one-round game G with value val(G) <= 1 - eps and answer size s, the k-fold parallel repetition G^k has value at most (1 - eps^3 / c)^(k / log s) for a universal constant c > 0."
+   }
+  },
+  {
+   "id": "G1",
+   "area": "Polynomial methods",
+   "need": "For any nonzero polynomial P(x_1, ..., x_n) of total degree d over a field F and any finite subset S of F, if x_1, ..., x_n are chosen uniformly and independently from S, then Pr[P(x_1, ..., x_n) = 0] <= d / |S|.",
+   "source": "Schwartz, Fast probabilistic algorithms for verification of polynomial identities",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "G2",
+   "area": "Polynomial methods",
+   "need": "Q(f) >= deg~(f)/2, where deg~ is the approximate degree (Beals et al.).",
+   "source": "Beals, Buhrman, Cleve, Mosca, and de Wolf, Quantum lower bounds by polynomials",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as stated; keep with attribution.",
+    "before": "For any Boolean function f: {0,1}^n -> {0,1}, the quantum query complexity Q(f) is at least half the approximate degree of f."
+   }
+  },
+  {
+   "id": "G3",
+   "area": "Polynomial methods",
+   "need": "For any symmetric Boolean function f on n variables, its approximate degree is Theta(sqrt(n * Gamma(f))), where Gamma(f) = min{|2k - n + 1| : f(k) != f(k+1)}.",
+   "source": "Paturi, On the degree of polynomials that approximate symmetric Boolean functions",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Switching lemma consequence",
+   "need": "Parity requires depth-d AC0 circuits of size 2^{Omega(n^{1/(d-1)})}.",
+   "source": "Håstad; Arora–Barak",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Impagliazzo–Wigderson hardness",
+   "need": "Nisan–Wigderson generators from average-case hard functions yield derandomisation of BPP.",
+   "source": "Nisan–Wigderson 1994; Arora–Barak",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Expander mixing lemma",
+   "need": "Random walks on expanders mix: the distribution's L2 distance to uniform shrinks by a factor lambda/d per step.",
+   "source": "Hoory–Linial–Wigderson survey",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Schwartz–Zippel / Reed-Muller",
+   "need": "Distinct degree-d polynomials agree on at most a d/|F| fraction of points, giving Reed–Muller code distance.",
+   "source": "Sudan lecture notes; Arora–Barak",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Karchmer–Wigderson games",
+   "need": "Circuit depth of f equals the communication complexity of its Karchmer–Wigderson game.",
+   "source": "Karchmer–Wigderson 1990",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

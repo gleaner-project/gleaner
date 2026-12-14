@@ -1,0 +1,74 @@
+{
+ "cards": 81025,
+ "cards_counts": {
+  "overlap: not found by checks": 73404,
+  "proof: fails": 22880,
+  "proof: compiles": 58143,
+  "overlap: trivial": 3781,
+  "overlap: in library": 3840,
+  "library match certified by a short proof": 72,
+  "proof: no result": 2
+ },
+ "proof_axioms": {
+  "standard axioms only": 57867,
+  "no axiom": 276,
+  "no longer compiles without the other files of its batch": 2
+ },
+ "closed_by": {
+  "nothing": 73404,
+  "grind": 1010,
+  "exact?": 3840,
+  "aesop": 1564,
+  "simp": 1194,
+  "norm_num": 13
+ },
+ "overlap_by_proof": {
+  "in library | compiles": 3618,
+  "in library | fails": 222,
+  "not found by checks | compiles": 50915,
+  "not found by checks | fails": 22487,
+  "not found by checks | no result": 2,
+  "trivial | compiles": 3610,
+  "trivial | fails": 171
+ },
+ "cards_description_check": {
+  "checked": 81025,
+  "faithful": 72330,
+  "self-contained": 52902,
+  "both": 48607
+ },
+ "cards_with_use_tag_description_check": {
+  "with a use tag": 2155,
+  "checked": 2155,
+  "faithful": 1920,
+  "self-contained": 1437,
+  "both": 1322
+ },
+ "concept_cards": {
+  "concepts": 20000,
+  "described": 20000,
+  "checked": 20000,
+  "faithful": 15153,
+  "self-contained": 11080,
+  "both": 8998
+ },
+ "concept_cards_by_class": {
+  "built on the base library alone": {
+   "concepts": 6229,
+   "checked": 6229,
+   "faithful": 5278,
+   "self-contained": 5054,
+   "both": 4419
+  },
+  "needs other concepts of the proof": {
+   "concepts": 13771,
+   "checked": 13771,
+   "faithful": 9875,
+   "self-contained": 6026,
+   "both": 4579
+  }
+ },
+ "description_check_model": [
+  "openai/gpt-6-luna"
+ ]
+}

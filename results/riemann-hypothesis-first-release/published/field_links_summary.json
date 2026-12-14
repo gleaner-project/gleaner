@@ -1,0 +1,279 @@
+{
+ "units_asked": {
+  "published": 460,
+  "mainline": 56,
+  "concepts": 100
+ },
+ "links_named_by_both_models_by_status": {
+  "a theorem of the proof": 24,
+  "a definition": 63,
+  "derived from hypotheses, not proved outright": 61,
+  "proved in the proof": 103,
+  "stated only": 9
+ },
+ "models": {
+  "published": [
+   "anthropic/claude-haiku-5.5",
+   "openai/gpt-6-luna"
+  ],
+  "mainline and concepts": [
+   "anthropic/claude-opus-5.5",
+   "openai/gpt-6.2-sol"
+  ]
+ },
+ "links_named_by_both_models_by_kind": {
+  "theorem on the main line of the proof, result": 16,
+  "theorem on the main line of the proof, theory": 8,
+  "definition that the proof introduces, result": 37,
+  "published result that the proof relies on, theory": 166,
+  "published result that the proof relies on, result": 7,
+  "definition that the proof introduces, theory": 26
+ },
+ "statements_with_a_field_named_by_both_models": 172,
+ "links_named_by_both_models": 260,
+ "links_named_by_one_model": 978,
+ "fields_with_a_link_named_by_both_models": 20,
+ "cost_usd": 2.102,
+ "fields": {
+  "algorithms": {
+   "name": "Algorithms and data structures",
+   "both_models": {
+    "result": 1,
+    "theory": 1
+   },
+   "one_model_of_two": 14
+  },
+  "coding-theory": {
+   "name": "Coding theory",
+   "both_models": {
+    "result": 2,
+    "theory": 1
+   },
+   "one_model_of_two": 32
+  },
+  "complexity": {
+   "name": "Computational complexity and pseudorandomness",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 15
+  },
+  "computer-algebra": {
+   "name": "Computer algebra and computational number theory",
+   "both_models": {
+    "result": 19,
+    "theory": 73
+   },
+   "one_model_of_two": 180
+  },
+  "control": {
+   "name": "Control theory and dynamical systems",
+   "both_models": {
+    "result": 0,
+    "theory": 1
+   },
+   "one_model_of_two": 18
+  },
+  "cryptography": {
+   "name": "Cryptography, including post-quantum cryptography",
+   "both_models": {
+    "result": 4,
+    "theory": 61
+   },
+   "one_model_of_two": 115
+  },
+  "crystallography": {
+   "name": "Crystallography and solid-state physics",
+   "both_models": {
+    "result": 3,
+    "theory": 0
+   },
+   "one_model_of_two": 12
+  },
+  "economics": {
+   "name": "Economics and game theory",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 1
+  },
+  "formal-verification": {
+   "name": "Formal verification and computer arithmetic",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 9
+  },
+  "geometry-graphics-robotics": {
+   "name": "Computational geometry, computer graphics and robotics",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 11
+  },
+  "high-dimensional-statistics": {
+   "name": "High-dimensional statistics and random matrices",
+   "both_models": {
+    "result": 1,
+    "theory": 3
+   },
+   "one_model_of_two": 10
+  },
+  "high-energy-theory": {
+   "name": "High-energy theory",
+   "both_models": {
+    "result": 9,
+    "theory": 28
+   },
+   "one_model_of_two": 148
+  },
+  "imaging": {
+   "name": "Image processing and tomography",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 4
+  },
+  "information-theory": {
+   "name": "Information theory",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 6
+  },
+  "integer-programming": {
+   "name": "Operations research and integer programming",
+   "both_models": {
+    "result": 1,
+    "theory": 0
+   },
+   "one_model_of_two": 2
+  },
+  "machine-learning": {
+   "name": "Machine learning theory",
+   "both_models": {
+    "result": 2,
+    "theory": 0
+   },
+   "one_model_of_two": 5
+  },
+  "networks": {
+   "name": "Network science and spectral graph theory",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 4
+  },
+  "numerical-analysis": {
+   "name": "Numerical analysis and scientific computing",
+   "both_models": {
+    "result": 2,
+    "theory": 1
+   },
+   "one_model_of_two": 16
+  },
+  "optics": {
+   "name": "Optics and wave physics",
+   "both_models": {
+    "result": 4,
+    "theory": 2
+   },
+   "one_model_of_two": 15
+  },
+  "optimization": {
+   "name": "Optimization",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 6
+  },
+  "quantum-chemistry": {
+   "name": "Quantum chemistry and molecular symmetry",
+   "both_models": {
+    "result": 1,
+    "theory": 2
+   },
+   "one_model_of_two": 22
+  },
+  "quantum-computing": {
+   "name": "Quantum computing and quantum algorithms",
+   "both_models": {
+    "result": 1,
+    "theory": 4
+   },
+   "one_model_of_two": 49
+  },
+  "quantum-error-correction": {
+   "name": "Quantum error correction",
+   "both_models": {
+    "result": 1,
+    "theory": 1
+   },
+   "one_model_of_two": 22
+  },
+  "quantum-mechanics": {
+   "name": "Quantum mechanics and mathematical physics",
+   "both_models": {
+    "result": 6,
+    "theory": 18
+   },
+   "one_model_of_two": 208
+  },
+  "quasi-monte-carlo": {
+   "name": "Quasi-Monte Carlo methods and pseudorandom numbers",
+   "both_models": {
+    "result": 1,
+    "theory": 0
+   },
+   "one_model_of_two": 3
+  },
+  "signal-processing": {
+   "name": "Signal processing and time-frequency analysis",
+   "both_models": {
+    "result": 0,
+    "theory": 3
+   },
+   "one_model_of_two": 21
+  },
+  "statistical-mechanics": {
+   "name": "Statistical mechanics",
+   "both_models": {
+    "result": 0,
+    "theory": 1
+   },
+   "one_model_of_two": 13
+  },
+  "statistics": {
+   "name": "Statistics",
+   "both_models": {
+    "result": 2,
+    "theory": 0
+   },
+   "one_model_of_two": 4
+  },
+  "wireless": {
+   "name": "Wireless communication",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 9
+  },
+  "zero-knowledge": {
+   "name": "Zero-knowledge proofs and blockchain protocols",
+   "both_models": {
+    "result": 0,
+    "theory": 0
+   },
+   "one_model_of_two": 4
+  }
+ }
+}

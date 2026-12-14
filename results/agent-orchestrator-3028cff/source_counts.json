@@ -1,0 +1,9 @@
+{
+ "what": "Source files and lines of the code case, counted as scripts/typescript_graph.js selects them: .ts and .tsx files outside node_modules, .git, dist, build, .next and coverage, without tests, configuration and declaration files. No model is used.",
+ "repository": "https://github.com/ComposioHQ/agent-orchestrator",
+ "commit": "3028cff4ab807c22bc24540285e131b737130787",
+ "typescript_files": 172,
+ "files_left_out_as_tests_or_configuration": 85,
+ "source_files": 87,
+ "lines": 18528
+}

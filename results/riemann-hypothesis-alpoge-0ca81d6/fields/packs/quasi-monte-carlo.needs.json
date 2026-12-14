@@ -1,0 +1,578 @@
+{
+ "field": "quasi-monte-carlo",
+ "name": "Quasi-Monte Carlo methods and pseudorandom numbers",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in quasi-monte-carlo.route.jsonl.",
+  "named_by_both_models": {
+   "result": 1,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 3,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "dual",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Error analysis of lattice rules uses the dual lattice, for example the Zaremba index and worst-case error formulas summed over dual lattice points. | gpt-6.2-sol: For lattice quadrature rules, the dual lattice indexes the Fourier modes that survive averaging over the sample points.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,489 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/HermitianLattices/StatementLat.lean#L31"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 14,
+   "no match found": 13,
+   "special case": 2
+  },
+  "one_model_is_enough": {
+   "lemma only": 21,
+   "no match found": 3,
+   "special case": 5
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Uniform distribution of sequences",
+   "text": "A sequence x_1, x_2, ... in [0, 1)^s is uniformly distributed modulo 1 if and only if for every nonzero integer vector h in Z^s, the average of exp(2*pi*i * dot(h, x_n)) for n = 1 to N converges to 0 as N goes to infinity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A2",
+   "area": "Uniform distribution of sequences",
+   "text": "If 1, alpha_1, ..., alpha_s are linearly independent over the rationals, then the sequence (n*alpha_1 mod 1, ..., n*alpha_s mod 1) for n = 1, 2, ... is uniformly distributed in [0, 1)^s.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A3",
+   "area": "Uniform distribution of sequences",
+   "text": "If for every positive integer h, the difference sequence x_{n+h} - x_n is uniformly distributed modulo 1, then the sequence x_n is uniformly distributed modulo 1.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A4",
+   "area": "Uniform distribution of sequences",
+   "text": "If P is a real polynomial with at least one irrational non-constant coefficient, then P(n) mod 1 is uniformly distributed (Weyl). The degree is irrelevant; the irrational coefficient must be a non-constant one.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A5",
+   "area": "Uniform distribution of sequences",
+   "text": "A sequence x_n in [0, 1)^s is uniformly distributed modulo 1 if and only if for every Riemann-integrable function f on [0, 1]^s, the average of f(x_n) for n = 1 to N converges to the integral of f over [0, 1]^s as N goes to infinity.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B1",
+   "area": "Discrepancy theory",
+   "text": "If f is a function of bounded variation V(f) in the sense of Hardy and Krause on [0, 1]^s, and P is a point set of N points in [0, 1)^s with star discrepancy D_N^*(P), then the absolute integration error |(1/N) sum_{x in P} f(x) - integral_{[0,1]^s} f(u) du| is at most V(f) * D_N^*(P).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B2",
+   "area": "Discrepancy theory",
+   "text": "The Erdős–Turán–Koksma inequality: D_N^* <= C_s (1/H + sum over 0<||h||_inf<=H of (1/r(h)) |(1/N) sum exp(2 pi i h.x)|), with r(h)=prod max(1,|h_j|), which holds for the (extreme) discrepancy and hence for the star discrepancy.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The inequality itself is true. But the statement never defines the point set x_1,…,x_N in [0,1)^s, the summation index n in the exponential sum, the range of H (any positive integer), or what C_s is (a constant depending only on s, e.g. (3/2)^s with 2/(H+1) in place of 1/H).",
+    "precise_statement": "For any points x_1,…,x_N in [0,1)^s and any positive integer H, the extreme discrepancy satisfies D_N ≤ (3/2)^s ( 2/(H+1) + Σ_{0<‖h‖_∞≤H} (1/r(h)) |(1/N) Σ_{n=1}^N e^{2πi h·x_n}| ), where h ranges over Z^s and r(h)=∏_j max(1,|h_j|). Since D_N^* ≤ D_N, the same bound holds for the star discrepancy D_N^*."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B3",
+   "area": "Discrepancy theory",
+   "text": "Roth's theorem: for any N-point set in [0,1)^s with s>=2, the L2 discrepancy is >= c_s (log N)^{(s-1)/2}/N.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B4",
+   "area": "Discrepancy theory",
+   "text": "There exists a positive constant c such that for any N-point set P in [0, 1)^2, the star discrepancy satisfies D_N^*(P) >= c * (log N) / N.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B5",
+   "area": "Discrepancy theory",
+   "text": "If b_1, ..., b_s are pairwise coprime integers >= 2, then the first N points of the Halton sequence in bases b_1, ..., b_s have star discrepancy D_N^* <= C(b_1, ..., b_s) * (log N)^s / N + O((log N)^{s-1} / N).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C1",
+   "area": "Exponential sums",
+   "text": "Weyl's inequality: |sum_{n=1}^N e(P(n))| << N^{1+epsilon} (1/q + 1/N + q/N^k)^{1/2^{k-1}}, where alpha is the leading coefficient and |alpha-a/q|<=1/q^2.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the coprimality condition (a,q)=1, and the inequality is false without it. It also never says that P is a real polynomial of degree k≥2 (so k is undefined), that a and q are integers with q≥1, or that the implied constant depends on k and ε.",
+    "precise_statement": "Let k≥2 and let P(x)=αx^k+…, a polynomial with real coefficients of degree k. Suppose a∈ℤ and q∈ℕ satisfy (a,q)=1 and |α−a/q|≤q^{-2}. Then for every ε>0, |Σ_{n=1}^N e(P(n))| ≪_{k,ε} N^{1+ε}(1/q+1/N+q/N^k)^{2^{1-k}}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C2",
+   "area": "Exponential sums",
+   "text": "Let chi be a nontrivial multiplicative character of order d > 1 of the finite field F_q, and let f in F_q[x] be a polynomial of degree m >= 1 that is not of the form c * g(x)^d. Then |sum_{x in F_q} chi(f(x))| <= (m - 1) * sqrt(q).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C3",
+   "area": "Exponential sums",
+   "text": "Weil bound: for nontrivial additive character psi of F_q and f of degree m with gcd(m,q)=1, |sum psi(f(x))| <= (m-1) sqrt(q).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C4",
+   "area": "Exponential sums",
+   "text": "van der Corput inequality: for 1<=H<=N, |sum z_n|^2 <= ((N+H)/H) sum |z_n|^2 + (2(N+H)/H^2) sum_{h=1}^{H-1} (H-h) Re sum_{n=1}^{N-h} z_{n+h} conj(z_n).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "C5",
+   "area": "Exponential sums",
+   "text": "Pólya–Vinogradov: |sum_{n=M+1}^{M+N} chi(n)| << sqrt(q) log q for non-principal chi mod q, with an absolute implied constant (e.g. <= sqrt(q) log q holds only for primitive chi up to a constant).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The main bound is the correct Pólya–Vinogradov inequality. It holds for every non-principal χ mod q, primitive or not, with an absolute implied constant. The parenthetical is garbled: it suggests the bound is restricted to primitive characters, which contradicts the main claim and makes the statement unclear as written.",
+    "precise_statement": "For every integer q ≥ 2, every non-principal Dirichlet character χ mod q, every integer M and every N ≥ 1, |∑_{n=M+1}^{M+N} χ(n)| ≤ C √q log q, where C is an absolute constant. This covers imprimitive characters as well, since they reduce to the primitive case with divisor-sum losses that are absorbed into the constant."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "D1",
+   "area": "Lattice rules",
+   "text": "Let L be an integration lattice in R^s with dual lattice L^perp, and let f be a 1-periodic function on R^s with absolutely convergent Fourier series f(x) = sum_{h in Z^s} f_hat(h) * exp(2*pi*i * dot(h, x)). Then the quasi-Monte Carlo average of f over L intersect [0, 1)^s minus the integral of f over [0, 1]^s equals sum_{h in L^perp without {0}} f_hat(h).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 10
+  },
+  {
+   "need": "D2",
+   "area": "Lattice rules",
+   "text": "For prime N and alpha>1, there is z with P_alpha(z,N) <= C(s,alpha) (log N)^{s alpha}/N^alpha (Korobov), obtained by averaging; the bound holds for s>=2.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D3",
+   "area": "Lattice rules",
+   "text": "The squared worst-case error of a rank-1 lattice rule in H_{s,alpha,gamma} equals sum over h != 0 with h.z = 0 mod N of the product over j of r_{alpha,gamma_j}(h_j), where r(h_j)=1 if h_j=0 and gamma_j/|h_j|^alpha otherwise; the weights factor holds for the standard normalization.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The formula is the standard one, but the statement never says what H_{s,alpha,gamma} is (the weighted Korobov space, with which norm and which convention for alpha). It also omits the condition alpha > 1, under which the space is a reproducing kernel Hilbert space and the series converges. The closing clause 'the weights factor holds for the standard normalization' is too vague to check.",
+    "precise_statement": "Let alpha > 1 and gamma_j > 0, and let H_{s,alpha,gamma} be the weighted Korobov space of 1-periodic functions on [0,1]^s with norm ||f||^2 = sum_{h in Z^s} |hat f(h)|^2 r_{alpha,gamma}(h), where r_{alpha,gamma}(h) = prod_{j: h_j != 0} |h_j|^alpha / gamma_j. Then the rank-1 lattice rule with N points x_k = {k z / N} and generating vector z in Z^s has squared worst-case error e^2 = sum_{h != 0, h.z = 0 mod N} prod_{j: h_j != 0} gamma_j / |h_j|^alpha."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D4",
+   "area": "Lattice rules",
+   "text": "Strong polynomial tractability of integration in the weighted Korobov space holds if and only if sum_j gamma_j < infinity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not say which error setting it means, nor what weights or smoothness it assumes. The 'iff' holds in the deterministic worst-case setting for product weights. In the randomized setting, plain Monte Carlo already gives strong polynomial tractability for any bounded weights, whether or not sum_j gamma_j converges.",
+    "precise_statement": "Let H_d be the weighted Korobov space of periodic functions on [0,1]^d with smoothness alpha > 1/2 (alpha > 1 in the convention where the Fourier weights are |h_j|^alpha) and product weights 1 >= gamma_1 >= gamma_2 >= ... > 0. Then multivariate integration in the deterministic worst-case setting (absolute or normalized error, which coincide since the initial error is 1) is strongly polynomially tractable if and only if sum_{j=1}^infty gamma_j < infinity."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "D5",
+   "area": "Lattice rules",
+   "text": "The squared worst-case error is integral_{[0,1]^{2s}} K(x,y) dx dy - (2/N) sum_{x in P} integral K(x,y) dy + (1/N^2) sum_{x,y in P} K(x,y), with an integrable kernel.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says which worst-case error it means. It omits the QMC rule over an N-point set P in [0,1]^s and the unit ball of the reproducing kernel Hilbert space H(K), and it does not require K to be a reproducing (symmetric positive semidefinite) kernel. 'An integrable kernel' alone does not define a worst-case error, so the formula cannot be checked as written.",
+    "precise_statement": "Let K be a reproducing kernel on [0,1]^s with reproducing kernel Hilbert space H(K), and assume ∫_{[0,1]^s} sqrt(K(x,x)) dx < ∞ (so that integration is a bounded functional on H(K)). For an N-point set P ⊂ [0,1]^s, the worst-case error of the QMC rule (1/N)∑_{x∈P} f(x) over the unit ball of H(K) satisfies e^2(H(K),P) = ∫_{[0,1]^{2s}} K(x,y) dx dy − (2/N)∑_{x∈P} ∫_{[0,1]^s} K(x,y) dy + (1/N^2)∑_{x,y∈P} K(x,y)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "E1",
+   "area": "Pseudorandom number generators",
+   "text": "A linear congruential generator x_{n+1} = (a*x_n + c) mod m with m >= 2 and c != 0 has full period m if and only if gcd(c, m) = 1, every prime factor of m divides a - 1, and if 4 divides m then 4 divides a - 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E2",
+   "area": "Pseudorandom number generators",
+   "text": "A linear feedback shift register of length k over F_2 with nonzero initial state has the maximum possible period 2^k - 1 if and only if its characteristic polynomial is a primitive polynomial of degree k over F_2.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E3",
+   "area": "Pseudorandom number generators",
+   "text": "In a maximum-period linear feedback shift register of length k over F_2, every nonzero k-bit tuple appears exactly once in a full period of length 2^k - 1, and every t-bit tuple with 1 <= t <= k appears 2^{k-t} times, except the all-zero tuple which appears 2^{k-t} - 1 times.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E5",
+   "area": "Pseudorandom number generators",
+   "text": "For a linear congruential generator modulo m with multiplier a, the maximum distance between adjacent parallel hyperplanes covering all s-tuples of consecutive normalized outputs (1/m)*(x_n, ..., x_{n+s-1}) equals 1 / ||v||_2, where v is a shortest nonzero vector in the dual lattice of the lattice generated by (1, a, ..., a^{s-1}) and m * e_j.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement mixes two scalings. The lattice generated by (1,a,...,a^{s-1}) and m·e_j is the unnormalized point lattice, but the distance is asked for the normalized points (1/m)(x_n,...). The dual of the unnormalized lattice is (1/m)L*, so 1/||v||_2 = m/ν_s. That is the spacing for raw integer outputs, and it is m times too large for the normalized points.",
+    "precise_statement": "For an LCG x_{n+1} = (a x_n + c) mod m with full period, the s-tuples (1/m)(x_n,...,x_{n+s-1}) lie on a translate of the lattice generated by (1/m)(1,a,...,a^{s-1}) and e_1,...,e_s. The maximum distance between adjacent parallel hyperplanes covering them is 1/ν_s, where ν_s = min{||u||_2 : u ∈ Z^s \\\\ {0}, u_1 + a u_2 + ... + a^{s-1} u_s ≡ 0 (mod m)} is the length of a shortest nonzero vector of the dual of that normalized lattice. Equivalently, the spacing is m/ν_s for the unnormalized integer tuples."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R1",
+   "area": "Koksma–Hlawka inequality",
+   "text": "Sharp error bound |QMC error| <= V_HK(f) D_N^*(P), together with the existence of sequences with D_N^* = O((log N)^s/N).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement joins two separate theorems: the Koksma–Hlawka inequality and the existence of low-discrepancy sequences. It also leaves undefined the dimension s, the class of f (bounded Hardy–Krause variation on [0,1]^s), and what 'QMC error' and D_N^* mean. Both facts are true once these are stated.",
+    "precise_statement": "Koksma–Hlawka inequality: if f has bounded variation V_HK(f) on [0,1]^s in the sense of Hardy and Krause, then for any points x_1,…,x_N in [0,1)^s, |(1/N)Σ_{n=1}^N f(x_n) − ∫_{[0,1]^s} f(u)du| ≤ V_HK(f)·D_N^*(x_1,…,x_N), where D_N^* is the star discrepancy; the bound is sharp in the sense that for every point set and every ε>0 some f with V_HK(f)=1 has error exceeding D_N^*−ε. (Separate fact) For each dimension s there exist infinite sequences in [0,1)^s, for example Halton sequences or (t,s)-sequences, whose first N terms satisfy D_N^* = O((log N)^s/N)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R2",
+   "area": "Digital nets",
+   "text": "A (t,m,s)-net in base b has star discrepancy O(b^t (log N)^{s-1}/N), and Sobol/Niederreiter sequences are (t,s)-sequences.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement bundles two separate facts: a discrepancy bound for nets, and the claim that Sobol and Niederreiter sequences are (t,s)-sequences. It also never says that N = b^m or that the implied constant depends only on b and s.",
+    "precise_statement": "Let P be a (t,m,s)-net in base b consisting of N = b^m points in [0,1)^s. Then D*_N(P) ≤ c(b,s) b^t (log N)^{s-1}/N + O(b^t (log N)^{s-2}/N), where c(b,s) depends only on b and s. (Separately: Sobol sequences are (t,s)-sequences in base 2, and Niederreiter sequences are (t,s)-sequences in prime-power base b.)"
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R3",
+   "area": "Component-by-component construction",
+   "text": "CBC construction finds a rank-1 lattice with worst-case error O(N^{-1/2 - delta}) in weighted Korobov space.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The symbol delta is never defined, and the statement leaves out the smoothness parameter alpha of the Korobov space, the requirement that N be prime, and how the implied constant depends on the dimension and the weights. The known result is the rate N^{-alpha/2+delta} for every delta>0; the stated N^{-1/2-delta} holds only for some unspecified small delta.",
+    "precise_statement": "Let N be prime and consider the weighted Korobov space of dimension s with smoothness alpha>1 and weights gamma_j. The component-by-component algorithm constructs a generating vector z such that the rank-1 lattice rule has worst-case error e_{N,s}(z) <= C_{s,lambda} (N-1)^{-1/(2lambda)} for every lambda in (1/alpha, 1], which gives order O(N^{-alpha/2+delta}) for any delta>0. The constant C_{s,lambda} is bounded independently of s when sum_j gamma_j^lambda < infinity."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R4",
+   "area": "Gauss sum bound",
+   "text": "Quadratic Gauss sums have absolute value sqrt(q), and Kloosterman sums satisfy the Weil bound 2 sqrt(q).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the nondegeneracy hypotheses: the additive character must be nontrivial, q must be odd so that the quadratic character exists, and the Kloosterman parameters a, b must be nonzero. Without them both claims fail. It also bundles two separate theorems into one statement.",
+    "precise_statement": "Let F_q be a finite field with q odd, η its quadratic character and χ a nontrivial additive character; then the Gauss sum G(η, χ) = Σ_{c∈F_q^*} η(c)χ(c) has |G(η, χ)| = √q. Separately, for any q, any nontrivial additive character χ and any a, b ∈ F_q^*, the Kloosterman sum K(χ; a, b) = Σ_{c∈F_q^*} χ(ac + bc^{-1}) satisfies |K(χ; a, b)| ≤ 2√q (Weil bound)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "R5",
+   "area": "Inversive generators",
+   "text": "Inversive congruential generators have discrepancy of s-tuples O(m^{-1/2} (log m)^s), proved through Kloosterman-type exponential sum bounds.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never defines the generator or the modulus m, and it leaves out the hypotheses of Niederreiter's theorem. The theorem needs a prime modulus p, parameters giving maximal period p, a dimension 2 ≤ s < p, and the discrepancy taken over the full period. The O-constant also depends on s, and this is not stated.",
+    "precise_statement": "Let p be a prime and let (y_n) be the inversive congruential sequence y_{n+1} ≡ a·ȳ_n + b (mod p), where ȳ is the inverse of y mod p and 0̄ = 0, with a and b chosen so the period is p. Put x_n = y_n/p. Then for 2 ≤ s < p, the discrepancy of the p overlapping points (x_n, …, x_{n+s-1}), 0 ≤ n < p, satisfies D_p^{(s)} = O(p^{-1/2}(log p)^s), with an implied constant depending only on s. The proof uses Weil–Kloosterman-type bounds for exponential sums of rational functions together with the Erdős–Turán–Koksma inequality."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  }
+ ]
+}

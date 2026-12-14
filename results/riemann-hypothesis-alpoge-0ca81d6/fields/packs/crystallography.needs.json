@@ -1,0 +1,604 @@
+{
+ "field": "crystallography",
+ "name": "Crystallography and solid-state physics",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in crystallography.route.jsonl.",
+  "named_by_both_models": {
+   "result": 3,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 12,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "dual",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: The reciprocal lattice of a crystal is exactly the dual lattice with respect to the inner product; it is used in diffraction and Brillouin-zone analysis. | gpt-6.2-sol: The reciprocal lattice is the dual of the crystal’s translation lattice, up to a normalization convention, and indexes diffraction peaks.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,489 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/HermitianLattices/StatementLat.lean#L31"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "GLint",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: GL_3(Z) as integer matrices invertible over Z gives lattice basis changes and arithmetic crystal classes. | gpt-6.2-sol: Unimodular integer matrices relate primitive bases of the same crystal lattice and represent lattice symmetries in lattice coordinates.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 2,060 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SatakeDualWeyl/Statement.lean#L197"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "fixed",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Neumann's principle: the allowed physical property tensors of a crystal are the vectors fixed by its point group acting on tensor space. | gpt-6.2-sol: Neumann’s principle constrains material-property tensors to the fixed subspace of the crystal point group.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,314 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/Definitions/Foundations/SmoothPartStable.lean#L19"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 20,
+   "no match found": 6,
+   "special case": 3
+  },
+  "one_model_is_enough": {
+   "lemma only": 17,
+   "special case": 11,
+   "no match found": 1
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Lattices and space groups",
+   "text": "Crystallographic restriction theorem: If an orthogonal transformation of R^2 or R^3 preserves a lattice of full rank, then any finite-order rotation in its point group has order 1, 2, 3, 4, or 6.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "The statement is garbled. The hypothesis introduces an orthogonal transformation that preserves a lattice and then speaks of \"its point group\", so it is unclear whose point group is meant and what role that transformation plays. The intended object is the point group of the lattice. Also, \"finite-order\" is redundant, since any orthogonal map preserving a full-rank lattice automatically has finite order.",
+    "precise_statement": "Let L be a full-rank lattice in R^2 or R^3. If a rotation (an element of SO(n)) maps L onto itself, then its order is 1, 2, 3, 4, or 6. Equivalently, its rotation angle θ satisfies 2cos θ ∈ {−2, −1, 0, 1, 2}, because the trace of a matrix in a lattice basis is an integer."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "A2",
+   "area": "Lattices and space groups",
+   "text": "Bieberbach's first theorem: Every crystallographic group in R^n (a discrete cocompact subgroup of the Euclidean group E(n)) contains a normal subgroup of finite index that is a free abelian group of rank n consisting of pure translations.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A3",
+   "area": "Lattices and space groups",
+   "text": "Two crystallographic groups in R^n are isomorphic as abstract groups iff they are conjugate in the affine group Aff(n) (by an affine bijection).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A4",
+   "area": "Lattices and space groups",
+   "text": "For each n there are finitely many crystallographic groups up to isomorphism (affine equivalence); there are 17 in R^2 and 219 in R^3 up to affine equivalence (230 if orientation-preserving equivalence is used).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A5",
+   "area": "Lattices and space groups",
+   "text": "In R^3 there are exactly 14 Bravais lattice types (Bravais flock classes), grouped into 7 crystal systems (lattice systems).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A6",
+   "area": "Lattices and space groups",
+   "text": "Law of rational indices: Every plane in R^3 that contains three non-collinear points of a given lattice has an equation h*x + k*y + l*z = c in lattice basis coordinates where the Miller indices h, k, l can be chosen to be coprime integers.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "A7",
+   "area": "Lattices and space groups",
+   "text": "Wigner-Seitz cell tiling: For any lattice L in R^n, the Wigner-Seitz cell (the set of points closer to the origin than to any other lattice point) is a convex polytope whose translates by L tile R^n with disjoint interiors.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The cell is defined with strict inequality, so it is an open set: it is not a (closed) polytope, and its translates miss the boundary points and do not cover R^n. The claim also needs L to have full rank n. Conway and Sloane allow lower-rank lattices, and for those the Voronoi cell in R^n is an unbounded prism, not a polytope.",
+    "precise_statement": "Let L be a full-rank lattice in R^n. Its Wigner–Seitz (Voronoi) cell V = {x : |x| ≤ |x − v| for all v in L} is a bounded convex polytope, and its translates V + v (v in L) cover R^n and have pairwise disjoint interiors."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "B1",
+   "area": "Reciprocal lattices",
+   "text": "Duality of reciprocal lattices: If L is a lattice in R^n with basis a_1, ..., a_n, then the reciprocal lattice L* = {k in R^n : k . r in 2*pi*Z for all r in L} is a lattice of full rank with dual basis b_1, ..., b_n satisfying a_i . b_j = 2*pi*delta_{ij}, and (L*)* = L.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "B2",
+   "area": "Reciprocal lattices",
+   "text": "Volume of the reciprocal unit cell: For any lattice L in R^n with primitive cell volume V, the primitive cell of the reciprocal lattice L* (in the 2*pi convention) has volume (2*pi)^n / V.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B3",
+   "area": "Reciprocal lattices",
+   "text": "For coprime (h,k,l), the spacing between adjacent planes of the family is d = 2*pi/|G_hkl|.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never defines G_hkl or says which axes the Miller indices refer to. The formula holds only when G_hkl = h b1 + k b2 + l b3, with the b_i the primitive reciprocal vectors (a_i·b_j = 2π δ_ij) of the primitive lattice vectors a_i. If the indices are taken on conventional non-primitive axes, as Kittel often does for cubic crystals, the formula fails: for fcc (100), the true lattice-plane spacing is a/2, while 2π/|G| gives a.",
+    "precise_statement": "Let a1, a2, a3 be primitive vectors of a Bravais lattice and b1, b2, b3 the reciprocal primitive vectors with a_i·b_j = 2π δ_ij. For coprime integers (h,k,l), G_hkl = h b1 + k b2 + l b3 is normal to a family of lattice planes, and the spacing between adjacent planes of that family is d = 2π/|G_hkl|."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B5",
+   "area": "Reciprocal lattices",
+   "text": "Elastic scattering with incident k_0 occurs iff some reciprocal lattice vector G satisfies |k_0+G|=|k_0|, i.e. the sphere through the origin centered at -k_0 passes through G; G=0 is the trivial case.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The condition |k_0+G|=|k_0| is the Laue/Ewald condition for a diffraction peak. It is necessary but not sufficient for actual scattered intensity in a crystal with a basis, where the structure factor S_G can vanish (e.g. diamond (222)). Also, the 'iff' over 'some G' including G=0 is vacuous as written, so the statement should require a nonzero G for a Bragg reflection.",
+    "precise_statement": "For a crystal with Bravais lattice L and reciprocal lattice L*, a Bragg (elastic) diffraction peak with scattered wavevector k' = k_0 + G can occur only if some nonzero G in L* satisfies |k_0+G| = |k_0|, i.e. G lies on the Ewald sphere of radius |k_0| centered at -k_0, which passes through the origin. The peak actually has nonzero intensity iff in addition the structure factor S_G is nonzero; for a monatomic Bravais lattice S_G is nonzero for every G."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B6",
+   "area": "Reciprocal lattices",
+   "text": "The first Brillouin zone is the Wigner-Seitz cell of L*, with volume (2*pi)^n/V, and tiles reciprocal space under L* translations; each n-th zone also has this volume.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The mathematics is right, but the symbols L*, L and V are never defined, and n is used both for the dimension (in (2*pi)^n) and for the zone index ('each n-th zone'). As written, the volume formula cannot be checked against a stated setup.",
+    "precise_statement": "Let L be a Bravais lattice in R^d whose primitive cell has volume V, and let L* = {G : e^{iG·R} = 1 for all R in L} be its reciprocal lattice. The first Brillouin zone is the Wigner-Seitz cell of L* about 0; it has volume (2*pi)^d/V, and its L*-translates tile R^d with overlaps only on boundaries. For every m >= 1, the m-th Brillouin zone also has volume (2*pi)^d/V and is a fundamental domain for L* up to sets of measure zero."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C1",
+   "area": "Diffraction and Fourier analysis",
+   "text": "Bragg's law: For a family of parallel lattice planes with interplanar spacing d and a monochromatic wave of wavelength lambda incident at grazing angle theta, constructive interference occurs if and only if 2 * d * sin(theta) = n * lambda for some positive integer n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says which outgoing direction it refers to. Bragg's law gives the constructive-interference condition only for waves reflected specularly from the given planes (angle of reflection equal to the grazing angle θ), and only in the kinematic picture that treats each plane as a partial mirror and ignores refraction. Without that, \"constructive interference occurs if and only if\" is not well defined.",
+    "precise_statement": "For a monochromatic wave of wavelength λ incident at grazing angle θ on a family of parallel lattice planes with interplanar spacing d, the waves specularly reflected from successive planes (outgoing grazing angle also θ) interfere constructively if and only if 2d sin θ = nλ for some positive integer n. This is the kinematic approximation, with λ the wavelength in the crystal."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C2",
+   "area": "Diffraction and Fourier analysis",
+   "text": "Friedel's law: If the scattering density rho(r) of a crystal is real-valued, then the structure factor F(G) = integral over the unit cell of rho(r) * exp(-i * G . r) dr satisfies F(-G) = conjugate(F(G)), and hence the diffraction intensities satisfy |F(-G)|^2 = |F(G)|^2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C3",
+   "area": "Diffraction and Fourier analysis",
+   "text": "Poisson summation formula on lattices: For any Schwartz function f on R^n and any lattice L in R^n with primitive cell volume V, the sum of f over L equals (1/V) times the sum of the Fourier transform of f over the reciprocal lattice L*.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The identity is true only when the Fourier transform normalization and the reciprocal-lattice convention are compatible, and the statement fixes neither. For example, Stein–Weiss's transform with e^{-2πi x·ξ} combined with the crystallographic reciprocal lattice a_i·b_j = 2πδ_ij gives a wrong formula, and a unitary (2π)^{-n/2} normalization changes the prefactor away from 1/V.",
+    "precise_statement": "Let f be a Schwartz function on R^n, L a lattice with primitive cell volume V = vol(R^n/L), \\\\hat f(ξ) = ∫ f(x) e^{-2πi x·ξ} dx, and L* = {y : x·y ∈ Z for all x ∈ L}. Then Σ_{x∈L} f(x) = (1/V) Σ_{y∈L*} \\\\hat f(y). Equivalently, with \\\\hat f(k) = ∫ f(x) e^{-ik·x} dx and L* = {k : k·x ∈ 2πZ for all x ∈ L}, the same identity holds."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "C4",
+   "area": "Diffraction and Fourier analysis",
+   "text": "A function in L^2(R^n/L) has Fourier series sum over G in L* of c_G exp(iG.r), with (1/V)∫|f|^2 over the cell = sum |c_G|^2, so the cell norm squared is V·sum|c_G|^2.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C5",
+   "area": "Diffraction and Fourier analysis",
+   "text": "Convolution theorem for structure factors: The Fourier transform of the convolution of a lattice Dirac comb sum_{R in L} delta(r - R) with a unit-cell basis density rho_0(r) is the product of the reciprocal lattice Dirac comb ((2*pi)^n / V) * sum_{G in L*} delta(k - G) and the structure factor F(k).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never ties F(k) to rho_0: it does not say F(k) = ∫ rho_0(r) e^{-i k·r} d^n r. It also leaves n, V and the Fourier convention unspecified, and the prefactor (2π)^n/V holds only for the convention ∫ f(r) e^{-ik·r} dr with no normalising factor.",
+    "precise_statement": "Let L be a lattice in R^n whose unit cell has volume V, with reciprocal lattice L* = {G : e^{iG·R} = 1 for all R in L}. Let rho_0 be integrable (e.g. compactly supported), and use the Fourier transform f^(k) = ∫ f(r) e^{-ik·r} d^n r. Then the transform of rho = (Σ_{R∈L} δ(r−R)) * rho_0 is ((2π)^n/V) Σ_{G∈L*} F(G) δ(k−G), where F(k) = ∫ rho_0(r) e^{-ik·r} d^n r is the structure factor; equivalently, it is the product of the reciprocal comb ((2π)^n/V) Σ_{G∈L*} δ(k−G) and F(k)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C6",
+   "area": "Diffraction and Fourier analysis",
+   "text": "A screw axis or glide plane forces F(G) = 0 only for G in a restricted subset: for a screw axis, reflections along the axis (00l); for a glide plane, reflections in the plane (hk0 type).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The idea is right: screw axes cause serial extinctions and glide planes cause zonal extinctions. But the statement leaves the geometry implicit. It never says the axis is along c or that the glide plane is perpendicular to c. It also never says which reflections in each subset vanish, so it is too vague to check as written.",
+    "precise_statement": "For an n_p screw axis parallel to c, F(00l) = 0 unless pl is a multiple of n; these are serial extinctions confined to the row of reciprocal-lattice points along the axis. For a glide plane perpendicular to c with glide vector t (a/2, b/2, (a+b)/2 or (a±b)/4), F(hk0) = 0 unless 2π G·t is a multiple of 2π (e.g., h = 2n for an a-glide); these are zonal extinctions confined to the zero-layer reciprocal-lattice plane parallel to the glide plane. Neither element imposes conditions on general hkl."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D1",
+   "area": "Band theory",
+   "text": "Generalized eigenfunctions (polynomially bounded) of the periodic Schrodinger operator are superpositions of Bloch waves; Bloch solutions exp(ik.r)u(r) with u L-periodic exist for each k, and k can be restricted to the Brillouin zone.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "Polynomially bounded generalized eigenfunctions need not be superpositions of Bloch waves. Polynomial factors can appear (generalized Floquet solutions), for example at band edges. The statement also leaves the potential's hypotheses, the lattice and the energy of the Bloch solutions unspecified, and it bundles several facts into one.",
+    "precise_statement": "Let H=-Δ+V on R^d, with V real, bounded (or suitably locally integrable) and periodic with respect to a lattice Γ. For each quasimomentum k in the Brillouin zone, H has Bloch solutions e^{ik·r}u_{n,k}(r), with u_{n,k} Γ-periodic, at the band energies E_n(k), and the spectrum of H is the union of these bands. Every polynomially bounded solution of Hu=λu is a finite sum of generalized Floquet solutions e^{ik·r}Σ_α r^α p_α(r) with Γ-periodic p_α (Kuchment–Pinchover); bounded solutions involve no polynomial factors."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D2",
+   "area": "Band theory",
+   "text": "Direct integral decomposition: The periodic Schrodinger operator H = -Delta + V(r) on L^2(R^n) is unitarily equivalent via the Floquet-Bloch transform to the direct integral over the first Brillouin zone B* of the fiber operators H(k) = (-i*grad + k)^2 + V(r) acting on L^2(R^n / L).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement puts no conditions on V beyond calling H \"periodic.\" It never says that V is periodic with respect to the lattice L, and L itself is only introduced implicitly through R^n/L. Reed–Simon also assume regularity on V, for example V in L^2 of a unit cell for n ≤ 3, so that H is self-adjoint; without this, \"H\" and the fiber operators are not well-defined self-adjoint operators to which the decomposition applies.",
+    "precise_statement": "Let L be a lattice in R^n with fundamental cell Q and Brillouin zone B*. Let V be real-valued and L-periodic, with enough regularity (e.g. V ∈ L^2(Q) for n ≤ 3, or V bounded) that H = -Δ + V is self-adjoint on L^2(R^n). Then the Floquet–Bloch transform U: L^2(R^n) → ∫^⊕_{B*} L^2(R^n/L) dk/|B*| is unitary, and U H U^{-1} = ∫^⊕_{B*} H(k) dk/|B*|, where H(k) = (-i∇ + k)^2 + V is the self-adjoint operator on L^2(R^n/L) with periodic boundary conditions."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "D3",
+   "area": "Band theory",
+   "text": "Band spectrum structure: For each k in the first Brillouin zone B*, the fiber operator H(k) has compact resolvent and therefore a purely discrete spectrum E_1(k) <= E_2(k) <= ... tending to infinity, and the spectrum of H on L^2(R^n) is the union over all n >= 1 of the compact intervals E_n(B*).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never defines H or its fibers H(k). It is meant to be the periodic Schrödinger operator H = -Δ + V with V periodic in a suitable class, decomposed by the Floquet–Bloch transform, but neither the operator nor any condition on V is stated. It also uses n both for the dimension of R^n and for the band index.",
+    "precise_statement": "Let H = -Δ + V on L^2(R^d), where V is real and periodic with respect to a lattice Γ, and V lies in L^2_loc (d ≤ 3) or in the appropriate L^p class over the unit cell in higher dimensions. Write H = ∫⊕_{B*} H(k) dk/|B*| through the Floquet–Bloch decomposition, with H(k) acting on the unit cell under quasi-periodic boundary conditions. Then each H(k) has compact resolvent, with eigenvalues E_1(k) ≤ E_2(k) ≤ … → ∞ that depend continuously on k, and σ(H) = ⋃_{m≥1} E_m(B*), where each E_m(B*) is a compact interval."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "D4",
+   "area": "Band theory",
+   "text": "Time-reversal symmetry of energy bands: If the periodic potential V(r) is real-valued and there is no magnetic field, then the energy bands satisfy E_n(-k) = E_n(k) for all k in the first Brillouin zone.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D5",
+   "area": "Band theory",
+   "text": "Group velocity identity: Where an energy band E_n(k) is smooth, its gradient with respect to crystal momentum k equals the expectation value of the velocity operator: grad_k E_n(k) = <u_{n,k} | (-i*grad + k) | u_{n,k}> (in units where hbar = m = 1).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D6",
+   "area": "Band theory",
+   "text": "For an isolated band with a smooth, periodic-in-k choice of Bloch functions, the Wannier functions w(r-R) = (V/(2π)^n)∫_{B*} e^{-ik.R} ψ_k(r) dk are orthonormal and span the band subspace, with ψ_k normalized per unit cell.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R1",
+   "area": "Space group classification",
+   "text": "Space groups are classified via the point group and cohomology H^2 of the point group with lattice coefficients (extensions of the point group by the translation lattice).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is too loose to check. Knowing the abstract point group is not enough: you need the arithmetic crystal class, meaning the faithful integral action of P on L. Space groups up to isomorphism (affine equivalence) also correspond to orbits of H^2(P,L) under the normalizer N_{GL(L)}(P), not to elements of H^2 itself.",
+    "precise_statement": "Fix a lattice L ≅ Z^n and a finite subgroup P ≤ GL(L) acting faithfully on L (an arithmetic crystal class). Then n-dimensional space groups with translation lattice L and this arithmetic class correspond to elements of H^2(P,L) ≅ H^1(P,R^n/L), with the zero class giving the symmorphic group (Zassenhaus). Two such groups are isomorphic (equivalently, affinely equivalent) if and only if their classes lie in the same orbit of the normalizer N_{GL(L)}(P) acting on H^2(P,L)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R2",
+   "area": "Representation of space groups",
+   "text": "Irreducible representations of a space group are classified by the little group of k and its small representations; Bloch states at k transform under them.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is too vague to check: it does not say how the classification works. The correct construction is induction from the allowed (small) irreps of the little group G_k, whose translations act by exp(-ik·t), with one choice of k per star. It also blurs which group the Bloch states transform under, since the degenerate Bloch states at a single k carry a small irrep of G_k, while the full space-group irrep is spanned by Bloch states over the whole star of k.",
+    "precise_statement": "Every irreducible representation of a space group G is equivalent to a representation induced from an allowed irreducible representation of the little group G_k, meaning one in which each pure translation {E|t} is represented by exp(-ik·t) times the identity. Distinct stars of k, or inequivalent allowed irreps of G_k for the same representative k, give inequivalent irreps of G, and every irrep of G arises in this way. Bloch eigenstates with wavevector k that are degenerate by symmetry span an allowed irrep of G_k, and their images under G span the induced irrep, whose basis functions have wavevectors in the star of k."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "R3",
+   "area": "Structure factor definition",
+   "text": "Diffraction intensity in the kinematic approximation is proportional to |F(G)|^2, with F(G) = sum_j f_j exp(-iG.r_j) over the basis atoms.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R4",
+   "area": "Periodic operators spectrum",
+   "text": "The spectrum of a periodic Schrodinger operator is purely absolutely continuous (Thomas, Kuchment).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not say which operator is meant: -Δ+V on R^n, V real, periodic with respect to a full-rank lattice, and V in a suitable local integrability class. Thomas's theorem and its extensions are proved only under such hypotheses. The phrase also reaches beyond them: periodic operators on graphs (e.g. the kagome or Lieb lattice) and magnetic periodic operators (e.g. the Landau Hamiltonian) can have flat bands, i.e. eigenvalues of infinite multiplicity.",
+    "precise_statement": "Let H = -Δ + V on L^2(R^n), where V is real-valued, periodic with respect to a lattice Γ ≅ Z^n, and lies in a suitable class (e.g. V ∈ L^2_loc for n ≤ 3, or more generally V ∈ L^{n/2}_loc / L^r_loc with r > n/2 as in later work). Then the spectrum of H is purely absolutely continuous; it is a union of bands with no eigenvalues and no singular continuous part (Thomas 1973; see Reed–Simon IV, XIII.16, and Kuchment's Floquet theory)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R5",
+   "area": "Topological band invariants",
+   "text": "The Chern number of an isolated band's Bloch bundle over the Brillouin torus is an integer obstructing exponentially localized Wannier functions.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not fix the dimension, and in 3D there are three first Chern numbers, not one. It also does not say what 'obstructing' means: exponentially localized Wannier functions exist if and only if the Chern number(s) vanish.",
+    "precise_statement": "For an isolated band (or family of bands, separated by a gap from the rest of the spectrum) of a periodic Schrödinger operator in dimension d ≤ 3, the Bloch bundle over the Brillouin torus T^d has integer first Chern numbers (one for d = 2, three for d = 3). Exponentially localized composite Wannier functions exist if and only if all these Chern numbers vanish, which is the case in particular under time-reversal symmetry (Panati 2007)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  }
+ ]
+}

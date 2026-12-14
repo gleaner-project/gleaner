@@ -1,0 +1,548 @@
+{
+ "field": "zero-knowledge",
+ "name": "Zero-knowledge proofs and blockchain protocols",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in zero-knowledge.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 4,
+  "results": []
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 15,
+   "special case": 3,
+   "full statement": 1,
+   "no match found": 9
+  },
+  "one_model_is_enough": {
+   "special case": 11,
+   "full statement": 1,
+   "lemma only": 13,
+   "no match found": 3
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Finite fields and polynomials",
+   "text": "For any finite field F_q, the multiplicative group F_q^* of nonzero elements is cyclic of order q - 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A2",
+   "area": "Finite fields and polynomials",
+   "text": "For a nonzero polynomial P in F_q[X_1, ..., X_n] of total degree d and any finite subset S of F_q, the probability that P(r_1, ..., r_n) = 0 for uniformly random r_1, ..., r_n in S is at most d / |S|.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A3",
+   "area": "Finite fields and polynomials",
+   "text": "Given n distinct points x_1, ..., x_n in a field F and arbitrary values y_1, ..., y_n in F, there exists a unique polynomial P in F[X] of degree at most n - 1 such that P(x_i) = y_i for all 1 <= i <= n.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A4",
+   "area": "Finite fields and polynomials",
+   "text": "For a cyclic subgroup H of F_q^* of order n, the monic polynomial Z_H(X) = X^n - 1 vanishes on H and equals the product of (X - h) over all h in H.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A5",
+   "area": "Finite fields and polynomials",
+   "text": "For any function f: {0, 1}^n -> F over a field F, there exists a unique multilinear polynomial f_hat in F[X_1, ..., X_n] (of degree at most 1 in each variable) such that f_hat(x) = f(x) for all x in {0, 1}^n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B1",
+   "area": "Error-correcting codes",
+   "text": "For a code of length n, size q^k over an alphabet of size q and minimum distance d, d <= n - k + 1 (Singleton bound).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B2",
+   "area": "Error-correcting codes",
+   "text": "A Reed-Solomon code of length n and dimension k <= n over a finite field F_q, obtained by evaluating polynomials of degree less than k at n distinct points, is an [n, k, n - k + 1] linear code.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B3",
+   "area": "Error-correcting codes",
+   "text": "A code with minimum Hamming distance d can uniquely correct up to floor((d - 1) / 2) errors, and no more in the worst case.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B4",
+   "area": "Error-correcting codes",
+   "text": "For a code of length n, relative distance d/n and radius e < n(1 - sqrt(1 - d/n)), the Johnson bound limits the list size to polynomial in n, typically at most q*n^2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The alphabet size q is never introduced. The conclusion is hedged with \"typically\", so the list-size bound is not actually asserted and cannot be checked; the Johnson bound gives a definite bound (at most q·d·n ≤ q·n²) for every such radius.",
+    "precise_statement": "Let C ⊆ [q]^n be a code with minimum distance d and δ = d/n. For every e < n(1 − sqrt(1 − δ)), and more generally for e < n·J_q(δ) with J_q(δ) = (1 − 1/q)(1 − sqrt(1 − qδ/(q−1))), every Hamming ball of radius e contains at most q·d·n ≤ q·n² codewords of C."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B5",
+   "area": "Error-correcting codes",
+   "text": "For RS[F_q,L,k] with rate rho and delta < 1 - sqrt(rho), if an affine line has more than a(delta,rho)*|L|^2/(q*epsilon) points within distance delta of V, then all points are within delta of V (correlated agreement); the constant depends on delta, rho.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The threshold a(δ,ρ)|L|^2/(qε) uses an undefined, unconstrained ε and has the wrong form. The theorem requires more than a·|L|^2 points on the line (equivalently, probability over z greater than ε = a·|L|^2/q). With ε free, the threshold can be made smaller than 1, and the claim then fails. The statement also blurs the conclusion: correlated agreement is that the generators agree with codewords on a common set of density ≥ 1−δ, which is stronger than every point being δ-close.",
+    "precise_statement": "Let V = RS[F_q, L, k] with rate ρ = k/|L| and 0 < δ < 1 − √ρ, and let ε = a(δ,ρ)·|L|^2/q, where a depends only on δ and ρ (through η = 1 − √ρ − δ). If u0, u1 ∈ F_q^L satisfy Pr_{z∈F_q}[Δ(u0 + z·u1, V) ≤ δ] > ε, then there exist v0, v1 ∈ V and a set S ⊆ L with |S| ≥ (1−δ)|L| such that u0 and u1 agree with v0 and v1 on S. In particular, every point u0 + z·u1 of the line is within δ of V."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C1",
+   "area": "Elliptic curves and pairings",
+   "text": "For an elliptic curve E defined over a finite field F_q, the number of F_q-rational points #E(F_q) satisfies |#E(F_q) - (q + 1)| <= 2 * sqrt(q).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C2",
+   "area": "Elliptic curves and pairings",
+   "text": "For an elliptic curve E over a finite field F_q, the group E(F_q) of F_q-rational points is isomorphic to Z/n_1 Z x Z/n_2 Z for some positive integers n_1 and n_2 with n_1 dividing n_2.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C3",
+   "area": "Elliptic curves and pairings",
+   "text": "For an elliptic curve E over a field K and an integer n coprime to char(K), the Weil pairing e_n: E[n] x E[n] -> mu_n is bilinear, alternating (e_n(P, P) = 1), non-degenerate, and Galois-equivariant.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C4",
+   "area": "Elliptic curves and pairings",
+   "text": "For r | #E(F_q) and r | q^k - 1 with r prime to q, the reduced Tate pairing E(F_{q^k})[r] x E(F_{q^k})/rE(F_{q^k}) -> F_{q^k}^*/(F_{q^k}^*)^r is bilinear and non-degenerate. Raising to (q^k - 1)/r gives mu_r.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C5",
+   "area": "Elliptic curves and pairings",
+   "text": "For a prime r != char with r | #E(F_q), E[r] is contained in E(F_{q^k}) iff r | q^k - 1 (r^2 may need to divide #E(F_{q^k})) and r does not divide q - 1.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The condition r ∤ q − 1 is a hypothesis of the Balasubramanian–Koblitz theorem, but the statement puts it inside the 'iff' as a necessary condition. That is false whenever r | q − 1 and E[r] is already rational over the base field. The parenthetical '(r^2 may need to divide …)' is also vague and is not part of any precise claim.",
+    "precise_statement": "Let E/F_q be an elliptic curve and r a prime with r ∤ q, r | #E(F_q), and r ∤ q − 1 (Balasubramanian–Koblitz). Then for every k ≥ 1, E[r] ⊆ E(F_{q^k}) if and only if r | q^k − 1, that is, if and only if the embedding degree of r divides k."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "D1",
+   "area": "Interactive proofs and commitments",
+   "text": "In the sum-check protocol for a v-variate polynomial g over F_q of individual degree at most d, if the claimed sum is incorrect, a cheating prover convinces the verifier with probability at most v * d / q.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "D3",
+   "area": "Interactive proofs and commitments",
+   "text": "For a polynomial P in F_q[X] of degree at most t - 1 with P(0) = s, any t evaluations at distinct nonzero points uniquely determine s, whereas any t - 1 evaluations are statistically independent of s.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The secrecy claim needs P to be chosen uniformly at random among polynomials of degree at most t-1 with P(0)=s, i.e. a_1,...,a_{t-1} uniform and independent of s. As written, P can be any such polynomial, and then t-1 evaluations can reveal s.",
+    "precise_statement": "Let q > t and let s ∈ F_q. Let P(X) = s + a_1X + ... + a_{t-1}X^{t-1}, where a_1,...,a_{t-1} are independent and uniform in F_q (independent of s). Then any t evaluations of P at distinct nonzero points determine s by Lagrange interpolation, while for any fixed t-1 distinct nonzero points the joint distribution of the evaluations is uniform on F_q^{t-1} and hence independent of s."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "D4",
+   "area": "Interactive proofs and commitments",
+   "text": "For a public-coin interactive proof system with soundness error epsilon, repeating the protocol k times in parallel reduces the soundness error to epsilon^k.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D5",
+   "area": "Interactive proofs and commitments",
+   "text": "For a polynomial P in F_q[X] and a point z in F_q, P(z) = y if and only if there exists a polynomial Q in F_q[X] of degree at most deg(P) - 1 such that P(X) - y = Q(X) * (X - z).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E1",
+   "area": "Probability and number theory",
+   "text": "When m balls are thrown uniformly and independently into N bins, the probability that at least two balls land in the same bin is at most m * (m - 1) / (2 * N) and at least 1 - exp(-m * (m - 1) / (2 * N)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E2",
+   "area": "Probability and number theory",
+   "text": "For any countable collection of events A_1, A_2, ... in a probability space, the probability of their union satisfies Pr(union_i A_i) <= sum_i Pr(A_i).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "E4",
+   "area": "Probability and number theory",
+   "text": "For pairwise coprime positive integers n_1, ..., n_k, the ring Z / (n_1 * ... * n_k)Z is isomorphic to the direct product (Z / n_1 Z) x ... x (Z / n_k Z).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "E5",
+   "area": "Probability and number theory",
+   "text": "For any positive integer n and any integer a coprime to n, a^phi(n) = 1 (mod n), where phi(n) is Euler's totient function.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R1",
+   "area": "Fast Fourier transform",
+   "text": "The NTT evaluates a polynomial of degree < n at the n-th roots of unity in O(n log n) field operations when n | q - 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The O(n log n) Cooley–Tukey/NTT bound, as stated in Cormen et al., needs n to be a power of 2 (or at least smooth). For an arbitrary n dividing q−1, for example a large prime n, no such bound follows from the standard algorithm. Also, the field (F_q with q a prime power) is never introduced.",
+    "precise_statement": "Let F_q be a finite field and let n be a power of 2 with n | q − 1, so that F_q contains a primitive n-th root of unity ω. Then the NTT (radix-2 Cooley–Tukey FFT over F_q) evaluates any polynomial of degree < n at the points 1, ω, …, ω^{n−1} using O(n log n) field operations."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R2",
+   "area": "Schwartz-Zippel for polynomial identity",
+   "text": "If two distinct polynomials of degree <= d are equal at a random point of F, this happens with probability at most d/|F|, which underlies PLONK and KZG checks.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R3",
+   "area": "KZG commitment security",
+   "text": "KZG binding follows from the q-strong Diffie-Hellman assumption in a pairing group; opening is verified by e(C - yG, H) = e(W, tH - zH).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never defines its symbols: the commitment C, the evaluation point z, the value y, the witness W, the generators G and H, and the trapdoor t (only tH is public). It also does not say which binding is meant, nor that the q-SDH bound must be at least the degree of the committed polynomials. The pairing equation itself is the correct KZG check.",
+    "precise_statement": "Let e: G1×G2→GT be a bilinear pairing with generators G, H and a structured reference string {t^iG} for i ≤ q, together with tH, for a secret t. Commit to f with deg f ≤ q as C = f(t)G; to open at z with y = f(z), give W = ((f(t)−y)/(t−z))G, which the verifier accepts iff e(C − yG, H) = e(W, tH − zH). Evaluation binding (no two valid openings of one C at the same z to different y) holds under the q-strong Diffie–Hellman assumption, and polynomial binding holds under discrete log (which q-SDH implies)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R4",
+   "area": "Fiat-Shamir transform",
+   "text": "Fiat-Shamir turns a public-coin interactive proof into a non-interactive argument that is sound in the random oracle model.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Fiat-Shamir does not make every public-coin interactive proof sound in the random oracle model. It works for constant-round protocols with negligible soundness error, or more generally for protocols that are round-by-round (state-restoration) sound. For many-round protocols with large per-round soundness error, a cheating prover can recompute hash outputs round by round until each challenge is one it can answer.",
+    "precise_statement": "If a public-coin interactive proof has a constant number of rounds and negligible soundness error, or more generally is round-by-round (state-restoration) sound, then the Fiat-Shamir transform, which replaces each verifier challenge by a random-oracle hash of the transcript so far, yields a non-interactive argument. That argument is sound against cheating provers making polynomially many random-oracle queries."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R5",
+   "area": "FRI low-degree testing",
+   "text": "FRI folding halves the degree each round, and a function far from RS is accepted with probability bounded using proximity gaps.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement gives no quantities: it does not say what \"far\" means (a relative Hamming distance δ compared with which threshold) or what the acceptance-probability bound is. \"Bounded using proximity gaps\" names a proof technique, not a conclusion that can be checked. It also joins two facts, the degree halving under folding and the soundness bound.",
+    "precise_statement": "Let RS[F,L,ρ] be the Reed–Solomon code on a smooth multiplicative coset L ⊂ F with |L| = n and rate ρ. If f: L → F has relative Hamming distance δ from the code, with δ < 1 − √ρ (or below the unique-decoding radius in the original analysis), then the FRI verifier with log(1/ρ)-bounded rounds of 2-to-1 folding and t query repetitions accepts with probability at most ε_fold + (1 − δ)^t. Here ε_fold is the proximity-gap error of Ben-Sasson–Carmon–Ishai–Kopparty–Saraf, which is O(n/|F|) in the unique-decoding regime and poly(n, 1/η)/|F| for δ ≤ 1 − √ρ − η. Each folding round maps a polynomial of degree < d to one of degree < d/2 on a domain of half the size."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  }
+ ]
+}

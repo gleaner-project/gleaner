@@ -1,0 +1,306 @@
+{
+ "field": "control",
+ "name": "Control theory and dynamical systems",
+ "arxiv": [
+  "eess.SY",
+  "math.DS"
+ ],
+ "scope": "Stability, controllability and observability, linear systems, Lyapunov methods, ergodic theory of dynamical systems.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 19,
+  "reword": 6,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Linear systems",
+   "need": "A continuous-time linear time-invariant system dx/dt = A x + B u with A in R^(n x n) and B in R^(n x m) is controllable if and only if the controllability matrix [B, A B, ..., A^(n-1) B] has rank n.",
+   "source": "Kailath, Linear Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Linear systems",
+   "need": "A continuous-time linear time-invariant system dx/dt = A x, y = C x with A in R^(n x n) and C in R^(p x n) is observable if and only if the observability matrix [C; C A; ...; C A^(n-1)] has rank n.",
+   "source": "Kailath, Linear Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Linear systems",
+   "need": "A pair (A, B) with A in R^(n x n) and B in R^(n x m) is controllable if and only if the matrix [lambda I - A, B] has rank n for every complex eigenvalue lambda of A.",
+   "source": "Kailath, Linear Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Linear systems",
+   "need": "If (A, B) is a controllable pair with A in R^(n x n) and B in R^(n x m), then for any monic polynomial p(s) of degree n with real coefficients, there exists a real state-feedback matrix K in R^(m x n) such that the characteristic polynomial of A - B K is p(s).",
+   "source": "Wonham, Linear Multivariable Control",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Linear systems",
+   "need": "For A in R^(n x n), B in R^(n x m), and locally integrable u, the unique solution to dx/dt = A x(t) + B u(t) with x(0) = x0 is x(t) = exp(A t) x0 + integral_0^t exp(A (t - s)) B u(s) ds.",
+   "source": "Sontag, Mathematical Control Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Stability and Lyapunov methods",
+   "need": "If x = 0 is an equilibrium of dx/dt = f(x) with f locally Lipschitz on a neighborhood D of 0, and there exists a continuously differentiable function V: D -> R such that V(0) = 0, V(x) > 0 for x != 0, and grad V(x) . f(x) < 0 for all x in D without {0}, then x = 0 is asymptotically stable.",
+   "source": "Khalil, Nonlinear Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Stability and Lyapunov methods",
+   "need": "If Omega is compact and positively invariant, V is C^1 with dV/dt <= 0 on Omega, then every solution starting in Omega approaches the largest invariant set contained in {x in Omega : grad V(x).f(x)=0} (LaSalle invariance principle).",
+   "source": "Khalil, Nonlinear Systems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is essentially correct; V need only be C^1 on Omega, so little change.",
+    "before": "If Omega is a compact positively invariant set for dx/dt = f(x) (f locally Lipschitz) and V is a continuously differentiable function on a neighborhood of Omega with grad V(x) . f(x) <= 0 on Omega, then every solution starting in Omega approaches the largest invariant set contained in {x in Omega : grad V(x) . f(x) = 0} as t -> infinity."
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Stability and Lyapunov methods",
+   "need": "If x = 0 is an equilibrium of dx/dt = f(x) with f continuously differentiable, and all eigenvalues of the Jacobian Df(0) have strictly negative real parts, then x = 0 is exponentially stable; if at least one eigenvalue has strictly positive real part, then x = 0 is unstable.",
+   "source": "Khalil, Nonlinear Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Stability and Lyapunov methods",
+   "need": "A real n x n matrix A is Hurwitz iff for some (equivalently every) symmetric positive definite Q there exists a unique symmetric positive definite P solving A^T P + P A = -Q.",
+   "source": "Khalil, Nonlinear Systems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Original is correct as stated; 'some' and 'every' are equivalent, minor precision.",
+    "before": "A real n x n matrix A has all eigenvalues with strictly negative real parts if and only if for every symmetric positive definite matrix Q in R^(n x n), there exists a unique symmetric positive definite matrix P in R^(n x n) satisfying A^T P + P A = -Q."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Stability and Lyapunov methods",
+   "need": "If u and beta are continuous real-valued functions on [a, b] with beta >= 0 and u(t) <= alpha + integral_a^t beta(s) u(s) ds for all t in [a, b] and some constant alpha, then u(t) <= alpha exp(integral_a^t beta(s) ds) for all t in [a, b].",
+   "source": "Khalil, Nonlinear Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B6",
+   "area": "Stability and Lyapunov methods",
+   "need": "If a differentiable function f: [0, infinity) -> R has a finite limit as t -> infinity and its derivative f' is uniformly continuous on [0, infinity), then f'(t) -> 0 as t -> infinity.",
+   "source": "Khalil, Nonlinear Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Nonlinear dynamical systems",
+   "need": "If x0 is a hyperbolic equilibrium point of a C^1 vector field f on R^n (no eigenvalue of Df(x0) has zero real part), then there exists a homeomorphism on a neighborhood of x0 that conjugates the flow of dx/dt = f(x) to the flow of its linearization dy/dt = Df(x0) y.",
+   "source": "Perko, Differential Equations and Dynamical Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Nonlinear dynamical systems",
+   "need": "If x0 is a hyperbolic equilibrium of a C^k (k >= 1) vector field f on R^n, then the local stable and unstable sets of x0 are C^k embedded submanifolds tangent at x0 to the stable and unstable eigenspaces of Df(x0), respectively.",
+   "source": "Perko, Differential Equations and Dynamical Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Nonlinear dynamical systems",
+   "need": "If a forward orbit of a C^1 planar vector field lies in a compact set K containing only finitely many equilibria and its omega-limit set contains no equilibria, then the omega-limit set is a periodic orbit (Poincare-Bendixson).",
+   "source": "Perko, Differential Equations and Dynamical Systems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Requires finitely many equilibria; K with none is fine, but statement needs omega-limit hypothesis generality.",
+    "before": "If a forward orbit of a C^1 planar vector field dx/dt = f(x) on R^2 is contained in a compact set K that contains no equilibrium points, then its omega-limit set is a periodic orbit."
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Nonlinear dynamical systems",
+   "need": "If f: D -> R^2 is a C^1 vector field on a simply connected domain D in R^2 and the divergence div(f) is not identically zero and does not change sign on D, then dx/dt = f(x) has no closed orbits contained in D.",
+   "source": "Perko, Differential Equations and Dynamical Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Nonlinear dynamical systems",
+   "need": "If f is C^k (k >= 1) with equilibrium 0, then there exists a C^k local center manifold tangent at 0 to the center eigenspace of Df(0); it need not be unique.",
+   "source": "Wiggins, Introduction to Applied Nonlinear Dynamical Systems and Chaos",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Center manifold has class C^k, not C^(k-1).",
+    "before": "If x = 0 is an equilibrium of a C^k (k >= 2) vector field f on R^n, then there exists a C^(k-1) locally invariant center manifold tangent at 0 to the center eigenspace of Df(0)."
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Ergodic theory",
+   "need": "Let (X, B, mu) be a probability space and T: X -> X a measure-preserving transformation; then for any measurable set A with mu(A) > 0, almost every point x in A returns to A infinitely often under iteration of T.",
+   "source": "Walters, An Introduction to Ergodic Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Ergodic theory",
+   "need": "Let (X, B, mu) be a probability space, T: X -> X a measure-preserving transformation, and f in L^1(mu); then (1/n) sum_{k=0}^{n-1} f(T^k x) converges for mu-almost every x to a T-invariant L^1 function f*, and if T is ergodic, f* equals integral f dmu almost everywhere.",
+   "source": "Walters, An Introduction to Ergodic Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Ergodic theory",
+   "need": "Let H be a Hilbert space and U: H -> H a unitary operator; then for every f in H, the averages (1/n) sum_{k=0}^{n-1} U^k f converge in the norm of H to the orthogonal projection of f onto the subspace of U-invariant vectors.",
+   "source": "Walters, An Introduction to Ergodic Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Ergodic theory",
+   "need": "Every continuous map T: X -> X on a non-empty compact metrizable space X admits at least one T-invariant Borel probability measure.",
+   "source": "Walters, An Introduction to Ergodic Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Ergodic theory",
+   "need": "For an ergodic system and finite partition P with finite entropy H(P), -(1/n) log mu(P_n(x)) converges a.e. and in L^1 to h(T,P) (Shannon-McMillan-Breiman).",
+   "source": "Walters, An Introduction to Ergodic Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs T ergodic (given) and the limit is h(T,P); finite partitions suffice, fine.",
+    "before": "Let (X, B, mu, T) be an ergodic measure-preserving system and P a finite measurable partition; then -(1/n) log mu(P_n(x)) converges mu-almost everywhere and in L^1 to the Kolmogorov-Sinai entropy h(T, P), where P_n(x) is the atom of the join of T^(-k) P for 0 <= k < n containing x."
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Optimal and robust control",
+   "need": "If u*(t) minimizes integral_0^T L(x(t), u(t)) dt + phi(x(T)) subject to dx/dt = f(x, u) with x(0) = x0, then there exists an absolutely continuous costate p(t) such that u*(t) maximizes H(x*(t), u, p(t)) = p(t) . f(x*(t), u) - L(x*(t), u) over admissible u for almost every t in [0, T], with dp/dt = -dH/dx and p(T) = -grad phi(x*(T)).",
+   "source": "Liberzon, Calculus of Variations and Optimal Control Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Optimal and robust control",
+   "need": "For a stabilizable and detectable linear system dx/dt = A x + B u, y = C x with R > 0, the infinite-horizon cost integral_0^infinity (x^T C^T C x + u^T R u) dt is minimized by u = -R^(-1) B^T P x, where P is the unique symmetric positive semidefinite solution to A^T P + P A - P B R^(-1) B^T P + C^T C = 0.",
+   "source": "Zhou, Doyle, Glover, Robust and Optimal Control",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Optimal and robust control",
+   "need": "The closed loop with unity negative feedback is stable iff the Nyquist plot of G(j omega) encircles -1 exactly P times counterclockwise (and does not pass through -1).",
+   "source": "Astrom and Murray, Feedback Systems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Must exclude passing through -1 and specify unity negative feedback.",
+    "before": "For a linear time-invariant feedback system with open-loop transfer function G(s) having P poles in the open right-half plane and none on the imaginary axis, the closed-loop system is stable if and only if the Nyquist plot of G(j omega) encircles -1 + 0j exactly P times counterclockwise as omega goes from -infinity to +infinity."
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Optimal and robust control",
+   "need": "If two input-output stable systems H1 and H2 with finite L2-gains gamma1 and gamma2 are connected in a feedback loop and gamma1 * gamma2 < 1, then the closed-loop system is input-output L2-stable.",
+   "source": "Khalil, Nonlinear Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Kalman decomposition",
+   "need": "Any LTI system can be transformed by similarity into controllable/uncontrollable and observable/unobservable parts; the transfer function depends only on the controllable and observable part.",
+   "source": "Sontag, Mathematical Control Theory",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Lyapunov converse theorem",
+   "need": "If the origin is exponentially stable for a C^1 system, then a Lyapunov function V exists with quadratic-type bounds and negative-definite derivative.",
+   "source": "Khalil, Nonlinear Systems",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Birkhoff recurrence",
+   "need": "Every continuous map of a compact metric space has a minimal set; unique ergodicity implies uniform convergence of ergodic averages for continuous functions.",
+   "source": "Walters, An Introduction to Ergodic Theory",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Variational principle",
+   "need": "For a continuous map on a compact metric space, topological entropy equals the supremum of measure-theoretic entropies over invariant probability measures.",
+   "source": "Walters, An Introduction to Ergodic Theory",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Hartman-Grobman and Poincare maps",
+   "need": "Periodic orbit stability is determined by the Floquet multipliers, the eigenvalues of the Poincare map derivative.",
+   "source": "Guckenheimer and Holmes, Nonlinear Oscillations",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

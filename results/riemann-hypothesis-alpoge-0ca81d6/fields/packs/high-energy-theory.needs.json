@@ -1,0 +1,1048 @@
+{
+ "field": "high-energy-theory",
+ "name": "High-energy theory",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in high-energy-theory.route.jsonl.",
+  "named_by_both_models": {
+   "result": 9,
+   "theory": 28
+  },
+  "named_by_one_model_of_two": 148,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Lorentz groups O(1,3), unitary groups and symplectic groups are defined as groups preserving a form J and serve as symmetry and gauge groups. | gpt-6.2-sol: The Lorentz group is the real matrix isometry group obtained by taking J to be the Minkowski metric.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 9,634 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 3,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SatakeDualWeyl/Statement.lean#L27"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "inUJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Indefinite unitary groups U(p,q), e.g. SU(2,2) as the conformal group in twistor theory, appear in symmetry analysis. | gpt-6.2-sol: The pseudo-unitary group SU(2,2), defined by this preservation condition with determinant one, is the spin double cover of the connected four-dimensional conformal group.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,484 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L12"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "IsUnimodular",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Even self-dual (unimodular) lattices such as Narain lattices define consistent string compactifications and lattice conformal field theories. | gpt-6.2-sol: Narain compactification uses even unimodular momentum lattices to obtain modular-invariant torus partition functions.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 4,941 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/HermitianLattices/StatementLat.lean#L37"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Indefinite unitary groups like SU(2,2) and U(p,q) appear as conformal and spacetime symmetry groups and in representation theory of noncompact groups. | gpt-6.2-sol: SU(2,2), the determinant-one subgroup of U(2,2), is the spin double cover of the connected four-dimensional conformal group and acts on twistors.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 3,603 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L44"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJset",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Indefinite unitary groups U(p,q) appear as noncompact symmetry groups, e.g. SU(2,2) conformal group and supergravity coset scalar manifolds. | gpt-6.2-sol: Four-dimensional conformal field theory uses SU(2,2), the determinant-one subgroup preserving a Hermitian form of signature (2,2), as a cover of the connected conformal group.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,640 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SharpRestriction/CuspSpanNormBounds/RelevantZeroGramTerms.lean#L70"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "mob",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Möbius/modular transformations of the torus modulus τ underpin modular invariance in string theory and S-duality. | gpt-6.2-sol: In string theory, modular transformations act by Möbius maps on the complex modulus of a toroidal worldsheet.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,291 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/Definitions/Foundations/ExpUpper.lean#L17"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Weyl dimension formula for GL_n representations via nabla and delta squares",
+    "named_after": "Weyl",
+    "use": "result",
+    "how": "claude-haiku-5.5: Dimension counting of GL_n (and SU(n)) representations via Weyl's formula is used to determine multiplet sizes of gauge and flavour symmetry representations in particle physics. | gpt-6-luna: The Weyl dimension formula gives dimensions of SU(N) representations used to classify particles and calculate quantities in gauge theories.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.ArithmeticGeometryHyps.weylDimensionGL",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 15,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GlobalTheta/FiniteDimensionalNablaSq.lean#L11"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "Literature assumptions imply resolution of singularities in characteristic zero",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Used in resolving singular Calabi–Yau varieties for string compactifications, and in blow-up/sector decomposition methods for regularizing Feynman integrals. | gpt-6.2-sol: Sector decomposition uses resolution of singularities to turn overlapping divergences in parametric Feynman integrals into monomial factors.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 6 steps from the main theorem",
+    "theorem_of_the_proof": "UpperTheory.LiteratureTheorems.resolution_char_zero_of_literature",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 6,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "Literature statements imply principalisation with normal crossings in characteristic zero",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Sector decomposition of Feynman parametric integrals relies on resolution and principalisation to normal crossings to isolate dimensionally regulated divergences. | gpt-6.2-sol: Resolution-based sector decomposition uses monomialization of graph polynomials to isolate divergences in parametric Feynman integrals.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 6 steps from the main theorem",
+    "theorem_of_the_proof": "UpperTheory.LiteratureTheorems.principalisation_char_zero_of_literature",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 7,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "splitTorusAff",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Algebraic tori and toric varieties underlie toric geometry constructions of Calabi–Yau compactifications and mirror symmetry in string theory. | gpt-6.2-sol: String compactification models built from toric Calabi–Yau spaces use the dense split torus and its characters to describe monomials in defining equations.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 2,450 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/SplitTori/SplitTorusAff.lean#L27"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "inUJ",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Indefinite unitary groups like U(2,2) appear as conformal/spacetime symmetry groups and in twistor theory. | gpt-6.2-sol: The determinant-one signature-(2,2) case defines SU(2,2), the spin double cover of the connected four-dimensional conformal group.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,946 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/ReciprocityTheory/ReductiveGroups/DiscreteSeries/DefsRep.lean#L14"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "inG",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Indefinite unitary Lie algebras u(p,q) appear among the noncompact symmetry and conformal algebras of physical theories, such as su(2,2) and the Lorentz algebra. | gpt-6.2-sol: With the additional trace-zero condition, it defines the Lie algebra of SU(2,2), the spin cover of the connected four-dimensional conformal group.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,330 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Harish-Chandra module theory for unitary representations of real groups",
+    "named_after": "Harish-Chandra",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary representations of real Lie groups and their Harish-Chandra modules underpin representation-theoretic approaches to conformal and gauge symmetry in high-energy physics. | gpt-6-luna: Representation theory of noncompact real Lie groups appears in the study of spacetime symmetries and particle representations.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CompanionTheory.D.gk.HC.print_harishChandraModules",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 41,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/HarishChandraModulesOn.lean#L43"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of discrete series representations of real unitary groups",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary representations of real classical groups and their discrete series appear in representation-theoretic treatments of gauge and spacetime symmetries. | gpt-6-luna: High-energy theory uses representations of Lie groups to describe symmetries, including representations of noncompact groups.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CompanionTheory.RgDs.B.discreteSeriesExists",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 23,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms₂/DsExistsOfDiscreteSeriesExists.lean#L13"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Uniqueness of discrete series representations of U_J up to intertwining",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Discrete series representations of unitary groups and their intertwining uniqueness underpin representation-theoretic constructions of field theories and symmetry classifications studied in high-energy physics. | gpt-6-luna: Representation theory of noncompact Lie groups is used to describe symmetry representations and particle states.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Front.discreteSeriesUpqUnique",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 28,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms₂/DiscreteSeriesUpqUniqueOfClassification.lean#L10"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Harish-Chandra analyticity of admissible matrix coefficients with dense Levi submodules",
+    "named_after": "Harish-Chandra",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary representations of real semisimple Lie groups and their matrix coefficients appear in harmonic analysis underpinning conformal and Lorentz group representation theory in quantum field theory. | gpt-6-luna: Representation theory of real Lie groups appears in classifying particle and conformal symmetries, though this analyticity result is not typically used directly.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Hypotheses₂.harishChandra_analyticity_density",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 38,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/AdmissibleCoefficientsAnalytic.lean#L26"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Harish-Chandra characters: regularity, discrete series, Weyl integration, induced support",
+    "named_after": "Harish-Chandra",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Characters of real Lie groups and Weyl integration formulas on Cartan tori appear in representation-theoretic treatments of gauge and spacetime symmetry groups. | gpt-6-luna: Representation theory of Lie groups and character formulas appear in gauge theory and the study of particle symmetries.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.ArithmeticGeometryHyps.harishChandraCharacters",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 94,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/DiscreteSeriesCharacter.lean#L301"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Tamagawa number of special unitary groups equals one (Published)",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Tamagawa numbers and special unitary group volumes arise in string compactifications and arithmetic aspects of quantum field theory, though the Tamagawa-number-one statement itself is not used there. | gpt-6-luna: Special unitary groups appear as gauge-symmetry groups in non-Abelian gauge theories.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.Hypotheses2.p6",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 29,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/TamagawaSpecialUnitary.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Polynomial growth bound for cusp forms on the adelic group (cusp decay bound)",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Automorphic forms on adelic groups and their cusp decay bounds appear in string-theory and conformal-field-theory contexts such as Eisenstein and modular-type spectral expansions, which physicists study. | gpt-6-luna: Automorphic forms appear in string theory and in descriptions of duality symmetries.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CuspGeo.cuspDecayBound",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 606,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/UnifModGrowthOfIsUnifModerate.lean#L17"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Irreducible unitary representations of linearly reductive groups are admissible",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary irreducible representations of Lie groups (Lorentz and Poincare groups) classify particles, and admissibility of such representations is studied in harmonic analysis on these groups. | gpt-6-luna: Lie-group representations describe spacetime and internal symmetries, including unitary representations of noncompact groups.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.irreducibleUnitaryAdmissible",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 7,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/IrreducibleUnitaryAdmissible.lean#L19"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Matrix coefficients of K-finite vectors are analytic on the group",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Harmonic analysis on Lie groups and their unitary representations, whose matrix coefficients are studied here, is used in representation-theoretic approaches to gauge symmetries and particle multiplets. | gpt-6-luna: Lie group representations describe spacetime and internal symmetries of particles and fields.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.kFiniteCoefficientsAnalytic",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 7,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/KFiniteCoefficientsAnalytic.lean#L19"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "K-finite vectors of a unitary representation: admissibility, analyticity, density, Lie-stability, irreducibility",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Admissible unitary representations of Lie groups and their K-types appear in harmonic analysis underlying particle symmetry and conformal representation theory. | gpt-6-luna: Representation theory of Lie groups is used to classify particle symmetries and study representations of spacetime and gauge groups.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Published.kFiniteVectors_irreducibleUnitary_unitaryGroupPQ",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 19,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/IsIrrKSubOfIsKTypeOf.lean#L64"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Good Chern-Weil theory: Chern numbers and flag push-forward",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Chern-Weil theory and Chern numbers over complex varieties underlie characteristic classes used in string compactifications and anomaly computations in high-energy physics. | gpt-6-luna: Chern-Weil theory and characteristic classes appear in gauge theory, including the study of topological terms and anomalies.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.GoodMetric.goodChernWeil",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 162,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms₂/MumfordProportionality.lean#L30"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Cuspidal automorphic forms on GL_n have rapid decay in Siegel domains",
+    "named_after": "Siegel",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Automorphic forms on GL_n appear in string-theory and conformal field theory contexts, such as automorphic spectra and Eisenstein-series methods, where decay estimates matter. | gpt-6-luna: Automorphic forms appear in string theory and duality, though this particular rapid-decay estimate is not typically used directly.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CuspFormAutomorphicBounds.cuspRapidDecaySiegelGL",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 111,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms₂/CuspRapidDecaySiegelGL.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Dimension theory of analytic subsets of complex manifolds",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Analytic subsets and their irreducible decomposition appear in string compactification and complex-geometric moduli spaces studied in high-energy theory. | gpt-6-luna: Complex analytic sets arise in moduli spaces and vacuum loci studied in high-energy theory.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.HypothesesXH.andim",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 10,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/PointDimensionLtProjectiveLine.lean#L27"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Serre's GAGA theorem on holomorphic sections of line bundles",
+    "named_after": "Serre",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Complex projective varieties and holomorphic line bundles from GAGA appear in string compactifications and algebraic geometry of moduli, where algebraic and analytic sections are identified. | gpt-6-luna: String compactifications use complex projective varieties and holomorphic line bundles, though not typically this theorem itself.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Published.serreHolomorphicSections_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 42,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/SerreHolomorphicSections.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Standard span theorem for irreducible admissible representations of real groups",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Representations of real semisimple Lie groups and their harmonic analysis appear in symmetry and particle classification, which is the object domain of this result. | gpt-6-luna: Representation theory of real Lie groups is used to classify particle states and symmetries, though this span theorem itself is not typically used.",
+    "status": "stated only",
+    "in_the_proof": "stated as a proposition; no theorem of the proof states it",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 94,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/LanglandsClassification.lean#L58"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Matrix coefficients of K-finite admissible representations are analytic on UJ",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Analytic properties of matrix coefficients of unitary representations of real Lie groups are relevant to representation theory used in gauge and conformal field theory symmetry analysis. | gpt-6-luna: Lie-group representations describe particle symmetries, including representations of spacetime symmetry groups.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Hypotheses₂.admissibleCoefficientsAnalytic",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 14,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/AdmissibleCoefficientsAnalytic.lean#L12"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Finite-dimensionality of automorphic forms with unitary finite-type constraints",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Automorphic forms with finite-dimensional unitary equivariance appear in string-theory and conformal field theory settings, for example in modular and automorphic partition functions. | gpt-6-luna: Automorphic forms appear in string theory as functions invariant under duality groups, including in scattering amplitudes.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.ArithmeticGeometryHyps.automorphicFormsFiniteUnitary",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 54,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/DiscreteSeriesUnitary₂/AutomorphicFormsFiniteUnitaryIff.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Character formula for discrete series of SU(n) via Harish-Chandra",
+    "named_after": "Harish-Chandra",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Discrete series characters of SU(n)-type groups underlie representation-theoretic methods in gauge theory and string compactifications, where harmonic analysis on Lie groups is used. | gpt-6-luna: Lie-group representation theory is used to classify particle symmetries and organize states in gauge and particle physics.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.discreteSeriesCharacterSU",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 64,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/DiscreteSeriesCharacterSUTrivialTwo.lean#L65"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Weyl integration formula over a compact real form group",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Integration over compact gauge groups via Weyl's formula appears in matrix-model and lattice gauge theory computations. | gpt-6-luna: Gauge theory and matrix models use the Weyl integration formula to evaluate integrals over compact gauge groups.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.weylIntegrationSum",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 14,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/WeylIntegrationSum.lean#L18"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Formal degree of discrete series representations (Harish-Chandra's formula)",
+    "named_after": "Harish-Chandra",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Discrete series of real Lie groups such as those governing spacetime and internal symmetries appear in representation-theoretic treatments of particle physics and supersymmetry. | gpt-6-luna: Lie-group representation theory describes particle symmetries, though this formal-degree formula is not typically used directly.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.ArithmeticGeometryHyps.discreteSeriesFormalDegree",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 60,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GlobalTheta/HcFormalDegreeOfDiscreteSeriesFormalDegree.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Unitary equivalence from infinitesimal equivalence of K-finite modules",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary representations of semisimple Lie groups and their K-types appear in representation-theoretic treatments of symmetry in quantum field theory, the setting where this result applies. | gpt-6-luna: Representation theory of Lie groups provides symmetry representations used in particle physics, though this equivalence result is not typically applied directly.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.GKPort.Closure.infinitesimalEquivalence_unitaryGroupPQ",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 15,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/IsAdmissibleSubOfFiniteDimensional.lean#L151"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Discrete branching for unitary representations of U(p,q) under interlacing",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Branching of unitary representations of U(p,q) appears in conformal and Lorentzian symmetry analysis of field theories, where such groups act on state spaces. | gpt-6-luna: Representation theory of noncompact Lie groups, including groups related to conformal symmetries, is used in mathematical and high-energy physics.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.PublishedTheoremHypotheses.discreteBranchingUpq",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 34,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/DiscreteBranchingUpq.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Poles of Siegel Eisenstein series for unitary-type height data",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Eisenstein series and their poles arise in string amplitudes and automorphic approaches to scattering in high-energy physics, though not as a tool used directly on this unitary-type height setup. | gpt-6-luna: Automorphic Eisenstein series appear in string scattering amplitudes, where their analytic properties encode duality constraints.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.siegelEisensteinPolesStd",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 624,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/SiegelWeil₂/SiegelEisensteinPolesStd.lean#L29"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Additivity of characters over admissible filtrations of real-induced representations",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Harmonic analysis on real Lie groups and trace formulas for group representations appear in representation-theoretic approaches to gauge and string theories, where this framework is of interest. | gpt-6-luna: Lie-group representations are used to describe particle symmetries, though this trace-additivity result is not typically used directly.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.characterAdditivity",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 39,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/CharacterAdditivity.lean#L18"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Induced real representations admit infinitesimal characters (published statement)",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Representations of real semisimple Lie groups with Casimir eigenvalues appear in harmonic analysis on symmetric spaces used in conformal and gauge theory, so the objects studied are of interest there. | gpt-6-luna: Induced representations and Casimir operators appear in classifying particle states and studying symmetries in quantum field theory.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.inducedInfinitesimalCharacter",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 58,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/InducedInfinitesimalCharacter.lean#L18"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "full statement": 1,
+   "lemma only": 15,
+   "no match found": 11,
+   "special case": 2
+  },
+  "one_model_is_enough": {
+   "full statement": 1,
+   "lemma only": 21,
+   "special case": 6,
+   "no match found": 1
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Modular forms",
+   "text": "Kronecker's first limit formula: for E(z,s)=sum' y^s/|mz+n|^{2s}, E(z,s)=pi/(s-1)+2pi(gamma-log2-log(sqrt(y)|eta(z)|^2))+O(s-1).",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A2",
+   "area": "Modular forms",
+   "text": "The graded ring of holomorphic modular forms for SL(2, Z) is isomorphic to the polynomial ring C[E_4, E_6] generated by the normalized Eisenstein series E_4 and E_6 of weights 4 and 6.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A3",
+   "area": "Modular forms",
+   "text": "The Dedekind eta function eta(tau) satisfies the modular transformation laws eta(tau + 1) = exp(pi i / 12) eta(tau) and eta(-1/tau) = sqrt(-i tau) eta(tau) for all tau in the upper half-plane, where the square root is taken with positive real part.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A4",
+   "area": "Modular forms",
+   "text": "The weighted zero count of a nonzero modular form of weight k for SL(2,Z), including the order at infinity, equals k/12 (valence formula).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what \"weighted zero count\" means. The content of the valence formula is exactly those weights: orders at i count 1/2, orders at ρ = e^{2πi/3} count 1/3, and zeros are counted once per SL(2,Z)-orbit in the upper half-plane, not over all of H.",
+    "precise_statement": "Let f be a nonzero modular form of weight k for SL(2,Z). Then v_∞(f) + (1/2)v_i(f) + (1/3)v_ρ(f) + Σ* v_p(f) = k/12. Here ρ = e^{2πi/3}, v_p is the order of vanishing at p, and Σ* runs over the points p of H/SL(2,Z) other than the classes of i and ρ."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A5",
+   "area": "Modular forms",
+   "text": "For a normalized Hecke eigenform of weight k>=2 and level N, |a_p| <= 2 p^((k-1)/2) for primes p not dividing N (Deligne).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the hypothesis that the form is a cusp form. Holomorphic Eisenstein series are also normalized Hecke eigenforms, and they violate the bound.",
+    "precise_statement": "Let f = sum a_n q^n be a holomorphic cuspidal newform (normalized Hecke eigenform, a_1 = 1) of weight k >= 2, level N and some nebentypus. Then for every prime p not dividing N, |a_p| <= 2 p^{(k-1)/2} (Deligne for k >= 2; the case k = 2 goes back to Eichler–Shimura–Igusa)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B1",
+   "area": "Theta functions and surfaces",
+   "text": "Thomae's formula expresses the fourth powers of the even theta constants of a hyperelliptic Riemann surface as constant multiples of products of differences of its branch points.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "As written, \"constant multiples\" is wrong or unclear. The prefactor in Thomae's formula is c·(det A)^2, which depends on the curve through its period matrix; it is constant only in being the same for every characteristic. The statement also does not say that the formula covers only the non-singular even characteristics, those attached to subsets S of the branch points with |S ∘ U| = g+1, nor which branch points enter which product.",
+    "precise_statement": "Let X be the hyperelliptic curve y^2 = ∏_{i=1}^{2g+2}(x−a_i) with a canonical homology basis, A the matrix of a-periods of the basis dx/y, …, x^{g−1}dx/y, and U the set of odd-indexed branch points. Then for every non-singular even characteristic η_S, with |S ∘ U| = g+1, θ[η_S](0)^4 = c (det A)^2 ∏_{i<j ∈ S∘U}(a_i−a_j) ∏_{i<j ∉ S∘U}(a_i−a_j), where c is independent of S (up to an 8th root of unity depending on conventions)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B2",
+   "area": "Theta functions and surfaces",
+   "text": "Jacobi's triple product identity states that for |q| < 1 and z != 0, the infinite product over n >= 1 of (1 - q^(2n))(1 + q^(2n-1) z^2)(1 + q^(2n-1) z^(-2)) equals the sum over all integers n of q^(n^2) z^(2n).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B3",
+   "area": "Theta functions and surfaces",
+   "text": "theta_3^4 = theta_2^4 + theta_4^4 at z=0 (Jacobi identity).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B4",
+   "area": "Theta functions and surfaces",
+   "text": "The Riemann-Roch theorem states that for any divisor D on a compact Riemann surface of genus g with canonical divisor K, the dimensions of the associated linear systems satisfy l(D) - l(K - D) = deg(D) + 1 - g.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "B5",
+   "area": "Theta functions and surfaces",
+   "text": "The Jacobi theta function theta_3(z, tau) satisfies the modular transformation law theta_3(z/tau, -1/tau) = sqrt(-i tau) exp(pi i z^2 / tau) theta_3(z, tau) for all z in C and tau in the upper half-plane.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "C1",
+   "area": "Lattices and q-series",
+   "text": "If L is an even unimodular lattice in R^n, then n is divisible by 8 and the theta series of L is a holomorphic modular form of weight n/2 for SL(2, Z).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C2",
+   "area": "Lattices and q-series",
+   "text": "Up to isometry, the unique even unimodular lattice of rank 8 is the E_8 root lattice, and the only even unimodular lattices of rank 16 are E_8 + E_8 and D_16^+.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says the lattices are positive definite. Indefinite even unimodular lattices exist in these ranks, and they are standard in high-energy theory (Narain lattices), so the uniqueness and classification claims fail as written.",
+    "precise_statement": "Up to isometry, the unique positive-definite even unimodular lattice of rank 8 is the E_8 root lattice. The only positive-definite even unimodular lattices of rank 16 are E_8 ⊕ E_8 and D_16^+."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C3",
+   "area": "Lattices and q-series",
+   "text": "Niemeier's theorem states that there are exactly 24 isomorphism classes of even unimodular lattices of rank 24, uniquely determined by their root systems, with the Leech lattice being the unique one having no roots.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the hypothesis that the lattices are positive definite. In high-energy theory indefinite even unimodular lattices are common: for example the Narain-type lattices II_{12,12} and II_{20,4}, and the Lorentzian lattice II_{23,1}, all have rank 24, so without that hypothesis there are more than 24 classes. Niemeier's count holds once 'lattice' is read in the Euclidean, positive-definite sense used in Conway–Sloane; I rate it imprecise rather than incorrect because under that convention it is true.",
+    "precise_statement": "Niemeier's theorem: up to isomorphism there are exactly 24 positive-definite even unimodular lattices of rank 24. Each is uniquely determined by its root system (the set of norm-2 vectors), which is either empty or of full rank 24, and the Leech lattice is the unique one with no roots."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C4",
+   "area": "Lattices and q-series",
+   "text": "The Poisson summation formula for a lattice L in R^n and a Schwartz function f states that the sum of f(x) over x in L equals (1 / vol(R^n / L)) times the sum of the Fourier transform f_hat(y) over y in the dual lattice L^*.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The formula holds only for the Fourier normalization f_hat(y) = ∫ f(x) e^{-2πi x·y} dx, which the statement never specifies. Under the e^{-ik·x} convention common in high-energy physics, the sum would have to run over 2πL^* instead (e.g. for L = Z and f = e^{-πx^2} the stated identity then fails). The statement also takes for granted that L is full rank and that L^* = {y : x·y ∈ Z for all x ∈ L}.",
+    "precise_statement": "Let L be a full-rank lattice in R^n with dual lattice L^* = {y ∈ R^n : x·y ∈ Z for all x ∈ L}, and let f be a Schwartz function with Fourier transform f_hat(y) = ∫ f(x) e^{-2πi x·y} dx. Then Σ_{x∈L} f(x) = (1/vol(R^n/L)) Σ_{y∈L^*} f_hat(y)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C5",
+   "area": "Lattices and q-series",
+   "text": "The Rogers-Ramanujan identities state that for |q| < 1, the sum over n >= 0 of q^(n^2) / ((1-q)...(1-q^n)) equals the infinite product over n >= 0 of 1 / ((1 - q^(5n+1))(1 - q^(5n+4))), and the corresponding sum with q^(n^2+n) equals the product over n >= 0 of 1 / ((1 - q^(5n+2))(1 - q^(5n+3))).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D1",
+   "area": "Lie algebras",
+   "text": "Finite-dimensional complex simple Lie algebras are classified up to isomorphism by connected Dynkin diagrams into four infinite families A_n, B_n, C_n, D_n and five exceptional algebras E_6, E_7, E_8, F_4, G_2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement gives no ranges for n in the four classical families. Without them the list is not an isomorphism classification: there are coincidences (B_1 ≅ A_1, C_2 ≅ B_2, D_3 ≅ A_3), and small cases such as D_1 and D_2 are not simple. The standard theorem states the ranges explicitly.",
+    "precise_statement": "Isomorphism classes of finite-dimensional simple Lie algebras over C correspond bijectively to connected Dynkin diagrams. These are A_n (n≥1), B_n (n≥2), C_n (n≥3), D_n (n≥4), and the exceptional E_6, E_7, E_8, F_4, G_2, with distinct diagrams in this list giving non-isomorphic algebras."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D2",
+   "area": "Lie algebras",
+   "text": "The Weyl character formula states that for an irreducible finite-dimensional representation V_lambda of a complex semisimple Lie algebra with Weyl group W and Weyl vector rho, the character ch(V_lambda) equals (sum_{w in W} sgn(w) e^(w(lambda + rho))) / (sum_{w in W} sgn(w) e^(w(rho))).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D3",
+   "area": "Lie algebras",
+   "text": "The Weyl-Kac character formula states that for an integrable highest-weight representation of a symmetrizable Kac-Moody algebra, the character is given by the ratio of alternating sums over the affine Weyl group W analogously to the finite-dimensional Weyl character formula.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "No formula is actually given: 'ratio of alternating sums … analogously' cannot be checked as written. The sum is also misnamed as being over the 'affine Weyl group'; for a general symmetrizable Kac-Moody algebra (finite, hyperbolic, etc.) it runs over the algebra's own Weyl group, which is affine only in the affine case.",
+    "precise_statement": "Let g be a symmetrizable Kac-Moody algebra with Weyl group W, positive roots Δ_+ with multiplicities mult(α), and Weyl vector ρ. Let L(Λ) be the irreducible highest-weight module with dominant integral highest weight Λ. Then ch L(Λ) = Σ_{w∈W} ε(w) e^{w(Λ+ρ)−ρ} / ∏_{α∈Δ_+} (1−e^{−α})^{mult(α)}, where ε(w) = (−1)^{ℓ(w)}; for Λ = 0 this gives the Weyl-Kac denominator identity."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D4",
+   "area": "Lie algebras",
+   "text": "Macdonald's denominator identity for an affine Kac-Moody algebra equates the alternating sum over the Weyl group of e^(w(rho) - rho) to an infinite product over the positive roots weighted by their multiplicities.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what is being multiplied. 'An infinite product over the positive roots weighted by their multiplicities' does not specify the factors (1 - e^{-α}) raised to the power mult α, so the identity as written cannot be checked. 'Alternating' should also be pinned to the sign ε(w) = (-1)^{ℓ(w)}.",
+    "precise_statement": "For an affine (more generally, symmetrizable) Kac–Moody algebra with Weyl group W, Weyl vector ρ and positive roots Δ_+ (real and imaginary, with multiplicities mult α), one has ∏_{α∈Δ_+} (1 − e^{−α})^{mult α} = Σ_{w∈W} ε(w) e^{w(ρ)−ρ}, where ε(w) = (−1)^{ℓ(w)}. In the affine case, specializing this identity gives Macdonald's identities for powers of the Dedekind η-function."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D5",
+   "area": "Lie algebras",
+   "text": "By the Sugawara construction, for an untwisted affine Kac-Moody algebra g_hat at level k != -h^v (where h^v is the dual Coxeter number), the normal-ordered quadratic Casimir of the currents generates a Virasoro algebra with central charge c = k dim(g) / (k + h^v).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E1",
+   "area": "Conformal field theory",
+   "text": "The Kac determinant formula states that the determinant of the Shapovalov form on the Verma module M(c, h) of the Virasoro algebra at level N is proportional to the product over positive integers r, s with r s <= N of (h - h_{r,s}(c))^p(N - rs), where p is the integer partition function.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement uses h_{r,s}(c) but never defines it, and the formula has no content without the explicit Kac values. It also says only \"proportional\", without saying that the constant is nonzero and independent of c and h.",
+    "precise_statement": "For the Virasoro Verma module M(c,h), the determinant of the Shapovalov form on the level-N weight space equals A_N ∏_{r,s≥1, rs≤N} (h − h_{r,s}(c))^{p(N−rs)}. Here A_N is a nonzero constant independent of c and h, p is the partition function, and h_{r,s}(c) = (1/48)[(13−c)(r²+s²) + √((c−1)(c−25))(r²−s²) − 24rs − 2 + 2c]."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "E2",
+   "area": "Conformal field theory",
+   "text": "For c<1, unitary highest-weight Virasoro representations occur only if c=1-6/(m(m+1)), m>=2 integer, and h=h_{r,s}=((m+1)r-ms)^2-1)/(4m(m+1)), 1<=s<=r<=m-1 (equivalently 1<=r<=m-1, 1<=s<=m). Conversely all of these are unitary.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E3",
+   "area": "Conformal field theory",
+   "text": "The Verlinde formula states that in a rational conformal field theory, the fusion coefficients N_{ij}^k are given by sum_m S_{im} S_{jm} S_{km}^* / S_{0m}, where S is the unitary modular S-matrix of the characters.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "E5",
+   "area": "Conformal field theory",
+   "text": "The Peter-Weyl theorem states that for a compact Lie group G, the matrix coefficients of its irreducible finite-dimensional unitary representations form an orthogonal basis of L^2(G).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not say which matrix coefficients are meant. Orthogonality holds only for one representative of each equivalence class of irreducible representations, with coefficients taken in an orthonormal basis of each representation space. Arbitrary coefficients ⟨π(g)v,w⟩, or coefficients of equivalent copies of the same representation, are not mutually orthogonal (e.g. χ_n and 2χ_n on U(1)). The Haar measure defining L^2(G) is also left implicit.",
+    "precise_statement": "Let G be a compact Lie group with normalized Haar measure, and choose one irreducible unitary representation π for each equivalence class, together with an orthonormal basis of its space V_π. Then the functions g ↦ √(dim V_π)·⟨π(g)e_j, e_i⟩ form an orthonormal basis of L^2(G), so the matrix coefficients span a dense subspace of L^2(G) and are mutually orthogonal."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "R1",
+   "area": "Modular invariance partition functions",
+   "text": "A one-loop torus partition function is modular invariant; a holomorphic CFT with c=24 has Z=J(tau)+const.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement puts two facts together. The first, \"a one-loop torus partition function is modular invariant\", is too vague: it does not say for which theory or which partition function, and a chiral or holomorphic CFT's character is invariant only up to a phase unless c is a multiple of 24. In the second fact, J and the constant are not defined (J = j − 744, and the constant is the number of weight-1 currents).",
+    "precise_statement": "For a consistent 2D CFT, the full torus partition function Z(τ, τ̄) = Tr q^{L_0 − c/24} q̄^{L̄_0 − c̄/24} is invariant under SL(2,Z). For a holomorphic (meromorphic) CFT with c = 24 and a unique vacuum, Z(τ) = J(τ) + N, where J = j − 744 = q^{-1} + 196884 q + … and N is the number of weight-1 states (currents)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "R2",
+   "area": "Modular differential equations",
+   "text": "The ring of quasi-modular forms is closed under derivative via Ramanujan identities for E_2, E_4, E_6.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "R3",
+   "area": "Lattice vertex algebras",
+   "text": "Each even lattice gives a vertex operator algebra whose character is theta_L/eta^rank.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits that the lattice must be positive definite. For an indefinite even lattice, the lattice vertex algebra V_L still exists, but its graded pieces are infinite-dimensional, so it is not a VOA in the FLM sense, and theta_L does not converge.",
+    "precise_statement": "Let L be a positive-definite even lattice of rank n. Then the lattice construction gives a simple vertex operator algebra V_L of central charge n. Its character is q^{-n/24} Σ_k dim(V_L)_k q^k = θ_L(τ)/η(τ)^n, where θ_L(τ) = Σ_{α∈L} q^{⟨α,α⟩/2} and q = e^{2πiτ}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R4",
+   "area": "Narain moduli space",
+   "text": "Even self-dual Lorentzian lattices of signature (d,d) are unique up to isometry; moduli space is O(d,d;Z)\\O(d,d)/(O(d)xO(d)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what the moduli space parametrizes: lattices embedded in R^{d,d}, or toroidal compactifications on T^d. It also leaves unclear how a lattice that is \"unique\" can still have a nontrivial moduli space. The uniqueness holds up to O(d,d;R) transformations of the ambient space; distinct embeddings that are not related by O(d)xO(d) rotations are physically inequivalent.",
+    "precise_statement": "For d ≥ 1, any two even self-dual lattices in R^{d,d} are related by an O(d,d;R) transformation, so the lattice is unique as an abstract lattice up to isometry. The inequivalent embeddings, equivalently the toroidal compactifications of the closed string on T^d with metric G and B-field, are parametrized by O(d,d;Z)\\\\O(d,d;R)/(O(d;R)×O(d;R)), where the left quotient is by T-duality and the right quotient is by separate rotations of the left- and right-moving momenta."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R5",
+   "area": "Affine characters modularity",
+   "text": "Characters of integrable affine highest-weight modules at level k span a finite-dimensional SL(2,Z) representation.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the normalization that makes the result true. SL(2,Z) invariance holds only for the normalized characters q^{m_λ} ch L(λ), with modular anomaly m_λ = |λ+ρ|²/(2(k+h^∨)) − |ρ|²/(2h^∨), viewed as functions of (τ,z,u) under the standard action. The bare characters do not transform covariantly under S, and the statement also does not specify untwisted affine algebras or the space on which SL(2,Z) acts.",
+    "precise_statement": "Let ĝ be an untwisted affine Kac–Moody algebra and k a positive integer. The normalized characters χ_λ = q^{m_λ} ch L(λ) of the finitely many integrable highest-weight modules of level k span a finite-dimensional space of functions of (τ,z,u). This space is invariant under the standard SL(2,Z) action, with T acting diagonally by e^{2πi m_λ} and S given by the Kac–Peterson S-matrix."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  }
+ ]
+}

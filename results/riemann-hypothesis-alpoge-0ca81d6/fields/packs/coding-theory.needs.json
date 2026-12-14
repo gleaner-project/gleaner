@@ -1,0 +1,605 @@
+{
+ "field": "coding-theory",
+ "name": "Coding theory",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in coding-theory.route.jsonl.",
+  "named_by_both_models": {
+   "result": 2,
+   "theory": 1
+  },
+  "named_by_one_model_of_two": 32,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "dual",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Dual lattices and self-dual lattices appear in lattice codes and in Construction A, which relates them to dual codes. | gpt-6.2-sol: Construction A relates the dual of a lattice built from a linear code to the lattice built from the dual code.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,489 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/HermitianLattices/StatementLat.lean#L31"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "IsUnimodular",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Self-dual codes correspond to unimodular lattices via Construction A; hermitian unimodular lattices over rings of integers appear in code–lattice constructions. | gpt-6.2-sol: Construction A turns self-dual codes into unimodular lattices, including Hermitian versions over the Gaussian and Eisenstein integers.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 4,941 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/HermitianLattices/StatementLat.lean#L37"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Successive minima transference inequality for lattices and their duals",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Lattices and their duals appear in the study of lattice codes and dual code relations, where successive minima control packing and decoding properties. | gpt-6-luna: Lattice codes use lattices and, in some constructions, their duals.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.Idle.p21",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/BesselIntegrals/ExistsLinearIndependentNormLe.lean#L10"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 14,
+   "no match found": 14,
+   "full statement": 1
+  },
+  "one_model_is_enough": {
+   "special case": 2,
+   "lemma only": 20,
+   "full statement": 1,
+   "no match found": 6
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Bounds on codes",
+   "text": "Singleton bound: M <= q^(n-d+1), valid for d>=1; this is correct as stated.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The inequality is the correct Singleton bound, but the statement never says what M, q, n and d are. It does not even mention a code, so it is not a self-contained theorem. The phrase \"this is correct as stated\" adds nothing that can be checked.",
+    "precise_statement": "Let C be a block code of length n over an alphabet of size q, with M ≥ 1 codewords and minimum Hamming distance d, where 1 ≤ d ≤ n. Then M ≤ q^(n−d+1). For a linear [n,k,d]_q code this reads k ≤ n−d+1."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A2",
+   "area": "Bounds on codes",
+   "text": "For any q-ary code of length n, size M, and minimum Hamming distance d, M * sum_{i=0}^{floor((d-1)/2)} C(n, i) * (q - 1)^i <= q^n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A3",
+   "area": "Bounds on codes",
+   "text": "For any q-ary code of length n, size M, and minimum Hamming distance d satisfying d > (1 - 1/q) * n, M <= floor(d / (d - (1 - 1/q) * n)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A5",
+   "area": "Bounds on codes",
+   "text": "Gilbert bound: there exists a q-ary code of length n, min distance at least d, with M >= q^n / sum_{i=0}^{d-1} C(n,i)(q-1)^i.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A6",
+   "area": "Bounds on codes",
+   "text": "For any prime power q and positive integers k <= n and d such that sum_{i=0}^{d-2} C(n-1, i) * (q - 1)^i < q^(n - k), there exists a q-ary linear [n, k, d'] code with minimum Hamming distance d' >= d.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A7",
+   "area": "Bounds on codes",
+   "text": "For any q-ary linear [n, k, d] code with k >= 1, the length n satisfies n >= sum_{i=0}^{k-1} ceil(d / q^i).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A8",
+   "area": "Bounds on codes",
+   "text": "For any binary constant-weight code of length n, weight w, and minimum Hamming distance 2*delta, if w^2 > n * (w - delta), then its maximum size A(n, 2*delta, w) satisfies A(n, 2*delta, w) <= floor(n * delta / (w^2 - n * (w - delta))).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A9",
+   "area": "Bounds on codes",
+   "text": "For any rate R in (0, 1) and prime power q, there exists an infinite family of q-ary concatenated linear codes with rate R and relative minimum distance delta >= max_{R <= r <= 1} (1 - R/r) * H_q^(-1)(1 - r), where H_q is the q-ary entropy function.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "This is the Zyablov bound, but it is stated without the usual slack term ε > 0 (or an o(1) term). Concatenated codes are only known to achieve the bound up to such a term at finite lengths: rounding, the inner GV-type argument, and the requirement that the rate equal R exactly all lose a vanishing amount. So the inequality as written, without ε and for every code in the family, is not the known theorem.",
+    "precise_statement": "For every rate R in (0,1), every prime power q and every ε > 0, there is an infinite family of q-ary concatenated linear codes (outer Reed–Solomon codes over F_{q^k}, inner linear codes meeting the GV bound) with rate at least R and relative distance at least max_{R ≤ r ≤ 1} (1 − R/r)·(H_q^{-1}(1 − r) − ε). Here H_q^{-1} is the inverse of the q-ary entropy function on [0, 1 − 1/q]."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B1",
+   "area": "Linear and cyclic codes",
+   "text": "For any q-ary linear [n, k] code C, its dual code C^perp is a linear [n, n - k] code.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B2",
+   "area": "Linear and cyclic codes",
+   "text": "A linear code C with parity-check matrix H has minimum Hamming distance at least d if and only if every d - 1 columns of H are linearly independent.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B3",
+   "area": "Linear and cyclic codes",
+   "text": "For any q-ary linear [n, k] code C with weight enumerator W_C(x, y), the weight enumerator of its dual code C^perp satisfies W_{C^perp}(x, y) = q^(-k) * W_C(x + (q - 1)*y, x - y).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B4",
+   "area": "Linear and cyclic codes",
+   "text": "A linear code C of length n over F_q is cyclic if and only if, under the correspondence (c_0, ..., c_{n-1}) -> c_0 + c_1*x + ... + c_{n-1}*x^(n-1), C is an ideal in the quotient ring F_q[x] / (x^n - 1).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B5",
+   "area": "Linear and cyclic codes",
+   "text": "Let C be a cyclic code of length n over F_q with gcd(n, q) = 1 and generator polynomial g(x). If there exist integers b and delta >= 1 and a primitive n-th root of unity alpha in an extension field of F_q such that g(alpha^i) = 0 for all i in {b, b + 1, ..., b + delta - 2}, then the minimum Hamming distance of C is at least delta.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B6",
+   "area": "Linear and cyclic codes",
+   "text": "For any prime power q, length n <= q, and dimension 1 <= k <= n, a Reed-Solomon code of length n and dimension k over F_q has minimum Hamming distance d = n - k + 1, achieving the Singleton bound.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C1",
+   "area": "Algebraic-geometry codes",
+   "text": "Let X be a smooth projective curve of genus g over F_q, P_1, ..., P_n distinct F_q-rational points, and G a divisor on X with support disjoint from {P_1, ..., P_n} such that 2*g - 2 < deg(G) < n. Then the algebraic-geometry code C_L(D, G) has dimension k = deg(G) + 1 - g and minimum Hamming distance d >= n - deg(G).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C2",
+   "area": "Algebraic-geometry codes",
+   "text": "For q=p^(2m)>=49 there exist infinite families of q-ary linear codes with rate R >= 1 - delta - 1/(sqrt(q)-1) (Tsfasman-Vladut-Zink), exceeding GV on an interval.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The symbol delta is never defined. The statement does not say that the codes have relative minimum distance at least delta, that their lengths tend to infinity, or for which range of delta the bound holds. Without these, the rate bound has no content.",
+    "precise_statement": "Let q be a square prime power with q >= 49. For every delta with 0 < delta < 1 - 1/(sqrt(q)-1), there is a sequence of q-ary linear codes (algebraic-geometry codes from curves attaining the Drinfeld–Vladut bound) whose lengths tend to infinity, whose relative minimum distance is at least delta, and whose rate R satisfies R >= 1 - delta - 1/(sqrt(q)-1) asymptotically. This bound exceeds the Gilbert–Varshamov bound 1 - H_q(delta) on an open interval of delta."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D1",
+   "area": "Lattice codes",
+   "text": "For any full-rank lattice L in R^n and any convex, origin-symmetric body K subset R^n with volume vol(K) > 2^n * det(L), K contains at least one nonzero lattice point of L.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "D2",
+   "area": "Lattice codes",
+   "text": "Minkowski-Hlawka: for n>=2 there exists a lattice with packing density Delta(L) >= zeta(n)/2^(n-1).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "D3",
+   "area": "Lattice codes",
+   "text": "Kabatiansky-Levenshtein: (1/n) log_2 Delta_n <= -0.599 + o(1) as n -> infinity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The bound itself is right, but the statement never says what Delta_n is. It should state that Delta_n is the maximal density of a sphere packing in Euclidean space R^n (the bound holds for all packings, not just lattice packings). In a coding-theory catalogue the symbol could otherwise be read as some code parameter.",
+    "precise_statement": "Let Delta_n be the supremum of the densities of all sphere packings in R^n (the fraction of space covered by non-overlapping equal balls). Then Kabatiansky and Levenshtein (1978) showed (1/n) log_2 Delta_n <= -0.599 + o(1) as n -> infinity, i.e., Delta_n <= 2^{-0.599 n (1+o(1))}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E1",
+   "area": "Information theory and decoding",
+   "text": "For any discrete memoryless channel with capacity C, for every rate R < C there exists a sequence of codes of rate at least R whose decoding error probability tends to 0 as the block length tends to infinity; conversely, for any R > C, the error probability is bounded away from 0.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E2",
+   "area": "Information theory and decoding",
+   "text": "For any i.i.d. discrete source with entropy H, for every rate R > H there exists a sequence of source codes of rate at most R with error probability tending to 0 as block length tends to infinity; conversely, no code with rate R < H can achieve vanishing error probability.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E3",
+   "area": "Information theory and decoding",
+   "text": "A prefix code with lengths l_i exists iff Kraft sum q^(-l_i) <= 1; every uniquely decodable code satisfies it (McMillan).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The symbol q is never defined; it should be the size of the code alphabet, with the l_i positive integers. The statement also packs two distinct theorems into one: Kraft's existence criterion for prefix codes and McMillan's inequality for uniquely decodable codes.",
+    "precise_statement": "Let q ≥ 2 be the size of the code alphabet and let l_1, l_2, ... be a finite or countable list of positive integers. A q-ary prefix code with codeword lengths l_i exists if and only if Σ_i q^(-l_i) ≤ 1 (Kraft). Separately, the codeword lengths of every uniquely decodable q-ary code satisfy Σ_i q^(-l_i) ≤ 1 (McMillan), so uniquely decodable codes achieve no shorter lengths than prefix codes."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E4",
+   "area": "Information theory and decoding",
+   "text": "For any two discrete probability distributions P and Q on the same finite or countable alphabet, the Kullback-Leibler divergence D(P || Q) = sum_x P(x) * log(P(x) / Q(x)) >= 0, with equality if and only if P = Q.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "E5",
+   "area": "Information theory and decoding",
+   "text": "A code C with minimum Hamming distance d can uniquely correct up to floor((d - 1) / 2) Hamming errors, and cannot uniquely correct all error patterns of weight floor((d - 1) / 2) + 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R1",
+   "area": "Plotkin and Elias bounds",
+   "text": "Asymptotic Elias-Bassalygo and MRRW linear programming bounds on rate versus relative distance.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This names two different bounds but states neither: no inequality, no definition of rate or relative distance, no alphabet size, and no range of δ. As written it cannot be checked.",
+    "precise_statement": "For binary codes, let A(n,d) be the largest size of a code of length n with minimum distance d, and let R(δ) = limsup_{n→∞} (1/n) log2 A(n,⌊δn⌋) for 0 ≤ δ ≤ 1/2, with H2 the binary entropy function. The Elias–Bassalygo bound states R(δ) ≤ 1 − H2((1 − √(1−2δ))/2). The (first) McEliece–Rodemich–Rumsey–Welch linear programming bound states R(δ) ≤ H2(1/2 − √(δ(1−δ)))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R2",
+   "area": "Delsarte linear programming",
+   "text": "Delsarte LP bound: code size bounded by LP over nonnegative distance distribution with nonnegative Krawtchouk transform.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is too vague to check. It never fixes the ambient space (length n, alphabet size q), the minimum distance d, or how the distance distribution is normalized. It also omits the LP's constraints (A_0 = 1, A_i = 0 for 1 ≤ i < d), its objective, and the definition of the Krawtchouk polynomials.",
+    "precise_statement": "Let C ⊆ F_q^n be a code with minimum distance d and distance distribution A_i = |C|^{-1}·#{(x,y) ∈ C^2 : d(x,y) = i}. Then |C| ≤ max Σ_{i=0}^n A_i over real A_0,…,A_n subject to: A_0 = 1; A_i = 0 for 1 ≤ i ≤ d−1; A_i ≥ 0; and Σ_{i=0}^n A_i K_k(i) ≥ 0 for k = 0,…,n. Here K_k(x) = Σ_j (−1)^j (q−1)^{k−j} C(x,j) C(n−x,k−j) is the Krawtchouk polynomial."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R3",
+   "area": "BCH decoding",
+   "text": "Berlekamp-Massey/Euclid decoding solves the key equation, correcting up to floor((d-1)/2) errors in O(n^2) operations.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says which codes it covers (GRS/Reed–Solomon or BCH codes with designed distance d). It also leaves \"the key equation\" undefined: the syndrome polynomial, the error-locator and error-evaluator polynomials, and the degree constraints are not given. As written it cannot be checked as a theorem.",
+    "precise_statement": "Let C be a generalized Reed–Solomon code of length n and minimum distance d = n−k+1 over F_q, and let y = c + e with c in C and wt(e) ≤ ⌊(d−1)/2⌋. Then the key equation Λ(x)S(x) ≡ Ω(x) (mod x^{d−1}), with deg Ω < deg Λ ≤ ⌊(d−1)/2⌋ and Λ(0)=1, has a unique solution, namely the error-locator and error-evaluator polynomials of e. The Berlekamp–Massey algorithm, or the extended Euclidean algorithm applied to x^{d−1} and S(x), finds this solution in O(d^2) field operations, so e (and hence c) is recovered via Chien search and Forney's formula in O(n·d) = O(n^2) operations overall. The same holds for BCH codes, with d replaced by the designed distance."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R4",
+   "area": "Johnson bound",
+   "text": "List decoding radius: Johnson bound ensures polynomial list size; Guruswami-Sudan decodes RS codes up to 1 - sqrt(R).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This packs two separate results into one line: the Johnson bound and the Guruswami–Sudan decoding radius. Neither is stated precisely. The Johnson radius 1 - sqrt(1-δ) is never given, 'polynomial list size' has no stated condition on the radius, and decoding 'up to 1 - sqrt(R)' omits that it means a fraction of errors strictly below that, asymptotically.",
+    "precise_statement": "(Johnson bound) For any code of block length n and minimum distance d, every Hamming ball of radius e < n - sqrt(n(n-d)) contains at most poly(n) codewords. (Guruswami–Sudan 1999) For a Reed–Solomon code of length n and dimension k, there is a polynomial-time algorithm that, given a received word, outputs all codewords (polynomials of degree < k) that agree with it in more than sqrt((k-1)n) positions. In other words, it list-decodes fewer than n - sqrt((k-1)n) errors, a fraction approaching 1 - sqrt(R) for rate R = k/n, which is exactly the Johnson radius for RS codes."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R5",
+   "area": "MacWilliams identity",
+   "text": "Hamming weight enumerators of a code and its dual are related by the MacWilliams transform for nonlinear codes via distance distribution.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The MacWilliams identity relates the weight enumerators of a code and its dual only for linear codes. For a nonlinear code, the MacWilliams transform of the distance distribution gives a nonnegative \"dual distance distribution\" (Delsarte), not the weight enumerator of any dual code. The statement also runs the two facts together vaguely.",
+    "precise_statement": "If C is a linear [n,k] code over F_q with weight enumerator W_C(x,y), then W_{C^⊥}(x,y) = (1/|C|) W_C(x+(q-1)y, x-y). For an arbitrary (possibly nonlinear) code C with distance distribution (A_i), the numbers B_k = (1/|C|) Σ_i A_i K_k(i), with K_k the Krawtchouk polynomials, are nonnegative (Delsarte), and they equal the weight distribution of C^⊥ when C is linear."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "artifact": "tiny",
+ "repository": "https://example.org/tiny",
+ "commit": "0000000",
+ "version_kind": "first release",
+ "toolchain": "Lean v4.37.0",
+ "base_library": "Mathlib",
+ "base_commit": "0000000",
+ "main_results": ["pythagoras"],
+ "licence": "Apache-2.0",
+ "sources": []
+}

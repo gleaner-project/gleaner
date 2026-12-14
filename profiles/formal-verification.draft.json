@@ -1,0 +1,161 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Floating-Point Arithmetic",
+   "need": "Sterbenz lemma: If x and y are floating-point numbers of the same sign in a radix-beta system with y/2 <= x <= 2y, then x - y is exactly representable as a floating-point number with no rounding error.",
+   "source": "list"
+  },
+  {
+   "id": "A2",
+   "area": "Floating-Point Arithmetic",
+   "need": "For any real number x in the normal range of a radix-beta, precision-p floating-point format, the rounded value fl(x) satisfies fl(x) = x(1 + delta) where |delta| <= u, with unit roundoff u = (1/2) beta^(1-p) for round-to-nearest.",
+   "source": "Higham, Accuracy and Stability of Numerical Algorithms"
+  },
+  {
+   "id": "A3",
+   "area": "Floating-Point Arithmetic",
+   "need": "For any two floating-point numbers a and b in a radix-2 format with round-to-nearest-even, if s = fl(a + b), a' = fl(s - b), b' = fl(s - a'), da = fl(a - a'), db = fl(b - b'), and e = fl(da + db), then s + e = a + b exactly, provided no overflow occurs.",
+   "source": "Muller et al., Handbook of Floating-Point Arithmetic"
+  },
+  {
+   "id": "A4",
+   "area": "Floating-Point Arithmetic",
+   "need": "For any two radix-2, precision-p floating-point numbers a and b with p >= 2, there exist floating-point numbers x and y such that x = fl(a * b) and x + y = a * b exactly, provided no overflow or underflow occurs.",
+   "source": "Muller et al., Handbook of Floating-Point Arithmetic"
+  },
+  {
+   "id": "A5",
+   "area": "Floating-Point Arithmetic",
+   "need": "For any real numbers x and y with x <= y, and any directed or round-to-nearest floating-point rounding mode rnd, rnd(x) <= rnd(y).",
+   "source": "Boldo and Melquiond, Computer Arithmetic and Formal Proofs"
+  },
+  {
+   "id": "B1",
+   "area": "Modular Arithmetic",
+   "need": "Chinese remainder theorem: If n_1, ..., n_k are pairwise coprime positive integers, then for any integers a_1, ..., a_k, the system of congruences x = a_i (mod n_i) for i = 1, ..., k has a unique solution modulo N = n_1 * ... * n_k.",
+   "source": "list"
+  },
+  {
+   "id": "B2",
+   "area": "Modular Arithmetic",
+   "need": "Fermat's little theorem: If p is a prime number and a is an integer not divisible by p, then a^(p-1) = 1 (mod p).",
+   "source": "list"
+  },
+  {
+   "id": "B3",
+   "area": "Modular Arithmetic",
+   "need": "Euler's theorem: If n is a positive integer and a is an integer coprime to n, then a^phi(n) = 1 (mod n), where phi(n) is Euler's totient function.",
+   "source": "list"
+  },
+  {
+   "id": "B4",
+   "area": "Modular Arithmetic",
+   "need": "Hensel's lemma: If f(x) is a polynomial with integer coefficients, p is a prime, and r is an integer such that f(r) = 0 (mod p^k) and f'(r) != 0 (mod p) for some k >= 1, then there exists a unique integer s modulo p^(k+1) such that s = r (mod p^k) and f(s) = 0 (mod p^(k+1)).",
+   "source": "list"
+  },
+  {
+   "id": "B5",
+   "area": "Modular Arithmetic",
+   "need": "If R > N > 0 with gcd(R, N) = 1 and N' = -N^(-1) mod R, then for any integer T with 0 <= T < R * N, the value m = (T mod R) * N' mod R satisfies that t = (T + m * N) / R is an integer with 0 <= t < 2N and t = T * R^(-1) (mod N).",
+   "source": "Menezes et al., Handbook of Applied Cryptography"
+  },
+  {
+   "id": "B6",
+   "area": "Modular Arithmetic",
+   "need": "For any two integers a and b, not both zero, there exist integers x and y such that a*x + b*y = gcd(a, b).",
+   "source": "Cormen et al., Introduction to Algorithms"
+  },
+  {
+   "id": "C1",
+   "area": "Integer and Bit-Vector Arithmetic",
+   "need": "For any integers a and b with b != 0, there exist unique integers q and r such that a = b*q + r and 0 <= r < |b|.",
+   "source": "Cormen et al., Introduction to Algorithms"
+  },
+  {
+   "id": "C2",
+   "area": "Integer and Bit-Vector Arithmetic",
+   "need": "In an n-bit two's complement system, a bit vector (b_(n-1), ..., b_0) represents the integer -b_(n-1) * 2^(n-1) + sum_{i=0}^{n-2} b_i * 2^i, which uniquely covers the range [-2^(n-1), 2^(n-1) - 1].",
+   "source": "Kroening and Strichman, Decision Procedures"
+  },
+  {
+   "id": "C3",
+   "area": "Integer and Bit-Vector Arithmetic",
+   "need": "For any n-bit two's complement integer x != -2^(n-1), the arithmetic negation -x equals bitwise_not(x) + 1 modulo 2^n.",
+   "source": "Warren, Hacker's Delight"
+  },
+  {
+   "id": "C4",
+   "area": "Integer and Bit-Vector Arithmetic",
+   "need": "For two n-bit two's complement integers x and y, their sum x + y overflows the range [-2^(n-1), 2^(n-1) - 1] if and only if the carry into the sign bit differs from the carry out of the sign bit.",
+   "source": "Warren, Hacker's Delight"
+  },
+  {
+   "id": "C5",
+   "area": "Integer and Bit-Vector Arithmetic",
+   "need": "Extending an n-bit two's complement integer (b_(n-1), ..., b_0) to m > n bits by replicating the sign bit b_(n-1) into positions n through m-1 preserves its represented integer value.",
+   "source": "Kroening and Strichman, Decision Procedures"
+  },
+  {
+   "id": "D1",
+   "area": "Decision Procedures for Arithmetic",
+   "need": "The first-order theory of the integers with addition and equality (Presburger arithmetic) is decidable and admits quantifier elimination in the language extended with divisibility predicates.",
+   "source": "Bradley and Manna, The Calculus of Computation"
+  },
+  {
+   "id": "D2",
+   "area": "Decision Procedures for Arithmetic",
+   "need": "The first-order theory of the real numbers with addition, multiplication, and order is decidable and admits quantifier elimination.",
+   "source": "Basu et al., Algorithms in Real Algebraic Geometry"
+  },
+  {
+   "id": "D3",
+   "area": "Decision Procedures for Arithmetic",
+   "need": "For a matrix A in R^(m x n) and a vector b in R^m, the system A*x <= b has a solution x in R^n if and only if for every vector y in R^m with y >= 0 and y^T * A = 0, we have y^T * b >= 0.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "D4",
+   "area": "Decision Procedures for Arithmetic",
+   "need": "A system of linear inequalities over R^n has a solution if and only if the system obtained by eliminating one variable via taking all non-negative linear combinations of pairs of inequalities with opposite-sign coefficients for that variable has a solution.",
+   "source": "Kroening and Strichman, Decision Procedures"
+  },
+  {
+   "id": "D5",
+   "area": "Decision Procedures for Arithmetic",
+   "need": "If two first-order theories T_1 and T_2 have disjoint signatures, are stably infinite, and each has a decidable quantifier-free satisfiability problem, then the quantifier-free satisfiability problem for their union T_1 U T_2 is decidable.",
+   "source": "Kroening and Strichman, Decision Procedures"
+  },
+  {
+   "id": "E1",
+   "area": "Foundations of Formal Verification",
+   "need": "Every monotone function f on a complete lattice L has a least fixed point and a greatest fixed point, and the set of all fixed points of f forms a complete lattice.",
+   "source": "Winskel, The Formal Semantics of Programming Languages"
+  },
+  {
+   "id": "E2",
+   "area": "Foundations of Formal Verification",
+   "need": "If (A, <) is a well-founded relation and P is a predicate on A such that for all x in A, (for all y < x, P(y)) implies P(x), then P(x) holds for all x in A.",
+   "source": "Nipkow et al., Isabelle/HOL"
+  },
+  {
+   "id": "E3",
+   "area": "Foundations of Formal Verification",
+   "need": "If a Hoare triple {P} C {Q} is derivable in the standard Hoare calculus for a while-language, then for every state s satisfying P, if the execution of command C from s terminates in state s', then s' satisfies Q.",
+   "source": "Winskel, The Formal Semantics of Programming Languages"
+  },
+  {
+   "id": "E4",
+   "area": "Foundations of Formal Verification",
+   "need": "If a clause C is derivable from a set of clauses S by the resolution rule, then every truth assignment that satisfies all clauses in S also satisfies C; in particular, if the empty clause is derivable, S is unsatisfiable.",
+   "source": "Bradley and Manna, The Calculus of Computation"
+  }
+ ],
+ "seeds": {
+  "categories": [
+   "Computer arithmetic",
+   "Modular arithmetic"
+  ],
+  "titles": 15
+ }
+}

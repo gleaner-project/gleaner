@@ -1,0 +1,9 @@
+{
+ "source_files_read": 58947,
+ "definitions_declared_by_the_project": 152601,
+ "cards": 81300,
+ "cards_with_included_hypothesis": 1026,
+ "cards_with_hypothesis_tied_to_the_proof": 275,
+ "cards_with_a_hypothesis_whose_declaration_was_not_found": 0,
+ "tagged_cards_with_included_hypothesis": 14
+}

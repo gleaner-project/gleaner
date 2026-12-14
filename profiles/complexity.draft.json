@@ -1,0 +1,161 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Structural complexity",
+   "need": "The Boolean satisfiability problem SAT is NP-complete under polynomial-time many-one reductions.",
+   "source": "list"
+  },
+  {
+   "id": "A2",
+   "area": "Structural complexity",
+   "need": "For any time-constructible function f(n), DTIME(f(n)) is strictly contained in DTIME(f(n) log f(n)).",
+   "source": "list"
+  },
+  {
+   "id": "A3",
+   "area": "Structural complexity",
+   "need": "For any space-constructible function s(n) >= log n, NSPACE(s(n)) is contained in DSPACE(s(n)^2).",
+   "source": "list"
+  },
+  {
+   "id": "A4",
+   "area": "Structural complexity",
+   "need": "The polynomial hierarchy PH is contained in P^#P, the class of languages decidable in polynomial time with access to a #P oracle.",
+   "source": "list"
+  },
+  {
+   "id": "B1",
+   "area": "Circuit complexity",
+   "need": "For every Boolean function f: {0,1}^n -> {0,1}, the sensitivity s(f) is at least the square root of the degree deg(f) of f as a real multilinear polynomial.",
+   "source": "list"
+  },
+  {
+   "id": "B2",
+   "area": "Circuit complexity",
+   "need": "For sufficiently large n, almost all Boolean functions on n variables require Boolean circuits of size at least 2^n / (2n).",
+   "source": "Shannon, The synthesis of two-terminal switching circuits"
+  },
+  {
+   "id": "B3",
+   "area": "Circuit complexity",
+   "need": "For any k-DNF formula F and a random restriction rho that leaves each variable unset independently with probability p, the probability that F|_rho cannot be computed by a decision tree of depth s is at most (5pk)^s.",
+   "source": "Hastad, Computational Limitations of Small-Depth Circuits"
+  },
+  {
+   "id": "B4",
+   "area": "Circuit complexity",
+   "need": "For any distinct primes p and q, the MOD_q function on n variables requires exponential-size constant-depth circuits with AND, OR, NOT, and MOD_p gates.",
+   "source": "Smolensky, Algebraic methods in the theory of lower bounds for Boolean circuit complexity"
+  },
+  {
+   "id": "B5",
+   "area": "Circuit complexity",
+   "need": "If NP is contained in P/poly, then the polynomial hierarchy collapses to its second level Sigma_2^P.",
+   "source": "list"
+  },
+  {
+   "id": "C1",
+   "area": "Communication complexity",
+   "need": "For any Boolean function f: X x Y -> {0,1}, the deterministic two-party communication complexity D(f) is at least log2(rank(M_f)), where M_f is the communication matrix of f over any field.",
+   "source": "Mehlhorn and Schmidt, Las Vegas is better than determinism in VLSI and distributed computing"
+  },
+  {
+   "id": "C2",
+   "area": "Communication complexity",
+   "need": "For any Boolean function f and error parameter eps in (0, 1/2), the randomized communication complexity R_eps(f) equals the maximum over all input distributions mu of the distributional communication complexity D_eps^mu(f).",
+   "source": "Yao, Probabilistic computations: Toward a unified measure of complexity"
+  },
+  {
+   "id": "C3",
+   "area": "Communication complexity",
+   "need": "For any Boolean function f, input distribution mu, and error parameter eps in (0, 1/2), the randomized communication complexity R_eps(f) is at least log2((1 - 2*eps) / disc_mu(f)), where disc_mu(f) is the discrepancy of f under mu.",
+   "source": "Kushilevitz and Nisan, Communication Complexity"
+  },
+  {
+   "id": "D1",
+   "area": "Derandomisation and pseudorandomness",
+   "need": "If one-way functions exist, then pseudorandom generators exist.",
+   "source": "list"
+  },
+  {
+   "id": "D2",
+   "area": "Derandomisation and pseudorandomness",
+   "need": "If there exists a language in E = DTIME(2^O(n)) that requires Boolean circuits of size 2^Omega(n), then BPP = P.",
+   "source": "Impagliazzo and Wigderson, P = BPP if E requires exponential circuits"
+  },
+  {
+   "id": "D3",
+   "area": "Derandomisation and pseudorandomness",
+   "need": "There is a randomized polynomial-time reduction from SAT to USAT, the promise problem of deciding whether a Boolean formula has zero or at least one satisfying assignment.",
+   "source": "list"
+  },
+  {
+   "id": "D4",
+   "area": "Derandomisation and pseudorandomness",
+   "need": "If H is a family of pairwise independent hash functions from {0,1}^n to {0,1}^m and X is a random variable on {0,1}^n with min-entropy at least k, then for h chosen uniformly from H, the distribution (h, h(X)) is eps-close in statistical distance to the uniform distribution whenever m <= k - 2*log2(1/eps).",
+   "source": "Impagliazzo, Levin, and Luby, Pseudo-random generation from one-way functions"
+  },
+  {
+   "id": "E1",
+   "area": "Expanders and extractors",
+   "need": "For any d-regular graph G on n vertices with second largest eigenvalue in absolute value lambda, and any vertex subsets S and T, the number of edges e(S, T) between S and T satisfies |e(S, T) - d*|S|*|T|/n| <= lambda * sqrt(|S|*|T|).",
+   "source": "Alon and Spencer, The Probabilistic Method"
+  },
+  {
+   "id": "E2",
+   "area": "Expanders and extractors",
+   "need": "For any d-regular graph G with edge expansion h(G) and second largest eigenvalue lambda_2, the spectral gap satisfies h(G)/2 <= d - lambda_2 <= 2*sqrt(2*d*h(G)).",
+   "source": "Alon and Milman, lambda_1, isoperimetric inequalities for graphs, and superconcentrators"
+  },
+  {
+   "id": "E3",
+   "area": "Expanders and extractors",
+   "need": "For any d-regular graph on n vertices, the second largest eigenvalue lambda_2 satisfies lambda_2 >= 2*sqrt(d - 1) - o_n(1) as n tends to infinity.",
+   "source": "Nilli, On the second eigenvalue of a graph"
+  },
+  {
+   "id": "E4",
+   "area": "Expanders and extractors",
+   "need": "For a t-step random walk on a d-regular graph on n vertices with second largest eigenvalue in absolute value lambda, the probability that the walk stays entirely within a subset S of size mu*n is at most (mu + lambda/d)^t.",
+   "source": "Ajtai, Komlos, and Szemeredi, Deterministic simulation in LOGSPACE"
+  },
+  {
+   "id": "F1",
+   "area": "Probabilistically checkable proofs",
+   "need": "NP equals PCP(O(log n), O(1)), the class of languages with probabilistically checkable proofs using O(log n) random bits and O(1) query bits.",
+   "source": "list"
+  },
+  {
+   "id": "F2",
+   "area": "Probabilistically checkable proofs",
+   "need": "For any two-prover one-round game G with value val(G) <= 1 - eps and answer size s, the k-fold parallel repetition G^k has value at most (1 - eps^3 / c)^(k / log s) for a universal constant c > 0.",
+   "source": "Raz, A parallel repetition theorem"
+  },
+  {
+   "id": "G1",
+   "area": "Polynomial methods",
+   "need": "For any nonzero polynomial P(x_1, ..., x_n) of total degree d over a field F and any finite subset S of F, if x_1, ..., x_n are chosen uniformly and independently from S, then Pr[P(x_1, ..., x_n) = 0] <= d / |S|.",
+   "source": "Schwartz, Fast probabilistic algorithms for verification of polynomial identities"
+  },
+  {
+   "id": "G2",
+   "area": "Polynomial methods",
+   "need": "For any Boolean function f: {0,1}^n -> {0,1}, the quantum query complexity Q(f) is at least half the approximate degree of f.",
+   "source": "Beals, Buhrman, Cleve, Mosca, and de Wolf, Quantum lower bounds by polynomials"
+  },
+  {
+   "id": "G3",
+   "area": "Polynomial methods",
+   "need": "For any symmetric Boolean function f on n variables, its approximate degree is Theta(sqrt(n * Gamma(f))), where Gamma(f) = min{|2k - n + 1| : f(k) != f(k+1)}.",
+   "source": "Paturi, On the degree of polynomials that approximate symmetric Boolean functions"
+  }
+ ],
+ "seeds": {
+  "categories": [
+   "Theorems in computational complexity theory",
+   "Pseudorandomness"
+  ],
+  "titles": 23
+ }
+}

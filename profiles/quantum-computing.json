@@ -1,0 +1,318 @@
+{
+ "field": "quantum-computing",
+ "name": "Quantum computing and quantum algorithms",
+ "arxiv": [
+  "quant-ph"
+ ],
+ "scope": "Quantum circuits, the quantum Fourier transform, period finding and hidden subgroup problems, quantum walks, complexity of quantum algorithms.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [
+   "Quantum algorithms"
+  ],
+  "titles": 0
+ },
+ "review": {
+  "ok": 8,
+  "reword": 16,
+  "drop": 1,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Quantum circuits",
+   "need": "Solovay-Kitaev: if a finite gate set closed under inverses generates a dense subgroup of SU(2), any gate can be approximated to precision epsilon using O(log^c(1/epsilon)) gates, with c approximately 3.97 (c<4); c close to 1 is achievable for some sets.",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Mostly correct; constant c is just a known value below 4, fine but imprecise.",
+    "before": "Solovay-Kitaev theorem: If a finite set of single-qubit gates generates a dense subgroup of SU(2) and is closed under inverses, then any gate in SU(2) can be approximated to precision epsilon in operator norm using O(log^c(1/epsilon)) gates from the set, for some constant c < 4."
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Quantum circuits",
+   "need": "Every unitary operator on n qubits can be decomposed exactly into a finite product of CNOT gates and single-qubit unitary gates.",
+   "source": "Barenco et al., Elementary gates for quantum computation",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Quantum circuits",
+   "need": "Gottesman-Knill theorem: Any quantum circuit consisting solely of Clifford gates (Hadamard, phase, and CNOT), computational basis state preparations, and computational basis measurements can be simulated classically in polynomial time.",
+   "source": "Gottesman, The Heisenberg representation of quantum computers",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Quantum circuits",
+   "need": "No-cloning: no unitary U on H tensor H and fixed state |0> satisfies U(|psi>|0>)=|psi>|psi> for all |psi> in H, when dim H >= 2.",
+   "source": "Wootters and Zurek, A single quantum cannot be cloned",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Fixed ancilla state, universal over all states; the statement is nearly right but imprecise.",
+    "before": "No-cloning theorem: There is no unitary operator U on a bipartite Hilbert space H tensor H that maps |psi> tensor |0> to |psi> tensor |psi> for all unit vectors |psi> in H of dimension at least 2."
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Quantum circuits",
+   "need": "Stinespring: every CPTP map on operators of H is realized by a unitary on H tensor E with E initialized in a fixed pure state, followed by tracing out E (dim E at most d^2).",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs environment in fixed pure state, and the environment dimension.",
+    "before": "Every completely positive trace-preserving map on the space of operators on a finite-dimensional Hilbert space H can be realized as a unitary evolution on H tensor E followed by tracing out the environment E."
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Quantum Fourier transform",
+   "need": "The quantum Fourier transform on Z/NZ, mapping |j> to (1/sqrt(N)) sum_{k=0}^{N-1} exp(2 pi i j k / N) |k>, is a unitary operator on C^N.",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Quantum Fourier transform",
+   "need": "If U is a unitary operator with eigenstate |u> and eigenvalue exp(2 pi i phi), then quantum phase estimation with t ancilla qubits outputs an estimate of phi accurate to within 2^{-n} with probability at least 1 - epsilon, provided t = n + ceil(log_2(2 + 1/(2 epsilon))).",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Quantum Fourier transform",
+   "need": "If x/2^n is a rational approximation to s/r such that |x/2^n - s/r| <= 1/(2 r^2), then s/r appears as a convergent of the continued fraction expansion of x/2^n.",
+   "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Quantum Fourier transform",
+   "need": "In Shor's order-finding, for each k coprime-or-not in 0..r-1, measuring gives x with |x/Q - k/r| <= 1/(2Q) with probability at least 4/(pi^2 r) per k, so total probability is at least 4/pi^2.",
+   "source": "Shor, Polynomial-time algorithms for prime factorization and discrete logarithms",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The bound 4/(pi^2 r) is per k, not for any k.",
+    "before": "In Shor's order-finding routine for an integer a coprime to N, measuring the first register yields an integer x such that x/Q is within 1/(2Q) of k/r for some integer k with probability at least 4 / (pi^2 r), where r is the multiplicative order of a modulo N and Q >= N^2."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Quantum Fourier transform",
+   "need": "The QFT on 2^n states maps |j_1...j_n> to a tensor product of n single-qubit states (|0>+exp(2 pi i 0.j_k...j_n)|1>)/sqrt2, up to qubit ordering.",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Output is a product state, not a factoring into qubit states of the input.",
+    "before": "The quantum Fourier transform on 2^n states factors into a tensor product of n single-qubit states when applied to a computational basis state |j_1 ... j_n>, with the k-th qubit in state (|0> + exp(2 pi i 0.j_k...j_n) |1>) / sqrt(2)."
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Hidden subgroup problems",
+   "need": "For a finite Abelian group G, Fourier sampling identifies the hidden subgroup H with high probability using O(log |G|) evaluations of f.",
+   "source": "Kitaev, Quantum measurements and the Abelian stabilizer problem",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Constant success probability for identifying H needs repetition; high probability is the standard statement.",
+    "before": "For any finite Abelian group G and any function f: G -> X that hides a subgroup H, the quantum Fourier sampling algorithm identifies H with constant success probability using O(log |G|) evaluations of f."
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Hidden subgroup problems",
+   "need": "Ettinger-Hoyer-Knill: for any finite group G, the hidden subgroup problem can be solved with O(log |G|) queries, though post-processing may be exponential time.",
+   "source": "Ettinger, Hoyer, and Knill, The quantum query complexity of the hidden subgroup problem is polynomial",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Query count is O(log |G|), not log^2.",
+    "before": "Ettinger-Hoyer-Knill theorem: For any finite group G, the hidden subgroup problem can be solved with bounded error using O(log^2 |G|) queries to the hiding oracle."
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Hidden subgroup problems",
+   "need": "The regular representation of a finite group G decomposes as a direct sum of irreps, each irrep V_rho appearing with multiplicity dim rho; the Fourier transform is a unitary isomorphism from C[G] onto the direct sum of End(V_rho) (suitably normalized).",
+   "source": "Serre, Linear Representations of Finite Groups",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Multiplicity fine; normalization needed for unitarity.",
+    "before": "For any finite group G, the regular representation decomposes into a direct sum of irreducible representations, each occurring with multiplicity equal to its dimension, and the non-Abelian quantum Fourier transform is a unitary isomorphism between C[G] and the direct sum of endomorphism spaces of irreducible representations."
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Hidden subgroup problems",
+   "need": "When Fourier sampling is applied to a coset state of a subgroup H of a finite Abelian group G, the resulting character chi is distributed uniformly over the annihilator H^perp of H in the dual group of G.",
+   "source": "Childs and van Dam, Quantum algorithms for algebraic problems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Hidden subgroup problems",
+   "need": "Graph isomorphism for n-vertex graphs reduces to the hidden subgroup problem over S_{2n} (or the wreath product S_n wr S_2), though the standard Fourier sampling approach fails.",
+   "source": "Jozsa, Quantum factoring, discrete logarithms, and the hidden subgroup problem",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Roughly right; the reduction is to S_{2n} or its subgroup, with caveats.",
+    "before": "The graph isomorphism problem for n-vertex graphs reduces in polynomial time to the hidden subgroup problem over the symmetric group S_{2n}."
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Quantum walks",
+   "need": "For the Hadamard walk on Z, the standard deviation of the position after t steps grows linearly in t (about 0.54 t), versus sqrt(t) classically.",
+   "source": "Ambainis et al., One-dimensional quantum walks",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct statement; minor precision on constant.",
+    "before": "On the infinite line Z, the probability distribution of a coined discrete-time quantum walk with the Hadamard coin after t steps has standard deviation proportional to t, in contrast to sqrt(t) for a classical random walk."
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Quantum walks",
+   "need": "For reversible P with spectral gap delta, the eigenphases theta of Szegedy's walk W(P) other than the trivial ones satisfy |theta| >= 2 sqrt(delta); the phase gap is quadratically larger than the spectral gap.",
+   "source": "Szegedy, Quantum speed-up of Markov chain based algorithms",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Fine but must say nontrivial eigenphases.",
+    "before": "For a reversible Markov chain with transition matrix P and spectral gap delta, Szegedy's quantized walk operator W(P) has eigenphases whose smallest nonzero magnitude is at least 2 sqrt(delta)."
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Quantum walks",
+   "need": "On the glued-trees graph of depth n, a continuous-time quantum walk from the entrance reaches the exit in time poly(n), whereas any classical algorithm needs exponentially many queries (Childs et al.).",
+   "source": "Childs et al., Exponential algorithmic speedup by a quantum walk",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Quantum time is polynomial in n, with the classical bound exponential.",
+    "before": "On the glued-trees graph of depth n, a continuous-time quantum walk starting at the entrance reaches the exit in O(n) time, whereas any classical randomized algorithm requires Omega(2^{n/2}) queries."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Quantum walks",
+   "need": "A continuous-time quantum walk with oracle Hamiltonian on the complete graph finds the marked vertex in time (pi/2)sqrt(N)/ (with suitable gamma = 1/N) with probability 1 - O(1/N).",
+   "source": "Childs and Goldstone, Spatial search by quantum walk",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Requires tuned gamma; the success probability is 1-O(1/N).",
+    "before": "A continuous-time quantum walk with a marked vertex oracle on the complete graph of N vertices finds the marked vertex in time (pi / 2) sqrt(N) with probability 1 - o(1)."
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Quantum complexity",
+   "need": "BBBV lower bound: Any quantum algorithm that searches an unsorted database of N items for a marked item with bounded error requires Omega(sqrt(N)) queries to the database oracle.",
+   "source": "Bennett et al., Strengths and weaknesses of quantum computing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Quantum complexity",
+   "need": "A quantum algorithm making T queries to an n-bit input has acceptance probability equal to a real multilinear-equivalent polynomial in x of degree at most 2T.",
+   "source": "Beals et al., Quantum lower bounds by polynomials",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Polynomial is not multilinear initially; reduce to multilinear after x_i^2=x_i.",
+    "before": "Polynomial method: If a quantum algorithm makes T queries to an n-bit Boolean input x, then the acceptance probability is a multilinear polynomial in x_1, ..., x_n of degree at most 2T."
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Quantum complexity",
+   "need": "Ambainis adversary bound: for a relation R between f^{-1}(0) and f^{-1}(1) with m, m' minimum degrees and l, l' maximum degrees by index i, Q(f) = Omega(sqrt(m m'/(l l'))).",
+   "source": "Ambainis, Quantum lower bounds by quantum arguments",
+   "review": {
+    "verdict": "reworded",
+    "reason": "l, l' are maximum numbers of related pairs differing at a given index.",
+    "before": "Ambainis adversary bound: For any Boolean function f: {0,1}^n -> {0,1} and any relation R between 0-inputs and 1-inputs, the quantum query complexity Q(f) is at least Omega(sqrt(m m' / (l l'))), where m, m' are minimum degrees and l, l' are maximum transition counts in R."
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Quantum complexity",
+   "need": "Every language decidable by a uniform family of polynomial-size quantum circuits with bounded error is in PSPACE.",
+   "source": "Bernstein and Vazirani, Quantum complexity theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E5",
+   "area": "Quantum complexity",
+   "need": "Simon's problem: classical randomized algorithms require Omega(2^{n/2}) queries; a quantum algorithm solves it with O(n) queries.",
+   "source": "Simon, On the power of quantum computation",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct; needs the problem named and the XOR period s.",
+    "before": "For a function f: {0,1}^n -> {0,1}^n promised to be either one-to-one or two-to-one with a hidden XOR period s, any classical randomized algorithm requires Omega(2^{n/2}) queries, whereas a quantum algorithm solves it in O(n) queries."
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Grover search",
+   "need": "Grover's algorithm finds a marked item among N with O(sqrt(N)) queries; amplitude amplification rotates by angle 2 arcsin(sqrt(p)).",
+   "source": "Nielsen and Chuang, Ch. 6",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "BQP containments",
+   "need": "BQP is contained in PP and in PSPACE; P is contained in BQP.",
+   "source": "Bernstein and Vazirani 1997",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Hidden subgroup dihedral",
+   "need": "The dihedral hidden subgroup problem is solvable in subexponential time 2^{O(sqrt(log N))} by Kuperberg's algorithm.",
+   "source": "Kuperberg 2005",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Quantum query composition",
+   "need": "Quantum query complexity equals the general adversary bound up to constants, via the span program and dual adversary characterization.",
+   "source": "Reichardt 2011",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Element distinctness",
+   "need": "Element distinctness is solvable with O(N^{2/3}) queries using a quantum walk, which is optimal.",
+   "source": "Ambainis 2007",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

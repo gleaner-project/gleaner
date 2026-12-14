@@ -1,0 +1,590 @@
+{
+ "field": "economics",
+ "name": "Economics and game theory",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in economics.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 1,
+  "results": []
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "special case": 3,
+   "lemma only": 14,
+   "no match found": 13
+  },
+  "one_model_is_enough": {
+   "special case": 4,
+   "lemma only": 20,
+   "no match found": 6
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Fixed points",
+   "text": "Brouwer fixed-point theorem: Every continuous function from a nonempty compact convex subset of Euclidean space to itself has at least one fixed point.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "A2",
+   "area": "Fixed points",
+   "text": "Kakutani fixed-point theorem: Every upper hemicontinuous correspondence from a nonempty compact convex subset of Euclidean space to itself with nonempty closed convex values has at least one fixed point.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "A3",
+   "area": "Fixed points",
+   "text": "Banach fixed-point theorem: Every contraction mapping on a nonempty complete metric space has a unique fixed point.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A4",
+   "area": "Fixed points",
+   "text": "Tarski fixed-point theorem: Every order-preserving function on a nonempty complete lattice has a nonempty complete lattice of fixed points, and in particular a least and a greatest fixed point.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A5",
+   "area": "Fixed points",
+   "text": "Berge maximum theorem: If a continuous real-valued function is maximized over a compact-valued continuous correspondence, then the maximum value function is continuous and the argmax correspondence is upper hemicontinuous and compact-valued.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the standard hypothesis that the constraint correspondence is nonempty-valued. Without it, the maximum value function is undefined wherever the feasible set is empty.",
+    "precise_statement": "Let X and Θ be topological spaces, let f: X×Θ→ℝ be continuous, and let C: Θ⇉X be a continuous (upper and lower hemicontinuous) correspondence with nonempty compact values. Then the value function v(θ)=max_{x∈C(θ)} f(x,θ) is continuous, and the argmax correspondence θ↦{x∈C(θ): f(x,θ)=v(θ)} is nonempty-valued, compact-valued and upper hemicontinuous."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "B1",
+   "area": "Equilibrium existence",
+   "text": "Nash's theorem: Every finite normal-form game has at least one mixed-strategy Nash equilibrium.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B2",
+   "area": "Equilibrium existence",
+   "text": "Glicksberg (with Fan): a normal-form game with nonempty compact convex strategy spaces in a locally convex Hausdorff space and continuous, quasi-concave payoffs has a pure-strategy Nash equilibrium. Glicksberg's own theorem: compact metric strategy spaces with continuous payoffs have a mixed-strategy equilibrium.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement bundles two distinct theorems: the Debreu–Glicksberg–Fan pure-strategy existence theorem and Glicksberg's mixed-strategy existence theorem. It also leaves open key hypotheses: whether the number of players is finite, and that quasi-concavity is required only in each player's own strategy.",
+    "precise_statement": "(Debreu–Glicksberg–Fan) In a game with finitely many players, suppose each strategy set is a nonempty compact convex subset of a locally convex Hausdorff topological vector space, and each payoff is continuous on the product of the strategy sets and quasi-concave in the player's own strategy. Then the game has a pure-strategy Nash equilibrium. Separately (Glicksberg): a game with finitely many players, compact metric (indeed compact Hausdorff) strategy spaces and continuous payoffs has a Nash equilibrium in mixed strategies, that is, in Borel probability measures on the strategy spaces."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B3",
+   "area": "Equilibrium existence",
+   "text": "Arrow-Debreu: with continuous, convex, locally nonsatiated preferences, endowments in the interior of the consumption set, and closed convex production sets that allow inaction and are irreversible, a Walrasian equilibrium exists.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the no-free-production condition (aggregate Y ∩ R^L_+ ⊆ {0}), or equivalently any condition that keeps the attainable set bounded. Without it, firms can produce goods from nothing, and existence fails even though every listed hypothesis holds.",
+    "precise_statement": "Consider a private-ownership economy where each consumption set X_i is closed, convex and bounded below (e.g., R^L_+), and each preference is continuous, convex and locally nonsatiated with ω_i in the interior of X_i. Suppose each Y_j is closed and convex with 0 ∈ Y_j, and aggregate Y = ΣY_j satisfies free disposal (−R^L_+ ⊆ Y), irreversibility (Y ∩ (−Y) = {0}) and no free production (Y ∩ R^L_+ ⊆ {0}). Then a Walrasian equilibrium exists."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B4",
+   "area": "Equilibrium existence",
+   "text": "Debreu-Mantel-Sonnenschein: any continuous function on the price simplex that is homogeneous of degree zero, satisfies Walras's law, and is bounded below, coincides on any compact subset of the strictly positive prices with the aggregate excess demand of some exchange economy with as many consumers as goods.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B5",
+   "area": "Equilibrium existence",
+   "text": "Gale-Shapley stable matching theorem: In every two-sided one-to-one matching market with strict preferences, the set of stable matchings is nonempty.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the hypothesis that the market is finite. With infinitely many agents, strict preferences need not have a most-preferred element, and a stable matching can fail to exist.",
+    "precise_statement": "In every two-sided one-to-one matching market with finitely many men and finitely many women, where each agent has strict preferences over the agents on the other side and remaining unmatched, the set of stable matchings is nonempty. For example, the deferred-acceptance algorithm produces a stable matching."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C1",
+   "area": "Convexity and separation",
+   "text": "Hyperplane separation theorem: Two disjoint nonempty convex subsets of Euclidean space can be separated by a hyperplane; if one is compact and the other is closed, they can be strictly separated.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C2",
+   "area": "Convexity and separation",
+   "text": "Farkas' lemma: For a real matrix A and vector b, either there exists a nonnegative vector x such that Ax = b, or there exists a vector y such that y^T A >= 0 and y^T b < 0, but not both.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C3",
+   "area": "Convexity and separation",
+   "text": "Karush-Kuhn-Tucker theorem: If a differentiable objective function and differentiable inequality constraints satisfy a constraint qualification at a local maximum, then there exist nonnegative multipliers satisfying complementary slackness and stationarity of the Lagrangian; if the objective is concave and the constraints are convex, these conditions are sufficient for a global maximum.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never gives the form of the constraints (g_i(x) ≤ 0 or g_i(x) ≥ 0), so 'convex constraints' and the sign of the multipliers are ambiguous. The sufficiency claim also leaves out primal feasibility of the candidate point: an unconstrained maximizer outside the feasible set, with all multipliers zero, satisfies stationarity and complementary slackness without being a constrained maximum.",
+    "precise_statement": "Consider max f(x) subject to g_i(x) ≤ 0, i=1,…,m, with f and g_i differentiable. If x* is a local maximum at which a constraint qualification holds, then there exist λ_i ≥ 0 with ∇f(x*) = Σ λ_i ∇g_i(x*) and λ_i g_i(x*) = 0 for all i. Conversely, if f is concave, each g_i is convex, and a feasible x* satisfies these conditions for some λ ≥ 0, then x* is a global maximum."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C4",
+   "area": "Convexity and separation",
+   "text": "Envelope theorem: if the value function is differentiable at the parameter (e.g. under Milgrom-Segal conditions), its derivative equals the partial derivative of the Lagrangian with respect to the parameter, evaluated at an optimal solution and its multipliers.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Differentiability of the value function does not guarantee that Lagrange multipliers exist at the optimum, so the formula can be meaningless. Without a constraint qualification, multipliers can also fail to be unique. The cited Milgrom-Segal conditions concern a choice set that does not depend on the parameter; they say nothing about multipliers for parameter-dependent constraints.",
+    "precise_statement": "Let V(a) = max_x f(x,a) subject to g_k(x,a) ≥ 0 (or = 0), with f and g continuously differentiable. Suppose x*(a) is an optimal solution at which a constraint qualification such as LICQ holds, so the KKT multipliers λ*(a) exist and are unique. If V is differentiable at a (for instance, if x*(·) and λ*(·) are differentiable there), then V'(a) = ∂L/∂a(x*(a), λ*(a), a), where L = f + Σ λ_k g_k."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C5",
+   "area": "Convexity and separation",
+   "text": "First Welfare Theorem: with locally nonsatiated preferences, every Walrasian equilibrium allocation is Pareto efficient. Second: with convex preferences and production sets, every Pareto efficient allocation can be supported as a price equilibrium with transfers, given an interior-type or cheaper-point condition for a Walrasian equilibrium.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "This bundles two separate theorems into one statement. The second part leaves out local nonsatiation, which MWG's Second Welfare Theorem (16.D.1) assumes, and it is vague: an \"interior-type or cheaper-point condition\" is not stated precisely, and it blurs the gap between price quasi-equilibrium with transfers and price equilibrium with transfers.",
+    "precise_statement": "(First) If preferences are locally nonsatiated and (x*, y*, p) is a price equilibrium with transfers (in particular a Walrasian equilibrium), then (x*, y*) is Pareto optimal. (Second) If preferences are convex and locally nonsatiated and production sets are convex, then every Pareto optimal allocation (x*, y*) can be supported, for some price vector p ≠ 0 and wealth levels w_i = p·x_i*, as a price quasi-equilibrium with transfers. If in addition each consumer has a cheaper consumption in X_i (some x_i with p·x_i < w_i) and preferences are continuous, it is a price equilibrium with transfers."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D1",
+   "area": "Social choice",
+   "text": "Arrow's impossibility theorem: With at least three alternatives and finitely many voters, any social welfare function that satisfies unrestricted domain, weak Pareto, and independence of irrelevant alternatives must be a dictatorship.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D2",
+   "area": "Social choice",
+   "text": "Gibbard-Satterthwaite theorem: With at least three alternatives and finitely many voters, any onto, strategy-proof social choice function with unrestricted domain must be dictatorial.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "The statement leaves out that the set of alternatives is finite, which the theorem as stated in MWG assumes; the standard proofs use it. It also leaves \"unrestricted domain\" vague: it should say that every individual may report any strict (linear) preference ordering over the alternatives.",
+    "precise_statement": "Let X be a finite set with at least three alternatives and N a finite set of voters. Suppose each voter's admissible preferences are all strict orderings of X, and f is a social choice function with f onto X. If f is strategy-proof, then f is dictatorial: there is a voter i whose top-ranked alternative is always chosen."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D3",
+   "area": "Social choice",
+   "text": "May's theorem: with two alternatives and any finite number of voters, majority rule (with ties allowed) is the unique social choice rule satisfying anonymity, neutrality, and positive responsiveness.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D4",
+   "area": "Social choice",
+   "text": "With single-peaked preferences and an odd number of voters, the median ideal point is the Condorcet winner; it beats every other alternative by strict majority.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "D5",
+   "area": "Social choice",
+   "text": "Sen's impossibility of a Paretian liberal: no social decision function satisfies unrestricted domain, weak Pareto, and minimal liberalism.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E1",
+   "area": "Mechanism design",
+   "text": "Revelation principle: Any social choice function that can be implemented in dominant strategies or Bayesian Nash equilibrium by some mechanism can also be truthfully implemented in dominant strategies or Bayesian Nash equilibrium by a direct revelation mechanism.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E2",
+   "area": "Mechanism design",
+   "text": "Revenue equivalence: with independent private values drawn from a common distribution with an interval support, risk-neutral bidders, and a zero payoff for the lowest type, any two equilibria with the same allocation rule give the same expected revenue.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E3",
+   "area": "Mechanism design",
+   "text": "VCG: in a quasilinear environment, the efficient allocation rule with Clarke (pivot) payments, or Groves payments in general, is dominant-strategy incentive compatible.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E4",
+   "area": "Mechanism design",
+   "text": "Myerson-Satterthwaite: in bilateral trade with independent private values and continuous densities on overlapping supports where gains from trade are possible but not certain, no mechanism is Bayesian incentive compatible, individually rational, ex-post efficient, and budget balanced.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The theorem assumes each value has a continuous density that is strictly positive on a bounded interval, so each type space is connected. That assumption drives the envelope/revenue-equivalence argument, and \"continuous densities on overlapping supports\" does not state it. Supports with gaps allow more payment flexibility, and the impossibility need not survive.",
+    "precise_statement": "Let the seller's value have a continuous density that is strictly positive on [a1,b1], and let the buyer's value be independent of it with a continuous density that is strictly positive on [a2,b2]. Suppose the intervals overlap so that trade is sometimes but not always efficient (a2 < b1 and a1 < b2). Then no Bayesian incentive-compatible, interim individually rational mechanism that is ex-post efficient also satisfies budget balance; indeed none can avoid a subsidy from an outside party."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E5",
+   "area": "Mechanism design",
+   "text": "Holmstrom (1982): in a team moral hazard problem, no sharing rule that is budget balanced yields an efficient Nash equilibrium effort profile; the result holds without differentiability assumptions.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Holmstrom's impossibility result relies on output being a differentiable (strictly increasing, concave) function of continuous efforts with differentiable costs. The claim that it holds without differentiability is false: when output has kinks, as with complementary inputs, a budget-balanced sharing rule can sustain the efficient effort profile as a Nash equilibrium.",
+    "precise_statement": "Holmstrom (1982): consider a team in which each agent i chooses effort a_i in an interval at strictly increasing, convex, differentiable cost v_i(a_i). Joint output x(a) is strictly increasing, concave and differentiable, with each ∂x/∂a_i > 0. Then no differentiable sharing rule that exactly balances the budget (Σ s_i(x) = x for all x) has a Pareto-optimal (efficient) effort profile as a Nash equilibrium."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R1",
+   "area": "Revelation of types",
+   "text": "Myerson's characterization: Bayesian incentive compatibility is equivalent to a monotone interim allocation with payments pinned down by the envelope formula; the optimal auction maximizes virtual surplus.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement combines two results and omits the hypotheses both need: independent private values, linear (quasilinear) utility, and continuous type distributions with positive densities on intervals. It also leaves 'virtual surplus' undefined, ignores that payments are determined only up to the lowest type's payment, and does not state that pointwise virtual-surplus maximization requires regularity (otherwise ironed virtual values are needed).",
+    "precise_statement": "With independent private values, quasilinear utilities, and each type θ_i drawn from F_i with positive density f_i on [a_i,b_i], a mechanism is Bayesian incentive compatible iff each interim allocation Q_i(θ_i) is nondecreasing and interim payments satisfy P_i(θ_i)=P_i(a_i)+θ_iQ_i(θ_i)−∫_{a_i}^{θ_i}Q_i(s)ds. Under individual rationality the seller's expected revenue equals expected virtual surplus Σ_i ψ_i(θ_i)q_i(θ) with ψ_i(θ_i)=θ_i−(1−F_i(θ_i))/f_i(θ_i), minus Σ_i P_i(a_i) terms set to zero at the optimum. If each ψ_i is increasing (regularity), the optimal auction allocates to the bidder with the highest nonnegative ψ_i; otherwise it maximizes ironed virtual surplus."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R2",
+   "area": "Existence of correlated equilibrium",
+   "text": "The set of correlated equilibria of a finite game is a nonempty polytope; it contains the Nash equilibria.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R3",
+   "area": "Minimax theorem",
+   "text": "Von Neumann's minimax theorem: in a finite two-player zero-sum game, max-min equals min-max in mixed strategies.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R4",
+   "area": "Supermodular games",
+   "text": "Topkis' monotonicity theorem: in a supermodular game the best responses are monotone, and pure Nash equilibria form a nonempty complete lattice.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Without compact strategy sets and upper semicontinuous payoffs, best responses can be empty and no pure equilibrium need exist. 'Monotone' is also left undefined: the result is monotonicity in the strong set order, or of the greatest and least selections. The statement also merges two results: Topkis' monotone comparative statics theorem and the lattice structure of equilibria (Topkis 1979; Zhou 1994).",
+    "precise_statement": "(Topkis) If X is a lattice, T is a poset, and f(x,t) is supermodular in x and has increasing differences in (x,t), then argmax_{x∈X} f(x,t) is increasing in t in the strong set order. (Topkis 1979; Zhou 1994) In a supermodular game where each strategy set is a nonempty compact (complete) lattice and each payoff is upper semicontinuous in the player's own strategy, best-response correspondences are nonempty and increasing in the strong set order, and the set of pure-strategy Nash equilibria is a nonempty complete lattice."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R5",
+   "area": "Existence with incomplete information",
+   "text": "Bayesian games with finitely many types and actions have Bayesian Nash equilibria. Milgrom-Weber: with absolutely continuous information, distributional strategies give equilibrium existence.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement joins two different results: Nash/Harsanyi existence for finite Bayesian games, and the Milgrom–Weber theorem. The Milgrom–Weber part leaves out the hypotheses it needs: compact metric action spaces, equicontinuous payoffs, and absolute continuity of the joint type distribution with respect to the product of its marginals. Without these the claim is not a checkable theorem; for example, it fails with discontinuous payoffs or non-compact action sets.",
+    "precise_statement": "Milgrom–Weber (1985): consider a Bayesian game with finitely many players in which each player's action space is a compact metric space and each player's type space is a complete separable metric space. Suppose the payoffs are equicontinuous in actions and the joint distribution of types is absolutely continuous with respect to the product of its marginals. Then the game has a Bayesian Nash equilibrium in distributional strategies."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  }
+ ]
+}

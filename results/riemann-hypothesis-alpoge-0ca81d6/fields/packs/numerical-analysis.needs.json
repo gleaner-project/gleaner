@@ -1,0 +1,622 @@
+{
+ "field": "numerical-analysis",
+ "name": "Numerical analysis and scientific computing",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in numerical-analysis.route.jsonl.",
+  "named_by_both_models": {
+   "result": 2,
+   "theory": 1
+  },
+  "named_by_one_model_of_two": 16,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "inUJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: J-unitary (hyperbolic) matrices are used in hyperbolic QR and indefinite factorization algorithms. | gpt-6.2-sol: Hyperbolic QR factorization uses J-unitary rotations to eliminate matrix entries while preserving an indefinite inner product.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,484 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L12"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJset",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: J-unitary hyperbolic transformations are used in hyperbolic QR factorization and Cholesky downdating algorithms. | gpt-6.2-sol: Hyperbolic QR factorizations and matrix downdating algorithms use J-unitary transformations to eliminate entries while preserving a signed inner product.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,640 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SharpRestriction/CuspSpanNormBounds/RelevantZeroGramTerms.lean#L70"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "IsMultiHomog",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Multihomogeneous homotopy continuation for polynomial systems uses multihomogeneous structure and multidegrees to build start systems. | gpt-6.2-sol: Multihomogeneous homotopy continuation uses the degrees in separate variable blocks to construct start systems for polynomial root finding.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,897 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/IsIntersectionFamily.lean#L19"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "special case": 4,
+   "lemma only": 17,
+   "no match found": 9
+  },
+  "one_model_is_enough": {
+   "special case": 7,
+   "lemma only": 21,
+   "no match found": 2
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Approximation and interpolation",
+   "text": "Every continuous real-valued function on a closed bounded interval [a, b] can be uniformly approximated to any desired accuracy by a polynomial.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A2",
+   "area": "Approximation and interpolation",
+   "text": "If f is (n+1)-times continuously differentiable on [a, b] and p is the unique polynomial of degree at most n interpolating f at n+1 distinct nodes x_0, ..., x_n in [a, b], then for every x in [a, b] there exists xi in (a, b) such that f(x) - p(x) = (f^(n+1)(xi) / (n+1)!) * prod_{i=0}^n (x - x_i).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A3",
+   "area": "Approximation and interpolation",
+   "text": "Chebyshev equioscillation: p of degree at most n is best uniform approximation to continuous f iff f-p attains its max modulus with alternating signs at n+2 ordered points.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says where f is continuous or where the maximum is taken. The theorem needs f to be real-valued and continuous on a compact interval [a,b], with the n+2 alternation points in that interval. On a general domain, such as the complex plane, two disjoint intervals, or a finite set with fewer than n+2 points, the characterization can fail.",
+    "precise_statement": "Let f be real-valued and continuous on [a,b], and let p be a real polynomial of degree at most n. Then p is the best approximation to f in the sup norm on [a,b] if and only if there are points a ≤ x_0 < x_1 < … < x_{n+1} ≤ b with f(x_j) − p(x_j) = σ(−1)^j ‖f − p‖_∞ for a fixed σ ∈ {±1}, i.e. the error equioscillates at at least n+2 points."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A4",
+   "area": "Approximation and interpolation",
+   "text": "If p_n is the degree-n polynomial interpolant of a continuous function f on [a, b] and p_n^* is the best uniform polynomial approximation of degree n, then ||f - p_n||_inf <= (1 + Lambda_n) * ||f - p_n^*||_inf, where Lambda_n is the Lebesgue constant of the interpolation nodes.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A5",
+   "area": "Approximation and interpolation",
+   "text": "If V is a closed subspace of a Hilbert space H and f is in H, then there exists a unique v in V minimizing ||f - v||, and it is characterized by the orthogonality condition that f - v is orthogonal to every element of V.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "B1",
+   "area": "Numerical integration",
+   "text": "If L is a linear functional of the suitable form (e.g. built from point evaluations and integrals) vanishing on polynomials of degree at most k, then for f in C^(k+1)[a,b], L(f) = integral f^(k+1)(t) K(t) dt with K(t) = (1/k!) L_x((x-t)_+^k).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The class of admissible functionals is left vague (\"of the suitable form\"), and the integration interval is not given. The theorem needs L to be a specific kind of functional: a finite combination of point evaluations of f and of its derivatives of order at most k, together with integrals of such terms over [a,b]. Only then can L be interchanged with the integral in Taylor's formula.",
+    "precise_statement": "Let L(f) = Σ_i Σ_{j≤k} [α_{ij} f^{(j)}(x_{ij}) + ∫_a^b β_{ij}(x) f^{(j)}(x) dx], with points x_{ij} in [a,b] and integrable weights β_{ij}, and suppose L(p)=0 for every polynomial p of degree at most k. Then for every f in C^{k+1}[a,b], L(f) = ∫_a^b f^{(k+1)}(t) K(t) dt, where K(t) = (1/k!) L_x((x−t)_+^k)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B2",
+   "area": "Numerical integration",
+   "text": "An n-point Gaussian quadrature rule with respect to a positive weight function w on [a, b], using the roots of the degree-n orthogonal polynomial for w as nodes, integrates all polynomials of degree at most 2n - 1 exactly.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B3",
+   "area": "Numerical integration",
+   "text": "All weights of an n-point Gaussian quadrature rule with respect to a positive weight function on [a, b] are strictly positive, and their sum equals the integral of the weight function over [a, b].",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B4",
+   "area": "Numerical integration",
+   "text": "If f is twice continuously differentiable on [a, b], then the error of the composite trapezoidal rule with m equal subintervals of length h = (b - a)/m is -((b - a)/12) * h^2 * f''(xi) for some xi in (a, b).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B5",
+   "area": "Numerical integration",
+   "text": "If f is (2m+2)-times continuously differentiable on [a, b] and h = (b - a)/n, then the difference between the composite trapezoidal rule and the integral of f over [a, b] equals a sum of even-order derivative differences at a and b weighted by Bernoulli numbers and powers of h, plus a remainder proportional to h^(2m+2) * f^(2m+2)(xi).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "In the Euler–Maclaurin expansion of the trapezoidal error, the boundary terms are differences of odd-order derivatives, f^(2k-1)(b) - f^(2k-1)(a). The even powers h^(2k) multiply them, not even-order derivatives, so the statement names the wrong derivatives.",
+    "precise_statement": "If f ∈ C^(2m+2)[a,b] and h = (b-a)/n, then T(h) - ∫_a^b f dx = Σ_{k=1}^m (B_{2k}/(2k)!) h^{2k} (f^(2k-1)(b) - f^(2k-1)(a)) + (B_{2m+2}/(2m+2)!) h^{2m+2} (b-a) f^(2m+2)(ξ) for some ξ ∈ (a,b), where the B_j are the Bernoulli numbers."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C1",
+   "area": "Numerical linear algebra",
+   "text": "Every m-by-n real or complex matrix A can be factored as A = U * Sigma * V^*, where U is m-by-m unitary, V is n-by-n unitary, and Sigma is m-by-n diagonal with non-negative real entries in non-increasing order.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "C2",
+   "area": "Numerical linear algebra",
+   "text": "For any matrix A with rank at least k, truncated SVD A_k is a best rank-k approximation in spectral and Frobenius norms (Eckart-Young-Mirsky); the spectral error is sigma_{k+1}, the Frobenius error is sqrt(sum_{j>k} sigma_j^2).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C3",
+   "area": "Numerical linear algebra",
+   "text": "If A is a diagonalizable n-by-n matrix with A = V * D * V^(-1) and E is an n-by-n perturbation matrix, then every eigenvalue mu of A + E satisfies min_{lambda in spec(A)} |mu - lambda| <= kappa_p(V) * ||E||_p, where kappa_p(V) = ||V||_p * ||V^(-1)||_p is the condition number of V.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says that D is diagonal, i.e. that the columns of V are eigenvectors of A, and it never says what p is. The bound fails for a general similarity transform. For example, take V = I and D = A with A = [[0,M],[0,1]] and E having eps in the (2,1) entry; then A+E has an eigenvalue near -M*eps, which is far more than kappa(I)*||E|| = eps from spec(A).",
+    "precise_statement": "(Bauer–Fike) Let A be an n-by-n complex matrix with A = V D V^(-1), where D = diag(lambda_1,...,lambda_n) and V is nonsingular. Let E be any n-by-n matrix and let 1 <= p <= infinity. Then every eigenvalue mu of A+E satisfies min_i |mu - lambda_i| <= kappa_p(V) ||E||_p, where kappa_p(V) = ||V||_p ||V^(-1)||_p and ||.||_p is the operator norm induced by the vector p-norm."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C4",
+   "area": "Numerical linear algebra",
+   "text": "If A is an invertible n-by-n matrix, A * x = b, and (A + dA) * (x + dx) = b + db with ||A^(-1)|| * ||dA|| < 1, then ||dx|| / ||x|| <= (kappa(A) / (1 - kappa(A) * ||dA|| / ||A||)) * (||dA|| / ||A|| + ||db|| / ||b||).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The bound itself is the standard one, but the statement leaves out two assumptions: b ≠ 0 (so x ≠ 0 and the ratios ||dx||/||x|| and ||db||/||b|| are defined), and that ||·|| is a vector norm with its induced (subordinate) matrix norm, with κ(A) = ||A||·||A^(-1)||.",
+    "precise_statement": "Let ||·|| be a vector norm with its induced matrix norm, A invertible n-by-n, κ(A) = ||A||·||A^(-1)||, b ≠ 0, Ax = b, and (A+dA)(x+dx) = b+db with ||A^(-1)||·||dA|| < 1. Then A+dA is invertible and ||dx||/||x|| ≤ (κ(A)/(1 − κ(A)||dA||/||A||))·(||dA||/||A|| + ||db||/||b||)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C5",
+   "area": "Numerical linear algebra",
+   "text": "Every eigenvalue of an n-by-n complex matrix A lies within at least one Gershgorin disc D(a_ii, R_i) in the complex plane, where R_i = sum_{j != i} |a_ij|; moreover, if a union of k discs is disjoint from the remaining n - k discs, it contains exactly k eigenvalues counted with algebraic multiplicity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D1",
+   "area": "Iterative methods and nonlinear equations",
+   "text": "If T is a contraction mapping on a non-empty complete metric space X, meaning d(T(x), T(y)) <= q * d(x, y) for some q < 1 and all x, y in X, then T has a unique fixed point x^* in X, and the iteration x_{k+1} = T(x_k) converges to x^* for any starting point x_0 in X.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "D2",
+   "area": "Iterative methods and nonlinear equations",
+   "text": "If f is twice continuously differentiable in a neighborhood of a simple root x^* (so f(x^*) = 0 and f'(x^*) != 0), then there exists a neighborhood of x^* such that for any initial guess x_0 in that neighborhood, Newton's method converges quadratically to x^*.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "D3",
+   "area": "Iterative methods and nonlinear equations",
+   "text": "If A is an n-by-n symmetric positive definite matrix with condition number kappa, then the k-th iterate x_k of the conjugate gradient method for A * x = b satisfies ||x_k - x^*||_A <= 2 * ((sqrt(kappa) - 1) / (sqrt(kappa) + 1))^k * ||x_0 - x^*||_A.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "D4",
+   "area": "Iterative methods and nonlinear equations",
+   "text": "For an invertible n-by-n matrix A and right-hand side b, the k-th iterate x_k of GMRES minimizes the Euclidean norm of the residual ||b - A * x||_2 over all x in x_0 + K_k(A, r_0), where K_k(A, r_0) is the k-th Krylov subspace generated by A and r_0 = b - A * x_0.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "E1",
+   "area": "Discretisation of differential equations",
+   "text": "Given a properly posed linear initial-value problem and a consistent finite-difference approximation, stability of the scheme is both necessary and sufficient for convergence as the mesh size tends to zero.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "This is the Lax–Richtmyer equivalence theorem, but it leaves out hypotheses the theorem needs. The scheme itself must be linear and, in Strikwerda's form, one-step (multistep schemes need a modified notion of stability). The mesh refinement path (h tied to k) and the norm in which stability and convergence are measured are also not specified.",
+    "precise_statement": "Let a linear initial-value problem for a PDE be well-posed in a given norm. Let a linear one-step finite-difference scheme, with h = Λ(k) and Λ(k) → 0 as k → 0, be consistent with it. Then the scheme converges in that norm, for all initial data, as k → 0 if and only if it is stable in that norm."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E2",
+   "area": "Discretisation of differential equations",
+   "text": "A linear multistep method for ordinary differential equations is convergent if and only if it is both consistent (order at least 1) and zero-stable (all roots of its first characteristic polynomial have modulus at most 1, with roots of modulus 1 being simple).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E3",
+   "area": "Discretisation of differential equations",
+   "text": "An A-stable linear multistep method for ordinary differential equations cannot have order of accuracy greater than 2, and the trapezoidal rule has the smallest error constant among all A-stable second-order linear multistep methods.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E4",
+   "area": "Discretisation of differential equations",
+   "text": "Let V be a Hilbert space, a(u, v) a continuous coercive bilinear form on V with continuity constant M and coercivity constant alpha, and V_h a closed subspace of V; then the Galerkin solution u_h in V_h to a(u, v) = L(v) satisfies ||u - u_h||_V <= (M / alpha) * inf_{v_h in V_h} ||u - v_h||_V.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what L and u are. L should be a bounded linear functional on V, u should be the solution in V of a(u, v) = L(v) for all v in V, and u_h should be defined by a(u_h, v_h) = L(v_h) for all v_h in V_h. As written, the equation a(u, v) = L(v) does not specify which test functions are used or which unknown is meant.",
+    "precise_statement": "Let V be a Hilbert space, a a bilinear form on V with |a(u,v)| <= M||u|| ||v|| and a(v,v) >= alpha||v||^2, and L in V'. Let V_h be a closed subspace of V. Let u in V satisfy a(u,v) = L(v) for all v in V, and u_h in V_h satisfy a(u_h,v_h) = L(v_h) for all v_h in V_h. Then ||u - u_h||_V <= (M/alpha) inf_{v_h in V_h} ||u - v_h||_V (Céa's lemma)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E5",
+   "area": "Discretisation of differential equations",
+   "text": "Courant-Friedrichs-Lewy: for an explicit scheme to be convergent, the numerical domain of dependence must contain the analytical domain of dependence (a necessary condition, not sufficient).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The CFL theorem holds for a specified setting that the statement omits: hyperbolic equations and a refinement path with a fixed mesh ratio λ = k/h. The numerical domain of dependence is a discrete set of grid points, so 'contain' only makes sense in the limit as the grid is refined along that path.",
+    "precise_statement": "For an explicit finite-difference scheme for a hyperbolic equation (e.g. u_t + a u_x = 0), with the mesh ratio λ = k/h held fixed as h, k → 0, a necessary condition for convergence (equivalently, for stability of a consistent scheme) is the following: the limit of the numerical domain of dependence at each point must contain the analytical domain of dependence. For the three-point scheme v_m^{n+1} = αv_{m-1}^n + βv_m^n + γv_{m+1}^n this is |aλ| ≤ 1. The condition is not sufficient."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E6",
+   "area": "Discretisation of differential equations",
+   "text": "If V is a Hilbert space, a(u, v) is a continuous coercive bilinear form on V, and L is a continuous linear functional on V, then there exists a unique u in V such that a(u, v) = L(v) for all v in V, and ||u||_V <= (1 / alpha) * ||L||_{V'}.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The symbol alpha in the stability bound is never defined. It should be the coercivity constant, i.e. a constant alpha > 0 with a(v, v) >= alpha ||v||_V^2 for all v in V, but the statement only says \"coercive\" and does not tie alpha to that condition.",
+    "precise_statement": "Let V be a real Hilbert space and a(·,·) a bilinear form on V that is continuous (|a(u,v)| <= M ||u||_V ||v||_V) and coercive (a(v,v) >= alpha ||v||_V^2 for all v in V, with some alpha > 0). If L is a continuous linear functional on V, then there exists a unique u in V such that a(u, v) = L(v) for all v in V, and ||u||_V <= (1/alpha) ||L||_{V'} (Lax–Milgram)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R1",
+   "area": "Floating-point error analysis",
+   "text": "Backward stability: the computed result is the exact result for slightly perturbed data; with unit roundoff u, fl(x op y) = (x op y)(1+delta), |delta| <= u.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement joins two different facts: an informal definition of backward stability, with 'slightly perturbed' never quantified, and the standard model of floating-point arithmetic. The standard model is also missing its hypotheses: op must be one of +, −, ×, /, and the result must lie in range, with no overflow or underflow.",
+    "precise_statement": "Standard model (Higham §2.2): if x and y are floating-point numbers, op ∈ {+, −, ×, /}, and x op y lies in the range of normalized floating-point numbers, then fl(x op y) = (x op y)(1+δ) with |δ| ≤ u, where u is the unit roundoff. Separately, an algorithm computing ŷ ≈ f(x) is backward stable if ŷ = f(x+Δx) for some Δx with |Δx| ≤ c·u·|x| (or ‖Δx‖ ≤ c·u·‖x‖) for a modest constant c."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R2",
+   "area": "QR and least squares",
+   "text": "The least squares solution satisfies the normal equations A^*A x = A^*b; Householder QR computes it backward stably.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "A, b and x are never introduced, and the full-column-rank hypothesis (A is m×n with m ≥ n and rank n) is left implicit, though it is needed for a unique solution and for the Householder QR stability theorem. The statement also joins two separate facts: the normal-equations characterization and the backward stability of the algorithm.",
+    "precise_statement": "Let A ∈ C^{m×n}, m ≥ n, have full rank n, and let b ∈ C^m. The unique minimizer x of ||Ax − b||_2 satisfies A^*A x = A^*b. Separately, solving this problem by Householder QR (forming Q^*b implicitly, then back substitution) is backward stable: the computed x̃ exactly minimizes ||(A+δA)x̃ − b||_2 for some δA with ||δA||/||A|| = O(ε_machine)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R3",
+   "area": "Fast Fourier transform",
+   "text": "The DFT of length n can be computed in O(n log n) operations by recursive splitting.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement leaves out the condition on n. Cooley–Tukey recursive splitting factors n = n1·n2, so its cost is O(n·(sum of the prime factors of n)). That is O(n log n) only when n is a power of 2, or more generally has bounded prime factors. For prime n there is nothing to split, so splitting alone leaves an O(n^2) DFT. An O(n log n) bound for every n needs additional methods such as Rader's or Bluestein's algorithm.",
+    "precise_statement": "If n = 2^k, the radix-2 Cooley–Tukey FFT computes the length-n DFT in O(n log n) arithmetic operations by recursively splitting it into two DFTs of length n/2. More generally, for n = n1·n2 the DFT reduces to n1 DFTs of length n2 and n2 DFTs of length n1 plus O(n) twiddle multiplications, so the total cost is O(n log n) whenever the prime factors of n are bounded. For arbitrary n, including primes, O(n log n) is still achievable using Bluestein's or Rader's algorithm."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "R4",
+   "area": "Runge-Kutta convergence",
+   "text": "A one-step method with local error O(h^(p+1)) and Lipschitz increment function has global error O(h^p).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "This is the standard convergence theorem, but the statement leaves out what it needs. It does not say the integration interval is a fixed finite [x0, X], that the method starts from the exact initial value, or that the increment function is Lipschitz in y with a constant independent of h (in a neighbourhood of the exact solution, for h ≤ h0). Without these, the O(h^p) constant, which grows like e^{L(X−x0)}, is not uniform and the claim cannot be checked.",
+    "precise_statement": "Let y(x) solve y' = f(x,y), y(x0) = y0, on a finite interval [x0, X]. Consider a one-step method y_{n+1} = y_n + h Φ(x_n, y_n, h), started from the exact value y0, whose local error satisfies ‖y(x+h) − y(x) − hΦ(x, y(x), h)‖ ≤ C h^{p+1}, with Φ Lipschitz in y (constant Λ) in a neighbourhood of the solution for 0 < h ≤ h0. Then for h sufficiently small, the global error satisfies ‖y(X) − y_N‖ ≤ h^p (C/Λ)(e^{Λ(X−x0)} − 1), so it is O(h^p) uniformly on [x0, X]."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R5",
+   "area": "Lax equivalence for PDE",
+   "text": "Von Neumann analysis: a constant-coefficient scheme is stable in L2 iff the amplification factor satisfies |g(theta)| <= 1 + C*dt.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The equivalence holds only for one-step schemes for a scalar equation. For multistep schemes, and for systems with an amplification matrix, a bound on |g| is necessary but not sufficient. The statement also does not say that C must be independent of theta, h and dt, or that the bound must hold for all theta and all sufficiently small h and dt.",
+    "precise_statement": "A one-step finite difference scheme with constant coefficients for a scalar equation is stable in L2 if and only if there exist constants K and k0, h0 > 0, with K independent of theta, k and h, such that the amplification factor satisfies |g(theta, k, h)| <= 1 + K k for all theta in [-pi, pi], 0 < k <= k0 and 0 < h <= h0. For multistep schemes and systems, the condition must be replaced by conditions on the amplification polynomial roots or on uniform boundedness of powers of the amplification matrix."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  }
+ ]
+}

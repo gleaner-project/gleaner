@@ -1,0 +1,195 @@
+{
+ "title": "Gleaner card",
+ "records": 81025,
+ "note": "A field that does not apply to a card is absent from it. cards_with_field says on how many cards a field is present.",
+ "fields": [
+  {
+   "name": "id",
+   "type": "string",
+   "definition": "Stable identifier of the card: <artifact>:<file>:<line>.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "artifact",
+   "type": "string",
+   "definition": "Short name of the version of the proof the card refers to.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "commit",
+   "type": "string",
+   "definition": "Commit of the source repository the card refers to.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "definition": "Lean name of the declaration.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "kind",
+   "type": "string",
+   "definition": "Kind of declaration, for example theorem or lemma.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "file",
+   "type": "string",
+   "definition": "Source file of the declaration, relative to src/ in the source repository.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "line_start",
+   "type": "integer",
+   "definition": "Line of the file where the declaration starts.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "link",
+   "type": "string",
+   "definition": "Link to that line of the source at the commit.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "statement_carry",
+   "type": "integer",
+   "definition": "Size of the statement set: how many declarations of the proof the statement needs. 0 means standalone: the base library (Mathlib) is enough to state it.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "object_tags",
+   "type": "list of strings",
+   "definition": "Base-library constants that occur in the statement, the rarest first, at most 6.",
+   "cards_with_field": 80954
+  },
+  {
+   "name": "library_area",
+   "type": "list of strings",
+   "definition": "Areas of the base library those constants come from, two folders deep.",
+   "cards_with_field": 80172
+  },
+  {
+   "name": "suggested_home",
+   "type": "string",
+   "definition": "Module of the base library that defines most of those constants.",
+   "cards_with_field": 80172
+  },
+  {
+   "name": "library_search",
+   "type": "string",
+   "definition": "Link to a Loogle query for base-library declarations that mention all the object tags.",
+   "cards_with_field": 80954
+  },
+  {
+   "name": "gloss",
+   "type": "string",
+   "definition": "Description: the statement in plain language, written by a model from the statement.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "section_hypotheses",
+   "type": "list of strings",
+   "definition": "Names of the hypotheses that the theorem takes from an `include` of its section. The lines of the statement do not show them; the description states them.",
+   "cards_with_field": 751
+  },
+  {
+   "name": "gloss_model",
+   "type": "string",
+   "definition": "Model that wrote the description.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "overlap",
+   "type": "string",
+   "definition": "Result of the overlap check: whether library search or one step of automation proves the statement from the base library alone.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "closed_by",
+   "type": "string",
+   "definition": "Which check proved the statement, where one did.",
+   "cards_with_field": 7621
+  },
+  {
+   "name": "library_lemmas",
+   "type": "list of strings",
+   "definition": "Base-library theorems the library search named, where it proved the statement.",
+   "cards_with_field": 6215
+  },
+  {
+   "name": "checks_run",
+   "type": "list of strings",
+   "definition": "The checks that were run on the statement.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "check_note",
+   "type": "string",
+   "definition": "Note on a check that did not finish.",
+   "cards_with_field": 479
+  },
+  {
+   "name": "proof_standalone",
+   "type": "boolean",
+   "definition": "Result of putting the proof back: true when the theorem with its own proof compiles against the base library alone, given the namespaces and the open and variable commands of its file; false when the proof needs something of the proof artifact. Absent when the proof could not be cut out. scripts/gleaner_take.py writes such a theorem out as a Lean file.",
+   "cards_with_field": 81023
+  },
+  {
+   "name": "proof_axioms",
+   "type": "list of strings",
+   "definition": "For a card with proof_standalone true: the axioms that Lean reports for the theorem with its proof (`#print axioms`). An empty list means no axiom. propext, Classical.choice and Quot.sound are the standard axioms of Lean. Absent when not run.",
+   "cards_with_field": 57867
+  },
+  {
+   "name": "gloss_check",
+   "type": "object",
+   "definition": "Check of the description by a model of another vendor that saw the statement: faithful, self_contained, problem and model.",
+   "cards_with_field": 81025
+  },
+  {
+   "name": "library_match",
+   "type": "object",
+   "definition": "Present where a deeper lookup found the fact in the base library: declaration (the base-library declaration), relation (same, library_is_more_general or library_is_a_special_case) and certified_by. The lookup was run on the cards that answer a field need in full or as a special case; a short proof of the statement from the base library compiles. Two lookups with two models; tags/library_lookup.csv has one row per card looked up.",
+   "cards_with_field": 72
+  },
+  {
+   "name": "use",
+   "type": "list of objects",
+   "definition": "Needs of applied fields that the statement answers. Each entry has field, need (the identifier in the field profile), sources (the answer of each judging model: direct, special_case, tool or background), level (1 when both models gave an answer, 2 when one did) and reason.",
+   "cards_with_field": 2155
+  }
+ ],
+ "parquet_only_fields": [
+  {
+   "name": "use_fields",
+   "type": "list of strings",
+   "definition": "Parquet only: the fields named in use."
+  },
+  {
+   "name": "use_needs",
+   "type": "list of strings",
+   "definition": "Parquet only: field:need for each entry of use, for example cryptography:L3."
+  },
+  {
+   "name": "use_best_level",
+   "type": "integer",
+   "definition": "Parquet only: the smallest level among the entries of use."
+  },
+  {
+   "name": "use_json",
+   "type": "string",
+   "definition": "Parquet only: the use list as JSON text."
+  },
+  {
+   "name": "gloss_check_json",
+   "type": "string",
+   "definition": "Parquet only: the gloss_check object as JSON text."
+  },
+  {
+   "name": "library_match_json",
+   "type": "string",
+   "definition": "Parquet only: the library_match object as JSON text."
+  }
+ ]
+}

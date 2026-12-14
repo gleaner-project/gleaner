@@ -1,0 +1,309 @@
+{
+ "field": "optimization",
+ "name": "Optimization",
+ "arxiv": [
+  "math.OC"
+ ],
+ "scope": "Convex analysis, duality, linear and semidefinite programming, convergence of first-order methods.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 17,
+  "reword": 8,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Convex Analysis",
+   "need": "If C is a nonempty closed convex subset of R^n and x is a point in R^n not in C, then there exists a nonzero vector a in R^n and a scalar b such that a^T x > b and a^T y <= b for all y in C.",
+   "source": "Boyd and Vandenberghe, Convex Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Convex Analysis",
+   "need": "Every point in the convex hull of a subset S of R^n can be written as a convex combination of at most n + 1 points of S.",
+   "source": "Rockafellar, Convex Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Convex Analysis",
+   "need": "A proper function f is closed and convex if and only if f** = f; this is the Fenchel–Moreau theorem.",
+   "source": "Rockafellar, Convex Analysis",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is essentially correct; only a minor tidy-up is needed.",
+    "before": "A proper function f: R^n -> R union {+infinity} is closed and convex if and only if it equals its biconjugate f**."
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Convex Analysis",
+   "need": "If f and g are proper convex functions on R^n and the relative interiors of their effective domains intersect, then the subdifferential of f + g at any point x equals the Minkowski sum of the subdifferentials of f at x and g at x.",
+   "source": "Rockafellar, Convex Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Convex Analysis",
+   "need": "A differentiable function f: R^n -> R is convex if and only if f(y) >= f(x) + grad f(x)^T (y - x) for all x, y in R^n.",
+   "source": "Boyd and Vandenberghe, Convex Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A6",
+   "area": "Convex Analysis",
+   "need": "Danskin's theorem: for f(x,z) continuous with f(·,z) convex and Z compact, g'(x;d) = max_{z in Z(x)} f_x'(x,z;d). It needs f differentiable in x, or a suitable continuity of the directional derivatives.",
+   "source": "Bertsekas, Nonlinear Programming",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs regularity assumptions on the directional derivatives; Z(x) should be the maximizer set.",
+    "before": "If f: R^n x Z -> R is convex in x for each z in a compact set Z and continuous in (x, z), then the pointwise supremum g(x) = sup_{z in Z} f(x, z) has directional derivative g'(x; d) = sup_{z in Z(x)} f'_x(x, z; d), where Z(x) is the set of maximizers at x."
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Duality and Optimality",
+   "need": "For any optimization problem with objective f_0, inequality constraints f_i(x) <= 0, and equality constraints h_j(x) = 0, the optimal value d* of the Lagrange dual problem satisfies d* <= p*, where p* is the primal optimal value.",
+   "source": "Boyd and Vandenberghe, Convex Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Duality and Optimality",
+   "need": "For a convex optimization problem with affine equality constraints and convex inequality constraints f_i(x) <= 0, if there exists a strictly feasible point x in the relative interior of the domain such that f_i(x) < 0 for all i, then strong duality holds and the dual optimum is attained when the primal optimal value is finite.",
+   "source": "Boyd and Vandenberghe, Convex Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Duality and Optimality",
+   "need": "For a differentiable convex optimization problem satisfying Slater's condition, a primal-dual pair (x*, lambda*, nu*) is optimal if and only if it satisfies primal feasibility, dual feasibility, complementary slackness, and stationarity of the Lagrangian.",
+   "source": "Boyd and Vandenberghe, Convex Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Duality and Optimality",
+   "need": "If f: R^n -> R union {+infinity} and g: R^m -> R union {+infinity} are proper convex functions and A is an m by n matrix such that 0 is in the interior of (A dom f - dom g), then inf_x {f(x) + g(Ax)} = sup_y {-f*(-A^T y) - g*(y)}, and the supremum is attained if finite.",
+   "source": "Rockafellar, Convex Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Duality and Optimality",
+   "need": "For any matrix A in R^(m x n) and vector b in R^m, either there exists x >= 0 in R^n such that Ax = b, or there exists y in R^m such that A^T y >= 0 and b^T y < 0, but not both.",
+   "source": "Bertsimas and Tsitsiklis, Introduction to Linear Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B6",
+   "area": "Duality and Optimality",
+   "need": "Sion's minimax theorem: with X compact convex and Y convex, f(x,·) usc and quasiconcave in x, lsc and quasiconvex in y, then min_y max_x f = max_x min_y f; the usc/lsc conditions must be in the right variables.",
+   "source": "Sion, On general minimax theorems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Sion's theorem is stated for f(x,y) with the semicontinuity conditions placed correctly; the min/max attainment claim is imprecise.",
+    "before": "If X is a compact convex subset of a linear topological space, Y is a convex subset of a linear topological space, and f: X x Y -> R is upper semicontinuous and quasiconcave in x and lower semicontinuous and quasiconvex in y, then min_{y in Y} max_{x in X} f(x, y) = max_{x in X} min_{y in Y} f(x, y)."
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Linear and Semidefinite Programming",
+   "need": "For a linear program in standard form, if both the primal and dual problems are feasible, then both have optimal solutions and their optimal objective values are equal.",
+   "source": "Bertsimas and Tsitsiklis, Introduction to Linear Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Linear and Semidefinite Programming",
+   "need": "If a linear program over a nonempty polyhedron containing no lines has a finite optimal value, then at least one optimal solution is a vertex (extreme point) of the polyhedron.",
+   "source": "Bertsimas and Tsitsiklis, Introduction to Linear Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Linear and Semidefinite Programming",
+   "need": "For a symmetric block matrix M = [[A, B], [B^T, C]] where A is positive definite, M is positive semidefinite if and only if the Schur complement C - B^T A^(-1) B is positive semidefinite.",
+   "source": "Boyd and Vandenberghe, Convex Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Linear and Semidefinite Programming",
+   "need": "If the SDP primal and dual are both strictly feasible, strong duality holds and both optimal values are attained.",
+   "source": "Vandenberghe and Boyd, Semidefinite Programming",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as written; kept as is.",
+    "before": "For a semidefinite program, if both the primal and dual problems are strictly feasible (there exist positive definite feasible solutions), then strong duality holds and both primal and dual optimal values are attained."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Linear and Semidefinite Programming",
+   "need": "Every doubly stochastic n by n matrix is a convex combination of n by n permutation matrices.",
+   "source": "Horn and Johnson, Matrix Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C6",
+   "area": "Linear and Semidefinite Programming",
+   "need": "For a polyhedron P = {x in R^n : Ax <= b} that is nonempty, there exists a constant c > 0 depending only on A such that for every x in R^n, the distance from x to P is at most c times the norm of the positive part (Ax - b)_+.",
+   "source": "Hoffman, On approximate solutions of systems of linear inequalities",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "First-Order Methods",
+   "need": "If f: R^n -> R is convex, differentiable with L-Lipschitz continuous gradient, and attains its minimum at x*, then gradient descent with step size 1/L satisfies f(x_k) - f(x*) <= L ||x_0 - x*||^2 / (2k) for all k >= 1.",
+   "source": "Nesterov, Introductory Lectures on Convex Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "First-Order Methods",
+   "need": "With step 1/L and mu-strongly convex f, ||x_k-x*||^2 <= (1-mu/L)^k ||x_0-x*||^2.",
+   "source": "Nesterov, Introductory Lectures on Convex Optimization",
+   "review": {
+    "verdict": "reworded",
+    "reason": "This holds as stated; the bound is correct.",
+    "before": "If f: R^n -> R is mu-strongly convex and differentiable with L-Lipschitz continuous gradient, then gradient descent with step size 1/L satisfies ||x_k - x*||^2 <= (1 - mu/L)^k ||x_0 - x*||^2 for all k >= 0."
+   }
+  },
+  {
+   "id": "D3",
+   "area": "First-Order Methods",
+   "need": "Nesterov's accelerated method with step 1/L satisfies f(x_k)-f* <= 2L||x_0-x*||^2/(k+1)^2 for the standard FISTA-type momentum, for all k>=1.",
+   "source": "Nesterov, A method for solving the convex programming problem with convergence rate O(1/k^2)",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Constant depends on the variant; (k+1)^2 holds for some schemes, 2L/(k+1)^2 is valid for FISTA.",
+    "before": "If f: R^n -> R is convex, differentiable with L-Lipschitz continuous gradient, and attains its minimum at x*, then Nesterov's accelerated gradient method satisfies f(x_k) - f(x*) <= 2 L ||x_0 - x*||^2 / (k + 1)^2 for all k >= 1."
+   }
+  },
+  {
+   "id": "D4",
+   "area": "First-Order Methods",
+   "need": "Subgradient method with constant step R/(G sqrt(k)) satisfies min_t f(x_t)-f* <= R G/ sqrt(k).",
+   "source": "Bubeck, Convex Optimization: Algorithms and Complexity",
+   "review": {
+    "verdict": "reworded",
+    "reason": "True as stated; kept.",
+    "before": "If f: R^n -> R is convex with subgradients bounded in norm by G and attains its minimum at x*, then the projected subgradient method with step size alpha_t = R / (G sqrt(k)) for k steps satisfies min_{0 <= t < k} f(x_t) - f(x*) <= R G / sqrt(k), where ||x_0 - x*|| <= R."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "First-Order Methods",
+   "need": "For minimizing f(x) + g(x) where f is convex with L-Lipschitz gradient and g is closed proper convex, the proximal gradient method with step size 1/L satisfies (f(x_k) + g(x_k)) - (f(x*) + g(x*)) <= L ||x_0 - x*||^2 / (2k) for all k >= 1.",
+   "source": "Beck and Teboulle, A fast iterative shrinkage-thresholding algorithm for linear inverse problems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D6",
+   "area": "First-Order Methods",
+   "need": "If f: R^n -> R has L-Lipschitz continuous gradient and satisfies the Polyak-Lojasiewicz inequality ||grad f(x)||^2 >= 2 mu (f(x) - f*), then gradient descent with step size 1/L satisfies f(x_k) - f* <= (1 - mu/L)^k (f(x_0) - f*) for all k >= 0.",
+   "source": "Karimi, Nutini, and Schmidt, Linear convergence of gradient and proximal-gradient methods under the Polyak-Lojasiewicz condition",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D7",
+   "area": "First-Order Methods",
+   "need": "Frank-Wolfe with step 2/(k+2) satisfies f(x_k)-f(x*) <= 2 L D^2/(k+2) for k>=0 (convex, L-smooth).",
+   "source": "Jaggi, Revisiting Frank-Wolfe: Projection-free sparse convex optimization",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The standard bound holds for k>=0; the stated range is fine.",
+    "before": "If f: C -> R is convex with L-Lipschitz continuous gradient on a compact convex set C of diameter D, then the Frank-Wolfe algorithm with step size 2/(k + 2) satisfies f(x_k) - f(x*) <= 2 L D^2 / (k + 2) for all k >= 1."
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Fenchel-Young inequality",
+   "need": "f(x)+f*(y) >= <x,y>, with equality iff y is in the subdifferential of f at x.",
+   "source": "Rockafellar, Convex Analysis",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Proximal operator",
+   "need": "The prox of a closed proper convex function is single-valued and firmly nonexpansive.",
+   "source": "Parikh & Boyd, Proximal Algorithms",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Descent lemma",
+   "need": "If grad f is L-Lipschitz then f(y) <= f(x)+grad f(x)^T(y-x)+(L/2)||y-x||^2.",
+   "source": "Nesterov, Introductory Lectures on Convex Optimization",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Lower complexity bound",
+   "need": "No first-order method can beat the O(1/k^2) rate on smooth convex problems.",
+   "source": "Nesterov, Introductory Lectures on Convex Optimization",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Second-order conditions",
+   "need": "A twice differentiable f is convex iff its Hessian is PSD everywhere.",
+   "source": "Boyd & Vandenberghe, Convex Optimization",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

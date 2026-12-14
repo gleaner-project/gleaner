@@ -1,0 +1,606 @@
+{
+ "field": "integer-programming",
+ "name": "Operations research and integer programming",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in integer-programming.route.jsonl.",
+  "named_by_both_models": {
+   "result": 1,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 2,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "GLint",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Unimodular matrices in GL_n(Z) are used for lattice reformulations and basis reduction in integer programming, for example Lenstra-type algorithms. | gpt-6.2-sol: Unimodular integer matrices give changes of variables that preserve the integer lattice in integer programming.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 2,060 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SatakeDualWeyl/Statement.lean#L197"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "no match found": 15,
+   "lemma only": 12,
+   "special case": 2,
+   "full statement": 1
+  },
+  "one_model_is_enough": {
+   "lemma only": 19,
+   "special case": 5,
+   "full statement": 1,
+   "no match found": 5
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Integer linear programming",
+   "text": "If max c^T x subject to Ax<=b has a finite optimum, then the dual min b^T y subject to A^T y=c, y>=0 is feasible with the same finite optimal value (strong duality).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A2",
+   "area": "Integer linear programming",
+   "text": "For any real matrix A and vector b, either there exists x >= 0 such that A x = b, or there exists y such that A^T y >= 0 and b^T y < 0, but not both.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A3",
+   "area": "Integer linear programming",
+   "text": "For any rational matrix A and rational vector b, the convex hull of the integer points in the polyhedron {x : A x <= b} is a rational polyhedron.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A4",
+   "area": "Integer linear programming",
+   "text": "For any rational polyhedron P, there exists a finite integer k such that the k-th Chvatal-Gomory closure of P equals the convex hull of the integer points in P.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A5",
+   "area": "Integer linear programming",
+   "text": "Every pointed rational polyhedral cone has a unique minimal finite Hilbert basis of integer vectors, and every integer vector in the cone is a non-negative integer combination of it.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A6",
+   "area": "Integer linear programming",
+   "text": "Carathéodory: a point in the convex hull of S in R^n is a convex combination of at most n+1 points of S.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A7",
+   "area": "Integer linear programming",
+   "text": "Minkowski-Weyl: a subset of R^n is a polyhedron (finite intersection of closed half-spaces) iff it equals conv(finite set) + cone(finite set).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B1",
+   "area": "Total unimodularity",
+   "text": "An integer matrix A is totally unimodular iff for every integer vector b the polyhedron {x>=0: Ax<=b} is integral (Hoffman-Kruskal).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B2",
+   "area": "Total unimodularity",
+   "text": "A matrix A with entries in {-1,0,1} is totally unimodular iff every subset R of its columns can be partitioned into R1, R2 such that the sum of columns in R1 minus the sum in R2 has entries in {-1,0,1} (Ghouila-Houri); the row version also holds.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B3",
+   "area": "Total unimodularity",
+   "text": "The vertex-edge incidence matrix of an undirected graph is totally unimodular iff the graph is bipartite.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B4",
+   "area": "Total unimodularity",
+   "text": "The vertex-arc incidence matrix of any directed graph is totally unimodular.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B5",
+   "area": "Total unimodularity",
+   "text": "The convex hull of the n by n permutation matrices is the set of all n by n doubly stochastic matrices.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B6",
+   "area": "Total unimodularity",
+   "text": "Seymour: every totally unimodular matrix can be built from network matrices, their transposes, and the two 5x5 matrices via 1-, 2-, 3-sums (a decomposition into graphic, cographic, and R10 pieces).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The two 5x5 matrices are not identified. Seymour's theorem as Schrijver states it also allows the elementary operations (19.4) and puts a size condition on the summands; the statement mentions only transposition and the 1-, 2- and 3-sums, so it is not fully specified.",
+    "precise_statement": "(Seymour; Schrijver Thm 19.6) A matrix is totally unimodular if and only if it can be obtained from network matrices and the two 5x5 {0,±1} matrices M1, M2 of (19.5), which represent R10, by repeatedly applying the following. First, the operations (19.4): permuting rows or columns, transposing, multiplying a row or column by −1, pivoting, adding a row or column with at most one nonzero entry (±1), and duplicating a row or column. Second, the 1-, 2- and 3-sums, each applied only when both summands have at least 4 rows plus columns."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C1",
+   "area": "Geometry of numbers",
+   "text": "Minkowski's convex body theorem: a centrally symmetric convex body of volume greater than 2^n det(L) contains a nonzero lattice point; for compact K, volume at least 2^n det(L) suffices.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says that L is a full-rank lattice in R^n or that n is the dimension. It also does not say that the centre of symmetry is the origin. A body symmetric about another point can avoid every lattice point: the rectangle (-3,3)×(0.1,0.9) in R^2 is symmetric about (0, 1/2), has area 4.8 > 4, and contains no point of Z^2. In geometry of numbers 'centrally symmetric' often means K = -K, so I read this as missing hypotheses rather than a false statement.",
+    "precise_statement": "Let L be a full-rank lattice in R^n and K ⊂ R^n a convex set symmetric about the origin (x ∈ K implies -x ∈ K). If vol(K) > 2^n det(L), then K contains a nonzero point of L. If K is moreover compact, vol(K) ≥ 2^n det(L) suffices."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C2",
+   "area": "Geometry of numbers",
+   "text": "Minkowski's second theorem: (2^n/n!) det(L)/vol(K) <= lambda_1...lambda_n <= 2^n det(L)/vol(K).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "None of L, K or λ_i is defined. The theorem needs L to be a full-rank lattice in R^n and K a compact convex body with nonempty interior that is symmetric about the origin, with λ_1 ≤ … ≤ λ_n the successive minima of K with respect to L. Without symmetry or convexity the inequalities can fail.",
+    "precise_statement": "Let L ⊂ R^n be a full-rank lattice and K ⊂ R^n a compact convex body with nonempty interior, symmetric about the origin. Let λ_i = min{λ > 0 : λK contains i linearly independent vectors of L} be the successive minima of K with respect to L. Then (2^n/n!)·det(L) ≤ λ_1λ_2⋯λ_n·vol(K) ≤ 2^n·det(L)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C3",
+   "area": "Geometry of numbers",
+   "text": "In any n-dimensional lattice L, there exists a nonzero vector of Euclidean norm at most sqrt(n) * det(L)^(1/n).",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C4",
+   "area": "Geometry of numbers",
+   "text": "For any LLL-reduced basis (b_1, ..., b_n) of a lattice L with parameter delta = 3/4, the first basis vector satisfies ||b_1|| <= 2^((n-1)/2) lambda_1(L), where lambda_1(L) is the length of a shortest nonzero vector in L.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C5",
+   "area": "Geometry of numbers",
+   "text": "Flatness theorem: a convex body in R^n containing no integer points has lattice width at most w(n), where w depends only on n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C6",
+   "area": "Geometry of numbers",
+   "text": "Every rational full-row-rank matrix A has a unique Hermite normal form [H 0] = A U with U unimodular, H lower triangular, non-negative, with each diagonal entry strictly greater than the other entries in its row.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "D1",
+   "area": "Combinatorial optimisation",
+   "text": "In any directed network with non-negative arc capacities, the maximum value of an s-t flow equals the minimum capacity of an s-t cut.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D2",
+   "area": "Combinatorial optimisation",
+   "text": "In any bipartite graph, the maximum size of a matching equals the minimum size of a vertex cover.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D3",
+   "area": "Combinatorial optimisation",
+   "text": "A bipartite graph with bipartition (X, Y) has a matching that covers X if and only if for every subset S of X, the neighborhood of S has size at least |S|.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D4",
+   "area": "Combinatorial optimisation",
+   "text": "For any two matroids M1 and M2 on the same ground set E with rank functions r1 and r2, the maximum size of a common independent set equals the minimum of r1(U) + r2(E minus U) over all subsets U of E.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D5",
+   "area": "Combinatorial optimisation",
+   "text": "Edmonds: the matching polytope is {x>=0: x(δ(v))<=1 for all v, x(E[S])<=(|S|-1)/2 for all odd S}.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D6",
+   "area": "Combinatorial optimisation",
+   "text": "Dilworth's theorem: in a finite poset, the maximum antichain size equals the minimum number of chains in a chain partition.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R1",
+   "area": "Lenstra fixed-dimension ILP",
+   "text": "Integer linear programming feasibility is solvable in polynomial time when the dimension is fixed.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R2",
+   "area": "Integer programming NP-hardness",
+   "text": "Integer linear programming feasibility is NP-complete.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R3",
+   "area": "Cook et al. proximity",
+   "text": "For ILP with an optimal LP vertex, an integer optimum exists within distance n*Delta (infinity-norm) of it, where Delta is the max subdeterminant.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the hypothesis that the integer program has an optimal solution, and the bound can fail without it. It also never says that A is integral or what form the program takes (max cx subject to Ax ≤ b), and Δ is only meaningful under that setup.",
+    "precise_statement": "Let A be an integral m×n matrix and let Δ be the maximum absolute value of a square subdeterminant of A. Suppose both max{cx : Ax ≤ b} and max{cx : Ax ≤ b, x ∈ Z^n} have optimal solutions. Then for every optimal LP solution x* there is an optimal integer solution z* with ||x* − z*||_∞ ≤ nΔ (and conversely, for every optimal integer solution there is an optimal LP solution within that distance)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R4",
+   "area": "Matroid intersection polytope",
+   "text": "The common independent set polytope of two matroids is the intersection of their independence polytopes and is integral.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R5",
+   "area": "Total dual integrality",
+   "text": "If Ax<=b is TDI and b integral then {x: Ax<=b} is an integral polyhedron.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "The statement omits that A is rational. In Edmonds–Giles and Schrijver, TDI is defined only for rational systems, and without that assumption the claim fails. For example, the system √2x1+√3x2≤1, −√2x1−√3x2≤−1 is vacuously TDI: the only integral c with a finite optimum is c=0. Its solution set is a line containing no integer point, so it is not an integral polyhedron.",
+    "precise_statement": "Let A be a rational matrix and b an integral vector. If the system Ax≤b is totally dual integral, then the polyhedron {x : Ax≤b} is integral, i.e., each of its nonempty faces contains an integral point."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  }
+ ]
+}

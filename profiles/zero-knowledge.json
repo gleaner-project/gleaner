@@ -1,0 +1,287 @@
+{
+ "field": "zero-knowledge",
+ "name": "Zero-knowledge proofs and blockchain protocols",
+ "arxiv": [
+  "cs.CR"
+ ],
+ "scope": "Proof systems (SNARKs, STARKs), polynomial commitments, pairings, finite-field arithmetic and error-correcting codes used in verifiable computation and blockchains.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [
+   "Zero-knowledge protocols"
+  ],
+  "titles": 0
+ },
+ "review": {
+  "ok": 18,
+  "reword": 5,
+  "drop": 2,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Finite fields and polynomials",
+   "need": "For any finite field F_q, the multiplicative group F_q^* of nonzero elements is cyclic of order q - 1.",
+   "source": "Lidl and Niederreiter, Finite Fields",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Finite fields and polynomials",
+   "need": "For a nonzero polynomial P in F_q[X_1, ..., X_n] of total degree d and any finite subset S of F_q, the probability that P(r_1, ..., r_n) = 0 for uniformly random r_1, ..., r_n in S is at most d / |S|.",
+   "source": "Schwartz (1980), Fast probabilistic algorithms for verification of polynomial identities",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Finite fields and polynomials",
+   "need": "Given n distinct points x_1, ..., x_n in a field F and arbitrary values y_1, ..., y_n in F, there exists a unique polynomial P in F[X] of degree at most n - 1 such that P(x_i) = y_i for all 1 <= i <= n.",
+   "source": "Lidl and Niederreiter, Finite Fields",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Finite fields and polynomials",
+   "need": "For a cyclic subgroup H of F_q^* of order n, the monic polynomial Z_H(X) = X^n - 1 vanishes on H and equals the product of (X - h) over all h in H.",
+   "source": "Lidl and Niederreiter, Finite Fields",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Finite fields and polynomials",
+   "need": "For any function f: {0, 1}^n -> F over a field F, there exists a unique multilinear polynomial f_hat in F[X_1, ..., X_n] (of degree at most 1 in each variable) such that f_hat(x) = f(x) for all x in {0, 1}^n.",
+   "source": "Thaler, Proofs, Arguments, and Zero-Knowledge",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Error-correcting codes",
+   "need": "For a code of length n, size q^k over an alphabet of size q and minimum distance d, d <= n - k + 1 (Singleton bound).",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is correct as written; kept as the Singleton bound, which is not wrong.",
+    "before": "For any code of length n, size q^k over an alphabet of size q, and minimum Hamming distance d, the minimum distance satisfies d <= n - k + 1."
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Error-correcting codes",
+   "need": "A Reed-Solomon code of length n and dimension k <= n over a finite field F_q, obtained by evaluating polynomials of degree less than k at n distinct points, is an [n, k, n - k + 1] linear code.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Error-correcting codes",
+   "need": "A code with minimum Hamming distance d can uniquely correct up to floor((d - 1) / 2) errors, and no more in the worst case.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Error-correcting codes",
+   "need": "For a code of length n, relative distance d/n and radius e < n(1 - sqrt(1 - d/n)), the Johnson bound limits the list size to polynomial in n, typically at most q*n^2.",
+   "source": "Guruswami, Rudra, and Sudan, Essential Coding Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Johnson bound is stated loosely; the polynomial bound depends on the exact form and slack.",
+    "before": "For a code of length n and minimum Hamming distance d over an alphabet of size q, any Hamming ball of radius e < n * (1 - sqrt(1 - d / n)) contains at most q * n^2 codewords."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Error-correcting codes",
+   "need": "For RS[F_q,L,k] with rate rho and delta < 1 - sqrt(rho), if an affine line has more than a(delta,rho)*|L|^2/(q*epsilon) points within distance delta of V, then all points are within delta of V (correlated agreement); the constant depends on delta, rho.",
+   "source": "Ben-Sasson et al. (2020), Proximity Gaps for Reed-Solomon Codes",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The bound needs the correct constant and a delta-dependent form.",
+    "before": "For a Reed-Solomon code V = RS[F_q, L, k] of rate rho = k / |L| and any proximity parameter delta < 1 - sqrt(rho), if an affine line of functions L -> F_q has more than (|L|^2) / (q * epsilon) points within Hamming distance delta of V, then every point on the line is within distance delta of V."
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Elliptic curves and pairings",
+   "need": "For an elliptic curve E defined over a finite field F_q, the number of F_q-rational points #E(F_q) satisfies |#E(F_q) - (q + 1)| <= 2 * sqrt(q).",
+   "source": "Silverman, The Arithmetic of Elliptic Curves",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Elliptic curves and pairings",
+   "need": "For an elliptic curve E over a finite field F_q, the group E(F_q) of F_q-rational points is isomorphic to Z/n_1 Z x Z/n_2 Z for some positive integers n_1 and n_2 with n_1 dividing n_2.",
+   "source": "Silverman, The Arithmetic of Elliptic Curves",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Elliptic curves and pairings",
+   "need": "For an elliptic curve E over a field K and an integer n coprime to char(K), the Weil pairing e_n: E[n] x E[n] -> mu_n is bilinear, alternating (e_n(P, P) = 1), non-degenerate, and Galois-equivariant.",
+   "source": "Silverman, The Arithmetic of Elliptic Curves",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Elliptic curves and pairings",
+   "need": "For r | #E(F_q) and r | q^k - 1 with r prime to q, the reduced Tate pairing E(F_{q^k})[r] x E(F_{q^k})/rE(F_{q^k}) -> F_{q^k}^*/(F_{q^k}^*)^r is bilinear and non-degenerate. Raising to (q^k - 1)/r gives mu_r.",
+   "source": "Washington, Elliptic Curves: Number Theory and Cryptography",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The codomain is F^*/(F^*)^r; the map into mu_r requires the final exponentiation.",
+    "before": "For an elliptic curve E over a finite field F_q and an integer n dividing #E(F_q) with n dividing q^k - 1, the reduced Tate pairing E(F_{q^k})[n] x E(F_{q^k})/nE(F_{q^k}) -> mu_n is bilinear and non-degenerate."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Elliptic curves and pairings",
+   "need": "For a prime r != char with r | #E(F_q), E[r] is contained in E(F_{q^k}) iff r | q^k - 1 (r^2 may need to divide #E(F_{q^k})) and r does not divide q - 1.",
+   "source": "Washington, Elliptic Curves: Number Theory and Cryptography",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Containment of full E[r] requires mu_r in F_{q^k}, and also r^2 dividing the group order.",
+    "before": "For an elliptic curve E over F_q and a prime r dividing #E(F_q) with r != char(F_q) and r not dividing q - 1, the r-torsion E[r] is contained in E(F_{q^k}) if and only if r divides q^k - 1."
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Interactive proofs and commitments",
+   "need": "In the sum-check protocol for a v-variate polynomial g over F_q of individual degree at most d, if the claimed sum is incorrect, a cheating prover convinces the verifier with probability at most v * d / q.",
+   "source": "Lund et al. (1992), Algebraic methods for interactive proof systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Interactive proofs and commitments",
+   "need": "For a polynomial P in F_q[X] of degree at most t - 1 with P(0) = s, any t evaluations at distinct nonzero points uniquely determine s, whereas any t - 1 evaluations are statistically independent of s.",
+   "source": "Shamir (1979), How to share a secret",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Interactive proofs and commitments",
+   "need": "For a public-coin interactive proof system with soundness error epsilon, repeating the protocol k times in parallel reduces the soundness error to epsilon^k.",
+   "source": "Goldreich, Foundations of Cryptography",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Interactive proofs and commitments",
+   "need": "For a polynomial P in F_q[X] and a point z in F_q, P(z) = y if and only if there exists a polynomial Q in F_q[X] of degree at most deg(P) - 1 such that P(X) - y = Q(X) * (X - z).",
+   "source": "Kate, Zaverucha, and Goldberg (2010), Constant-size commitments to polynomials and their applications",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Probability and number theory",
+   "need": "When m balls are thrown uniformly and independently into N bins, the probability that at least two balls land in the same bin is at most m * (m - 1) / (2 * N) and at least 1 - exp(-m * (m - 1) / (2 * N)).",
+   "source": "Mitzenmacher and Upfal, Probability and Computing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Probability and number theory",
+   "need": "For any countable collection of events A_1, A_2, ... in a probability space, the probability of their union satisfies Pr(union_i A_i) <= sum_i Pr(A_i).",
+   "source": "Mitzenmacher and Upfal, Probability and Computing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Probability and number theory",
+   "need": "For pairwise coprime positive integers n_1, ..., n_k, the ring Z / (n_1 * ... * n_k)Z is isomorphic to the direct product (Z / n_1 Z) x ... x (Z / n_k Z).",
+   "source": "Niven, Zuckerman, and Montgomery, An Introduction to the Theory of Numbers",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E5",
+   "area": "Probability and number theory",
+   "need": "For any positive integer n and any integer a coprime to n, a^phi(n) = 1 (mod n), where phi(n) is Euler's totient function.",
+   "source": "Niven, Zuckerman, and Montgomery, An Introduction to the Theory of Numbers",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Fast Fourier transform",
+   "need": "The NTT evaluates a polynomial of degree < n at the n-th roots of unity in O(n log n) field operations when n | q - 1.",
+   "source": "Cormen et al., Introduction to Algorithms",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Schwartz-Zippel for polynomial identity",
+   "need": "If two distinct polynomials of degree <= d are equal at a random point of F, this happens with probability at most d/|F|, which underlies PLONK and KZG checks.",
+   "source": "Gabizon, Williamson, Ciobotaru, PLONK",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "KZG commitment security",
+   "need": "KZG binding follows from the q-strong Diffie-Hellman assumption in a pairing group; opening is verified by e(C - yG, H) = e(W, tH - zH).",
+   "source": "Kate, Zaverucha, Goldberg 2010",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Fiat-Shamir transform",
+   "need": "Fiat-Shamir turns a public-coin interactive proof into a non-interactive argument that is sound in the random oracle model.",
+   "source": "Fiat, Shamir 1986; Pointcheval, Stern",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "FRI low-degree testing",
+   "need": "FRI folding halves the degree each round, and a function far from RS is accepted with probability bounded using proximity gaps.",
+   "source": "Ben-Sasson et al., Fast Reed-Solomon IOPP",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

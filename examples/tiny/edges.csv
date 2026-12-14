@@ -1,0 +1,10 @@
+src,dst,kind
+Parts,Foot,body
+Parts.right,Parts,type
+Parts.similar,Parts,type
+Parts.similar,Parts.right,body
+Parts.similar,angle_sum,body
+altitude_sq,Parts.similar,body
+leg_sq,Foot,type
+leg_sq,Parts.similar,body
+pythagoras,leg_sq,body

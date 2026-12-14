@@ -1,0 +1,317 @@
+{
+ "field": "optics",
+ "name": "Optics and wave physics",
+ "arxiv": [
+  "physics.optics"
+ ],
+ "scope": "Fourier optics, diffraction, propagation of waves, coherence.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 13,
+  "reword": 12,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Fourier optics",
+   "need": "For two integrable functions f and g on R^2, the 2D Fourier transform of their convolution f * g equals the pointwise product of their 2D Fourier transforms F(f) and F(g).",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Fourier optics",
+   "need": "For any square-integrable complex optical field u in L^2(R^2), the L^2 norm of u equals the L^2 norm of its 2D Fourier transform U, up to the normalization constant of the transform.",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Fourier optics",
+   "need": "A field in L^2(R^2) whose Fourier transform is supported in [-B_x,B_x]x[-B_y,B_y] is determined by, and reconstructed via sinc interpolation from, samples with spacings at most 1/(2B_x) and 1/(2B_y) (Nyquist-Shannon), where B is a bandwidth in cycles per unit length.",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Spacing should be at most the Nyquist value, not exactly; the conventions need stating.",
+    "before": "If a 2D optical field u in L^2(R^2) has a Fourier transform supported within [-B_x, B_x] x [-B_y, B_y], then u is uniquely determined by and can be reconstructed from its samples on a rectangular grid with spacings 1/(2 B_x) and 1/(2 B_y) via sinc interpolation."
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Fourier optics",
+   "need": "In the Fraunhofer regime (z much larger than the aperture size squared over lambda, i.e. Fresnel number much less than 1), the diffracted field is proportional to the Fourier transform of t at frequencies x'/(lambda z), y'/(lambda z), times a quadratic phase factor.",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The omitted quadratic phase factor matters for the field; it drops out of the intensity.",
+    "before": "In the far-field limit where the Fresnel number is much less than 1, the complex amplitude diffracted by a planar aperture with transmittance t(x, y) is proportional to the 2D Fourier transform of t evaluated at spatial frequencies x'/(lambda z) and y'/(lambda z)."
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Fourier optics",
+   "need": "For two complementary planar screens whose aperture transmittance functions sum to 1 everywhere, the sum of the diffracted scalar fields behind the two screens equals the unobstructed incident field.",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Diffraction and propagation",
+   "need": "A solution of the Helmholtz equation in z>0 with a suitable radiation condition and boundary data u(x,y,0) is given by the angular spectrum: a superposition of propagating waves (kx^2+ky^2<k^2) and evanescent waves (kx^2+ky^2>k^2) decaying in +z.",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Uniqueness needs a radiation condition and the representation needs boundary data and growth conditions.",
+    "before": "Any solution to the homogeneous Helmholtz equation (nabla^2 + k^2) u = 0 in the half-space z > 0 that satisfies the outgoing radiation condition can be uniquely represented as a 2D Fourier integral of plane waves and evanescent waves propagating or decaying in the +z direction."
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Diffraction and propagation",
+   "need": "If u satisfies the homogeneous Helmholtz equation in a bounded domain D with smooth boundary, then the value of u at any interior point of D is given by a surface integral over the boundary of D involving u, its normal derivative, and the free-space Green's function.",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Diffraction and propagation",
+   "need": "A solution u to the exterior Helmholtz equation (nabla^2 + k^2) u = f with compactly supported source f in R^3 is unique if u satisfies the Sommerfeld radiation condition lim_{r -> infinity} r (du/dr - i k u) = 0 uniformly in all directions.",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Diffraction and propagation",
+   "need": "The free-space Fresnel propagator is unitary on L^2(R^2) for every real z, since it is the Fourier multiplier exp(-i z (kx^2+ky^2)/(2k)) of modulus 1; it forms a group.",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Unitarity holds for all real z, not only z>0.",
+    "before": "The Fresnel diffraction operator mapping an initial transverse field u(x, y, 0) in L^2(R^2) to u(x, y, z) under the paraxial wave equation is a unitary operator on L^2(R^2) for every propagation distance z > 0."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Diffraction and propagation",
+   "need": "The Hermite-Gaussian modes with a fixed beam waist parameter at a given plane z form a complete orthonormal basis of L^2(R^2). Their scale and Gouy phase change with z, but the family remains a basis.",
+   "source": "Saleh and Teich, Fundamentals of Photonics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The basis depends on the z-dependent beam parameters, and the statement should say so.",
+    "before": "The Hermite-Gaussian modes, which are exact solutions to the paraxial wave equation, form a complete orthonormal basis for L^2(R^2) at any fixed propagation plane z."
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Coherence theory",
+   "need": "For a wide-sense stationary random process, the power spectral density is the Fourier transform of the autocorrelation function (Wiener-Khinchin theorem).",
+   "source": "Mandel and Wolf, Optical Coherence and Quantum Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The statement is valid for stationary processes in general; 'optical field' and 'temporal' are unnecessary.",
+    "before": "For a wide-sense stationary random optical field, the power spectral density is the Fourier transform of the temporal autocorrelation function."
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Coherence theory",
+   "need": "For a spatially incoherent source, the van Cittert-Zernike theorem gives the mutual intensity in the far field or paraxial region as proportional to the Fourier transform of the source intensity, multiplied by a quadratic phase factor depending on the two points.",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The quadratic phase factor is omitted, and the far-field condition should be stated.",
+    "before": "Under paraxial and quasi-monochromatic conditions, the mutual intensity between two points in an observation plane illuminated by a spatially incoherent planar source is proportional to the 2D Fourier transform of the source intensity distribution."
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Coherence theory",
+   "need": "The mutual coherence function Gamma(r1, r2, tau) of a stationary optical field is non-negative definite, and consequently the magnitude of the complex degree of coherence |gamma(r1, r2, tau)| is bounded above by 1.",
+   "source": "Mandel and Wolf, Optical Coherence and Quantum Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Coherence theory",
+   "need": "A continuous, non-negative definite cross-spectral density W on a bounded domain admits a coherent-mode (Mercer) expansion W=sum lambda_n phi_n*(r1) phi_n(r2), with lambda_n>=0. Hilbert-Schmidt alone gives an L^2 convergent expansion.",
+   "source": "Mandel and Wolf, Optical Coherence and Quantum Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Mercer's uniform convergence needs continuity; Hilbert-Schmidt gives only L^2 convergence.",
+    "before": "Any cross-spectral density function W(r1, r2, omega) that is Hilbert-Schmidt and non-negative definite admits a convergent Mercer series expansion into orthonormal coherent modes with non-negative real eigenvalues."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Coherence theory",
+   "need": "For a paraxial wave field propagating in free space, the Wigner distribution function W(x, p, z) is invariant along straight-line geometric rays, satisfying W(x, p, z) = W(x - z p / k, p, 0).",
+   "source": "Bastiaans, Wigner distribution function and its application to first-order optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Geometric optics",
+   "need": "For an asymptotic solution u(r) ~ A(r) exp(i k S(r)) to the Helmholtz equation (nabla^2 + k^2 n(r)^2) u = 0 in the high-frequency limit k -> infinity, the phase function S satisfies the eikonal equation |grad S|^2 = n^2.",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Geometric optics",
+   "need": "In the high-frequency asymptotic expansion of the Helmholtz equation, the leading-order amplitude A satisfies the transport equation div(A^2 grad S) = 0, which expresses conservation of energy flux along ray tubes.",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Geometric optics",
+   "need": "A curve r(s) is a stationary point of the optical path length integral of n ds if and only if it satisfies the ray equation d/ds(n dr/ds)=grad n (Fermat's principle).",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Fermat's principle needs the stationary-point condition to be stated correctly; I judge the original acceptable but loosely phrased.",
+    "before": "A curve r(s) parameterized by arc length s is a stationary point of the optical path length functional int n(r(s)) ds if and only if it satisfies the ray equation d/ds (n dr/ds) = grad n."
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Geometric optics",
+   "need": "For a smooth amplitude g of compact support in R^n and a phase f with only non-degenerate critical points, the stationary phase integral is asymptotic to a sum over critical points of order k^{-n/2}; in 2D this is O(1/k).",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The decay order is k^{-n/2}, which equals 1/k only in 2D; the statement should say this.",
+    "before": "For a 2D oscillatory integral int g(x) exp(i k f(x)) dx with smooth functions f and g, if f has only non-degenerate critical points in the support of g, then as k -> infinity the integral has an asymptotic expansion of order O(1/k) determined by the values of f, g, and the Hessian of f at those critical points."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Geometric optics",
+   "need": "For a paraxial ray-transfer matrix acting on (y, n·angle), det M = 1. If the angle rather than n·angle is used, det M = n1/n2.",
+   "source": "Saleh and Teich, Fundamentals of Photonics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The determinant depends on the ray-vector convention.",
+    "before": "For any rotationally symmetric paraxial optical system between media of refractive indices n1 and n2, the 2x2 ray-transfer matrix M = [[A, B], [C, D]] satisfies det(M) = A D - B C = n1 / n2."
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Polarization and electromagnetism",
+   "need": "For a monochromatic plane electromagnetic wave in a homogeneous, isotropic, source-free medium, the electric field E, magnetic field H, and wavevector k are mutually orthogonal.",
+   "source": "Jackson, Classical Electrodynamics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Polarization and electromagnetism",
+   "need": "Poynting's theorem: the divergence of S=E x H equals -dw/dt - J·E. Integrated over V, the outward flux of E x H plus the rate of change of stored energy plus the work done on charges equals zero.",
+   "source": "Jackson, Classical Electrodynamics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The sign and bookkeeping of the original statement is garbled.",
+    "before": "For any electromagnetic field in a bounded region V with smooth boundary, the surface integral of the Poynting vector E x H over the boundary equals the negative of the rate of change of stored electromagnetic energy in V minus the rate of work done on charges in V."
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Polarization and electromagnetism",
+   "need": "A linear, non-depolarizing, lossless optical element acting on transverse monochromatic plane waves is represented by a 2x2 unitary Jones matrix.",
+   "source": "Saleh and Teich, Fundamentals of Photonics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Polarization and electromagnetism",
+   "need": "For any quasi-monochromatic electromagnetic wave, the four real Stokes parameters satisfy S0^2 >= S1^2 + S2^2 + S3^2, with equality if and only if the wave is completely polarized.",
+   "source": "Born and Wolf, Principles of Optics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E5",
+   "area": "Polarization and electromagnetism",
+   "need": "If a linear optical susceptibility chi(omega) corresponds to a causal response function, is analytic in the upper half of the complex omega-plane, and decays sufficiently fast as |omega| -> infinity, then its real and imaginary parts are Hilbert transforms of each other.",
+   "source": "Jackson, Classical Electrodynamics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Angular spectrum transfer function",
+   "need": "Free-space propagation multiplies the angular spectrum by exp(i z sqrt(k^2-kx^2-ky^2)); the Fresnel approximation expands the square root to second order.",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Fourier transform of lens",
+   "need": "A thin lens of focal length f gives the Fourier transform of the input field in its back focal plane, with a quadratic phase factor.",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Rayleigh-Sommerfeld diffraction",
+   "need": "The Rayleigh-Sommerfeld diffraction integral expresses the field in z>0 as a convolution of the aperture field with the kernel derived from the Green's function.",
+   "source": "Born & Wolf, Principles of Optics",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Uncertainty and Gaussian beams",
+   "need": "The Gaussian beam is a paraxial solution whose complex beam parameter transforms by the ABCD law.",
+   "source": "Siegman, Lasers",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Optical transfer function",
+   "need": "For incoherent imaging, the OTF is the normalized Fourier transform of the intensity point-spread function, equal to the autocorrelation of the pupil function.",
+   "source": "Goodman, Introduction to Fourier Optics",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

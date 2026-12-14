@@ -1,0 +1,311 @@
+{
+ "field": "quantum-mechanics",
+ "name": "Quantum mechanics and mathematical physics",
+ "arxiv": [
+  "math-ph",
+  "quant-ph"
+ ],
+ "scope": "Hilbert spaces and operators, spectral theory, representations of symmetry groups, uncertainty relations.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 14,
+  "reword": 10,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 1
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Hilbert spaces and operators",
+   "need": "For every continuous linear functional f on a complex Hilbert space H, there exists a unique vector y in H such that f(x) = <y, x> for all x in H, and the operator norm of f equals the norm of y.",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Hilbert spaces and operators",
+   "need": "For any two vectors x and y in an inner product space, |<x, y>| <= ||x|| ||y||, with equality if and only if x and y are linearly dependent.",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Hilbert spaces and operators",
+   "need": "Every everywhere-defined symmetric linear operator on a Hilbert space is bounded.",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Hilbert spaces and operators",
+   "need": "A linear operator defined everywhere on a Hilbert space H into H is bounded if and only if its graph is closed in H x H.",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Hilbert spaces and operators",
+   "need": "A densely defined symmetric operator A on a Hilbert space H is self-adjoint if and only if Ran(A + iI) = H and Ran(A - iI) = H.",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A6",
+   "area": "Hilbert spaces and operators",
+   "need": "If A is self-adjoint and B is symmetric with A-bound less than 1 (Kato-Rellich), then A+B is self-adjoint on D(A); the bound must be strictly less than 1.",
+   "source": "Reed and Simon, Fourier Analysis, Self-Adjointness",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is essentially correct; the norm inequality is given with the constant a<1 as the relative bound, so it should be stated as Kato-Rellich.",
+    "before": "If A is self-adjoint on a Hilbert space H and B is symmetric and A-bounded with relative bound strictly less than 1, meaning ||Bx|| <= a||Ax|| + b||x|| for all x in D(A) with a < 1, then A + B is self-adjoint on D(A)."
+   }
+  },
+  {
+   "id": "A7",
+   "area": "Hilbert spaces and operators",
+   "need": "Every densely defined closed linear operator T on a Hilbert space H has a unique polar decomposition T = U |T|, where |T| = (T* T)^(1/2) is a positive self-adjoint operator and U is a partial isometry with initial space (ker T)^perp and final space closure(Ran T).",
+   "source": "Reed and Simon, Functional Analysis"
+  },
+  {
+   "id": "B1",
+   "area": "Spectral theory",
+   "need": "For every bounded self-adjoint operator A on a separable Hilbert space H, there exists a measure space (M, mu), a unitary operator U from H to L^2(M, mu), and a real-valued bounded measurable function f on M such that (U A U^-1 psi)(m) = f(m) psi(m) for all psi in L^2(M, mu).",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Spectral theory",
+   "need": "For every self-adjoint operator A on a Hilbert space H, there exists a unique projection-valued measure E on the Borel sets of R such that A = integral over R of lambda dE(lambda) on the domain D(A).",
+   "source": "Hall, Quantum Theory for Mathematicians",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Spectral theory",
+   "need": "Stone's theorem: strongly continuous one-parameter unitary groups U(t) correspond bijectively to self-adjoint A via U(t)=exp(itA), with Ax = -i lim_{t->0}(U(t)x - x)/t... sign: if U(t)=e^{itA} then Ax = -i lim (U(t)x-x)/t.",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Formula is actually correct as written; keep as Stone's theorem.",
+    "before": "There is a one-to-one correspondence between strongly continuous one-parameter unitary groups U(t) on a Hilbert space H and self-adjoint operators A on H, given by U(t) = exp(i t A) and A x = -i lim_{t->0} (U(t)x - x)/t on the domain where the limit exists."
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Spectral theory",
+   "need": "A real lambda belongs to sigma(A) iff there is a Weyl sequence of unit vectors x_n in D(A) with ||(A-lambda)x_n||->0.",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct; wording fine, only 'real number' restriction is redundant since sigma(A) is real.",
+    "before": "A real number lambda belongs to the spectrum of a self-adjoint operator A on a Hilbert space H if and only if there exists a sequence of unit vectors x_n in D(A) such that ||(A - lambda I) x_n|| -> 0 as n -> infinity."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Spectral theory",
+   "need": "For a bounded self-adjoint A and continuous f on sigma(A), sigma(f(A)) = f(sigma(A)) (spectral mapping theorem).",
+   "source": "Reed and Simon, Functional Analysis",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as stated; restating as the spectral mapping theorem.",
+    "before": "If A is a bounded self-adjoint operator on a Hilbert space H and f is a continuous complex-valued function on the spectrum sigma(A), then sigma(f(A)) = f(sigma(A))."
+   }
+  },
+  {
+   "id": "B6",
+   "area": "Spectral theory",
+   "need": "lambda_n = sup over subspaces V of dimension n-1 of inf of <x,Ax> over unit x in D(A) orthogonal to V (min-max); holds when lambda_n is below the essential spectrum, otherwise it gives the bottom of the essential spectrum.",
+   "source": "Reed and Simon, Analysis of Operators",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Min-max needs the caveat about the bottom of the essential spectrum.",
+    "before": "Let A be a self-adjoint operator bounded from below on a Hilbert space H, and let lambda_1 <= lambda_2 <= ... be its eigenvalues below the essential spectrum counted with multiplicity; then lambda_n = sup_{dim V = n-1} inf_{x in D(A) cap V^perp, ||x||=1} <x, A x>."
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Representations of symmetry groups",
+   "need": "If pi is an irreducible unitary representation of a group G on a complex Hilbert space H and T is a bounded linear operator on H commuting with pi(g) for all g in G, then T is a scalar multiple of the identity operator.",
+   "source": "Folland, A Course in Abstract Harmonic Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Representations of symmetry groups",
+   "need": "For a compact Hausdorff topological group G, the regular representation of G on L^2(G) decomposes as an orthogonal direct sum of finite-dimensional irreducible unitary representations, with each irreducible representation occurring with multiplicity equal to its dimension.",
+   "source": "Folland, A Course in Abstract Harmonic Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Representations of symmetry groups",
+   "need": "Stone-von Neumann: any irreducible strongly continuous (Weyl-form) representation of the Heisenberg relations with finitely many degrees of freedom is unitarily equivalent to the Schrödinger representation.",
+   "source": "Hall, Quantum Theory for Mathematicians",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Requires regular exponentiated Weyl form; unbounded commutation relations alone fail.",
+    "before": "Any irreducible unitary representation of the Weyl-Heisenberg commutation relations for n degrees of freedom on a separable Hilbert space is unitarily equivalent to the standard Schrödinger representation on L^2(R^n)."
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Representations of symmetry groups",
+   "need": "Every bijective transformation on the set of rays of a complex Hilbert space H of dimension at least 2 that preserves transition probabilities |<psi, phi>|^2 is induced by either a unitary or an antiunitary operator on H, unique up to a phase factor.",
+   "source": "Bargmann, Note on Wigner's Theorem on Symmetry Operations",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Representations of symmetry groups",
+   "need": "If G is connected and simply connected with H^2(g,R)=0, every continuous projective unitary representation lifts to a continuous unitary representation (Bargmann).",
+   "source": "Bargmann, On Unitary Ray Representations of Continuous Groups",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct; keep as Bargmann's theorem.",
+    "before": "If G is a connected, simply connected Lie group whose second Lie algebra cohomology H^2(g, R) vanishes, then every continuous projective unitary representation of G on a Hilbert space lifts to an ordinary continuous unitary representation of G."
+   }
+  },
+  {
+   "id": "C6",
+   "area": "Representations of symmetry groups",
+   "need": "For each non-negative half-integer j in {0, 1/2, 1, 3/2, ...}, there is a unique irreducible unitary representation of SU(2) of dimension 2j + 1 up to unitary equivalence, and every irreducible unitary representation of SU(2) is of this form.",
+   "source": "Hall, Lie Groups, Lie Algebras, and Representations",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Uncertainty relations and quantum states",
+   "need": "For any two self-adjoint operators A and B on a Hilbert space H and any unit vector psi in D(AB) cap D(BA), the product of their variances satisfies (Delta_psi A)^2 (Delta_psi B)^2 >= (1/4) |<psi, [A, B] psi>|^2 + (1/4) (<psi, {A - <A>, B - <B>} psi>)^2, where [A, B] = AB - BA and {X, Y} = XY + YX.",
+   "source": "Hall, Quantum Theory for Mathematicians",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Uncertainty relations and quantum states",
+   "need": "For psi in L^2(R) with ||psi||_2=1, ||x psi||_2 ||psi'||_2 >= 1/2, with equality iff psi is a Gaussian c e^{-a x^2}, a>0 (centered, possibly with complex phase constant).",
+   "source": "Folland and Sitaram, The Uncertainty Principle: A Mathematical Survey",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Equality case needs a constant factor; Gaussian family stated loosely.",
+    "before": "For any function psi in L^2(R) with ||psi||_2 = 1, ||x psi||_2 ||(d/dx) psi||_2 >= 1/2, with equality if and only if psi is a centered Gaussian function."
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Uncertainty relations and quantum states",
+   "need": "On a separable complex Hilbert space H of dimension at least 3, every countably additive probability measure on the lattice of closed subspaces of H is given by P -> Tr(rho P) for a unique positive trace-class operator rho with Tr(rho) = 1.",
+   "source": "Gleason, Measures on the Closed Subspaces of a Hilbert Space",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Uncertainty relations and quantum states",
+   "need": "For trace-class T, Tr(T) equals the sum of its eigenvalues counted with algebraic multiplicity (Lidskii's theorem).",
+   "source": "Simon, Trace Ideals and Their Applications",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct, but it is Lidskii's theorem; nontrivial for non-normal T.",
+    "before": "For any trace-class operator T on a separable complex Hilbert space H, the trace Tr(T) equals the sum of the eigenvalues of T counted with algebraic multiplicity."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Uncertainty relations and quantum states",
+   "need": "The extreme points of the convex set of density operators (positive trace-class operators with trace 1) on a Hilbert space H are precisely the rank-one orthogonal projections.",
+   "source": "Hall, Quantum Theory for Mathematicians",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D6",
+   "area": "Uncertainty relations and quantum states",
+   "need": "Hardy inequality in R^3: integral |psi|^2/|x|^2 dx <= 4 integral |grad psi|^2 dx for psi in H^1(R^3).",
+   "source": "Reed and Simon, Fourier Analysis, Self-Adjointness",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct; keep as Hardy inequality.",
+    "before": "For any function psi in H^1(R^3), integral over R^3 of |psi(x)|^2 / |x|^2 dx <= 4 integral over R^3 of |grad psi(x)|^2 dx."
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Spectral theorem multiplication form",
+   "need": "Every self-adjoint operator is unitarily equivalent to multiplication by a real measurable function on an L^2 space.",
+   "source": "Reed-Simon, Methods of Modern Mathematical Physics I",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Self-adjoint extensions",
+   "need": "A symmetric operator has self-adjoint extensions iff its deficiency indices are equal (von Neumann).",
+   "source": "Reed-Simon II",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Compact operators",
+   "need": "Hilbert-Schmidt spectral theorem: a compact self-adjoint operator has an orthonormal eigenbasis with eigenvalues tending to zero.",
+   "source": "Reed-Simon I",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Weyl essential spectrum",
+   "need": "The essential spectrum of a self-adjoint operator is invariant under relatively compact perturbations.",
+   "source": "Reed-Simon IV",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Peter-Weyl theorem",
+   "need": "Matrix coefficients of irreducible unitary representations of a compact group are dense in C(G) and L^2(G).",
+   "source": "Knapp, Lie Groups Beyond an Introduction",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

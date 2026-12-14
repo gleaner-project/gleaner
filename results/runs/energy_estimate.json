@@ -1,0 +1,39 @@
+{
+ "about": "Inputs of the estimate of the electricity used to produce the Lean proof of the Riemann Hypothesis (the appendix on electricity of the paper). Electricity equals output tokens times total electricity per output token. Every input is a public figure; external_figures.json gives the source of each. The lines of the proof are in riemann-hypothesis-first-release/source_counts.json. scripts/record_facts.py computes the scenarios from these inputs.",
+ "inputs": {
+  "flt_output_tokens": 6000000000.0,
+  "flt_lines": 13000000.0,
+  "flt_days": 11,
+  "navier_stokes_output_tokens": 130000000000.0,
+  "rh_tokens_of_final_files": 614002830,
+  "rh_timeline_days": 41,
+  "agent_record_kwh": 170,
+  "agent_record_kwh_low": 70,
+  "agent_record_kwh_high": 330,
+  "agent_record_output_tokens": 12800000.0,
+  "query_wh": 0.31,
+  "query_output_tokens": 300,
+  "c_compiler_cost_usd": 20000,
+  "c_compiler_output_tokens": 140000000.0,
+  "list_price_usd_per_million_output_tokens": 25,
+  "physics_cost_ratio_low": 10.6,
+  "physics_cost_ratio_high": 11.3,
+  "us_household_kwh_per_year": 10500,
+  "gleaner_description_output_tokens": 8600000.0,
+  "gleaner_descriptions": 81300
+ },
+ "scenarios": [
+  {
+   "id": "flt_tokens_per_line",
+   "what": "output tokens per line of the final files as for the formalisation of Fermat's Last Theorem"
+  },
+  {
+   "id": "flt_output_rate",
+   "what": "the output rate of that work, kept up for the 41 days of the timeline in the author's note"
+  },
+  {
+   "id": "navier_stokes_tokens",
+   "what": "as many output tokens as the Navier-Stokes run"
+  }
+ ]
+}

@@ -1,0 +1,1027 @@
+id,name,included,tied_to_the_proof,has_use_tag
+rh-alpoge-0ca81d6:CompanionTheory/SpectralGeometry/LocalGlobalProofs/AdelicAnalysis/TensorIntegerRingAlmostAllPlaces.lean:83,finite_maxSpec,ι,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:613,isNoetherianRing,h,h,1
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:617,isNoetherian,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:621,isLocallyNoetherian,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:623,charZero,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:627,charZero_base,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:631,finite_emb,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:873,isNoetherian_sub,hX i,hX,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:880,exists_dim_eq,hX i,hX,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:893,dim_ne_zero,hX i,hX,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsClosedImmersionGenericPoint.lean:918,vertical_or_horizontal,hX i,hX,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/ExistsIsOb1NeZero.lean:20,mul_eq_zero_of_mem,hI,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean:188,exists_eq,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean:193,algebraMap_injective,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean:199,invol,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean:205,exists_of_fixed,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean:213,algebraMap_norm,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/IsAffineOpenAndIsPushout.lean:113,le_preimage_iff,he,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/IsAffineOpenAndIsPushout.lean:118,le_nhd,he,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/LocallyCompactUnipFlag.lean:128,det_isUnit,hJ,hJ,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Foundations/ConstTermOnMulLeftOfNormalizer.lean:110,measure_ne_top,hc,hc,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Foundations/ConstTermOnMulLeftOfNormalizer.lean:140,isMulRightInvariant,hc,hc,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/QuasicoherentCohomology/IsQuasicoherentOfLocallyIso.lean:188,exists_germ_eq_of_mem,hx,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/QuasicoherentCohomology/MemSaturatedOrderIsoSubspaceSpanSymmApply.lean:162,mem_span_localization_iff,p,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:1057,comp_eq_comp_iff,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:614,preimage_le,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:617,isSchemeTheoreticallyDominant,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:639,isReduced,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:644,isIntegralHom,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:652,surjective,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:657,apply_eq_iff,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:661,isQuotientMap,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:666,isOpenMap,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:677,exists_preimage_eq,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:684,epi,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:688,exists_comp_eq,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:740,existsUnique_comp_eq,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:753,hom_ext,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:769,isIntegral,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:789,isFinite,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:794,locallyOfFiniteType,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:812,quasiCompact,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:817,isSeparated,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:831,isProper,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:896,isFinite_of_isFreeAction,h hρ,h hρ,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/IsDomainAndIsIntegrallyClosedLocalizationOfIsInv.lean:906,etale_of_isFreeAction,h hρ,h hρ,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/PowObjGeometricallyConnected.lean:1036,property,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/PowObjGeometricallyConnected.lean:1043,smooth,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/PowObjGeometricallyConnected.lean:1047,quasiCompact,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/PowObjGeometricallyConnected.lean:1051,isSeparated,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/PowObjGeometricallyConnected.lean:1055,isProper,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/PowObjGeometricallyConnected.lean:1059,geometricallyConnected,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/ThetaMetrics/CoeNonzeroLocusCanonicalEqComplRange.lean:131,exists_unit_germ,hg,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/AbelianSchemeLawProofs/ExistsGenTranslEqPairing.lean:22,interchange,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/AbelianSchemeLawProofs/ExistsSplitExtDatumOfSplitTorusExtension.lean:265,isAffineHom_left,hk,hk,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/AbelianSchemeLawProofs/IsAffineOpenInfOfIsSeparated.lean:43,isAffineOpen_prod,H,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/ExactAndSurjectiveAppOfExactOfEpi.lean:290,isZero_iff_affineCover,hcov haff,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/ExactAndSurjectiveAppOfExactOfEpi.lean:309,mono_iff_affineCover,hcov haff,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/ExactAndSurjectiveAppOfExactOfEpi.lean:316,epi_iff_affineCover,hcov haff,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/ExactAndSurjectiveAppOfExactOfEpi.lean:324,isIso_iff_affineCover,hcov haff,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/ExactAndSurjectiveAppOfExactOfEpi.lean:332,exact_iff_affineCover,hcov haff,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MapFOneInjectiveOfSectionsSurjective.lean:199,sections_surjective_of_subsingleton,hS,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MapFOneInjectiveOfSectionsSurjective.lean:230,subsingleton₃,hS,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MapFOneInjectiveOfSectionsSurjective.lean:234,subsingleton₁,hS,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MapFOneInjectiveOfSectionsSurjective.lean:239,subsingleton₁_one_of_sections_surjective,hS,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/SpanSingletonEqTopIffIsUnitOfIsBaseChange.lean:72,finite_of_isBaseChange,hf,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/SpanSingletonEqTopIffIsUnitOfIsBaseChange.lean:76,projective_of_isBaseChange,hf,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/XSmulMemWeightedHomogeneousSubmodule.lean:249,X_pow_smul_mem_add_nat_cast,hX,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/XSmulMemWeightedHomogeneousSubmodule.lean:257,monomial_smul_mem_add_degree,hX,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/XSmulMemWeightedHomogeneousSubmodule.lean:272,smul_mem_of_isHomogeneous,hX,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/XSmulMemWeightedHomogeneousSubmodule.lean:290,finite_piece,hX,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CovolumeBounds/IsClosedImmersionIffPullRatio.lean:243,appLE_mul,H,H,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CovolumeBounds/IsClosedImmersionIffPullRatio.lean:250,isUnit_appLE,H,H,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CovolumeBounds/IsClosedImmersionIffPullRatio.lean:281,exists_mem,H,H,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CovolumeBounds/IsProjOverCompOfIsClosedImmersion.lean:168,span_range_comp_eq_top,hv,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CubicalLineBundles/ExistsCmTensorLatticeCurvePrincipalTriple.lean:416,exists_step,herm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CubicalLineBundles/ExistsCmTensorLatticeCurvePrincipalTriple.lean:461,exists_split,herm pos,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CubicalLineBundles/LatticeDeterminedByInvariants.lean:130,g₂_cube_sub_g₃_sq_eq_discriminant,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CubicalLineBundles/LatticeDeterminedByInvariants.lean:134,g₂_cube_sub_g₃_sq_eq_eta,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CubicalLineBundles/NonemptyIsLimitBaseChange.lean:101,cone_preimage_le,w,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/ContinuousThetaSectionPointwiseNormSq.lean:138,translate_differentiable,hU,hU,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/ExistsIsUUOver.lean:101,pt_inv,hp,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/ExistsIsUUOver.lean:82,base_comm,hp,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/ExistsIsUUOver.lean:89,pt_mul,hp,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/ExistsIsUUOver.lean:95,pt_pow,hp,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/ThetaLetterEquivConjugate.lean:56,half_cases,hσ hΨ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/WeightVariableFormula.lean:1759,pl_ne,he,he,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/WeightVariableFormula.lean:1762,conj_pl_inj,he,he,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/WeightVariableFormula.lean:1765,cover,he,he,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ExistsGLEmbeddingUnitaryAdelicSplitPlaceBasis.lean:101,scal,he hef pr_sec sec_pr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ExistsGLEmbeddingUnitaryAdelicSplitPlaceBasis.lean:95,hQ,he hef pr_sec sec_pr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ExtXCastAdd.lean:44,eX_lt,hcc he,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/IntegralQuotientEqIntegralFactorQuotient.lean:52,eq_of_mul_eq,e he,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/LinearModelSplitPlaceTwistSchwartzBruhatStatement.lean:511,le_inr,hε,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/LinearModelSplitPlaceTwistSchwartzBruhatStatement.lean:517,eq_inl,hε,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/LinearModelSplitPlaceTwistSchwartzBruhatStatement.lean:519,exists_inr,hε,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/MemMirabolicProjectionIffColSpaceAutToLocalGL.lean:38,e_inr,he,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/MemR1IffLocalHom.lean:112,isRight_iff,he,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/SelfDualLatticesSingleOrbitTamePlace.lean:850,exists_congr_one,hid h0 hadd hneg hmul hεO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/SelfDualOfCovolumeOne.lean:110,inversion_zero,hK hcov hc hsy hadd hn hker hinj hμ hF h1,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/SelfDualOfCovolumeOne.lean:80,poisson,hK hcov hc hsy hadd hn hker hinj hμ hF h1,,1
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ThetaZeroMeanLogNormConjugatesOfWeber.lean:849,lat_gen,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ThetaZeroMeanLogNormConjugatesOfWeber.lean:879,jacobiTheta₂_eq_zero_iff,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/UnramifiedHeightLatticeIndexIdentity.lean:102,comap_mulLeft_one,hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/UnramifiedHeightLatticeIndexIdentity.lean:105,comap_mulLeft_mul,hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/UnramifiedHeightLatticeIndexIdentity.lean:110,comap_mulLeft_le_pow,hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/UnramifiedHeightLatticeIndexIdentity.lean:98,mem_comap_mulLeft,hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/ExistsGeneratorThetaConstantsOverAlgClosedExtens.lean:31,exists_torsion_up,hp hτ,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/ExistsGeneratorThetaConstantsOverAlgClosedExtens.lean:39,exists_torsion_down,hp hτ,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/ExistsWeakNeronModel.lean:141,flat_sub,K,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/GenRelNeZero.lean:445,u_ne_zero,hW hF hu,hW,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/ImmByWeightZeroStatement.lean:159,isUnit_of_map,hb,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/ImmByWeightZeroStatement.lean:178,subring_eq_top,hb,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/NormLtOneOfIrreducible.lean:52,norm_unit,hle,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/NormLtOneOfIrreducible.lean:68,norm_lt_one_of_irreducible,hle,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/SmConnIdempotentSplits.lean:23,sec_idem,hir,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/SmConnIdempotentSplits.lean:29,mul_comp,hir,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/SmConnIdempotentSplits.lean:34,inv_comp,hir,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DegenerationProofs/TorsionPairingValuesOfFamiliesValues.lean:30,cub_four,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/AbelianSchemeDescentDataChartsCommon.lean:169,map_maximalIdeal_isMaximal,hM hirr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/AbelianSchemeDescentDataChartsCommon.lean:177,isLocalRing,hM hirr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/AbelianSchemeDescentDataChartsCommon.lean:187,maximalIdeal_eq,hM hirr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/AbelianSchemeDescentDataChartsCommon.lean:191,isLocalHom,hM hirr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/AbelianSchemeDescentDataChartsCommon.lean:206,isAdicComplete,hM hirr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArchimedeanExistenceOfComplexIsomorphicFieldStatement.lean:475,symm_comp,he,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ConvEqOneOfForallPairing.lean:442,exists_primitive_system,C,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ConvEqOneOfForallPairing.lean:67,eq_of_forall_pts,C,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/DefiniteCaseCuspFormFibreSlopeGeBound.lean:1197,log_one,hφ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/DefiniteCaseCuspFormFibreSlopeGeBound.lean:1202,log_prod,hφ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/DefiniteCaseCuspFormFibreSlopeGeBound.lean:1209,log_pow,hφ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsConnectionMatrixInvariantBasisStatement.lean:406,induction_wt,hzero hdec,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsCoproductThickeningAffineLiftPoincare.lean:1184,isSubDPIdeal_inf,h𝔟,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsGeneratingDegenerationDataPrincipalTripleStatement.lean:1190,alg_first,C,C,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsGeneratingDegenerationDataPrincipalTripleStatement.lean:1202,alg_second,C,C,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsGeneratingDegenerationDataPrincipalTripleStatement.lean:1219,alg_bal,C,C,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsGeneratingDegenerationDataPrincipalTripleStatement.lean:1230,alg_symm,C,C,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsIdealSheafDataOfCompatibleStatement.lean:43,res_mem,hk,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsIdealSheafDataOfCompatibleStatement.lean:56,exists_pow_mul_mem,hk,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsInertiaElementRestrictingToFiniteGalois.lean:404,map_mem_of_lt_one_iff,hR,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsInertiaElementRestrictingToFiniteGalois.lean:419,smul_eq_of_lt_one_iff,hR,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsLocalGroupRangeUnionClosedFibres.lean:1476,unit_mem_fibre,j,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsMoritaLatticeQuotientTorsion.lean:472,act_one_eq,hmul,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsMoritaLatticeQuotientTorsion.lean:478,act_zero_eq,hadd,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsTorusInvariantHeatOperatorCommutingPeriodsStatement.lean:847,der_natCast,hadd hmul,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsTorusInvariantHeatOperatorCommutingPeriodsStatement.lean:860,der_pow,hadd hmul,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsTorusInvariantHeatOperatorCommutingPeriodsStatement.lean:872,der_pow_mul,hadd hmul,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsTorusInvariantHeatOperatorCommutingPeriodsStatement.lean:877,der_natCast_mul,hadd hmul,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExtLAlgebraMap.lean:71,der_ext,f,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/FiniteAffineNeighbourhoodExists.lean:220,eq_genericPoint,hη hd,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/FiniteAffineNeighbourhoodExists.lean:281,exists_finite_etale_of_isProper,hη hd,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/FiniteAffineNeighbourhoodExists.lean:78,isAlgebraic_of_fractionRing,K L,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/FiniteAffineNeighbourhoodExists.lean:86,exists_etale_away,K L,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/InertPlaceUnimodularHermitianFrameCoordinates.lean:828,map_mul_map,hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/InertPlaceUnimodularHermitianFrameCoordinates.lean:833,e_mul,hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/InertPlaceUnimodularHermitianFrameCoordinates.lean:835,f_mul,hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/InertPlaceUnimodularHermitianFrameCoordinates.lean:837,ff,hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/InertPlaceUnimodularHermitianFrameCoordinates.lean:841,f_smul_map,hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/InertPlaceUnimodularHermitianFrameCoordinates.lean:845,f_smul_mul_map,hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/InertPlaceUnimodularHermitianFrameCoordinates.lean:849,f_smul_map_mul,hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/InertPlaceUnimodularHermitianFrameCoordinates.lean:853,map_one',hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsDPMorphismOfComp.lean:21,wellDef,M,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsDPMorphismOfComp.lean:45,rep₂,M,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsDPMorphismOfComp.lean:59,rep,M,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MapStarMul.lean:200,ext',h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MapStarMul.lean:79,pr,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MapStarMul.lean:80,qr,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MapStarMul.lean:81,rr,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemNonzeroLocusFormMap.lean:182,isFinite_proj,H,H,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemNonzeroLocusFormMap.lean:187,surjective_proj,H,H,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemNonzeroLocusFormMap.lean:192,dim_eq,H,H,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemTraceDualLocalizationIffForallRegularFormStatement.lean:1546,gen_up,M,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemTraceDualLocalizationIffForallRegularFormStatement.lean:1561,loc_down,M,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MovedSectionReadingEqMovedFrameReading.lean:669,d_nsq,h3 hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MovedSectionReadingEqMovedFrameReading.lean:675,hs',hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MovedSectionReadingEqMovedFrameReading.lean:677,neg_nsq,hd h3 hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MovedSectionReadingEqMovedFrameReading.lean:687,two_nsq,hd h3 hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MovedSectionReadingEqMovedFrameReading.lean:700,odd_root,hd h3 hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/MovedSectionReadingEqMovedFrameReading.lean:728,two_pow_norm,hd h3 hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/OrderedCechFiniteAffineCoverModelsStructureSheafStatement.lean:1600,hle,hcomp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelFamilyClassifiesPrincipalAlgClosed.lean:1177,eq_val,hadd hker,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelFamilyClassifiesPrincipalAlgClosed.lean:1182,inj,hadd hker,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelFamilyClassifiesPrincipalAlgClosed.lean:1197,card_eq,hadd hker,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelFamilyClassifiesPrincipalAlgClosed.lean:1205,surj,hadd hker,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/TraceHeckeLevelVectorsEqDimMulLocalTracesStatement.lean:286,exists_split,hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/TraceHeckeLevelVectorsEqDimMulLocalTracesStatement.lean:290,mk_eq_iff,hr hc hK1 hK2,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/CountConstantsOfSiegelWeil.lean:868,integrable_cut,hc h0 h1,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/CovolumeCongruenceStabiliser.lean:281,pow_sub_pow_mem,hanti hmul,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/CovolumeCongruenceStabiliser.lean:297,trunc_sub_mem,hanti hmul,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/CovolumeCongruenceStabiliser.lean:307,rational,hanti hmul,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/LabLPIsLabelActK.lean:59,norm_symm_le,hw hi,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/LabLPIsLabelActK.lean:89,norm_symm_lt,hi,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/OrbSumFibreEquiv.lean:399,decomp,hT hz hU,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/OrbSumFibreEquiv.lean:419,decomp_unique,hT hz hU,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/OrbitStabilizerMassProdEqMul.lean:93,rel_iff,hφ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/StrongApproximationUnipotentStatement.lean:100,exists_algebraMap_mul_mem_O_forall,hden,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:133,dvd_iff_notMem_basicOpen,hη hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:142,isDiscreteValuationRing_stalk,hη hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:163,genericPoint_mem_inf,hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:271,isUnit_of_isUnit_res,hη hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:365,existsUnique_zpow_mul,hη hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:434,exists_zpow_mul_isUnit,hη hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:78,mem_of_notMem_basicOpen,hη,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:83,ne_zero,hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/EqZeroOfForallPowDvdGerm.lean:98,primeIdealOf_eq_span,hη hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsIrreducible.lean:209,exists_val_eq,hd,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsIrreducible.lean:219,exists_irreducible,hd hv,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsIrreducible.lean:258,exists_sq_eq,hd hv,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsUniqueZpowMulAppLE.lean:116,existsUnique_zpow_mul_appLE,hj hη hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsUniqueZpowMulAppLE.lean:134,exists_isUnit_appLE_eq,hj hη hp,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsUniqueZpowMulAppLE.lean:77,exists_transport,hj,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsUnitAlgebraMapEqOfValuationEqOne.lean:35,algebraMap_atPrime_injective,π,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsUnitAlgebraMapEqOfValuationEqOne.lean:39,isDomain_atPrime,π,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:747,finite_integralClosure_of_essFiniteType_field,o,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:789,finite_integralClosure_of_essFiniteType_of_isReduced,o,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:847,isFinite_fromNormalization_of_dense,g,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:903,isFinite_fromNormalization_of_genericPoints,g,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:910,isFinite_fromNormalization_of_locallyOfFiniteType,g,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:917,isFinite_fromNormalization_of_over_fractionRing,g,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:934,isFinite_fromNormalization_of_isIntegral,g,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:946,isFinite_fromNormalization_of_genericallyFinite,g,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIntegralClosureOfEssFiniteTypeField.lean:952,isFinite_fromNormalization_SpecMap_fromSpecStalk,g,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IdealPeriodLatticeOfCurveDatum.lean:72,indep_of_tau,ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IdealPeriodLatticeOfCurveDatum.lean:84,eq_closure_of_tau,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IntegralMulRightOfCompact.lean:107,integral_eq_subgroup,ho,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IntegralMulRightOfCompact.lean:113,integral_mul_right_of_compact,ho hc,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IntegralMulRightOfCompact.lean:121,integral_inv_of_compact,ho hc,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsDiscreteValuationRingIntegralClosure.lean:108,finite_integralClosure,K,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsDiscreteValuationRingIntegralClosure.lean:152,isDiscreteValuationRing_integralClosure,K,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsDiscreteValuationRingStalkGeneric.lean:238,existsUnique_isUnit_appLE_eq,hK hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsDiscreteValuationRingStalkGeneric.lean:300,existsUnique_zpow_mul_chart,hK hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:109,neg_comp,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:56,skew,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:61,ne_zero,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:63,zero_left,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:68,zero_right,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:73,neg_left,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:78,neg_right,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:83,swap,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:85,swap_eq_one,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:87,nsmul_left,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:92,nsmul_right,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsHeisTrivial.lean:97,comm,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsMulCommutativeCentRealUJ.lean:185,eventually_isUnit,k,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/LintegralFintypeProdEqProd.lean:107,IsCylProd.setIntegral_tensor,h ha hf hK,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/LintegralFintypeProdEqProd.lean:124,IsCylProd.integral_tensor_indicator,h ha hf hK,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/OddThetaNormUnimodularLattice.lean:148,half_mem_iff,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/OddThetaNormUnimodularLattice.lean:189,countable_lattice,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/OddThetaNormUnimodularLattice.lean:196,exists_basis,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/OddThetaNormUnimodularLattice.lean:226,epsilon_fundamental,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/RangeAlgebraMapEqIInfDiscreteValuationSubring.lean:537,krullAkizuki,K,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/RangeAlgebraMapEqIInfDiscreteValuationSubring.lean:571,isDedekindDomain_integralClosure_of_dimensionLEOne,K,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/SlashSmulPos.lean:684,cop,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/SpanImageLeOf.lean:22,span_image_le_of,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/SpanImageLeOf.lean:35,span_image_span,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/SpanImageLeOf.lean:41,mem_span_image,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HeightProofs/PrincipalRayPrimesSplitCompletelyWeberValues.lean:121,mem_of_invariant,hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HeightProofs/PrincipalRayPrimesSplitCompletelyWeberValues.lean:135,g₂_ne_zero,h2 hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HeightProofs/PrincipalRayPrimesSplitCompletelyWeberValues.lean:157,g₃_ne_zero,h2 hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HeightProofs/PrincipalRayPrimesSplitCompletelyWeberValues.lean:178,invariant_isAlgebraic,h2 hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/DedekindZetaEqSumRealEisenstein.lean:660,chowla_selberg_discriminant,h2 hD hd hχ h𝔞 hL,hχ,1
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:124,norm_le_one,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:127,exists_of_norm_le_one,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:130,dvd_iff_norm_le,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:133,isUnit_iff_norm_eq_one,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:136,norm_pos_iff,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:139,mem_span_singleton_pow_iff,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:143,isDomain,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:145,isLocalRing,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:150,isPrincipal_of_fg,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:155,eq_bot_or_eq_span_of_fg_of_ne_top,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:173,isAdicComplete_span_singleton,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:190,isAdicComplete_of_fg,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean:196,isAlgClosed_residueField,hO,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsBasisEmbedding.lean:118,hasSum_ideal,h2 hD,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsBasisEmbedding.lean:210,absNorm_eq_of_image,h2 hD,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsBasisEmbedding.lean:223,hasSum_ideal_of_image,h2 hD,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsBasisEmbedding.lean:254,exists_periodPair,h2 hD,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsBasisEmbedding.lean:62,discr_pos,h2 hD,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsBasisEmbedding.lean:66,norm_eq_sq,h2 hD,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsBasisEmbedding.lean:82,absNorm_mul_sqrt,h2 hD,,1
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsBasisEmbedding.lean:93,unit_eq,h2 hD σ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsIsKroneckerCharOfDiscr.lean:189,eq_span_of_no_root,h0 hw hp hPm hP,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsIsKroneckerCharOfDiscr.lean:215,eq_ker_of_mem,h0 hp hPm hP,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsIsKroneckerCharOfDiscr.lean:229,eq_ker_or,h0 hw hp hPm hP,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsIsKroneckerCharOfDiscr.lean:408,apply_two,hχ,hχ,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsIsKroneckerCharOfDiscr.lean:428,apply_neg_one,hχ,hχ,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsIsKroneckerCharOfDiscr.lean:443,ne_one,hχ,hχ,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsUniqueComapEqVanishingIdeal.lean:103,idealSheaf_comap_map_of_stable,H,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsUniqueComapEqVanishingIdeal.lean:151,idealSheaf_map_comap,H,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsUniqueComapEqVanishingIdeal.lean:160,idealSheaf_comap_injective,H,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsVariableChangeEqLatticeCurve.lean:110,g₂_eq_E₄,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsVariableChangeEqLatticeCurve.lean:114,g₃_eq_E₆,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsVariableChangeEqLatticeCurve.lean:83,latticeG_eq_E,ha h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/FinrankOfIsStandardSmoothOfRelativeDimension.lean:149,isScalarTower_base,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsIsoNormalizationPullbackOfToIntegralClosure.lean:425,isPullback_id_of_mono,H,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsIsoNormalizationPullbackOfToIntegralClosure.lean:460,isPreimmersion_of_isPullback_localization,M,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsIsoNormalizationPullbackOfToIntegralClosure.lean:468,isPullback_toNormalization_of_isLocalization,M,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsIsoNormalizationPullbackOfToIntegralClosure.lean:479,isOpenImmersion_lift_toNormalization_of_isLocalization,M,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:129,map_zero,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:133,hasFDerivAt,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:137,tendsto,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:140,doubling_law,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:153,analyticAt_doubling,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:192,doubling_inverse,h hε,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:199,analyticAt_inverse,h hε,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:206,inverse_zero,h hε,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:209,isBigO_inverse,h hε,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:214,inverse_law,h hε,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:362,zero_mem_target,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:364,symm_zero,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:366,tendsto,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsLocalHomeomorphAddMonoidHomOfEventuallyEq.lean:369,tendsto_symm,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/IsPrincipalIdealRingOfIsLocalization.lean:293,isPrincipalIdealRing_away_C,hπ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:188,locallyOfFiniteType,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:193,locallyOfFinitePresentation,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:199,flat,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:204,smooth,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:209,etale,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:221,surjective_retraction,hir,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:224,mono_section,hir,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:227,connectedSpace,hir,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:238,isClosedImmersion_section,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:244,quasiCompact,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:25,algHom_surjective,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:251,isSeparated,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:256,universallyClosed,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:261,isProper,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:266,isFinite,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:271,geometrically,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:278,geometricallyConnected,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:28,flat_algebra,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:281,properties,hir hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:31,finiteType_algebra,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:34,fg_ker,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:55,finitePresentation_algebra,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:59,formallySmooth_algebra,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:65,formallyUnramified_algebra,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:69,formallyEtale_algebra,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:73,smooth_algebra,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/LocallyOfFinitePresentation.lean:76,etale_algebra,h,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/CardStableLattices.lean:61,isTorsionFree_lat,E,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/CokernelLatticeMapKilledByPrimePow.lean:1109,phi_X,hl hφ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EqMulIntegralClosureOfSeparableInvolutionAlgebra.lean:25,exists_mul_isIntegral,E,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/EqMulIntegralClosureOfSeparableInvolutionAlgebra.lean:41,exists_mul_le_integral,E,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExactLocalConditionsTopCore.lean:473,cob_comp,hF,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsUnramifiedOddDegreeQuadraticLocalExt.lean:68,isUnit_of_ne,hker,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsUnramifiedOddDegreeQuadraticLocalExt.lean:71,exists_root,hker,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsUnramifiedOddDegreeQuadraticLocalExt.lean:85,root_unique,hker,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/FrobeniusSubOneSurjectiveWittTilt.lean:40,val_eq_untilt,hv,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/FrobeniusSubOneSurjectiveWittTilt.lean:47,dvd_of_val_le,hv,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/GreenCuspidalCharsByRegularCharsProof.lean:705,adjoin_gen,hP,hP,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/GreenCuspidalCharsByRegularCharsProof.lean:710,le_of_dvd,hP,hP,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IdemNotMemFilVOne.lean:188,linearIndependent,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsAlgClosedTiltFieldAndValuationRing.lean:118,exists_root_preTilt,K,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsAlgClosedTiltFieldAndValuationRing.lean:55,roots_modP,K,,1
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/MaxFrobeniusOrbitLengthDiffBoundsZmod.lean:25,mp_pos,ha hu,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/MaxFrobeniusOrbitLengthDiffBoundsZmod.lean:30,pow_mp_mul,ha hu,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/MaxFrobeniusOrbitLengthDiffBoundsZmod.lean:33,pow_mp_mul_mul,ha hu,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/MaxFrobeniusOrbitLengthDiffBoundsZmod.lean:39,mp_sub_dvd,ha hu,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/MaxFrobeniusOrbitLengthDiffBoundsZmod.lean:46,mp_sub_pow_dvd,ha hu,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/MaxFrobeniusOrbitLengthDiffBoundsZmod.lean:52,isUnit_u,ha hu,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/MaxFrobeniusOrbitLengthDiffBoundsZmod.lean:82,four_mp_le,ha hu,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/NatCastNeZeroPs.lean:115,constantCoeff_sh,hsh,hsh,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/NatCastNeZeroPs.lean:118,sh_X,hsh,hsh,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PoitouTateDualityOfNormalised.lean:275,valuation_le_one_iff_of_map,hA,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PoitouTateDualityOfNormalised.lean:279,valuation_lt_one_iff_of_map,hA,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PotentiallySemistableReducibleUnramifiedSplit.lean:1330,blk_mul₁,hz,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PotentiallySemistableReducibleUnramifiedSplit.lean:1335,blk_mul₂,hz,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/RingHomExtDense.lean:141,ringHom_ext_dense,htf hl0 hD,htf,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/RingHomExtDense.lean:85,sep_l,htf hK hl0,htf hK,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SelmerCocyclesScalarChangeTransfer.lean:71,algebraMap_smul,hY,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SelmerCocyclesScalarChangeTransfer.lean:75,vec_smul,hY,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SplitEmbeddingValuedEqIntValuationInteger.lean:107,valued_eq_intValuation,hφ hP,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SplitEmbeddingValuedEqIntValuationInteger.lean:37,splitEmbedding_valued_eq_intValuation_integer,hφ hP,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/TameUniformizerPower.lean:87,val_int_le,hi,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/TameUniformizerPower.lean:91,val_int_lt,hi,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/TendstoSignedLatticeSumProductSubFactors.lean:475,half_snd,hττ hθ hu hinv,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/TendstoSignedLatticeSumProductSubFactors.lean:478,half_fst,hττ hθ hu hinv,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/TendstoSignedLatticeSumProductSubFactors.lean:487,half_left,hττ hθ hu hinv,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/TiltWittEqZeroOfPrimeMulEqZero.lean:36,complete_tensor,b,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachLatticeLaterClausesHold.lean:301,decomp_unique,hΦ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachLatticeLaterClausesHold.lean:316,decomp_exists,hΦ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachLatticeUsedPropertiesOfAdmitted.lean:382,associated_of_dvd,hJ hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachLatticeUsedPropertiesOfAdmitted.lean:397,eq_zero_of_dvd_C,hJ hr,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachNCokernelKilledByPower.lean:75,level_inj,s,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WittVectorGaussNormUltrametric.lean:126,weight_add,hb h0 h1 hm ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WittVectorGaussNormUltrametric.lean:155,weight_add_trunc,hb h0 h1 hm ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WittVectorGaussNormUltrametric.lean:93,neg_eq,hb h1 hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WittVectorGaussNormUltrametric.lean:99,pow_eq,h1 hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/AcrisToBdRPlusInjective.lean:134,pow_dvd_gamma,hu hγ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/AcrisToBdRPlusInjective.lean:140,mul_gamma,hu hγ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusPeriodRingInjective.lean:101,coeff_mem,hp hw,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusPeriodRingInjective.lean:144,clear_den,hq,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusPeriodRingInjective.lean:171,coeff_mem_of_frob,hq hp hw hinj hφ hφp hφw hψ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusPeriodRingInjective.lean:209,dvd_of_frob,hq hp hw hinj hφ hφp hφw hψ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusPeriodRingInjective.lean:241,pow_dvd_of_frob,hq hp hw hinj hφ hφp hφw hψ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusPeriodRingInjective.lean:262,bounded_mod,hq,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusPeriodRingInjective.lean:86,dvd_of_pow,hw,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FrobeniusPeriodRingInjective.lean:92,sat,hp hw,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/HeckeOperatorsOnLocalisationSpaceSemisimple.lean:46,map_pow_apply,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/HeckeOperatorsOnLocalisationSpaceSemisimple.lean:51,map_aeval_apply,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/HermitianQuadraticUnitaryLocalComponents.lean:70,qloc_trace,hπ,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/InfinitelyManyPrimesInRayClass.lean:111,summable_term,hn ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/InfinitelyManyPrimesInRayClass.lean:115,logSum_sub_bounded,hn ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/InfinitelyManyPrimesInRayClass.lean:63,norm_term_le,hn ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/InfinitelyManyPrimesInRayClass.lean:74,norm_term_le_inv,hn ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/InfinitelyManyPrimesInRayClass.lean:79,norm_term_le_half,hn ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/InfinitelyManyPrimesInRayClass.lean:85,continuousOn_logSum,hn ha,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/IsGaloisOfIsRayFieldTop.lean:118,isAbelianGalois_transport,hs,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/SmoothAdmissibleUnitaryMemSupIsotypicParts.lean:40,inner_rho_left,hunit,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ToTWsmallZero.lean:150,comm_one,hdd hdx,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ToTWsmallZero.lean:159,comm_pow,hdd hdx,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ToTWsmallZero.lean:181,trace_rec,hdd hdx,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/EqOneOfUnimodular.lean:50,one_left,hB,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/EqProdOfMul.lean:341,shift_poly,hN,hN,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/EqProdOfMul.lean:348,shift_poly₂,hN,hN,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/EqProdOfMul.lean:358,mul_all,hN,hN,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/ExistsSegreCoordinates.lean:286,rep_smul,H,H,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/ExistsThetaObjectEighthPowerPrincipalSiegel.lean:259,biadd_one,hB,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/ExistsThetaObjectEighthPowerPrincipalSiegel.lean:264,biadd_inv,hB,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/ExistsThetaObjectEighthPowerPrincipalSiegel.lean:268,biadd_pow,hB,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/IsFiniteSurjectiveOfPoints.lean:256,triv_mul,hu I,hu I,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/IsFiniteSurjectiveOfPoints.lean:265,triv_symm,hu I,hu I,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/IsFiniteSurjectiveOfPoints.lean:279,triv_one,hu I,hu I,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/IsFiniteSurjectiveOfPoints.lean:289,triv_down,hu I,hu I,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/IsFiniteSurjectiveOfPoints.lean:302,card_orth,hu I,hu I,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/LineBundleIsoOfAmpleDeterminantFrames.lean:302,exists_domain_chart,hZ,hZ,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/PolarisationFormIntPolynomialBundles.lean:101,ev_neg,hadd,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/PolarisationFormIntPolynomialBundles.lean:112,ev_isMonHom,h1 hadd hX,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/PolarisationFormIntPolynomialBundles.lean:120,ev_mul,h1 hadd hX,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/PolarisationFormIntPolynomialBundles.lean:128,ev_X,h1 hX,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/SiegelPullbackIffEighthPowerPullback.lean:117,pow_ext,hU,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/SiegelPullbackIffEighthPowerPullback.lean:126,pow_exists,hU,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/ApplyMemTwKerOfNormalizer.lean:604,apply_conj,hc1 hc2,hc1 hc2,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAntiInvolutionOfChars.lean:61,theta_inv,hm,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/ExistsAntiInvolutionOfChars.lean:71,theta_coset,hm hi hK hL,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/RhoMemOfMkEq.lean:1031,comp_equivariant,hc1 hc2 hc3 hc4,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/RhoMemOfMkEq.lean:1051,eq_zero_of_comp,hc4,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/SpanImageMaxGenEigenspace.lean:57,finiteDimensional_of_basis,b,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/SplitChartUniformiserAndResidueCard.lean:110,card_residueField,hφ hP,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/SplitChartUniformiserAndResidueCard.lean:67,valued_unif,hφ hP,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/IsThetaPtOverMove.lean:83,over_one,hp hτ,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/IsThetaPtOverMove.lean:86,over_mul,hp hτ,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/IsThetaPtOverMove.lean:90,over_pow,hp hτ,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/IsThetaPtOverMove.lean:94,over_inv,hp hτ,hp,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:100,isNoetherianRing,hfin,,1
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:104,exists_ringKrullDim_quotient_eq_nat,hfin,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:109,ringKrullDim_quotient_le_zero,hfin,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:248,finite_piece,hx hfin,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:502,exists_ringKrullDim_quotient_eq_succ,hx hfin,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:541,ringKrullDim_quotient_of_mem_minimalPrimes_sup,hfin,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:75,finite_aeval,hfin,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:81,ringKrullDim_quotient_eq_comap,hfin,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/RingKrullDimQuotientLeOne.lean:92,finiteType,hfin,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaLawProofs/ExistsSectionOfTransversal.lean:174,isClosedImmersion_fibre,hφ,hφ,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/BoundedOnFramesIffIntegralOnFrames.lean:237,summable_norm_term,hi ht,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/BoundedOnFramesIffIntegralOnFrames.lean:469,map_algebraMap_padicInt,hi,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/BoundedOnFramesIffIntegralOnFrames.lean:566,norm_map_eq_one_iff,hi,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/ExistsFinSiteSiteAlg.lean:27,norm_map_unit_eq_one,hf,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/ExistsFinSiteSiteAlg.lean:44,norm_map_le_one_iff,hf,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/ExistsIsSplit.lean:61,coc_four,h,h,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/FinrankHomComplex.lean:101,apply_imPart,hconj hb',,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/FinrankHomComplex.lean:110,imPart_act,hpos hb hb' hρ hρR,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/FinrankHomComplex.lean:116,exists_compl,hpos hb hb' hρ hρR,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/FinrankHomComplex.lean:173,sub_swap,hconj hR hb,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/FinrankHomComplex.lean:91,imPart_eq,hpos hb hb',,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/HasSumSectionValueArcFramedPoint.lean:43,hasSum_algebraMap_const,hK,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/IsScalarFormTraceForm.lean:35,add_left,ht,ht,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/IsScalarFormTraceForm.lean:38,zero_right,ht,ht,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/IsScalarFormTraceForm.lean:43,neg_right,ht,ht,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/IsScalarFormTraceForm.lean:46,neg_left,ht,ht,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/IsScalarFormTraceForm.lean:48,nsmul_right,ht,ht,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/IsScalarFormTraceForm.lean:53,nsmul_left,ht,ht,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/IsScalarFormTraceForm.lean:65,refine_add,ht,ht,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/IsScalarFormTraceForm.lean:72,refine_neg,ht,ht,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ToricGeometry/CubeSectionFacesAndDoubling.lean:191,face,hW hcov hc0 hT hTT hΛ hWp hTp h0,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ToricGeometry/CubeSectionFacesAndDoubling.lean:246,doubling,hW hcov hc0 hcc hT hT0 hTT hΛ hWp hTp h0,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ToricGeometry/TranslateTrivialEqOneOfFiniteTypePoints.lean:67,exists_section,hc,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/TwistedOperators/SumSymmetricTranslatesThetaPullbackExtendsStatement.lean:846,val_algebraMap,hϖ hK hv,hK hv,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/TwistedOperators/UnitaryQuotientHeightComparableWittDecompositionStatement.lean:111,size_prod_le,hmul hone,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/TwistedOperators/UnitaryQuotientHeightComparableWittDecompositionStatement.lean:118,size_det_le,hmul hone hneg hsum,,0
+rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/UniformizationProofs/QkToAkUOfIntegralTorsionPoint.lean:143,pow_eq_one_of_push,h hx,h,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/CharacterLevelBounds/ShaFamMono.lean:104,card_roots,k,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/ExistsSemisimpleRepOfDetLawOfIsAlgClosed.lean:398,dm_transv,nat,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/ExistsSemisimpleRepOfDetLawOfIsAlgClosed.lean:425,dm_single,nat,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/ExistsSemisimpleRepOfDetLawOfIsAlgClosed.lean:444,dm_X,hom,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/ExistsSemisimpleRepOfDetLawOfIsAlgClosed.lean:450,dm_diag,nat hom,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/ExistsSemisimpleRepOfDetLawOfIsAlgClosed.lean:474,dm_main,nat hom,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/CyclotomicInertiaSpan/OnePrimeOfTop.lean:27,natCard_roots,F,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/FrobeniusSmoothVectors/ChainedOfComap.lean:1131,D_pow,hD,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/HeckeAlgebras/OrdinaryHeckeCharacters/PiBasic.lean:771,pb_normal,hc,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/HeckeAlgebras/OrdinaryHeckeCharacters/PiBasic.lean:783,pb_equiv,hc,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/KTheoryStability/ReductionBoundsTorsion/ArithmeticGapBounds/AeEqCosetAvgOfMemInvariantSubspace.lean:274,u_dom,μ hU hj hBK hi,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/KTheoryStability/ReductionBoundsTorsion/ArithmeticGapBounds/AeEqCosetAvgOfMemInvariantSubspace.lean:278,u_measure,μ hU hj hBK hi,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/LinkedUnramifiedChains/ScalarIrreducibility/RedAbs.lean:1629,exists_frac,ξ,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GL4GeometricSide/MultiFac.lean:286,P_upd,hP,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GL4GeometricSide/MultiFac.lean:295,P_comm,hP,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GL4GeometricSide/MultiFac.lean:303,untw,hP,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/AdmBilin.lean:204,admissible_bilinear_image,ha hf hu,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/SpChartP.lean:404,unit_of,hπ,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/EpsilonEtaMatrices/TwistedCocycleApplyOne.lean:26,twisted_cocycle_apply_one,h1 c1 hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/EpsilonEtaMatrices/TwistedCocycleApplyOne.lean:38,tw_add,h1 hm hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/EpsilonEtaMatrices/TwistedCocycleApplyOne.lean:42,tw_pow,h1 hm c1 hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/EpsilonEtaMatrices/TwistedCocycleApplyOne.lean:52,tw_U,h1 hm c1 cm hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/SeparableMatrixStability/CocPl.lean:18,cocycle_apply_one_eq_zero,h1 hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/SeparableMatrixStability/CocPl.lean:22,cp_inv,h1 hm,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/SeparableMatrixStability/CocPl.lean:28,cp_add,h1 hm hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/SeparableMatrixStability/CocPl.lean:32,cp_pow,h1 hm hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/SeparableMatrixStability/CocPl.lean:40,cp_U,h1 hm hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/SymplecticGSp4/QuotientSaturatedSquareTorsionFree.lean:575,coc_one,hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/SymplecticGSp4/QuotientSaturatedSquareTorsionFree.lean:579,cob_conj,hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/SymplecticGSp4/QuotientSaturatedSquareTorsionFree.lean:589,cob_fin,hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/CyclicReductionCohomology/PlKill.lean:56,twisted_cocycle_apply_one,h1 c1 hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/CyclicReductionCohomology/PlKill.lean:68,tw_add,h1 hm hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/CyclicReductionCohomology/PlKill.lean:72,tw_pow,h1 hm c1 hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/CyclicReductionCohomology/PlKill.lean:80,tw_U,h1 hm c1 cm hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/CyclicReductionCohomology/TwistedCocycleApplyOne.lean:73,tw_U,h1 hm c1 cm hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/CommutativeAlgebra/EtaleCohomology/N81.lean:839,hom_ext_v,hc,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/CommutativeAlgebra/EtaleCohomology/N81.lean:843,cochain_ext,hc,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/Convolution/IntegrableConvolution/AlgTrace.lean:443,core,hc,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/CechLevelIsoSigmaIntersectionsOfCoprod.lean:72,le_V,hW,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/CechLevelIsoSigmaIntersectionsOfCoprod.lean:75,le_O,hV hW,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/HolomorphicLefschetzFiniteEtaleIntegral.lean:452,injective_algebraMap,K L,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/HolomorphicLefschetzFiniteEtaleIntegral.lean:460,isLocalization_of_integral,K L,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/HolomorphicLefschetzFiniteEtaleIntegral.lean:483,isPushout_of_integral,K L,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/RegularSemisimpleFibres/PCuspIso.lean:74,charpoly_semi,he,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/NegOneNot.lean:901,a_mem,a1 am hn hF hF',,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/NegOneNot.lean:908,exists_aut',a1 am hn hF hF',,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/NegOneNot.lean:928,gal_surj',a1 am hn hF hF',,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/NegOneNot.lean:959,prod_eq_norm,a1 am hn hF hF',,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/ThetaCorrespondence/PrismaticDieudonne/PrismaticDieudonneHodge.lean:893,eq_of_theta_eq,hR,hR,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedDictionaryEventuallyLarge.lean:344,smul_mem_inf,hmem,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LinkNFam.lean:962,decomp,hs,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LocalSeriesConcreteOfDzSwap.lean:378,val_int_le,hi,,0
+rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LocalSeriesConcreteOfDzSwap.lean:382,val_int_lt,hw hi,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/AlgebraProofs/ExistsAddEquiv.lean:61,comp_symm,e,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/AlgebraProofs/LocallyFreeFiniteProjectiveBaseChange.lean:136,sum_eq,hφ hv,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/AlgebraProofs/LocallyFreeFiniteProjectiveBaseChange.lean:140,finite_projective,hφ hv,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/AlgebraProofs/LocallyFreeFiniteProjectiveBaseChange.lean:153,isBaseChange,hφ hv,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/CliffordHighestWeightVector.lean:216,c_diag,hg,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/DerivativeCuspidalPairLength.lean:148,exists_index,hz,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/IwahoriGlValuedDatum.lean:649,v_pi_lt,hϖ,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/IwahoriGlValuedDatum.lean:653,v_pi_ne,hϖ,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/IwahoriGlValuedDatum.lean:656,le_pi_of_lt_one,hϖ,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ThetaSumInvariantWeylInvolution.lean:42,poisson_translates,hK hcov hc hsy hadd hn hker hinj hμ hF h1,hK hcov,1
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/DivisibilityProofs/LocalizationModelOverPlace.lean:46,injective_toField,m,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/DivisibilityProofs/LocalizationModelOverPlace.lean:77,isAlgebraic_int,m,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/ArithVarietyDedekindConstants.lean:468,exists_inv_of_notMem,m,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/ArithVarietyHodgePrimeCount.lean:138,inv_mem_range,O,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/ArithVarietyHodgePrimeCount.lean:211,main,m,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/ArithVarietyModelPrimeDegree.lean:635,mem_of_isIntegral_loc,m,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/ArithVarietyModelPrimeDegree.lean:660,loc_of_contraction,m,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/CoordChartsMatchRegular.lean:68,algebraMap_ne_zero,F,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/SpecMapCompAppLE.lean:171,from_top,hV,,0
+rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/MetricProofs/CuspWeightIntegrableOnFundamentalSet.lean:400,finite_short,p,,0
+rh-alpoge-0ca81d6:Development/DiscreteGroups/GlobalIrreducibility/DzIsoKO.lean:68,mem_integer_iff,hi,,0
+rh-alpoge-0ca81d6:Development/DiscreteGroups/GlobalIrreducibility/DzIsoRes.lean:61,norm_symm_le,hi,,0
+rh-alpoge-0ca81d6:Development/DiscreteGroups/GlobalIrreducibility/ExistsOfMemKOne.lean:109,valuation_lt_iff,hi,,0
+rh-alpoge-0ca81d6:Development/DiscreteGroups/GlobalIrreducibility/ExistsOfMemKOne.lean:112,valuation_le_iff,hi,,0
+rh-alpoge-0ca81d6:Development/DiscreteGroups/GlobalIrreducibility/ExistsOfMemKOne.lean:71,norm_lt_of_lt,hi,,0
+rh-alpoge-0ca81d6:Development/DiscreteGroups/GlobalIrreducibility/ExistsOfMemKOne.lean:82,norm_le_of_le,hi,,0
+rh-alpoge-0ca81d6:Development/DiscreteGroups/GlobalIrreducibility/ExistsOfMemKOne.lean:85,norm_lt_iff,hi,,0
+rh-alpoge-0ca81d6:Development/DiscreteGroups/GlobalIrreducibility/ExistsOfMemKOne.lean:97,norm_le_iff,hi,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/CohomologicalPurity/FinLeafIndExc.lean:416,t_eq,he,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/AicschOfImm.lean:113,stage1',hE hB hS,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/AicschOfImm.lean:124,stage2,hE hB hS,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/AicschOfImm.lean:137,stage3,hE hB hS,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/AicschOfImm.lean:98,stage1,hE hB hS,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/ColimHensPf.lean:107,poly_lift,hc,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/ColimHensPf.lean:49,rep,hc,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/ColimHensPf.lean:52,rep_above,hc,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/ColimHensPf.lean:56,eq_later,hc,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/ColimHensPf.lean:67,zero_later,hc,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/LZIdemSumApproxYDDUPf.lean:131,adj_sub,h,,0
+rh-alpoge-0ca81d6:Development/EtaleCohomology/EtaleSheaves/LZIdemSumApproxYDDUPf.lean:153,list_mem,h,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/AbelianHeightsDuality/DividedPowerAlgebras/CrystallineDeRham.lean:234,surjective,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/AbelianHeightsDuality/DividedPowerAlgebras/CrystallineDeRham.lean:259,le_of_le,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/AutomorphicKernels/MoriwakiBigness/HilbertSamuelApplications/AhSlimU.lean:82,norm_le_of_mem_span,hO,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/AutomorphicKernels/MoriwakiBigness/HilbertSamuelApplications/AhSlimU.lean:94,bddAbove_norm,hO,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/AutomorphicKernels/MoriwakiBigness/HilbertSamuelApplications/GoodTowerVolumeTheoremBis.lean:444,algebraMap_injective,m,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/AutomorphicKernels/MoriwakiBigness/HilbertSamuelApplications/GoodTowerVolumeTheoremBis.lean:456,exists_of_integral,m,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/AutomorphicKernels/MoriwakiBigness/HilbertSamuelApplications/GoodTowerVolumeTheoremBis.lean:461,exists_hom,m,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PadicHodgeComparison/EtaleCohomologyComparison/PerfectoidPullbacks/ConeSectionRestriction/TraceChart.lean:264,faithful_integralClosure,F,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PadicHodgeComparison/EtaleCohomologyComparison/PerfectoidPullbacks/ConeSectionRestriction/TraceChart.lean:275,trace_radical,F,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PadicHodgeComparison/EtaleCohomologyComparison/PerfectoidPullbacks/ConeSectionRestriction/TraceChart.lean:334,isPID_integralClosure,F,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PadicHodgeComparison/EtaleCohomologyComparison/PerfectoidPullbacks/ConeSectionRestriction/TraceChart.lean:405,valuation_bounds,F,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PadicHodgeComparison/EtaleCohomologyComparison/PerfectoidPullbacks/ConeSectionRestriction/TraceChart.lean:514,trace_jac_dvr,F,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PluriharmonicCharts/MinorColsBEqZero.lean:40,ca_val,s,s,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PluriharmonicCharts/MinorColsBEqZero.lean:51,lt_cb,s,s,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PluriharmonicCharts/MinorColsBEqZero.lean:55,same,s,s,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/HeightBoundSetup.lean:55,mset_lt,S,S,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/HeightBoundSetup.lean:71,mw,S,S,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/HeightBoundSetup.lean:74,intJ,S,S,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/HeightBoundSetup.lean:88,shift_J,S,S,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PublishedTheorems/NadelVanishingPairs/NadelVanishingLemmas/FrobeniusDecompositionAtlasModP.lean:1131,primeIdealOf_le_of_specializes,hU,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PublishedTheorems/NadelVanishingPairs/NadelVanishingLemmas/FrobeniusDecompositionAtlasModP.lean:1140,exists_specializes_of_le,hU,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/Bridge.lean:374,loc_transfer,hD hc,,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:163,chi_sym,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:164,chi_norm,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:165,chi_add,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:166,chi_cont,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:167,chi_ne,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:168,chi_add',h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:170,chi_zero,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:172,chi_neg,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/ThetaDilations/IsOpenCoset.lean:192,chi_lc,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/ArchimedeanGelfandKernels/ReproOf.lean:869,integral_mul_mem,hK,hK,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/ArchimedeanGelfandKernels/ReproOf.lean:877,swap_right,hK hι hιK,hK hι hιK,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/ArchimedeanGelfandKernels/ReproOf.lean:907,avg_cont_supp,hK hι hιK,hK hι hιK,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/HeckeFubiniCompatibility/KernelDerivativeFarZero.lean:141,isOpen_far,hU hl,,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/AbsoluteConvergence/CompactUnitaryT2Space.lean:389,eventually_mem_ne,hB hs,,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/PolynomialDerivatives/ZeroRight.lean:29,zero_right,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/PolynomialDerivatives/ZeroRight.lean:33,zero_left,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/PolynomialDerivatives/ZeroRight.lean:36,add_left,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/PolynomialDerivatives/ZeroRight.lean:39,smul_left,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/PolynomialDerivatives/ZeroRight.lean:42,sum_left,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/PolynomialDerivatives/ZeroRight.lean:49,definite,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/PolynomialDerivatives/ZeroRight.lean:55,re_nonneg,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/ThetaLifts/LatticeBasics/SchwartzFunctionalEqZeroOfDense.lean:232,cont_D,hG,,0
+rh-alpoge-0ca81d6:Development/WeilBound/ThetaLifts/LatticeBasics/SchwartzFunctionalEqZeroOfDense.lean:244,int_D,hG hI,,0
+rh-alpoge-0ca81d6:Development/WeilBound/ThetaLifts/LatticeBasics/SchwartzFunctionalEqZeroOfDense.lean:248,deriv_D,hG hI,,0
+rh-alpoge-0ca81d6:Development/WeilBound/ThetaLifts/LatticeBasics/SchwartzFunctionalEqZeroOfDense.lean:261,taylor,hG hI,,0
+rh-alpoge-0ca81d6:Development/WeilBound/ThetaLifts/LeviDeterminants/MixedModels/PlaneGen.lean:126,ext,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/ThetaLifts/LeviDeterminants/MixedModels/PlaneGen.lean:188,exists_lev,h,h,0
+rh-alpoge-0ca81d6:Development/WeilBound/ThetaLifts/SmallCones/KerUni.lean:68,coef_y,h,h,0
+rh-alpoge-0ca81d6:Formalism/AdmissibleDesigns/LenComapSurj.lean:67,len_semi,hinj hQ hP,,0
+rh-alpoge-0ca81d6:Formalism/AdmissibleDesigns/LengthSemilinear.lean:30,symm_equiv,hφ,,0
+rh-alpoge-0ca81d6:Formalism/AdmissibleDesigns/MemIntegralSpanIffImage.lean:688,coord_iL,hσ hb,,0
+rh-alpoge-0ca81d6:Formalism/AdmissibleDesigns/MemIntegralSpanIffImage.lean:726,div_L,hb,,0
+rh-alpoge-0ca81d6:Formalism/AdmissibleDesigns/TensSubsingleton.lean:102,cont_mulVec,hMc,,0
+rh-alpoge-0ca81d6:Formalism/AdmissibleDesigns/YtRepZero.lean:226,div_quot,heO,,0
+rh-alpoge-0ca81d6:Formalism/HermitianCurvature/HermitianCurvatureProofs/UnipotentCoordinatesMeasurePreserving.lean:3907,w_cs,hB,,0
+rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ClassSetAssembly.lean:104,classSetAssembly_denom,hpos hι hu,,0
+rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ClassSetAssembly.lean:137,classSetAssembly_exists_isom,hpos hι,,0
+rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ClassSetAssembly.lean:194,classSetAssembly_torsion,he,,0
+rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ClassSetAssembly.lean:199,classSetAssembly_le_Q,he,,0
+rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ClassSetAssembly.lean:206,closure_range_le_closure_range_inv_smul,he,,0
+rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ClassSetAssembly.lean:77,classSetAssembly_nondeg,hpos hι hu,,0
+rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ClassSetAssembly.lean:84,classSetAssembly_coord_zero,hpos hι hu,,0
+rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ClassSetAssembly.lean:91,classSetAssembly_span,hpos hι hu,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/Lemmas.lean:482,mem_range_of_int,hσ,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/Lemmas.lean:500,isUnit_of_val_one,hσ,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/Lemmas.lean:731,span_image_le_of_loc,hσ,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/Lemmas.lean:794,fg_span_image,hσ,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/Lemmas.lean:872,length_valuationRing,hσ,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/SpanPowerMembership/ExampleLayerExistsGenerators.lean:732,no_root_d,hH h,hH h,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/SpanPowerMembership/LocAtA.lean:66,norm_l_lt,hv,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/SpanPowerMembership/LocAtA.lean:70,norm_nat_eq_one,hv,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/SpanPowerMembership/LocAtA.lean:82,norm_rat_le,hv,,0
+rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/SpanPowerMembership/NDLocC.lean:24,isAlgClosureQ,E,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/Columns/TwQCmp.lean:25,qsp_val_one,hint hPv,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/Columns/TwQCmp.lean:34,qsp_le_of_val,hint hPv,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/Columns/TwQCmp.lean:43,qsp_lt_of_val,hint hPv,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/Columns/TwQCmp.lean:57,qsp_val_iff,hint hPv,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/Columns/TwQCmp.lean:72,qsp_mod,hint hPv,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/GL3/PStdChar.lean:205,half_notMem,hst h0 hθ hθ',hst hθ hθ',0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:246,Kpos,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:247,zpos,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:248,Epos,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:249,Spos,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:256,X1,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:261,Xpos,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:263,one_le_x_mul_s,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:265,sb1,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/LossRequirementsOfSmallShares.lean:339,log_le_alt,F,F,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GlobalTheory/NfAllSmulSelfRe.lean:123,gram_of_norm,hφ,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/LinkGConcreteNoKer.lean:155,map_map_alg,hφ,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PendingLemmas/WittEmbeddingsCompatible.lean:114,norm_le_one_iff,hi,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PendingLemmas/WittEmbeddingsCompatible.lean:80,norm_unit,hi,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PendingLemmas/WittEmbeddingsCompatible.lean:90,norm_nonunit,hi,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:165,algL_injective,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:169,alg_injective,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:174,dedekind,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:177,finite,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:180,frac,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:183,free,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:188,map_ne_bot,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:192,complete_map,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:203,isLocalRing,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:208,not_isField,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/GroupLattices/PerfectRings/IsLocalRingOfComplete.lean:214,isDVR,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/ExistsSumOfMemISup.lean:38,proj_of_mem,hU,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/FinitePlaces/FourModel.lean:47,chi_zero_left,hχl hχ0,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/FinitePlaces/FourModel.lean:53,chi_zero_right,hχr hχ0,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/FinitePlaces/FourModel.lean:59,chi_neg_left,hχl hχ0,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/FinitePlaces/FourModel.lean:65,chi_nsmul_left,hχl hχ0,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/FinitePlaces/FourModel.lean:71,chi_nsmul_right,hχr hχ0,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/LiftGoodPartComplexEqRange.lean:304,type,H,H,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/SobolevIteration/MemSpanSmoothVec.lean:25,list_prod_mem,hU1 hUm,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/IndefiniteReal/SobolevIteration/MemSpanSmoothVec.lean:33,prod_drop_mem,hU1 hUm hexp,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/InertKernelTheory/InertCoprimeLemmas/AdmissibleEntriesOfKernelLaw.lean:160,sm_inv_sm,h1 hm,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/InertKernelTheory/InertCoprimeLemmas/AdmissibleEntriesOfKernelLaw.lean:169,T_finite,h1 hm,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/InertKernelTheory/InertCoprimeLemmas/AdmissibleEntriesOfKernelLaw.lean:181,orbit_sum_stabilizer,h1 hm,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/InertKernelTheory/InertCoprimeLemmas/AdmissibleEntriesOfKernelLaw.lean:243,adj,h1 hm,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/SelfDualLatticeNorms/KapAll.lean:1053,norm_lt_of_mem,hgen hlt,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/SelfDualLatticeNorms/KapAll.lean:1071,norm_eq_one_of_not_mem,hgen hlt,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/SelfDualLatticeNorms/KapAll.lean:1088,norm_pow_int,hgen hlt,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/SelfDualLatticeNorms/KapAll.lean:1116,norm_pow_eq,hgen hlt,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/ProjectiveLattices/ArchimedeanQuadraticData/QatOfBridgeAlt.lean:138,isTorsionFree_sub,K,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/ProjectiveLattices/CompSplitPfC.lean:66,cspC_minimal_unique,P,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/DistinctWordsDistinctParameters.lean:111,commutant_scalar,hin hspan,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/DistinctWordsDistinctParameters.lean:192,tens_irr,hin hspan,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/DistinctWordsDistinctParameters.lean:324,one_mat,hon,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/DistinctWordsDistinctParameters.lean:74,inner_tens_update,hin,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/DistinctWordsDistinctParameters.lean:87,tens_update_add,hin hspan,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/DistinctWordsDistinctParameters.lean:96,tens_update_smul,hin hspan,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/ClmEqZeroOfSpan.lean:50,tens_upd_add,hin hspan,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/ClmEqZeroOfSpan.lean:56,tens_upd_smul,hin hspan,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/DualFamilyCounting/FibreCountingDataMore.lean:338,bX,J,J,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/DualFamilyCounting/NcSIntWittAlg.lean:157,vmv_mem,hsO,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/MapInvMul.lean:115,conj_mul,hcv hL₁ hU₁,hL₁ hU₁,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/ThetaModuleTransport/HeadColumnCoordinates/UnitShiftSplitting/AsmCompat.lean:85,det_map_unit,hs,hs,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/ThetaModuleTransport/HeadColumnCoordinates/UnitShiftSplitting/AsmCompat.lean:94,inv_smul_q,hs,hs,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/ThetaModuleTransport/HeadColumnCoordinates/UnitShiftSplitting/AsmCompat.lean:99,inv_smul_qT,hs,hs,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/DstarVolPf.lean:174,signs_eq,h1 h2,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/YcUnitary.lean:160,Z_ne',hπ hZ,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/YcUnitary.lean:182,isUnit_Z,hπ hZ,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/YcUnitary.lean:184,conj_apply,hπ hZ,,0
+rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/BunExists.lean:688,fib_sum_nonneg,h,h,0
+rh-alpoge-0ca81d6:Formalism/MahlerMeasure/MahlerMeasureProofs/GamLead.lean:160,sum_single_w,hw he hwe,,0
+rh-alpoge-0ca81d6:Formalism/MahlerMeasure/MahlerMeasureProofs/GamLead.lean:163,sum_single_e,hw he hwe,,0
+rh-alpoge-0ca81d6:Formalism/MahlerMeasure/MahlerMeasureProofs/GamLead.lean:166,sum_single_we,hw he hwe,,0
+rh-alpoge-0ca81d6:Formalism/MahlerMeasure/MahlerMeasureProofs/GamLead.lean:169,sum_single_ew,hw he hwe,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/AdelicUnitaryOrbits/QuadFiniteDimensional.lean:204,quad_trace,h2 hli,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/GelfandTsetlinLowering/CapelliOps.lean:145,bilinear_product_commutator,hBP hBB hPP,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/LocalDualGenerator/EpSelfDualSplit.lean:143,selfDual_split,hr e he h0 h1,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/LocalMassType/SplitB.lean:82,uniq1,h0,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/LocalMassType/SplitB.lean:85,uniq2,h1,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/PowerSeriesNormUnits/ConstantCoeffFormalSMul.lean:180,sb_psubst,hs,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/PowerSeriesNormUnits/ConstantCoeffFormalSMul.lean:192,sb_add',hs,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/PowerSeriesNormUnits/ConstantCoeffFormalSMul.lean:196,sb_sub',hs,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/PowerSeriesNormUnits/ConstantCoeffFormalSMul.lean:200,sb_C_mul,hs,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/PowerSeriesNormUnits/ConstantCoeffFormalSMul.lean:76,L_E,hex0 hinv,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/PowerSeriesNormUnits/ConstantCoeffFormalSMul.lean:82,E_L,hex0 hinv,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/PowerSeriesNormUnits/ConstantCoeffFormalSMul.lean:89,constantCoeff_subst_log,hex0 hinv,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/PowerSeriesNormUnits/ConstantCoeffFormalSMul.lean:94,z0_pt_zero_pt_one_L3,hex0,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/SmallArtinSchreier/ExistsAsOfValLtOne.lean:103,coeff_zero_nilpotent,hv,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/SmallArtinSchreier/ExistsAsOfValLtOne.lean:125,exists_as_of_val_lt_one,hv,,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/StabilizerOrbitVolume/FibDis.lean:113,null_compl,hf hι hr hU h0 h2 h3,h3,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/StabilizerOrbitVolume/FibDis.lean:116,meas_fib,hf hι hr hU h0 h2 h3,h3,0
+rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/StabilizerOrbitVolume/FibDis.lean:78,open_case,hf hι hr hU h0 h2 h3,h3,0
+rh-alpoge-0ca81d6:Formalism/PolynomialDimension/MultinomialDepth/TieOps.lean:820,pow_mul_killed,hA,,0
+rh-alpoge-0ca81d6:Formalism/PolynomialDimension/MultinomialDepth/TieOps.lean:828,pow_succ_mul_gen,hA,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:45,cj_add,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:47,cj_mul,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:49,cj_one,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:51,cj_zero,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:53,cj_cj,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:62,trace_cj,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:69,cj_integral,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:72,cj_ratCast,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:74,cj_smul,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:77,cj_neg,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/Divisibility/GeneratorPowers/PhiCMinB.lean:79,exists_theta,hcj,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:104,nW_le,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:108,modulus_pos_alt,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:114,TO_le_sq,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:118,kl_le,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:124,TQ_le,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:135,Q_le,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:139,sq_mul_sq_le,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:144,b_le_Ab,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:149,sK,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:183,sL,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:217,dL,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:266,b_pos,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:268,sb_pos,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:27,PP_ge,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:270,PP_pos,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:272,d_le,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:276,d_sq,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:281,k1,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:283,h3a,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:300,r_le,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:302,h3b,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:32,large_constant_le_param_cube,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:325,h3e,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:347,h3f,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:361,g_gt,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:42,ATO,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:49,sb_ge,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:57,sb_le_b,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:62,b_ge,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:64,ATOb,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:66,TO_le_sb,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:71,PP_le_sb,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:76,param_cube_le_bound,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GenusPolyhedralBounds/RelativeIndexClassSets/LargeConstantLeParamCube.lean:82,rd_pow_le,h,h,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GrowthBounds/FockGramWindow/FirstCoefficientLeDiv.lean:57,geo_lemma,hS,hS,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GrowthBounds/LatticeSystems.lean:3508,jm_tors,Kf,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GrowthBounds/MonomialFactorials/SymmetryWindowOnAdmissible.lean:236,li_rename_mon,he,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GrowthBounds/MonomialFactorials/ThresholdsMonoNormalized.lean:1220,cast_sub_ge,hS,hS,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/GrowthBounds/PlaneCountTheoremWithConstants.lean:473,cmp_expand,b,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/AnnihilatorLevelsUnramifiedStatement.lean:317,phi_bs,hl hφ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/AnnihilatorLevelsUnramifiedStatement.lean:338,aut_eq_bs,hl hφ hcomm h0,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/AnnihilatorLevelsUnramifiedStatement.lean:346,aut_core,hl hφ hcomm h0,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/ExistsInfFilVEqBot.lean:175,indep_of_span,hFa,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/FramePfDict.lean:63,powerSeries_algHom_eq_subst_X,hπ0,hπ0,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GradNPfC.lean:129,gradNPf_unit_one_add,hι hR,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GradNPfC.lean:142,gradNPf_unit_nat,hι hR,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GradNPfC.lean:158,gradNPf_sub_one,hι hR,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GradNPfC.lean:177,gradNPf_lte,hι hR,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GradNPfC.lean:273,gradNPf_prod,hι hR,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GradNPfC.lean:66,gradNPf_v_nonneg,hR,,1
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GradNPfC.lean:69,gradNPf_isUnit_of_v,hι hR,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:617,exists_sequence_of_extension,h1 hstep,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:676,p_ne,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:682,v_pow_mul,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:689,Ppow_N,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:694,g_N,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:701,tors_O,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:712,tors,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:749,clear1,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:753,clear,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/FrobeniusPowUniformizerFactorisation.lean:766,reps,H,H,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/QuotientImageDivisibility/ExpCritPOf.lean:131,dvd_of_dvd_image,hinj hψC hu hψ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/QuotientImageDivisibility/ExpCritPOf.lean:49,poly_eq_zero,hinj hψC hu hψ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/QuotientImageDivisibility/ZpowNeOneOfClose.lean:100,pow_p_ne_one,hp hv,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/QuotientImageDivisibility/ZpowNeOneOfClose.lean:137,pow_ne_one_of_close,hp hv,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/QuotientImageDivisibility/ZpowNeOneOfClose.lean:163,zpow_ne_one_of_close,hp hv,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/QuotientImageDivisibility/ZpowNeOneOfClose.lean:42,v_natCast_eq_zero,hp hv,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/RepresentationCongruences/ConstantCoeffResidueUXPow.lean:300,PhiData.X_pow_mem_span_q_pow_l_pow,hϖ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/RepresentationCongruences/ConstantLeRpowOfThreeLe.lean:125,natCast_ne_zero_of_l_mem_maximalIdeal,hϖ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/LevelLetterCocycles/RepresentationCongruences/ConstantLeRpowOfThreeLe.lean:293,le_mul_of_le_ceil_mul_of_le,hϖ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:100,ordCompl_q,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:113,ordCompl_d,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:126,dvd_N_iff,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:139,exists_unit,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:49,cop_2q,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:54,cop_2d,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:59,cop_qd,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:64,q4,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:67,d4,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:71,jac_dq,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:78,jac_qd,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:82,jac_2q,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:89,jac_2d,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ArtinMapSecondEqJacobiSymOfModEq.lean:92,ordCompl_two,hH,hH,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/InertiaGaloisSymmetry/DvdDiscrOfInertia.lean:492,adjoin_top,hζ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/InertiaGaloisSymmetry/DvdDiscrOfInertia.lean:505,gal_inj,hζ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/InertiaGaloisSymmetry/DvdDiscrOfInertia.lean:511,minpoly_map,hζ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/InertiaGaloisSymmetry/DvdDiscrOfInertia.lean:539,absNorm_diff,hζ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/InertiaGaloisSymmetry/DvdDiscrOfInertia.lean:587,log_discr_tower,hζ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/InertiaGaloisSymmetry/DvdDiscrOfInertia.lean:614,log_discr_sub,hζ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/InertiaGaloisSymmetry/DvdDiscrOfInertia.lean:653,log_norm_weight,hζ,,0
+rh-alpoge-0ca81d6:Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/InertiaGaloisSymmetry/DvdDiscrOfInertia.lean:696,log_rd,hζ,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/DivisionPoints.lean:343,ne_zero_of_Psi3_eq_zero,h₀,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/JacobianSmoothness/RingKrullDimLeRingKrullDimQuotientAddOne.lean:161,ringKrullDim_le_ringKrullDim_quotient_add_one,k,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/JacobianSmoothness/RingKrullDimLeRingKrullDimQuotientAddOne.lean:298,height_add_ringKrullDim_quotient,k,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/JacobianSmoothness/RingKrullDimLeRingKrullDimQuotientAddOne.lean:71,ringKrullDim_lt_top,k,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/JacobianSmoothness/SmoothOfRegular.lean:115,ker_le_span_of_spanFinrank_le,hsurj,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/JacobianSmoothness/SmoothOfRegular.lean:36,comap_maximalIdeal_eq,hsurj,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/JacobianSmoothness/SmoothOfRegular.lean:43,ker_le_maximalIdeal,hsurj,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/JacobianSmoothness/SmoothOfRegular.lean:53,spanFinrank_quotient_le,hsurj,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/SingularCubic.lean:125,origin_eq,h3 h4 h6,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/SingularCubic.lean:130,origin_x_ne_zero,h3 h4 h6,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/SingularCubic.lean:141,origin_nonsingular,h3 h4 h6,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/SingularCubic.lean:168,cusp_eq,h3 h4 h6 h1 h2,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/SingularCubic.lean:173,cusp_den_ne_zero,h3 h4 h6 h1 h2,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/WeilGaloisFunctionField.lean:185,nonsingular_aut,hV,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/WeilGaloisFunctionField.lean:193,negY_aut,hV,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/WeilGaloisFunctionField.lean:200,addX_aut,hV,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/WeilGaloisFunctionField.lean:208,addY_aut,hV,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/AbelianVarieties/WeilGaloisFunctionField.lean:218,slope_aut,hV,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/SchemeCohomology/Cartan.lean:133,app_injective_of_shortExact,hS,,0
+rh-alpoge-0ca81d6:GroundTheory/ArithmeticGeometry/SchemeCohomology/Cartan.lean:139,app_exact_of_shortExact,hS,,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/CuspidalSplittingProjective.lean:123,map_pow_of_mem_center,hωπ hv,hωπ,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/CuspidalSplittingProjective.lean:199,conj_mul_self_unit,hωπ hv,hωπ,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/CuspidalSplittingProjective.lean:208,norm_twVec_unit,hωπ hv,hωπ,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/CuspidalSplittingProjective.lean:96,HasCentralChar.ne_zero,hωπ hv,hωπ,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/GKModules/LieAlgebra.lean:36,isClosed_lie,h,h,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/GKModules/LieAlgebra.lean:38,conj_mem,h,h,1
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/GKModules/LieAlgebra.lean:57,lie_mem,h,h,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/GL2/GJMatrixLocal.lean:131,continuous_char_sum_mul,hψ,,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/GeometricLemmaNormal.lean:129,det_of_mem,hT hU,hU,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/GeometricLemmaNormal.lean:132,inv_apply_mem_integer,hT hU,hU,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/GeometricLemmaNormal.lean:479,relIndex_inf_left_eq,hT hTt hU hUc,hU,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/GeometricLemmaNormal.lean:59,ne_of_pat,hT,,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/HeckeAlgebraLevel.lean:32,measureReal_compactOpen_pos,hKc hKo,,0
+rh-alpoge-0ca81d6:GroundTheory/AutomorphicForms/RealGroupsLie.lean:29,exp_add_of_commute',𝕂,,0
+rh-alpoge-0ca81d6:GroundTheory/Brauer/DoubleCentralizer.lean:31,exists_linearEquiv_pi_simple,K,,1
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/CompletionAtPlace/Galois.lean:257,card_decompositionGroup,v,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/CompletionAtPlace/Inertia.lean:131,natCard_inertia,v,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/CompletionAtPlace/Inertia.lean:84,natCard_residueField_eq_under,v,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ClassGroupAction.lean:164,classGroup_mk_surjective,hK,,1
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ClassGroupActionLattice.lean:101,exists_ringOfIntegers_not_rat,hK,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ClassGroupActionLattice.lean:118,card_chooseBasisIndex,hK,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ClassGroupActionLattice.lean:136,linearIndependent_real,hK,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ClassGroupActionLattice.lean:71,exists_rat_eq_of_im_eq_zero,hK,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/MainTheorem.lean:32,finite_units,hK,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ReductionLift.lean:23,eval₂_polynomial_of_equation,hxy,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ReductionLift.lean:51,equation_residue_of_equation,hxy,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ReductionMap.lean:41,map_curveK_eq,hσ,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/ComplexMultiplication/ReductionMap.lean:51,map_notMem_range,hσ,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/CyclotomicCharacters/Frobenius.lean:27,ne_bot_of_liesOver,hp,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/CyclotomicCharacters/Frobenius.lean:33,finite_quotient,hp,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/GlobalReciprocity/General.lean:130,exists_liesOver_prime,hP,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/KummerTheory/LocalIndex.lean:110,exists_one_add_uniformizer_pow_mul_pow_eq,hnd,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/KummerTheory/LocalIndex.lean:120,exists_units_pow_eq,hnd,,0
+rh-alpoge-0ca81d6:GroundTheory/GlobalFields/KummerTheory/LocalIndex.lean:187,index_range_powMonoidHom_integerUnits_of_eq,hϖ hnd,,0
+rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/ArithmeticBezout/PFundCycleBaseChange.lean:57,comap_mem_minimalPrimes,hc,,0
+rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/ArithmeticBezout/PFundCycleBaseChange.lean:72,mem_minimalPrimes_map,hc,,0
+rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PHypersurfacePresentation.lean:50,minpoly_separable_up_to,E L,,0
+rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/ElementarySymmetric/PEulerVarX.lean:345,fInj,H,H,0
+rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/FiniteCovolume/PStabilizerLeviMatrices.lean:180,ip_X_unitary_B,hH hG hBX hBY hXX hYY hXY hspan,,0
+rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/PSectionLatticeFinite.lean:193,prod_inv_ne_zero,hc0,,0
+rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Theta/CMDatum.lean:24,isCMField,F,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/Eisenstein.lean:313,finrank_le_of_isEisensteinAt,hf hα hgen,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/Eisenstein.lean:317,finrank_eq_natDegree_of_isEisensteinAt,hf hn hα hgen,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/FormalGroups/FrobeniusTwist.lean:117,exists_sub_mul_eq_of_mem,hσ hπB,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/FormalGroups/FrobeniusTwist.lean:149,exists_units_eq_mul,hσ hπB,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/FormalGroups/FrobeniusTwist.lean:92,exists_residue_sub_mul_add_eq_zero,hσ,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:169,symm_vle_iff,he,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:175,apply_mem_integer_iff,he,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:193,card_residueField_eq_of_vle,he,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:197,natCast_residueField_ne_zero_iff,he,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:22,symm_algebraMap_transport,hf,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:26,comp_algebraMap_transport,hf,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:52,isMulCommutative_transport,e f hf,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:60,finiteDimensional_transport,e f hf,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:64,isGalois_transport,e f hf,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:68,isAbelianGalois_transport,e f hf,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalArtinTransport.lean:73,norm_transport,hf,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalAxiomDictionary.lean:579,mem_iff_forall_of_fixingSubgroup_eq,hK,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalFourierChar.lean:138,continuous_mulShift,hψ,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LocalFourierChar.lean:146,mulShift_ne_one,hψ1,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LubinTateReciprocity/Descent.lean:285,exists_sub_algebraMap_mem_of_fixed,hunr hσ,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LubinTateReciprocity/Descent.lean:294,mem_range_algebraMap_iff_fixed,hunr hσ,,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/LubinTateReciprocity/TwistedPoint.lean:926,algebraMap_uniformizer_mul_eq_zero,hπ hunr,hunr,0
+rh-alpoge-0ca81d6:GroundTheory/LocalFields/UnitsBasic.lean:305,isUnit_one_add_mul,hϖ,,0
+rh-alpoge-0ca81d6:GroundTheory/PAdicHodge/BCrisRegularSenTate.lean:254,pow_mem_fixingSubgroup_iff,hτp hτ1,,0
+rh-alpoge-0ca81d6:GroundTheory/PAdicHodge/NormalizedTraceClosure.lean:107,uniformContinuous_coe_comp,hadd hbound,,0
+rh-alpoge-0ca81d6:GroundTheory/PAdicHodge/NormalizedTraceClosure.lean:91,map_sub_of_add,hadd,,0
+rh-alpoge-0ca81d6:GroundTheory/PAdicHodge/NormalizedTraceClosure.lean:99,lipschitzWith_coe_comp,hadd hbound,,0
+rh-alpoge-0ca81d6:GroundTheory/PAdicHodge/SemilinearResidue.lean:27,two_le_pow,hp,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/GlobalClassFormation.lean:753,isCyclic_infiniteDecomposition,v,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/InflationRestriction/Coinduced.lean:41,inv_section_mul_mem,hsec,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/InflationRestriction/Coinduced.lean:61,mk_section_mul,hsec,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/LocalEulerCharacteristic/CohomologyKummer.lean:27,inv_mul_mul_mem_of_subgroupOf_normal,h hN,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/LocalEulerCharacteristic/CohomologyKummer.lean:36,apply_mem_fixedField,h hN,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/LocalEulerCharacteristic/CohomologyKummer.lean:80,mem_fixedField_of_forall_subgroupOf,h,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/LocalEulerCharacteristic/MainCoind.lean:107,map_le_comap,hT hD,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/LocalEulerCharacteristic/MainCoind.lean:99,inf_ker_le_comap,hT hD,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/LocalEulerCharacteristic/ModNEquivOfSurjectiveApplyModNRep.lean:118,mem_maximalIdeal_pow_add_iff,hϖ hpe,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/LocalEulerCharacteristic/UnitsPower.lean:60,one_add_pow_sub_one_eq,hϖ hp hpe,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/PoincarePairs/ConeProduct.lean:59,homotopy_apply_zero_of_d_eq_zero,hN,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseChangeDefs.lean:34,mem_of_restrictScalars_eq,h,,0
+rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseChangeDefs.lean:39,mem_of_restrictScalars_eq',h,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/Characters.lean:121,orderOf_ofAdd_div_card_dvd,hσ,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/CupConnecting.lean:57,δ_π_eq,hX,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/CupConnecting.lean:71,exists_f_eq_of_g_eq_zero,hX,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/CupConnecting.lean:80,exists_lift_of_cocycle,hX,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/CupTateShift.lean:25,shortExact_tensorRight_tensor,hE,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/CupTateShift.lean:30,shortExact_tensorLeft_of_flat,hE,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/CupTateShift.lean:35,shortExact_tensorLeft_tensorRight,hE,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/CupTateShift.lean:41,shortExact_tensorLeft_tensor,hE,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/CupTateShift.lean:46,shortExact_tensorLeft_tensorLeft,hE,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/Herbrand.lean:25,invariants_eq_ker_normHomCompSub_g,hσ,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateConnecting.lean:179,tateMap_g_surjective,hS,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateConnecting.lean:184,tateMap_f_injective,hS,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateConnecting.lean:189,tateMap_exists_f_eq,hS,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateGroupIso.lean:26,norm_res_of_bijective,hf,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateGroupIso.lean:31,isZero_tateCohomology_zero_res_iff,hf,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateGroupIso.lean:57,isZero_tateCohomology_res_iff,hf,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateTheorem.lean:40,δ_map_g_apply,hX,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateTheorem.lean:47,map_f_δ_apply,hX,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateTheorem.lean:54,exists_map_f_eq,hX,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateTheorem.lean:60,isZero_X₂_of_injective_δ,hX,,0
+rh-alpoge-0ca81d6:GroundTheory/TateCohomology/TateTheorem.lean:70,isZero_X₂_succ_of_surjective_δ,hX,,0
+rh-alpoge-0ca81d6:PositivityTheory/AutomorphicForms/PublishedInputs/HilbertEisenstein/HasFDerivAtIntegralSchwartzBilin.lean:116,integrable_schwartz_bilin,hc hB hκ hw hint,,0
+rh-alpoge-0ca81d6:PositivityTheory/AutomorphicForms/PublishedInputs/HilbertEisenstein/HasFDerivAtIntegralSchwartzBilin.lean:130,hasFDerivAt_integral_schwartz_bilin,hU hc hB hκ hw hint,,0
+rh-alpoge-0ca81d6:PositivityTheory/AutomorphicForms/PublishedInputs/HilbertEisenstein/HasFDerivAtIntegralSchwartzBilin.lean:154,contDiffOn_integral_schwartz_bilin,hU hc hB hκ hw hint,,1
+rh-alpoge-0ca81d6:ReciprocityTheory/AnalyticForms/PlurisubharmonicFunctions/LeviOneEqLaplacianThm.lean:101,hasDerivAt_rad',hu,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/AnalyticForms/PlurisubharmonicFunctions/LeviOneEqLaplacianThm.lean:88,contDiff_fderiv1,hu,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/AnalyticForms/PlurisubharmonicFunctions/LeviOneEqLaplacianThm.lean:90,continuous_fderiv_fderiv,hu,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/AnalyticForms/PlurisubharmonicFunctions/LeviOneEqLaplacianThm.lean:93,continuous_fderiv_of_contDiff_two,hu,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/AnalyticForms/PlurisubharmonicFunctions/LeviOneEqLaplacianThm.lean:95,hasDerivAt_rad,hu,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/AnalyticForms/RegularLocalRings/BaseChangeCA.lean:58,isDomain_tensor_of_isFractionRing,ι,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/AinfFacts.lean:152,untilt_eps,hv hε,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/DvdOfCoeffZero.lean:141,p_ne_zero,hv,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/DvdOfCoeffZero.lean:147,torsionFree,hv,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/DvdOfCoeffZero.lean:154,isDomain_integers,hv,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/DvdOfCoeffZero.lean:159,dvd_of_coeff_zero,hv,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/DvdOfCoeffZero.lean:193,preTilt_eq_zero_of_untilt_eq_zero,hv,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/FourierMapSmulLambdaWeight.lean:45,int,hω,hω,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/FourierMapSmulLambdaWeight.lean:53,v_eq_one,hω,hω,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/FourierMapSmulLambdaWeight.lean:57,ne_zero,hω,hω,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/FourierMapSmulLambdaWeight.lean:63,pow_pred,hω,hω,1
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/MatEquivApply.lean:201,P_fix,hP,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/DualLattices/SubMemOfCompat.lean:211,q_surj,hv hε,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/NeutralLocalFields/LocalFieldComparison/LocalFieldAutomorphisms/MemRangeOfAevalRatEqZero.lean:206,denseRange,F,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/NeutralLocalFields/LocalFieldComparison/TransportA.lean:175,compat_symm',hc,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/NeutralLocalFields/LocalFieldComparison/TransportA.lean:30,compat_symm,hc,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/CubeVal.lean:33,face₃,h,h,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/CubeVal.lean:36,face₂,h,h,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/CubeVal.lean:39,compat,h,h,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/UwRQeIsNsmul.lean:36,uwRQe_e,hf,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/ExtensionDescent/ChartPullbacks/UniformBaseChange/PullGt.lean:24,pow_le,hφ,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/HeightTheory/AlgebraMapOLInjective.lean:139,algebraMap_OL_injective,F,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/HeightTheory/AlgebraMapOLInjective.lean:147,exists_heightOne,F,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/HeightTheory/FiniteAlgebraLocalCompletion.lean:222,cl_faithful,K,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/HeightTheory/FiniteAlgebraLocalCompletion.lean:229,cl_dvr,K,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/HeightTheory/ValNorm.lean:218,norm_integral,F,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:102,quot_isField,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:108,J_max,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:112,isLocal,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:123,maxEq,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:127,locHom,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:136,dvr,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:154,complete,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:82,irr,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:85,isDomain,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:89,finite,hf,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:92,natDeg_pos,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/PrecompleteBases/IsPrecompleteOfBasis.lean:96,inj,hf hg,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/StrongApproximation/LocGen.lean:368,norm_zero_of_not_unit,hσ hfix,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/StrongApproximation/LocGen.lean:373,gp,hσ hfix,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/TaylorDiscriminants/WickVanishing/GaugeRatio.lean:42,either,hunit,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/TaylorDiscriminants/WickVanishing/GaugeRatio.lean:60,cc_cc,hunit hcc,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/TaylorDiscriminants/WickVanishing/GaugeRatio.lean:71,pair_index,hunit hcc,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/TaylorDiscriminants/WickVanishing/KillAddFin.lean:122,D_zero,hadd,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/TaylorDiscriminants/WickVanishing/KillAddFin.lean:126,D_list_sum,hadd,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/DiscreteSeries/CasimirCoefficients/GelfandGA.lean:119,contDiffOn_param_nat,hc hU hΩ hUΩ,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/DiscreteSeries/CasimirCoefficients/GelfandGA.lean:142,contDiffOn_param,hc hU hΩ hUΩ,,0
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/SqIntA.lean:150,memLp_of_ne,hR,,1
+rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/DiscreteSeries/MultiplicityOne/StReps.lean:82,sum_two,hk,,0

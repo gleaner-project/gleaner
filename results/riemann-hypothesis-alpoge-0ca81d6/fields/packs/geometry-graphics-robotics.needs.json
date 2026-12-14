@@ -1,0 +1,571 @@
+{
+ "field": "geometry-graphics-robotics",
+ "name": "Computational geometry, computer graphics and robotics",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in geometry-graphics-robotics.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 11,
+  "results": []
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 13,
+   "no match found": 16
+  },
+  "one_model_is_enough": {
+   "lemma only": 14,
+   "special case": 7,
+   "no match found": 8
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Convexity and Polytopes",
+   "text": "If a point x in R^d lies in the convex hull of a set S, then x can be written as a convex combination of at most d + 1 points in S.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A2",
+   "area": "Convexity and Polytopes",
+   "text": "If F is a finite family of at least d + 1 convex subsets of R^d such that every d + 1 members of F have a nonempty intersection, then all members of F have a nonempty intersection.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A3",
+   "area": "Convexity and Polytopes",
+   "text": "Any set of d + 2 points in R^d can be partitioned into two disjoint subsets whose convex hulls intersect (Radon's theorem).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A4",
+   "area": "Convexity and Polytopes",
+   "text": "If A and B are two disjoint nonempty convex subsets of R^d, then there exists a nonzero vector v in R^d and a real number c such that v . x <= c <= v . y for all x in A and y in B.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A5",
+   "area": "Convexity and Polytopes",
+   "text": "Every nonempty compact convex subset of R^d is the convex hull of its extreme points.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "A6",
+   "area": "Convexity and Polytopes",
+   "text": "A finite simple graph is the 1-skeleton of a 3-dimensional convex polyhedron if and only if it is planar and 3-vertex-connected.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A7",
+   "area": "Convexity and Polytopes",
+   "text": "The 1-skeleton of any d-dimensional convex polytope is d-vertex-connected (Balinski's theorem).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A8",
+   "area": "Convexity and Polytopes",
+   "text": "For any two nonempty compact subsets A and B of R^d, the d-th root of the Lebesgue measure of their Minkowski sum A + B is at least the sum of the d-th roots of the Lebesgue measures of A and B.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B1",
+   "area": "Arrangements and Incidence",
+   "text": "For n points and m lines in R^2, the number of incidences is O(n^(2/3) m^(2/3) + n + m) (Szemerédi–Trotter).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B2",
+   "area": "Arrangements and Incidence",
+   "text": "For any finite set of points in the Euclidean plane R^2 that are not all collinear, there exists a line that passes through exactly two of the points.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B3",
+   "area": "Arrangements and Incidence",
+   "text": "There exist positive constants c1 and c2 such that for any finite set S of n points in R^2, either there is a line containing at least c1 * n points of S, or the number of distinct lines determined by pairs of points in S is at least c2 * n^2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B4",
+   "area": "Arrangements and Incidence",
+   "text": "For every integer m >= 3, there exists an integer N such that any set of at least N points in general position in the plane contains m points that form the vertices of a convex m-gon.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B5",
+   "area": "Arrangements and Incidence",
+   "text": "For any connected planar graph embedded in the plane with V vertices, E edges, and F faces including the outer face, V - E + F = 2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C1",
+   "area": "Rotations and Rigid Motions",
+   "text": "In 3-dimensional Euclidean space, any displacement of a rigid body such that a point on the rigid body remains fixed is equivalent to a single rotation about some axis that runs through the fixed point.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C2",
+   "area": "Rotations and Rigid Motions",
+   "text": "For a vector v in R^3, a unit axis vector k in R^3, and an angle theta, the rotated vector v_rot is given by v_rot = v cos(theta) + (k x v) sin(theta) + k (k . v) (1 - cos(theta)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C3",
+   "area": "Rotations and Rigid Motions",
+   "text": "Every orientation-preserving rigid displacement in R^3 is a screw motion: rotation about a line followed by translation along that line (Chasles).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C5",
+   "area": "Rotations and Rigid Motions",
+   "text": "The group of unit quaternions S^3 is a 2-to-1 covering group of the special orthogonal group SO(3), with antipodal quaternions q and -q mapping to the same rotation matrix.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D1",
+   "area": "Projective Geometry",
+   "text": "In a projective plane over a field (or any Desarguesian plane), two triangles are perspective from a point iff perspective from a line (Desargues).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D2",
+   "area": "Projective Geometry",
+   "text": "In a projective plane over a field, if the six vertices of a hexagon lie alternately on two lines, the three intersection points of opposite sides are collinear (Pappus).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D3",
+   "area": "Projective Geometry",
+   "text": "For any four distinct collinear points in the projective line RP^1, their cross-ratio is invariant under all projective transformations.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E1",
+   "area": "Kinematics on Lie Groups",
+   "text": "The exponential map from the Lie algebra so(3) of 3x3 skew-symmetric matrices to the special orthogonal group SO(3) is surjective.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "E2",
+   "area": "Kinematics on Lie Groups",
+   "text": "The exponential map from the Lie algebra se(3) of twists to the special Euclidean group SE(3) of rigid-body motions is surjective.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E3",
+   "area": "Kinematics on Lie Groups",
+   "text": "For any rigid-body transformation g in SE(3) and any twist xi_hat in se(3), the adjoint map Ad_g(xi_hat) = g xi_hat g^(-1) maps se(3) to se(3) and relates spatial and body velocities.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The first claim, that conjugation by g maps se(3) into se(3), is correct. The second claim, that Ad_g 'relates spatial and body velocities', is too vague to check: it does not say which g (the current configuration g_st(t) of the body frame relative to the spatial frame) or in what direction the map goes (body to spatial).",
+    "precise_statement": "For any g in SE(3) and xi_hat in se(3), g xi_hat g^(-1) lies in se(3); in twist coordinates, Ad_g = [[R, p_hat R],[0, R]] for g = (p, R). If g_st(t) is the configuration of a rigid body, with spatial velocity V^s_hat = g_st_dot g_st^(-1) and body velocity V^b_hat = g_st^(-1) g_st_dot, then V^s = Ad_{g_st} V^b."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E4",
+   "area": "Kinematics on Lie Groups",
+   "text": "For X, Y sufficiently small in the Lie algebra of a matrix Lie group, exp(X)exp(Y)=exp(Z) with Z given by the convergent Baker–Campbell–Hausdorff series of nested brackets.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R1",
+   "area": "Rodrigues and quaternion rotation",
+   "text": "The rotation matrix of axis k and angle theta is exp(theta K)=I+sin(theta)K+(1-cos(theta))K^2, where K is the skew matrix of k.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The closed form (Rodrigues' formula) holds only when k is a unit vector, and the statement does not require this. For a non-unit k, exp(θK) is a rotation by angle θ‖k‖, and the right-hand side is generally not even a rotation matrix.",
+    "precise_statement": "Let k ∈ R^3 be a unit vector (‖k‖=1) and K its skew-symmetric matrix (Kv = k × v). Then the rotation by angle θ about the axis k is exp(θK) = I + sin(θ)K + (1-cos(θ))K^2."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R2",
+   "area": "Euler characteristic of polytopes",
+   "text": "For a 3-polytope, V - E + F = 2; in general the Euler–Poincaré relation holds.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The first clause (V − E + F = 2 for a convex 3-polytope) is correct. The second clause, 'in general the Euler–Poincaré relation holds', never states the relation or says what 'in general' covers, so it cannot be checked and bundles a second theorem into the statement.",
+    "precise_statement": "For a convex 3-polytope with V vertices, E edges and F facets, V − E + F = 2. More generally, for a convex d-polytope with f_i faces of dimension i, the Euler–Poincaré relation is f_0 − f_1 + f_2 − ... + (−1)^{d−1} f_{d−1} = 1 − (−1)^d."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R3",
+   "area": "Upper bound theorem",
+   "text": "A d-polytope with n vertices has O(n^floor(d/2)) faces, with equality for cyclic polytopes.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "\"Equality\" with an O-bound has no meaning, so the extremal part of the Upper Bound Theorem is not actually stated. The bound also needs d to be held fixed, since the constant hidden in O depends on d.",
+    "precise_statement": "(Upper Bound Theorem, McMullen) For every d-polytope P with n vertices and every k, f_k(P) ≤ f_k(C_d(n)), where C_d(n) is the cyclic d-polytope with n vertices. Consequently, for fixed d, the total number of faces of P is O(n^⌊d/2⌋), and cyclic polytopes attain this order, Θ(n^⌊d/2⌋)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R4",
+   "area": "Zone theorem",
+   "text": "The zone of a line in an arrangement of n lines in the plane has complexity O(n).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R5",
+   "area": "Delaunay and Voronoi duality",
+   "text": "The Delaunay triangulation is the projection of the lower convex hull of points lifted to the paraboloid.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the general-position hypothesis that no four points are cocircular. Without it, the projected lower hull can have non-triangular faces, so it is the Delaunay subdivision, not a triangulation. The lifting map z = x^2 + y^2 and the need for non-collinear points are also left implicit.",
+    "precise_statement": "Let P be a finite set of points in the plane, not all collinear, and lift each p = (x, y) to p' = (x, y, x^2 + y^2) on the paraboloid. The vertical projection of the faces of the lower convex hull of the lifted points is the Delaunay subdivision of P. If no four points of P are cocircular, this subdivision is a triangulation and is the unique Delaunay triangulation of P; otherwise the Delaunay triangulations of P are exactly the triangulations that refine it."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  }
+ ]
+}

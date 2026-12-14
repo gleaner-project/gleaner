@@ -1,0 +1,48 @@
+[
+ {
+  "step": "list: declarations",
+  "units_in": 536,
+  "processed": 536,
+  "not_processed": {},
+  "tool": "gleaner_core.py with carry_cost_from_graph.py",
+  "cost_usd": 0,
+  "time": "0 s for the whole of step 1",
+  "date": "2026-12-08"
+ },
+ {
+  "step": "list: statement sets",
+  "units_in": 536,
+  "processed": 536,
+  "not_processed": {
+   "more than 3000 members": 0
+  },
+  "tool": "gleaner_core.py with carry_cost_from_graph.py",
+  "cost_usd": 0,
+  "time": "0 s for the whole of step 1",
+  "date": "2026-12-08"
+ },
+ {
+  "step": "list: proof sets",
+  "units_in": 536,
+  "processed": 536,
+  "not_processed": {
+   "more than 3000 members": 0
+  },
+  "tool": "gleaner_core.py with carry_cost_from_graph.py",
+  "cost_usd": 0,
+  "time": "0 s for the whole of step 1",
+  "date": "2026-12-08"
+ },
+ {
+  "step": "list: groups",
+  "units_in": 536,
+  "processed": 224,
+  "not_processed": {
+   "standalone, or a statement set that is not enumerated or has more than 30 members": 312
+  },
+  "tool": "gleaner_core.py with carry_cost_from_graph.py",
+  "cost_usd": 0,
+  "time": "0 s for the whole of step 1",
+  "date": "2026-12-08"
+ }
+]

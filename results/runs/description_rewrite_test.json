@@ -1,0 +1,31 @@
+{
+ "concept": {
+  "n": 100,
+  "old_not_faithful": 45,
+  "old_only_not_self_contained": 55,
+  "new_passes_both": 37,
+  "new_faithful": 73,
+  "fixed_among_not_faithful": 20,
+  "fixed_among_only_not_self_contained": 17,
+  "old_passes_on_second_check": 13,
+  "cost_write": 0.0294,
+  "cost_check": 0.0315,
+  "mean_words_old": 79.4,
+  "mean_words_new": 79.7
+ },
+ "card": {
+  "n": 100,
+  "old_not_faithful": 27,
+  "old_only_not_self_contained": 73,
+  "new_passes_both": 39,
+  "new_faithful": 72,
+  "fixed_among_not_faithful": 8,
+  "fixed_among_only_not_self_contained": 31,
+  "old_passes_on_second_check": 24,
+  "cost_write": 0.015,
+  "cost_check": 0.0119,
+  "mean_words_old": 75.5,
+  "mean_words_new": 81.7
+ },
+ "what": "100 concept descriptions and 100 card descriptions drawn at random from those that failed the check, checked again unchanged and rewritten once with the objection of the check. Costs in US dollars."
+}

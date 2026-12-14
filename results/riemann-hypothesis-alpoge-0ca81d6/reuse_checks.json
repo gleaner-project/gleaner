@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-10",
+ "what": "Sample checks that a theorem with proof_standalone true can be used on its own. Run with the Lean compiler; no model is used.",
+ "compile_alone": {
+  "what": "theorems drawn uniformly from the cards with proof_standalone true (seed 20261210); each is compiled with its own proof and with the statements of its own file only",
+  "sample": 300,
+  "compile": 300,
+  "use_sorry": 0
+ },
+ "take_out_first_sample": {
+  "what": "scripts/gleaner_take.py on the theorems above and on 200 files drawn uniformly (seed 20261211); the script was corrected on this sample, so it is not an estimate",
+  "theorems_taken_one_by_one": 300,
+  "of_these_compile": 300,
+  "files_taken_whole": 200,
+  "theorems_in_these_files": 500,
+  "files_that_compile": 200
+ },
+ "take_out": {
+  "what": "scripts/gleaner_take.py on a sample drawn after the script was corrected, disjoint from the first: 300 theorems (seed 20261212) taken one by one, and 200 files (seed 20261213) each taken with all its theorems that have proof_standalone true. A take counts as compiling when the file the script writes has no error, uses no sorry and holds every theorem asked for",
+  "theorems_taken_one_by_one": 300,
+  "of_these_compile": 299,
+  "files_taken_whole": 200,
+  "theorems_in_these_files": 561,
+  "files_that_compile": 200,
+  "failures": [
+   {
+    "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPowEqOfIntegers.lean",
+    "line": 1317,
+    "error": "a rewrite step of the proof fails after the theorem is taken out; cause not investigated"
+   }
+  ]
+ }
+}

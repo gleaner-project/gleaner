@@ -1,0 +1,616 @@
+{
+ "field": "statistics",
+ "name": "Statistics",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in statistics.route.jsonl.",
+  "named_by_both_models": {
+   "result": 2,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 4,
+  "results": [
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "Literature assumptions imply resolution of singularities in characteristic zero",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Algebraic statistics and singular model selection (e.g., singular BIC, real log canonical thresholds) rely on resolution of singularities for asymptotics of marginal likelihoods. | gpt-6.2-sol: Singular Bayesian asymptotics use resolution of singularities to derive marginal likelihood expansions when standard regularity assumptions fail.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 6 steps from the main theorem",
+    "theorem_of_the_proof": "UpperTheory.LiteratureTheorems.resolution_char_zero_of_literature",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 6,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "Literature statements imply principalisation with normal crossings in characteristic zero",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Algebraic statistics uses resolution to normal crossings to compute learning coefficients and asymptotics of marginal likelihoods in singular models (e.g., singular BIC). | gpt-6.2-sol: Singular Bayesian asymptotics use normal-crossings principalisation to compute real log canonical thresholds that govern marginal likelihoods.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 6 steps from the main theorem",
+    "theorem_of_the_proof": "UpperTheory.LiteratureTheorems.principalisation_char_zero_of_literature",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 7,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 20,
+   "no match found": 10
+  },
+  "one_model_is_enough": {
+   "special case": 6,
+   "lemma only": 19,
+   "no match found": 5
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Point Estimation",
+   "text": "Under regularity conditions on a parametric family of densities f(x; theta) allowing differentiation under the integral sign, the variance of any unbiased estimator T(X) of g(theta) is at least [g'(theta)]^2 / I(theta), where I(theta) is the Fisher information.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A2",
+   "area": "Point Estimation",
+   "text": "If T(X) is a sufficient statistic for theta and U(X) is an unbiased estimator of g(theta) with finite variance, then the conditional expectation E[U(X) | T(X)] is an unbiased estimator of g(theta) with variance less than or equal to Var(U(X)).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A3",
+   "area": "Point Estimation",
+   "text": "If T is complete sufficient and g(theta) has an unbiased estimator U with finite variance, then E[U|T] is the unique UMVUE of g(theta) (Lehmann-Scheffé).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A4",
+   "area": "Point Estimation",
+   "text": "In a linear model Y = X beta + epsilon where E[epsilon] = 0, Cov(epsilon) = sigma^2 I, and X has full column rank, the ordinary least squares estimator of c^T beta has the minimum variance among all linear unbiased estimators.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A5",
+   "area": "Point Estimation",
+   "text": "Under regularity conditions on an i.i.d. parametric model f(x; theta) including identifiability, smoothness, and positive Fisher information I(theta_0), the maximum likelihood estimator theta_hat_n is consistent and sqrt(n)(theta_hat_n - theta_0) converges in distribution to N(0, I(theta_0)^(-1)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B1",
+   "area": "Hypothesis Testing",
+   "text": "Neyman-Pearson: a likelihood ratio test with size exactly alpha (rejecting when ratio > k, accepting when < k, randomizing on the boundary if needed) is most powerful among all tests of level at most alpha.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says the setting is a simple null P0 versus a simple alternative P1, and it never defines \"ratio\" as p1(x)/p0(x). For composite hypotheses the \"likelihood ratio\" is not defined, so the lemma cannot be applied as written.",
+    "precise_statement": "Let P0 and P1 have densities p0 and p1 with respect to a common measure, and test H0: P0 against the simple alternative H1: P1. Any test φ with E_{P0}φ = α and, for some constant k ≥ 0, φ(x) = 1 when p1(x) > k p0(x) and φ(x) = 0 when p1(x) < k p0(x) (any value on the boundary) is most powerful among all tests with E_{P0}φ ≤ α. Such a test exists for every α in [0,1]."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B2",
+   "area": "Hypothesis Testing",
+   "text": "For a family of densities with a monotone likelihood ratio in a statistic T(X), the test that rejects H0: theta <= theta_0 in favor of H1: theta > theta_0 when T(X) > c (with randomization at c if needed) is uniformly most powerful at its size.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B3",
+   "area": "Hypothesis Testing",
+   "text": "Under regularity conditions on a nested parametric model, if the true parameter lies in the null hypothesis of dimension r within a full parameter space of dimension p, then twice the log-likelihood ratio statistic converges in distribution to chi-squared with p - r degrees of freedom.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B4",
+   "area": "Hypothesis Testing",
+   "text": "If X_1, ..., X_n are i.i.d. N(mu, sigma^2), then sqrt(n)(X_bar - mu) / S, where X_bar is the sample mean and S^2 is the sample variance with denominator n - 1, follows a Student's t-distribution with n - 1 degrees of freedom.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B5",
+   "area": "Hypothesis Testing",
+   "text": "Cochran's theorem: if Z ~ N(0, I_n), Z^T Z = sum Z^T A_i Z and the ranks of the symmetric A_i sum to n, then the forms are independent and each is chi-squared with rank(A_i) degrees of freedom.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C1",
+   "area": "Limit Theorems",
+   "text": "If X_1, X_2, ... are i.i.d. random variables, then the sample mean (X_1 + ... + X_n) / n converges almost surely to a finite constant mu if and only if E[|X_1|] < infinity, in which case mu = E[X_1].",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C2",
+   "area": "Limit Theorems",
+   "text": "If X_1, X_2, ... are i.i.d. random variables with finite mean mu and finite positive variance sigma^2, then sqrt(n)(X_bar_n - mu) / sigma converges in distribution to the standard normal distribution N(0, 1).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C3",
+   "area": "Limit Theorems",
+   "text": "If X_n converges in distribution to X and Y_n converges in probability to a constant c, then X_n + Y_n converges in distribution to X + c and X_n Y_n converges in distribution to c X.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C4",
+   "area": "Limit Theorems",
+   "text": "If sqrt(n)(X_n - theta) converges in distribution to N(0, Sigma) and g is differentiable at theta with Jacobian Dg(theta), then sqrt(n)(g(X_n) - g(theta)) converges in distribution to N(0, Dg(theta) Sigma Dg(theta)^T).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C5",
+   "area": "Limit Theorems",
+   "text": "For i.i.d. real-valued random variables X_1, ..., X_n with cumulative distribution function F, the empirical distribution function F_n converges uniformly to F almost surely, meaning sup_x |F_n(x) - F(x)| converges to 0 almost surely.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D1",
+   "area": "Exponential Families",
+   "text": "In a natural exponential family with density h(x) exp(eta^T T(x) - A(eta)), if eta is in the interior of the natural parameter space, then A(eta) is infinitely differentiable, E[T(X)] = grad A(eta), and Cov(T(X)) = Hess A(eta).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "D2",
+   "area": "Exponential Families",
+   "text": "In a full-rank natural exponential family with density h(x) exp(eta^T T(x) - A(eta)), if the natural parameter space contains a non-empty open set, then T(X) is a complete sufficient statistic for eta.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "D3",
+   "area": "Exponential Families",
+   "text": "Fisher-Neyman factorization: for a dominated family, T is sufficient iff f(x;theta) = g(T(x);theta) h(x) a.e. with nonnegative g, h.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D4",
+   "area": "Exponential Families",
+   "text": "Pitman-Koopman-Darmois: for i.i.d. samples with support not depending on theta, if a sufficient statistic of bounded dimension exists for all sample sizes n, and regularity (e.g. differentiability) holds, the family is exponential.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The phrase \"regularity (e.g. differentiability) holds\" does not say what must be regular, and the theorem depends entirely on that condition. Without continuity or smoothness of the sufficient statistic and of the density, it fails. A measurable bijection from R^n to R makes the whole sample a one-dimensional sufficient statistic for any family, and discrete families likewise admit one-dimensional sufficient statistics.",
+    "precise_statement": "Let X_1,...,X_n be i.i.d. with Lebesgue density f(x;θ) on an interval of R that does not depend on θ, with f positive and continuously differentiable in x on that support. Suppose that for every n (or for some n ≥ k+1) there is a sufficient statistic T_n: R^n → R^k that is continuously differentiable (or continuous) and has fixed dimension k < n. Then f(x;θ) = h(x) c(θ) exp(Σ_{j≤k} η_j(θ) t_j(x)), i.e. the family is a k-parameter exponential family."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "D5",
+   "area": "Exponential Families",
+   "text": "For a natural exponential family, the log-likelihood function is concave in the natural parameter eta, and strictly concave if the family is minimal.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E1",
+   "area": "Bayesian Inference",
+   "text": "Given a prior density pi(theta) and a likelihood f(x | theta), if the marginal density m(x) = integral f(x | theta) pi(theta) d theta is positive and finite, then the posterior density is pi(theta | x) = f(x | theta) pi(theta) / m(x).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E2",
+   "area": "Bayesian Inference",
+   "text": "Under regularity conditions on a smooth, identifiable parametric model and a prior with positive continuous density at the true parameter theta_0, the posterior distribution converges in total variation distance to N(theta_hat_n, (n I(theta_0))^(-1)) in probability.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This is the Bernstein–von Mises theorem, but the statement leaves the hypotheses as unspecified \"regularity conditions\" and never defines theta_hat_n (it must be an efficient estimator such as the MLE) or I(theta_0) (the Fisher information, which must be nonsingular). It also leaves out the requirement that theta_0 be an interior point of the parameter space.",
+    "precise_statement": "Let X_1,...,X_n be i.i.d. from a model {P_theta: theta in Theta ⊂ R^k} that is differentiable in quadratic mean at an interior point theta_0, with nonsingular Fisher information I(theta_0). Suppose that for every epsilon>0 there are tests phi_n with P_{theta_0}^n phi_n → 0 and sup_{||theta-theta_0||≥epsilon} P_theta^n(1-phi_n) → 0, and that the prior has a density continuous and positive in a neighborhood of theta_0. Then for any efficient estimator theta_hat_n (e.g. a consistent, asymptotically efficient MLE), the total variation distance between the posterior and N(theta_hat_n, (n I(theta_0))^{-1}) tends to 0 in P_{theta_0}-probability."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "E3",
+   "area": "Bayesian Inference",
+   "text": "Doob's theorem: for a prior pi and identifiable model on a nice (Polish) parameter space, the posterior is consistent at pi-almost every parameter value.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out hypotheses the theorem relies on. It does not say the observations are i.i.d. from P_θ, it does not require the sample space to be standard Borel, and it does not require θ ↦ P_θ(A) to be measurable. The word \"nice\" is vague, and \"consistent\" is not specified (the theorem gives strong consistency for the weak topology on Θ).",
+    "precise_statement": "Let (𝔛, 𝒳) be a standard Borel sample space and Θ a Borel subset of a Polish space. Let θ ↦ P_θ(A) be Borel measurable for every A ∈ 𝒳, and let θ ↦ P_θ be one-to-one. Then for every prior Π on Θ, with X_1, …, X_n | θ i.i.d. P_θ and θ ~ Π, the posterior Π(· | X_1, …, X_n) is strongly consistent at θ for Π-almost every θ."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E4",
+   "area": "Bayesian Inference",
+   "text": "For a natural exponential family f(x | eta) = h(x) exp(eta^T T(x) - A(eta)), the family of priors proportional to exp(eta^T tau_0 - n_0 A(eta)) is conjugate, meaning the posterior belongs to the same family with updated hyperparameters tau_0 + sum T(x_i) and n_0 + n.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never introduces x_1, ..., x_n or n; the update rule holds only if these are an i.i.d. sample from f(x | eta). It also omits the conditions on (tau_0, n_0) under which these priors are proper, namely n_0 > 0 and tau_0/n_0 in the interior of the convex hull of the support of T, which Robert states.",
+    "precise_statement": "Let x_1, ..., x_n be i.i.d. from the exponential family f(x | eta) = h(x) exp(eta^T T(x) - A(eta)), with natural parameter space N. The priors pi(eta | tau_0, n_0) proportional to exp(eta^T tau_0 - n_0 A(eta)) on N form a conjugate family: the posterior is pi(eta | tau_0 + sum_{i=1}^n T(x_i), n_0 + n). These priors are proper when n_0 > 0 and tau_0/n_0 lies in the interior of the convex hull of the support of T, and properness is then preserved by the update."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E5",
+   "area": "Bayesian Inference",
+   "text": "Under strictly convex loss, a Bayes estimator that is unique (a.s. under the marginal) is admissible; the proof needs finite Bayes risk.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Uniqueness only almost surely under the marginal distribution is not enough. If the marginal does not dominate every P_θ, a Bayes estimator can be changed on a set that is null under the marginal but not null under some P_θ, and the changed version can dominate it. The finite Bayes risk hypothesis is also only mentioned as a remark about the proof instead of being stated as an assumption.",
+    "precise_statement": "If, for a given prior, the Bayes estimator δ_Λ has finite Bayes risk and is unique, then δ_Λ is admissible (Lehmann–Casella Thm 5.2.4). Here unique means any other Bayes estimator agrees with δ_Λ except on a set N with P_θ(N)=0 for all θ. Under strictly convex loss with finite Bayes risk the Bayes estimator is unique a.s. under the marginal, and this gives admissibility when the marginal-null sets are P_θ-null for every θ, for example when the P_θ are mutually absolutely continuous."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R1",
+   "area": "Rao-Blackwell strictness",
+   "text": "Under strictly convex loss, Rao-Blackwellization strictly improves any non-function-of-T estimator.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says what T is. It must be a sufficient statistic; otherwise E[δ|T] can depend on θ and is not an estimator. The strict improvement also needs δ to have finite risk: if both risks are infinite, the strict inequality fails.",
+    "precise_statement": "Let T be sufficient for the family {P_θ}, let δ be an estimator with E_θ|δ| < ∞ and finite risk R(θ,δ), and let L(θ,d) be strictly convex in d. Then η(T) = E[δ(X)|T] satisfies R(θ,η) < R(θ,δ) unless δ(X) = η(T) with P_θ-probability 1."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R2",
+   "area": "Basu's theorem",
+   "text": "A complete sufficient statistic is independent of every ancillary statistic.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R3",
+   "area": "Wilks, Wald, Score",
+   "text": "Wald and score tests are asymptotically equivalent to the LRT, with chi-squared limits under the null.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement gives none of the hypotheses the result needs: a regular parametric model (e.g., differentiable in quadratic mean with nonsingular Fisher information), an interior true parameter, a smooth null hypothesis, and consistent estimators. It also leaves the degrees of freedom of the chi-squared limit and the meaning of 'asymptotically equivalent' unspecified. When regularity fails, for example with a parameter on the boundary, the limits are mixtures of chi-squared distributions instead.",
+    "precise_statement": "Let X_1,...,X_n be i.i.d. from a model {P_θ: θ ∈ Θ ⊂ R^k} that is differentiable in quadratic mean at an interior point θ_0 with nonsingular Fisher information, and consider testing H_0: θ ∈ Θ_0, where Θ_0 is a smooth (locally linear) submanifold of dimension k−r containing θ_0, using consistent (restricted and unrestricted) MLEs. Then under θ_0 the likelihood-ratio, Wald and score statistics differ by o_P(1), and each converges in distribution to χ²_r, where r = k − dim Θ_0."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R4",
+   "area": "Cramér-Wold, Slutsky",
+   "text": "Convergence in distribution of random vectors follows from convergence of all linear combinations (Cramér-Wold device).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not say what mode of convergence the linear combinations satisfy or what their limits are, so it cannot be checked as written. The Cramér–Wold device requires that t·X_n converge in distribution to t·X for every t in R^k, for one fixed random vector X; the conclusion is then X_n ⇒ X.",
+    "precise_statement": "Let X_n and X be random vectors in R^k. Then X_n ⇒ X (convergence in distribution) if and only if t·X_n ⇒ t·X for every t ∈ R^k (Cramér–Wold device)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R5",
+   "area": "Minimax and Bayes",
+   "text": "A Bayes estimator with constant risk is minimax; the Stein phenomenon shows the sample mean is inadmissible in dimension at least 3.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement joins two unrelated facts. The second, Stein's inadmissibility result, is given without its hypotheses: a single observation (or the mean of observations) from N_p(θ, σ²I) with known covariance, under sum-of-squared-error loss, with p ≥ 3. The first fact also needs 'Bayes' to mean Bayes with respect to a proper prior.",
+    "precise_statement": "(1) If δ is the Bayes estimator with respect to a proper prior Λ and the risk R(θ, δ) is constant in θ, then δ is minimax. (2) Separately: if X ~ N_p(θ, I) and the loss is squared error ||d − θ||², then for p ≥ 3 the estimator X is inadmissible, being dominated for example by the James–Stein estimator (1 − (p−2)/||X||²)X."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  }
+ ]
+}

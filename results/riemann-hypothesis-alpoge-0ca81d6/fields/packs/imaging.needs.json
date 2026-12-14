@@ -1,0 +1,576 @@
+{
+ "field": "imaging",
+ "name": "Image processing and tomography",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in imaging.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 4,
+  "results": []
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 14,
+   "no match found": 14,
+   "full statement": 1,
+   "special case": 1
+  },
+  "one_model_is_enough": {
+   "special case": 8,
+   "lemma only": 19,
+   "full statement": 1,
+   "no match found": 2
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Radon transform and tomography",
+   "text": "Fourier slice theorem: for any integrable function f on R^2, the one-dimensional Fourier transform of its Radon transform R f(theta, s) with respect to s equals the two-dimensional Fourier transform of f evaluated along the ray omega theta.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The plain equality holds only for some normalizations of the Fourier transform, such as e^{-2πi x·ξ}, and the statement fixes none. Under Natterer's convention, f^(ξ) = (2π)^{-n/2}∫e^{-ix·ξ}f(x)dx, there is a factor (2π)^{1/2} in R^2. The frequency variable ω and the meaning of θ (a unit vector in S^1) are also not defined.",
+    "precise_statement": "Let f ∈ L^1(R^2), θ ∈ S^1, and Rf(θ,s) = ∫_{x·θ=s} f. Then Rf(θ,·) ∈ L^1(R) for each θ. With Natterer's normalization f^(ξ) = (2π)^{-n/2}∫e^{-ix·ξ}f(x)dx in each dimension, (Rf(θ,·))^(ω) = (2π)^{1/2} f^(ωθ) for all ω ∈ R. With the convention ∫e^{-2πi x·ξ}f(x)dx, the identity holds with no constant."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A2",
+   "area": "Radon transform and tomography",
+   "text": "For Schwartz f on R^2, f = (1/(4 pi)) R^*( (Rf * F^{-1}|omega|) ) in the convention with e^{-i s omega} (constant depends on Fourier convention; in R^n it is 1/2 (2pi)^{1-n}).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The constant 1/(4π) holds only for the non-unitary convention ĝ(ω)=∫g(s)e^{-isω}ds, F^{-1}h=(1/2π)∫h e^{isω}dω, and with R^* integrating over all of S^1. The phrase \"the convention with e^{-isω}\" does not fix that normalization; a unitary convention changes the factor by √(2π). The remark that the constant is 1/2(2π)^{1-n} in R^n silently needs the filter |ω| to become |ω|^{n-1}.",
+    "precise_statement": "Let f be Schwartz on R^n, (Rf)(θ,s)=∫_{x·θ=s} f, and (R^*g)(x)=∫_{S^{n-1}} g(θ,x·θ)dθ. Then f = (1/2)(2π)^{1-n} R^* I^{1-n} Rf, where I^{1-n} acts in s as the Fourier multiplier |ω|^{n-1}. For n=2, with ĝ(ω)=∫g(s)e^{-isω}ds, this reads f = (1/(4π)) R^*(Rf *_s F^{-1}|ω|), where F^{-1}|ω| is a tempered distribution."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A3",
+   "area": "Radon transform and tomography",
+   "text": "Adjointness of the backprojection operator: for Schwartz functions f on R^n and g on S^{n-1} x R, the L^2 inner product of R f and g equals the L^2 inner product of f and the dual Radon transform R^* g.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A4",
+   "area": "Radon transform and tomography",
+   "text": "Helgason-Ludwig range theorem: a Schwartz function g(theta, s) on S^{n-1} x R is the Radon transform of a Schwartz function on R^n if and only if g(-theta, -s) = g(theta, s) and for each integer k >= 0, the integral of s^k g(theta, s) ds is a homogeneous polynomial of degree k in theta.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A5",
+   "area": "Radon transform and tomography",
+   "text": "If f is compactly supported and its Radon transform vanishes for all lines with directions in an open set, f need not vanish; uniqueness holds only under extra assumptions (e.g. f analytic or known support/ROI conditions); the limited-angle problem is severely ill-posed and non-unique in general.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "For compactly supported f the limited-angle data determine f uniquely, so both 'f need not vanish' and 'non-unique in general' are false. Only the severe ill-posedness part is true. By the Fourier slice theorem, R_θ f = 0 for θ in an open set S means \\\\hat f = 0 on an open cone, and \\\\hat f is entire by Paley–Wiener, so f = 0.",
+    "precise_statement": "If f ∈ L^1(R^n) (or a distribution) has compact support and (R f)(θ, s) = 0 for all s ∈ R and all θ in an open subset S of S^{n-1}, then f = 0. Thus limited-angle data determine a compactly supported f uniquely, but the reconstruction problem is severely ill-posed (unstable). Uniqueness can fail without compact support, for example for Schwartz functions whose Fourier transform vanishes on the cone over S."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A6",
+   "area": "Radon transform and tomography",
+   "text": "Sobolev continuity of the Radon transform: for any real s and any compactly supported smooth function f on the unit ball of R^n, the H^{s + (n-1)/2}(S^{n-1} x R) norm of R f is bounded above and below by positive constants times the H^s(R^n) norm of f.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "The norm H^{s+(n-1)/2}(S^{n-1} x R) on the cylinder is not defined. In Natterer it is a special norm that weights only the Fourier transform in the affine variable: ||g||^2 = ∫_{S^{n-1}}∫_R (1+σ^2)^{α}|ĝ(θ,σ)|^2 dσ dθ. The usual Sobolev norm on the manifold S^{n-1} x R would also measure smoothness in θ. The statement also leaves unsaid that the constants depend on s and n, and that the fixed bounded support is what makes the lower bound hold.",
+    "precise_statement": "Let Ω be the unit ball in R^n and define on Z = S^{n-1} x R the norm ||g||_{H^α(Z)}^2 = ∫_{S^{n-1}}∫_R (1+σ^2)^α |ĝ(θ,σ)|^2 dσ dθ, where ĝ is the Fourier transform in the second variable. Then for each real s there are constants 0 < c(s,n) ≤ C(s,n) such that c||f||_{H^s(R^n)} ≤ ||Rf||_{H^{s+(n-1)/2}(Z)} ≤ C||f||_{H^s(R^n)} for all f ∈ C_0^∞(Ω) (Natterer, Thm. II.5.1)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B1",
+   "area": "Sampling and signal representation",
+   "text": "Whittaker-Shannon-Kotelnikov sampling theorem: if f in L^2(R^n) has Fourier transform supported in [-pi/h, pi/h]^n, then f is continuous and equals the L^2-convergent series sum over k in Z^n of f(hk) times the product over j of sinc((x_j - h k_j)/h).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not define 'sinc' or fix the Fourier transform convention, and the claim is true only for one choice of each. It needs the normalized sinc(t) = sin(pi t)/(pi t) and the angular-frequency transform f^(omega) = ∫ f(x) e^{-i omega·x} dx; with the unnormalized sinc sin(t)/t, or with the e^{-2 pi i x·xi} convention (where support in [-pi/h, pi/h]^n means spacing h undersamples), the formula fails.",
+    "precise_statement": "Let f in L^2(R^n) have Fourier transform f^(omega) = ∫ f(x) e^{-i omega·x} dx supported in [-pi/h, pi/h]^n. Then f agrees a.e. with a continuous function, and f(x) = sum over k in Z^n of f(hk) prod_j sinc((x_j - h k_j)/h), where sinc(t) = sin(pi t)/(pi t). The series converges in L^2 and uniformly."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "B2",
+   "area": "Sampling and signal representation",
+   "text": "Poisson summation formula: for any Schwartz function f on R^n and any x in R^n, the sum over k in Z^n of f(x + k) equals the sum over m in Z^n of f_hat(m) exp(2 pi i m . x).",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "B3",
+   "area": "Sampling and signal representation",
+   "text": "Paley-Wiener theorem: an entire function F on C is the Fourier transform of an L^2(R) function supported in [-B, B] if and only if F restricted to R is in L^2(R) and |F(z)| <= C exp(B |z|) for all z in C.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "B4",
+   "area": "Sampling and signal representation",
+   "text": "Frame reconstruction: if {e_k} is a frame in a Hilbert space H with frame bounds 0 < A <= B < infinity, then the frame operator S f = sum_k <f, e_k> e_k is boundedly invertible and every f in H equals sum_k <f, S^{-1} e_k> e_k.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B5",
+   "area": "Sampling and signal representation",
+   "text": "Aliasing identity: for f in L^1(R) cap C(R) with f_hat in L^1(R) and h > 0, the discrete-time Fourier transform sum_{k in Z} f(hk) exp(-2 pi i h k xi) equals (1/h) sum_{m in Z} f_hat(xi + m/h) for almost every xi.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The hypotheses f, f̂ ∈ L^1 and f continuous do not make the left-hand series converge. The periodization (1/h)Σ_m f̂(ξ+m/h) is only an L^1 function on a period interval, and the samples f(hk) are, up to sign and normalization convention, its Fourier coefficients. The Fourier series of an L^1 periodic function can diverge almost everywhere (Kolmogorov), so the a.e. identity can fail; the hypothesis that makes Mallat's version work is missing.",
+    "precise_statement": "Let f ∈ L^1(R) ∩ C(R), h > 0, and assume in addition a decay condition such as |f(x)| + |f̂(x)| ≤ C(1+|x|)^{-1-ε} for some ε > 0 (or just Σ_k |f(hk)| < ∞, with f̂ ∈ L^1). Then for every ξ (respectively almost every ξ), Σ_{k∈Z} f(hk) e^{-2πihkξ} = (1/h) Σ_{m∈Z} f̂(ξ + m/h), with both series converging absolutely."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C1",
+   "area": "Inverse problems and regularisation",
+   "text": "Picard's theorem: for a compact linear operator K between Hilbert spaces with singular system (sigma_n, u_n, v_n), an element y lies in the range of K if and only if y is orthogonal to ker(K^*) and sum_n |<y, v_n>|^2 / sigma_n^2 < infinity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C2",
+   "area": "Inverse problems and regularisation",
+   "text": "Ill-posedness of compact operators: if K is a compact linear operator between infinite-dimensional Hilbert spaces whose range is not finite-dimensional, then its Moore-Penrose generalized inverse K^+ is unbounded.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C3",
+   "area": "Inverse problems and regularisation",
+   "text": "Tikhonov regularisation convergence: for a bounded linear operator K between Hilbert spaces and noisy data y^delta with ||y^delta - K x^+|| <= delta, the minimizer x_alpha^delta = (K^* K + alpha I)^{-1} K^* y^delta converges to K^+ y as delta -> 0 provided alpha(delta) -> 0 and delta^2 / alpha(delta) -> 0.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never defines x^+ or y. It also omits the hypothesis that the exact data y lie in D(K^+) = R(K) ⊕ R(K)^⊥, which is needed for K^+ y to make sense. It mixes K x^+ in the noise bound with K^+ y in the limit without saying that x^+ = K^+ y.",
+    "precise_statement": "Let K: X → Y be a bounded linear operator between Hilbert spaces, let y ∈ D(K^+) with x^+ = K^+ y, and let y^δ satisfy ||y^δ − y|| ≤ δ. If α(δ) → 0 and δ²/α(δ) → 0 as δ → 0, then x_{α(δ)}^δ = (K^*K + α(δ) I)^{-1} K^* y^δ converges to x^+ in X."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C4",
+   "area": "Inverse problems and regularisation",
+   "text": "For bounded K with y in D(K^+), y^delta with ||y^delta - y|| <= delta < ||y^delta||, tau>1, choose alpha with ||K x_alpha^delta - y^delta|| = tau delta; then x_alpha^delta -> K^+ y as delta -> 0 (K with dense range or tau delta in suitable range).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The hedge \"K with dense range or tau delta in suitable range\" is too vague to check. The hypotheses are also misstated: existence of alpha needs tau·delta < ||y^delta||, not delta < ||y^delta||. And for y in D(K^+) but not in R(K) (non-dense range), the residual stays at least about ||Qy|| > 0, so no alpha satisfies the equation for small delta.",
+    "precise_statement": "Let K: X -> Y be bounded linear between Hilbert spaces, y in R(K), ||y^delta - y|| <= delta, tau >= 1 and tau·delta < ||y^delta||, and x_alpha^delta = (K*K + alpha I)^{-1} K* y^delta. Then there is a unique alpha = alpha(delta) > 0 with ||K x_alpha^delta - y^delta|| = tau·delta, and x_{alpha(delta)}^delta -> K^+ y as delta -> 0."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C5",
+   "area": "Inverse problems and regularisation",
+   "text": "For bounded K with ||K|| < 1 (or step size in (0, 2/||K||^2)), and y in D(K^+), Landweber iterates from x_0=0 converge to K^+ y.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C6",
+   "area": "Inverse problems and regularisation",
+   "text": "Holder convergence rates under source conditions: if x^+ = K^+ y lies in the range of (K^* K)^mu for some 0 < mu <= 1, then Tikhonov regularisation with alpha ~ delta^{2/(2 mu + 1)} satisfies ||x_alpha^delta - x^+|| <= C delta^{2 mu / (2 mu + 1)}.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The rate and the parameter choice are the standard ones from Engl–Hanke–Neubauer, but the statement never sets up the problem. It does not say K is a bounded linear operator between Hilbert spaces with y in D(K^+). It does not state the noise model ||y^delta − y|| <= delta, which defines delta and without which no bound holds. It also does not define x_alpha^delta as the Tikhonov solution computed from y^delta.",
+    "precise_statement": "Let K: X → Y be a bounded linear operator between Hilbert spaces, y ∈ D(K^+), and ||y^delta − y|| <= delta, with x_alpha^delta = (K^*K + alpha I)^{-1} K^* y^delta. If x^+ = K^+ y = (K^*K)^mu w for some w ∈ X and 0 < mu <= 1, then the choice alpha ~ (delta/||w||)^{2/(2mu+1)} gives ||x_alpha^delta − x^+|| <= C ||w||^{1/(2mu+1)} delta^{2mu/(2mu+1)}, with C independent of delta and w."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "D1",
+   "area": "Variational methods and PDEs",
+   "text": "Existence and uniqueness for Rudin-Osher-Fatemi denoising: for any f in L^2(Omega) on a bounded Lipschitz domain Omega, the functional J(u) = (1/2) ||u - f||_{L^2}^2 + lambda TV(u) with lambda > 0 has a unique minimizer in BV(Omega) cap L^2(Omega).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "D2",
+   "area": "Variational methods and PDEs",
+   "text": "Coarea formula for BV functions: for any u in BV(Omega) on an open set Omega, the total variation TV(u) equals the integral over t in R of the perimeter of the superlevel set {u > t} in Omega.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D3",
+   "area": "Variational methods and PDEs",
+   "text": "Compactness in BV: every bounded sequence in BV(Omega) on a bounded Lipschitz domain Omega has a subsequence that converges strongly in L^1(Omega) and weakly-* in BV(Omega).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D4",
+   "area": "Variational methods and PDEs",
+   "text": "The dual of ROF is min over p with ||p||_inf <= 1 (|p(x)|<=1 a.e.), p in H_0(div), of ||div p + f/lambda||_2^2 up to scaling; u = f + lambda div p at the optimum.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never writes out the ROF functional, so the role of λ is undefined. The claim u = f + λ div p is right only for the normalization min_u TV(u) + (1/(2λ))||u−f||², and is wrong for the common alternative TV(u) + (λ/2)||u−f||². The phrase \"up to scaling\" is also vague.",
+    "precise_statement": "For f ∈ L²(Ω), let u minimize TV(u) + (1/(2λ))||u − f||₂² with λ > 0. Let p minimize ||div p + f/λ||₂² over p ∈ H₀(div) (normal trace p·n = 0) with |p(x)| ≤ 1 a.e. Then the minimizer u is unique and u = f + λ div p; that is, u = f − π_{λK}(f) with K = closure{div p : |p| ≤ 1 a.e.}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D5",
+   "area": "Variational methods and PDEs",
+   "text": "Maximum principle for Gaussian smoothing: if u solves the heat equation u_t = Delta u on R^n x (0, infinity) with bounded continuous initial data u_0, then inf u_0 <= u(x, t) <= sup u_0 for all x in R^n and t > 0.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement puts no growth condition on u. The Cauchy problem for the heat equation on R^n is not unique without one, so solutions with bounded initial data can exceed sup u_0. The bound holds only for the Gaussian-convolution solution, or for solutions that satisfy a growth bound.",
+    "precise_statement": "Let u_0 be bounded and continuous on R^n, and let u in C^{2,1}(R^n x (0,∞)) ∩ C(R^n x [0,∞)) solve u_t = Δu with u(·,0) = u_0. Suppose also that |u(x,t)| <= A e^{a|x|^2} for some constants A, a > 0; this holds in particular if u is the Gaussian convolution Φ(·,t) * u_0. Then inf u_0 <= u(x,t) <= sup u_0 for all x in R^n and t > 0."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E1",
+   "area": "Compressed sensing and sparsity",
+   "text": "Exact recovery under the Restricted Isometry Property: if a matrix A satisfies the Restricted Isometry Property of order 2s with constant delta_{2s} < sqrt(2) - 1, then every s-sparse vector x is the unique minimizer of ||z||_1 subject to A z = A x.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E2",
+   "area": "Compressed sensing and sparsity",
+   "text": "Stable recovery under noisy measurements: if A satisfies the Restricted Isometry Property of order 2s with delta_{2s} < sqrt(2) - 1 and y = A x + e with ||e||_2 <= epsilon, then any minimizer x_hat of ||z||_1 subject to ||A z - y||_2 <= epsilon satisfies ||x_hat - x||_2 <= C_0 ||x - x_s||_1 / sqrt(s) + C_1 epsilon, where x_s is the best s-sparse approximation of x.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "C_0 and C_1 are never defined or quantified. The content of the theorem is that they are constants depending only on delta_{2s}, independent of x, e, s and the dimensions. Without that, the bound can be met trivially by letting the constants depend on x and e.",
+    "precise_statement": "Let A in R^{m x N} satisfy the RIP of order 2s with delta_{2s} < sqrt(2) - 1, and let y = Ax + e with ||e||_2 <= epsilon. Then any minimizer x_hat of ||z||_1 subject to ||Az - y||_2 <= epsilon satisfies ||x_hat - x||_2 <= C_0 ||x - x_s||_1 / sqrt(s) + C_1 epsilon, where x_s is the best s-term approximation of x and C_0, C_1 > 0 are constants depending only on delta_{2s}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E3",
+   "area": "Compressed sensing and sparsity",
+   "text": "Null space property characterization: every s-sparse vector x is uniquely recovered as the minimizer of ||z||_1 subject to A z = A x if and only if for every nonzero h in ker(A) and every index set S of size at most s, ||h_S||_1 < ||h_{S^c}||_1.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R1",
+   "area": "Discrete Radon inversion",
+   "text": "Nyquist-type sampling bound: for a function essentially band-limited to radius B, the Radon transform needs about pi B/ ... angular samples ~ B*R to reconstruct; undersampling in angle causes aliasing artifacts.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is unfinished and too vague to check. The expression \"about pi B/ ...\" is incomplete, and R is never defined (it is presumably the radius of the support). The statement also omits the sampling geometry and gives no explicit condition on the angular count or on the detector spacing.",
+    "precise_statement": "Let f be supported in the disk |x| ≤ ρ and be essentially b-band-limited (its Fourier transform is negligible for |ξ| > b). Use standard parallel-beam sampling of Rf with p equally spaced directions in [0, π) and detector spacing Δs = ρ/q (2q+1 samples per direction). Then accurate reconstruction (e.g., by filtered backprojection) requires Δs ≤ π/b and p ≥ bρ, i.e., about bρ angles and 2bρ/π detector samples. Taking fewer angles produces aliasing artifacts, which appear away from the center of the disk."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R2",
+   "area": "Convolution theorem",
+   "text": "Fourier transform turns convolution into multiplication, enabling FFT-based filtering and deconvolution.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This is a slogan, not a checkable theorem. It does not say which transform (continuous FT, DTFT or DFT) or which convolution is meant, and gives no conditions such as integrability. In particular, for the DFT/FFT the product of transforms corresponds to circular convolution, not linear convolution, so FFT-based filtering needs zero-padding; the 'enabling deconvolution' clause is an application, not part of the theorem.",
+    "precise_statement": "If f, g ∈ L¹(ℝⁿ), then f*g ∈ L¹ and its Fourier transform satisfies F(f*g) = F(f)·F(g). For length-N sequences, DFT(f ⊛ g) = DFT(f)·DFT(g), where ⊛ is circular convolution modulo N; linear convolution of sequences of lengths M and L is obtained by zero-padding both to N ≥ M+L−1."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "R3",
+   "area": "Singular values of Radon",
+   "text": "The singular values of the Radon transform decay like n^{-(d-1)/2}, so inversion loses (d-1)/2 derivatives (mild ill-posedness).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The index n is not defined, and the spaces are not specified. The bound σ_m ~ m^{-(d-1)/2} holds only for the distinct singular values of R: L^2(unit ball) → L^2(Z, w^{1-d}), whose multiplicities grow like m^{d-1}. If the singular values are listed in decreasing order with multiplicity, they decay only like k^{-(d-1)/(2d)} (k^{-1/4} for d=2), so a literal reading of the statement is false.",
+    "precise_statement": "For the Radon transform R: L^2(Ω) → L^2(Z, w^{1-d}) on the unit ball Ω ⊂ R^d, the distinct singular values σ_m satisfy σ_m ~ m^{-(d-1)/2}, each with multiplicity of order m^{d-1}. Equivalently, R is smoothing of order (d-1)/2: c‖f‖_{H^s_0(Ω)} ≤ ‖Rf‖_{H^{s+(d-1)/2}(Z)} ≤ C‖f‖_{H^s_0(Ω)}. So inversion is mildly ill-posed and loses (d-1)/2 derivatives."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R4",
+   "area": "Proximal splitting convergence",
+   "text": "Chambolle-Pock primal-dual and ISTA/FISTA converge for convex composite problems, FISTA with O(1/k^2) rate.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement is too vague to check and bundles two separate results. It gives none of the hypotheses: ISTA/FISTA need a smooth convex term with L-Lipschitz gradient, step 1/L, and an existing minimizer. Chambolle-Pock needs step sizes with τσ‖K‖² < 1. It also does not say that the O(1/k²) rate is for the objective gap F(x_k) − F*, not for the iterates.",
+    "precise_statement": "Let F = f + g with f convex and differentiable with L-Lipschitz gradient, g proper closed convex, and a minimizer x* existing. Then ISTA with step 1/L gives F(x_k) − F(x*) ≤ L‖x_0 − x*‖²/(2k), and FISTA gives F(x_k) − F(x*) ≤ 2L‖x_0 − x*‖²/(k+1)² (Beck–Teboulle 2009). Separately, for min_x G(x) + F(Kx) with G, F proper closed convex, K linear and bounded, and a saddle point existing, the Chambolle–Pock iteration with θ = 1 and τσ‖K‖² < 1 converges to a saddle point in finite dimensions, with an O(1/N) rate for the partial primal-dual gap of the ergodic averages (Chambolle–Pock 2011)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R5",
+   "area": "Nyquist Shannon aliasing",
+   "text": "Sampling a band-limited function below Nyquist rate folds spectra and loses information.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement is too vague to check. It does not tie the sampling rate to a stated band limit, it does not say what \"folds spectra\" means, and \"loses information\" is false for some individual functions. The zero function and band-pass signals sampled below their Nyquist rate (with suitable spectral support) can still be recovered exactly; the loss holds only for the whole class of functions with the given band limit.",
+    "precise_statement": "Let f be in L^2(R) with Fourier transform supported in [-π/T0, π/T0], sampled at interval T > T0. The samples f(nT) have discrete-time Fourier transform (1/T) Σ_k f̂(ω − 2kπ/T), so shifted copies of f̂ overlap (aliasing). Consequently the map f ↦ (f(nT))_n is not injective on the space of functions band-limited to [-π/T0, π/T0], and such functions cannot in general be recovered from these samples."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  }
+ ]
+}

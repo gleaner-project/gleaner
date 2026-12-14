@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use Gleaner or its data, please cite the paper below."
+title: "Gleaner"
+abstract: "An open-source tool and release procedure that turns a large artifact written by an AI system into a searchable catalogue: for every theorem that can be stated with the public library alone, what it says, where it is, what must come along to reuse it, whether the public library has it, and which applied fields rely on the fact. First case: the Lean 4 proof of the Riemann Hypothesis released in November 2026."
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/gleaner-project/gleaner"
+version: "1.0.0"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal proof
+  - Riemann Hypothesis
+  - AI-generated mathematics
+  - theorem search
+  - dataset
+authors:
+  - given-names: Keyao
+    family-names: Shen
+    affiliation: "University of California, Berkeley"
+    email: keyao_shen@berkeley.edu
+  - given-names: Junzhe
+    family-names: Shi
+    affiliation: "University of California, Berkeley"
+    email: junzhe@berkeley.edu
+  - given-names: Yuan
+    family-names: Gan
+    affiliation: "Quotr AI"
+    email: yuan@quotr.ai
+preferred-citation:
+  type: article
+  title: "Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind"
+  authors:
+    - given-names: Keyao
+      family-names: Shen
+    - given-names: Junzhe
+      family-names: Shi
+    - given-names: Yuan
+      family-names: Gan
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.18066"
+  doi: "10.48550/arXiv.2612.18066"
+  url: "https://arxiv.org/abs/2612.18066"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.18066"
+      description: "The arXiv preprint of the paper"

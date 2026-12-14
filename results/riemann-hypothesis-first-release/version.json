@@ -1,0 +1,25 @@
+{
+ "artifact": "rh-first-release",
+ "repository": "https://github.com/Deicyde/riemann-hypothesis",
+ "commit": "a172c464f",
+ "version_kind": "first release",
+ "toolchain": "Lean v4.33.1",
+ "base_library": "Mathlib",
+ "base_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "main_results": [
+  "riemannHypothesis",
+  "riemannZeta_eq_zero_re",
+  "LFunction_ne_zero_of_half_lt_re",
+  "LFunction_eq_zero_re",
+  "LFunction_eq_zero_re_of_isPrimitive"
+ ],
+ "licence": "none",
+ "sources": [
+  {
+   "what": "dependency graph of declarations",
+   "where": "https://huggingface.co/datasets/winstonyin-ax/riemann-quiver-graph",
+   "licence": "none stated"
+  }
+ ],
+ "mirror": "https://github.com/leanprover-community/riemann-hypothesis (branch original)"
+}

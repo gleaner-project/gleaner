@@ -1,0 +1,160 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Number Theory",
+   "need": "If m_1, ..., m_k are pairwise coprime positive integers and a_1, ..., a_k are any integers, then the system of congruences x = a_i (mod m_i) for i = 1, ..., k has a unique solution modulo the product m_1 * ... * m_k.",
+   "source": "list"
+  },
+  {
+   "id": "A2",
+   "area": "Number Theory",
+   "need": "If n is a positive integer and a is an integer coprime to n, then a^phi(n) = 1 (mod n), where phi(n) is Euler's totient function.",
+   "source": "list"
+  },
+  {
+   "id": "A3",
+   "area": "Number Theory",
+   "need": "If p and q are distinct odd primes, then (p/q)(q/p) = (-1)^((p-1)(q-1)/4), where (p/q) denotes the Legendre symbol.",
+   "source": "list"
+  },
+  {
+   "id": "A4",
+   "area": "Finite Fields",
+   "need": "For every prime p and positive integer k, there exists a finite field of order p^k, and any two finite fields of order p^k are isomorphic.",
+   "source": "Lidl and Niederreiter, Finite Fields"
+  },
+  {
+   "id": "A5",
+   "area": "Finite Fields",
+   "need": "The multiplicative group of nonzero elements of any finite field F_q is cyclic of order q - 1.",
+   "source": "Lidl and Niederreiter, Finite Fields"
+  },
+  {
+   "id": "B1",
+   "area": "Elliptic Curves",
+   "need": "If E is an elliptic curve defined over a finite field F_q, then the number of F_q-rational points #E(F_q) satisfies |#E(F_q) - (q + 1)| <= 2 * sqrt(q).",
+   "source": "Silverman, The Arithmetic of Elliptic Curves"
+  },
+  {
+   "id": "B2",
+   "area": "Elliptic Curves",
+   "need": "The set of rational points on an elliptic curve over a field K, together with the point at infinity as the identity element and the chord-and-tangent addition law, forms an abelian group.",
+   "source": "Silverman, The Arithmetic of Elliptic Curves"
+  },
+  {
+   "id": "B3",
+   "area": "Isogeny-Based Cryptography",
+   "need": "If E is an elliptic curve over a field K and G is a finite subgroup of E(K-bar) invariant under Gal(K-bar/K), then there exists an elliptic curve E' over K and a separable isogeny phi: E -> E' defined over K with kernel G, unique up to isomorphism.",
+   "source": "Silverman, The Arithmetic of Elliptic Curves"
+  },
+  {
+   "id": "B4",
+   "area": "Isogeny-Based Cryptography",
+   "need": "Two elliptic curves E_1 and E_2 defined over a finite field F_q are isogenous over F_q if and only if #E_1(F_q) = #E_2(F_q).",
+   "source": "Tate, Endomorphisms of Abelian Varieties over Finite Fields"
+  },
+  {
+   "id": "B5",
+   "area": "Pairing-Based Cryptography",
+   "need": "For an elliptic curve E over a field K and a positive integer m not divisible by the characteristic of K, the Weil pairing e_m: E[m] x E[m] -> mu_m is bilinear, alternating, non-degenerate, and Galois-equivariant.",
+   "source": "Silverman, The Arithmetic of Elliptic Curves"
+  },
+  {
+   "id": "C1",
+   "area": "Lattice-Based Cryptography",
+   "need": "If L is a full-rank lattice in R^n and S is a convex, centrally symmetric subset of R^n with volume strictly greater than 2^n * det(L), then S contains at least one nonzero lattice point of L.",
+   "source": "list"
+  },
+  {
+   "id": "C2",
+   "area": "Lattice-Based Cryptography",
+   "need": "If L is a full-rank lattice in R^n with successive minima lambda_1(L), ..., lambda_n(L) with respect to the Euclidean norm, then the product lambda_1(L) * ... * lambda_n(L) <= (sqrt(n))^n * det(L).",
+   "source": "Micciancio and Goldwasser, Complexity of Lattice Problems"
+  },
+  {
+   "id": "C3",
+   "area": "Lattice-Based Cryptography",
+   "need": "If b_1, ..., b_n is a delta-LLL-reduced basis of a lattice L in R^n with delta = 3/4, then the Euclidean norm of b_1 satisfies ||b_1|| <= 2^((n-1)/2) * lambda_1(L), where lambda_1(L) is the length of the shortest nonzero vector in L.",
+   "source": "Lenstra, Lenstra, and Lovász, Factoring Polynomials with Rational Coefficients"
+  },
+  {
+   "id": "C4",
+   "area": "Lattice-Based Cryptography",
+   "need": "For any full-rank lattice L in R^n, the first minimum of L and the nth minimum of its dual lattice L* satisfy 1 <= lambda_1(L) * lambda_n(L*) <= n.",
+   "source": "Banaszczyk, New Bounds in Some Transference Theorems in the Geometry of Numbers"
+  },
+  {
+   "id": "C5",
+   "area": "Lattice-Based Cryptography",
+   "need": "If L is a full-rank lattice in R^n and f: R^n -> C is a Schwartz function with Fourier transform f-hat, then the sum of f(x) over x in L equals (1 / det(L)) times the sum of f-hat(y) over y in the dual lattice L*.",
+   "source": "Regev, On Lattices, Learning with Errors, Random Linear Codes, and Cryptography"
+  },
+  {
+   "id": "D1",
+   "area": "Code-Based Cryptography",
+   "need": "If C is a linear [n, k, d] code over a finite field F_q, then its minimum Hamming distance d satisfies d <= n - k + 1.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "D2",
+   "area": "Code-Based Cryptography",
+   "need": "For any prime power q and integers n >= k >= 1 and d >= 1 satisfying the sum from i = 0 to d - 2 of (n choose i) * (q - 1)^i < q^(n - k), there exists a linear [n, k] code over F_q with minimum distance at least d.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "D3",
+   "area": "Code-Based Cryptography",
+   "need": "If C is a linear [n, k] code over F_q with weight enumerator W_C(x, y) and dual code C^perp, then W_{C^perp}(x, y) = q^(-k) * W_C(x + (q - 1)y, x - y).",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "D4",
+   "area": "Multivariate Cryptography",
+   "need": "If P is a nonzero polynomial of total degree d in n variables over a field F and S is a finite subset of F, then the probability that P(r_1, ..., r_n) = 0 for uniformly random r_1, ..., r_n in S is at most d / |S|.",
+   "source": "Schwartz, Fast Probabilistic Algorithms for Verification of Polynomial Identities"
+  },
+  {
+   "id": "D5",
+   "area": "Multivariate Cryptography",
+   "need": "If f_1, ..., f_n are homogeneous polynomials of degrees d_1, ..., d_n in n + 1 variables over an algebraically closed field with finitely many common zeros in projective n-space, then the number of common zeros counted with multiplicity is d_1 * ... * d_n.",
+   "source": "Cox, Little, and O'Shea, Ideals, Varieties, and Algorithms"
+  },
+  {
+   "id": "E1",
+   "area": "Symmetric Cryptography",
+   "need": "For any Boolean function f: F_2^n -> F_2, the Walsh-Hadamard transform W_f(a) = sum_{x in F_2^n} (-1)^(f(x) + a . x) satisfies sum_{a in F_2^n} W_f(a)^2 = 2^(2n).",
+   "source": "Carlet, Boolean Functions for Cryptography and Coding Theory"
+  },
+  {
+   "id": "E2",
+   "area": "Symmetric Cryptography",
+   "need": "If X_1, ..., X_k are independent binary random variables with biases epsilon_i = Pr[X_i = 0] - 1/2, then the bias of their XOR sum X_1 + ... + X_k (mod 2) is 2^(k-1) * epsilon_1 * ... * epsilon_k.",
+   "source": "Matsui, Linear Cryptanalysis Method for DES Cipher"
+  },
+  {
+   "id": "E3",
+   "area": "Symmetric Cryptography",
+   "need": "For any function F: F_2^n -> F_2^n, the maximum number of solutions x in F_2^n to F(x + a) + F(x) = b over all nonzero a and all b in F_2^n is at least 2.",
+   "source": "Nyberg, Differentially Uniform Mappings for Cryptography"
+  },
+  {
+   "id": "E4",
+   "area": "Information-Theoretic Cryptography",
+   "need": "If H is a universal family of hash functions from X to Y and Z is a random variable on X with min-entropy at least log_2(|Y|) + 2 * log_2(1 / epsilon), then for h chosen uniformly from H, the statistical distance between (h, h(Z)) and the uniform distribution on H x Y is at most epsilon / 2.",
+   "source": "Impagliazzo, Levin, and Luby, Pseudo-random Generation from One-Way Functions"
+  },
+  {
+   "id": "E5",
+   "area": "Cryptanalysis",
+   "need": "If q elements are drawn independently and uniformly at random from a set of size N, then the probability that at least two drawn elements are equal is at least 1 - exp(-q(q - 1) / (2N)).",
+   "source": "Katz and Lindell, Introduction to Modern Cryptography"
+  }
+ ],
+ "seeds": {
+  "categories": [
+   "Theorems in number theory"
+  ],
+  "titles": 80
+ }
+}

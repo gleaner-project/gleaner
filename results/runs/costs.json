@@ -1,0 +1,123 @@
+{
+ "about": "Cost of each step of Gleaner on the case study, in US dollars, as in the cost table of the paper. Model calls are counted at the cost that each answer reported (OpenRouter); computation on Modal at running time times list price. These costs are those reported at the time of the calls and have not been reconciled with the bills. The cost of the second deeper lookup is estimated from its tokens (library_lookup_runs.json). The time of people is not included. Test runs, failed calls, evaluations and repeated runs are not part of the cost of building the catalogue. Components: full_run_cost.json for compilation, the concept descriptions and the description checks; the cost fields of the answer files under riemann-hypothesis-alpoge-0ca81d6/tags and riemann-hypothesis-first-release/published for the steps with models.",
+ "rows": [
+  {
+   "id": "list",
+   "step": "List",
+   "unit": "one run",
+   "price_per_unit": 0,
+   "amount": "1,062,453 declarations and 15,301,601 dependencies, 105 seconds on a laptop",
+   "subtotal": 0
+  },
+  {
+   "id": "check_statements",
+   "step": "Check: standalone statements, from source",
+   "unit": "1,000 source files",
+   "price_per_unit": 0.08,
+   "amount": 58947,
+   "subtotal": 4.5
+  },
+  {
+   "id": "check_overlap_and_proof",
+   "step": "Check: overlap, and the proof put back",
+   "unit": "1,000 standalone statements",
+   "price_per_unit": 0.18,
+   "amount": 81025,
+   "subtotal": 14.3
+  },
+  {
+   "id": "lookup_first_run",
+   "step": "Check: deeper lookup in the base library, first run (Claude Sonnet 5.5)",
+   "unit": "one card",
+   "price_per_unit": 0.008,
+   "amount": 280,
+   "subtotal": 2.2
+  },
+  {
+   "id": "lookup_second_run",
+   "step": "Check: deeper lookup in the base library, second run (GPT-6.2 Sol), estimated from its tokens",
+   "unit": "one card",
+   "amount": 259,
+   "subtotal_low": 1.0,
+   "subtotal_high": 2.0,
+   "subtotal": 1.5
+  },
+  {
+   "id": "describe_theorems",
+   "step": "Describe: standalone theorems",
+   "unit": "1,000 theorems",
+   "price_per_unit": 0.09,
+   "amount": 81300,
+   "subtotal": 7.4
+  },
+  {
+   "id": "describe_concepts",
+   "step": "Describe: concepts",
+   "unit": "1,000 concepts",
+   "price_per_unit": 0.21,
+   "amount": 20000,
+   "subtotal": 4.2
+  },
+  {
+   "id": "describe_check",
+   "step": "Describe: check of the descriptions",
+   "unit": "1,000 descriptions",
+   "price_per_unit_cards": 0.05,
+   "price_per_unit_concepts": 0.13,
+   "amount": "81,025 cards and 20,000 concepts",
+   "subtotal": 6.5
+  },
+  {
+   "id": "tag_needs",
+   "step": "Tag: drafting and reviewing the needs",
+   "unit": "one field",
+   "price_per_unit": 0.06,
+   "amount": 30,
+   "subtotal": 1.9
+  },
+  {
+   "id": "tag_judgement",
+   "step": "Tag: retrieval and judgement",
+   "unit": "one need",
+   "price_per_unit": 0.003,
+   "amount": 930,
+   "subtotal": 3.2
+  },
+  {
+   "id": "tag_check_needs",
+   "step": "Tag: checking the sentences with stronger models (Claude Opus 5.5, GPT-6.2 Sol)",
+   "unit": "one need, two models",
+   "price_per_unit": 0.02,
+   "amount": 930,
+   "subtotal": 17.5
+  },
+  {
+   "id": "tag_referee",
+   "step": "Tag: judging pairs in doubt again (Claude Opus 5.5)",
+   "unit": "one pair",
+   "price_per_unit": 0.007,
+   "amount": 344,
+   "subtotal": 2.3
+  },
+  {
+   "id": "tag_route",
+   "step": "Tag: starting from the route of the proof",
+   "unit": "one item, two models",
+   "price_per_unit": 0.003,
+   "amount": 616,
+   "subtotal": 2.1
+  },
+  {
+   "id": "catalogue_vectors",
+   "step": "Catalogue: vectors for search by meaning",
+   "unit": "1,000 cards",
+   "price_per_unit": 0.01,
+   "amount": 81025,
+   "subtotal": 0.7
+  }
+ ],
+ "evaluations_not_counted": {
+  "agent_test": 0.516,
+  "re_proving_200_theorems": 10.13
+ }
+}

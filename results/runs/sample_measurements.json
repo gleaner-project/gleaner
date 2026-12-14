@@ -1,0 +1,27 @@
+{
+ "what": "Measurements on samples and parts of the case study that the paper and the facts file quote, each with the script that made it.",
+ "word_search": {
+  "cards": 81300,
+  "card_file_megabytes": 12,
+  "index_seconds": 6,
+  "query_seconds": 0.04,
+  "script": "scripts/search_cards.py",
+  "note": "the card file of the 81,300 statements that compile against the base library alone, before 275 cards with a hypothesis of their section were removed"
+ },
+ "descriptions": {
+  "cards": 81300,
+  "cost_usd": 7.36,
+  "model": "anthropic/claude-haiku-5.5",
+  "script": "scripts/describe.py"
+ },
+ "overlap_sample": {
+  "version": "consolidated",
+  "statements": 500,
+  "drawn": "at random from the standalone statements",
+  "closed_by_library_search": 26,
+  "closed_by_one_step_of_automation": 20,
+  "not_closed": 454,
+  "timeouts_among_not_closed": 4,
+  "script": "scripts/overlap_check.py"
+ }
+}

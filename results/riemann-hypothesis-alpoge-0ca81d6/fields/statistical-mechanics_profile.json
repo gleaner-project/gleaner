@@ -1,0 +1,323 @@
+{
+ "field": "statistical-mechanics",
+ "name": "Statistical mechanics",
+ "arxiv": [
+  "cond-mat.stat-mech"
+ ],
+ "scope": "Partition functions, lattice models, transfer matrices, large deviations, phase transitions.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 10,
+  "reword": 15,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Partition functions and thermodynamics",
+   "need": "For a lattice gas or spin system with a translation-invariant, absolutely summable interaction, the finite-volume pressure (or free energy per site) converges along van Hove sequences of finite boxes to a finite limit independent of the sequence and boundary conditions.",
+   "source": "Ruelle, Statistical Mechanics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Partition functions and thermodynamics",
+   "need": "The infinite-volume pressure as a function of the chemical potential or external field is convex, and hence continuous and differentiable almost everywhere.",
+   "source": "Ruelle, Statistical Mechanics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Partition functions and thermodynamics",
+   "need": "For a ferromagnetic Ising model with nonnegative pair couplings and uniform complex field, with z = exp(-2 beta h), all zeros of the partition function in z lie on the unit circle |z| = 1 (Lee-Yang theorem).",
+   "source": "Lee and Yang, 1952; Friedli and Velenik, Statistical Mechanics of Lattice Systems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is essentially the Lee-Yang theorem; precise form needed, 'arbitrary' is vague but acceptable.",
+    "before": "For a ferromagnetic Ising model on a finite graph with arbitrary nonnegative pair couplings and uniform complex magnetic field z = exp(-2 beta h), all zeros of the partition function lie on the unit circle |z| = 1."
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Partition functions and thermodynamics",
+   "need": "For a ferromagnetic Ising model on a finite graph with nonnegative couplings and nonnegative external fields, the expectation of any product of spins is nonnegative, and the correlation between any two products of spins is nonnegative.",
+   "source": "Griffiths, 1967; Kelly and Sherman, 1968",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Partition functions and thermodynamics",
+   "need": "For any finite-state system, the free energy is the infimum over all probability distributions of the expected energy minus temperature times Shannon entropy, achieved uniquely by the Gibbs distribution.",
+   "source": "Ruelle, Statistical Mechanics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Lattice models and correlations",
+   "need": "If a strictly positive probability measure on a finite distributive lattice satisfies the FKG lattice condition mu(x join y) mu(x meet y) >= mu(x) mu(y), then any two increasing functions are positively correlated.",
+   "source": "Fortuin, Kasteleyn, and Ginibre, 1971",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Positivity is the standard hypothesis; the condition itself should be stated.",
+    "before": "If a probability measure on a finite distributive lattice satisfies the FKG lattice condition (log-supermodularity), then any two increasing functions are positively correlated."
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Lattice models and correlations",
+   "need": "If two strictly positive probability measures mu_1 and mu_2 on a finite distributive lattice satisfy mu_1(x join y) mu_2(x meet y) >= mu_1(x) mu_2(y) for all x and y, then mu_1 stochastically dominates mu_2.",
+   "source": "Holley, 1974",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Lattice models and correlations",
+   "need": "For a ferromagnetic Ising model with zero external field, the truncated four-point correlation function <s_i s_j s_k s_l> - <s_i s_j><s_k s_l> - <s_i s_k><s_j s_l> - <s_i s_l><s_j s_k> is less than or equal to zero.",
+   "source": "Lebowitz, 1974",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Lattice models and correlations",
+   "need": "For a ferromagnetic Ising model with zero field, if a finite set S separates x from y, then <s_x s_y> <= sum over z in S of <s_x s_z><s_z s_y> (Simon-Lieb inequality, with x in S or appropriate boundary convention).",
+   "source": "Simon, 1980; Lieb, 1980",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Simon-Lieb sum is over vertices of S, with x inside S; the 'boundary' wording is imprecise.",
+    "before": "For a ferromagnetic Ising model on a graph, if a finite set S separates vertex x from vertex y, then the two-point correlation <s_x s_y> is bounded above by the sum over z in the boundary of S of <s_x s_z> <s_z s_y>."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Lattice models and correlations",
+   "need": "For a reflection-positive ferromagnetic spin system with O(N) symmetry on Z^d, d >= 3, the infrared bound states that the Fourier transform of the two-point function satisfies <hat{S}(k)> <= C/(beta |k|^2) for small nonzero k (Fröhlich-Simon-Spencer).",
+   "source": "Fröhlich, Simon, and Spencer, 1976",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The bound requires a reflection-positive nearest-neighbor-type interaction with continuous symmetry; the general Ising claim is wrong.",
+    "before": "For a reflection-positive ferromagnetic spin system (such as the Ising or O(N) model) on Z^d with d >= 3, the Fourier transform of the two-point correlation function is bounded above by C / (beta * |k|^2) for small nonzero wavevectors k."
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Transfer matrices and exact solutions",
+   "need": "For a finite-state 1D spin system with finite-range interactions, the transfer matrix is positive (or primitive) so Perron-Frobenius gives a simple largest eigenvalue, and the free energy per site is minus (1/beta) times the log of this eigenvalue.",
+   "source": "Baxter, Exactly Solved Models in Statistical Mechanics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Free energy carries the factor -1/beta; pressure is the log of the eigenvalue.",
+    "before": "For a finite-state one-dimensional spin system with finite-range interactions, the transfer matrix is strictly positive (or primitive), so it has a unique largest positive eigenvalue that is simple, and the free energy per site in the thermodynamic limit is the logarithm of this eigenvalue."
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Transfer matrices and exact solutions",
+   "need": "For a 1D finite-state spin system with finite-range interactions and a primitive transfer matrix, correlations decay exponentially, with correlation length 1/log(lambda_1/|lambda_2|) for the second-largest modulus eigenvalue.",
+   "source": "Baxter, Exactly Solved Models in Statistical Mechanics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs a primitive transfer matrix and a nonzero gap; correlation length is the inverse of the log ratio.",
+    "before": "For a one-dimensional finite-state spin system with finite-range interactions, the two-point correlation function decays exponentially with distance, with correlation length determined by the ratio of the largest to the second-largest eigenvalue modulus of the transfer matrix."
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Transfer matrices and exact solutions",
+   "need": "For the 2D nearest-neighbor Ising model on the square lattice with zero field and couplings J_1, J_2, the free energy per site is given by Onsager's double integral formula, with a logarithmic specific-heat singularity at sinh(2 beta J_1) sinh(2 beta J_2) = 1.",
+   "source": "Onsager, 1944; Baxter, Exactly Solved Models in Statistical Mechanics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Essentially correct; minor precision on the critical condition.",
+    "before": "For the two-dimensional nearest-neighbor Ising model on the square lattice with zero magnetic field and couplings J_1, J_2, the infinite-volume free energy per site is given explicitly by Onsager's double integral formula, and exhibits a logarithmic singularity in the specific heat at sinh(2 beta J_1) sinh(2 beta J_2) = 1."
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Transfer matrices and exact solutions",
+   "need": "If the R-matrix satisfies the Yang-Baxter equation, together with suitable invertibility conditions, transfer matrices with different spectral parameters commute.",
+   "source": "Baxter, Exactly Solved Models in Statistical Mechanics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Commutation needs additional hypotheses such as an invertible intertwiner and a compatible R-matrix family.",
+    "before": "If the local Boltzmann weights (R-matrices) of a two-dimensional vertex model satisfy the Yang-Baxter equation, then the row-to-row transfer matrices at different spectral parameters commute."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Transfer matrices and exact solutions",
+   "need": "For the two-dimensional nearest-neighbor Ising model on the square lattice at zero external field, the partition function at inverse temperature beta is related by an explicit factor to the partition function on the dual lattice at dual inverse temperature beta*, where sinh(2 beta J) sinh(2 beta* J) = 1.",
+   "source": "Kramers and Wannier, 1941; Baxter, Exactly Solved Models in Statistical Mechanics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Large deviations and ensembles",
+   "need": "For a sequence of i.i.d. real-valued random variables with finite moment generating function in a neighborhood of the origin, the empirical mean satisfies a large deviation principle with good rate function given by the Legendre-Fenchel transform of the cumulant generating function.",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Large deviations and ensembles",
+   "need": "For a sequence of i.i.d. random variables taking values in a Polish space, the empirical measure satisfies a large deviation principle in the weak topology with good rate function given by the relative entropy (Kullback-Leibler divergence) with respect to the common law.",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Large deviations and ensembles",
+   "need": "If X_n satisfies an LDP with good rate function I and F is bounded continuous, then lim (1/n) log E[exp(n F(X_n))] = sup_x (F(x) - I(x)) (Varadhan's lemma).",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct; the X_n should be a sequence of random variables on a regular space.",
+    "before": "If a sequence of probability measures satisfies a large deviation principle with good rate function I and F is a bounded continuous function, then the limit of (1/n) log E[exp(n F(X_n))] equals the supremum over x of (F(x) - I(x))."
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Large deviations and ensembles",
+   "need": "If the scaled cumulant generating function exists as a limit, is finite and differentiable everywhere, then the Gärtner-Ellis theorem gives an LDP with the Legendre-Fenchel transform as rate function.",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The limit must be essentially smooth; differentiability on all of R^d is the usual condition.",
+    "before": "If the scaled cumulant generating function of a sequence of random vectors converges to a finite, differentiable function, then the sequence satisfies a large deviation principle with rate function given by its Legendre-Fenchel transform."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Large deviations and ensembles",
+   "need": "For a lattice spin system with translation-invariant, absolutely summable interaction, the canonical pressure is the Legendre transform of the microcanonical entropy; the ensembles are equivalent at points where entropy is strictly concave/differentiable in energy.",
+   "source": "Georgii, Gibbs Measures and Phase Transitions",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Equivalence holds only for the correct convexity conditions; the stated version is mismatched.",
+    "before": "For a lattice spin system with translation-invariant, absolutely summable interaction, the microcanonical entropy density and the canonical free energy are Legendre-Fenchel transforms of each other, and at points of differentiability of the entropy, the microcanonical and canonical measures have the same thermodynamic limits."
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "If the Dobrushin interdependence matrix has the sum over x of C(x,y) < 1 (or an equivalent norm bound), then there is a unique Gibbs measure.",
+   "source": "Dobrushin, 1968; Georgii, Gibbs Measures and Phase Transitions",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Standard condition is a row or column sum bound on the matrix of influences.",
+    "before": "If the total influence of all other sites on a single site's conditional distribution in a spin system (Dobrushin's interdependence matrix) has operator norm strictly less than 1, then there exists a unique infinite-volume Gibbs measure."
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "For the two-dimensional nearest-neighbor ferromagnetic Ising model at zero external field and sufficiently low temperature, the infinite-volume Gibbs measures obtained with plus and minus boundary conditions are distinct, so a phase transition occurs.",
+   "source": "Peierls, 1936; Friedli and Velenik, Statistical Mechanics of Lattice Systems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "Mermin-Wagner: for 2D systems with continuous symmetry and sufficiently short-range interactions, all Gibbs measures (not only the translation-invariant ones) are invariant under the symmetry group.",
+   "source": "Mermin and Wagner, 1966; Georgii, Gibbs Measures and Phase Transitions",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The theorem is stated for all Gibbs measures, with translation invariance used in the proof.",
+    "before": "For a two-dimensional lattice spin system with continuous compact symmetry group (such as the XY or Heisenberg model) and sufficiently short-range interactions, every translation-invariant Gibbs measure is invariant under the symmetry group, so spontaneous magnetization cannot occur at any positive temperature."
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "For a quasilocal specification, the set of Gibbs measures is convex and compact, a simplex, and each Gibbs measure has a unique decomposition over extreme points; it is nonempty for compact single-spin spaces.",
+   "source": "Georgii, Gibbs Measures and Phase Transitions",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Nonemptiness needs additional assumptions, such as a compact single-spin space.",
+    "before": "The set of all infinite-volume Gibbs measures for a given specification is a non-empty, convex, compact Choquet simplex, and every Gibbs measure has a unique integral representation over the extreme Gibbs measures (pure phases)."
+   }
+  },
+  {
+   "id": "E5",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "Pirogov-Sinai theory: for finite-range interactions with a Peierls condition on the ground states, at low temperature the extreme periodic Gibbs measures are in bijection with the ground states that have minimal truncated free energy.",
+   "source": "Pirogov and Sinai, 1975; Friedli and Velenik, Statistical Mechanics of Lattice Systems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Minimization is of the truncated free energy, not the free energy.",
+    "before": "For a finite-state lattice spin system with finite-range interactions having finitely many periodic ground states satisfying the Peierls condition, at sufficiently low temperature the set of extreme periodic Gibbs measures is in bijection with the ground states that minimize the free energy."
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Gibbs variational principle",
+   "need": "Translation-invariant Gibbs measures are exactly the equilibrium states, that is, the minimizers of the free-energy density functional (energy density minus temperature times entropy density).",
+   "source": "Georgii, Gibbs Measures and Phase Transitions",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Cluster expansion",
+   "need": "At high temperature or small activity, the cluster expansion converges (Kotecký-Preiss criterion), giving analytic pressure and exponential decay of correlations.",
+   "source": "Friedli and Velenik, Statistical Mechanics of Lattice Systems",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Random cluster representation",
+   "need": "The Fortuin-Kasteleyn representation expresses Potts and Ising correlations via percolation-type clusters, and gives the FKG property.",
+   "source": "Grimmett, The Random-Cluster Model",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Griffiths inequalities",
+   "need": "For ferromagnetic Ising models, correlations are nonnegative and increase with the couplings and fields.",
+   "source": "Griffiths 1967",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Sanov Cramér equivalence",
+   "need": "The Gibbs conditioning principle and the equivalence of ensembles follow from Sanov's theorem.",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

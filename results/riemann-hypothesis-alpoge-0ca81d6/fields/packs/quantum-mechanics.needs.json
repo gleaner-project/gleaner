@@ -1,0 +1,889 @@
+{
+ "field": "quantum-mechanics",
+ "name": "Quantum mechanics and mathematical physics",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in quantum-mechanics.route.jsonl.",
+  "named_by_both_models": {
+   "result": 6,
+   "theory": 18
+  },
+  "named_by_one_model_of_two": 208,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Unitary groups and the symplectic groups of phase space, as form-preserving matrix groups, are basic symmetry groups in mathematical physics. | gpt-6.2-sol: Finite-dimensional closed-system dynamics uses unitary matrices to preserve the Hilbert-space inner product.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 9,634 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 3,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SatakeDualWeyl/Statement.lean#L27"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "inUJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Bosonic Bogoliubov transformations are exactly J-unitary matrices preserving the indefinite form, i.e. U(n,n). | gpt-6.2-sol: Bosonic Bogoliubov transformations satisfy this condition in the creation–annihilation basis to preserve the canonical commutation relations.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,484 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L12"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Pseudo-unitary groups U(p,q) describe bosonic Bogoliubov transformations preserving the indefinite symplectic-type form in quantum field and many-body theory. | gpt-6.2-sol: Pseudo-unitary evolution preserves an indefinite inner product, and bosonic Bogoliubov transformations preserve a signature matrix encoding the canonical commutators.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 3,603 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L44"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJset",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Bosonic Bogoliubov transformations form the group U(n,n) preserving the indefinite form diag(1,...,-1). | gpt-6.2-sol: In pseudo-Hermitian quantum mechanics, evolution that preserves an indefinite metric is pseudo-unitary, satisfying the same form-preservation equation in a basis where the metric is diagonal.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,640 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SharpRestriction/CuspSpanNormBounds/RelevantZeroGramTerms.lean#L70"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of the real metaplectic (Weil) representation of the symplectic group",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-haiku-5.5: The metaplectic representation of the symplectic group is the standard unitary representation realising linear canonical transformations and quadratic Hamiltonians on L^2 of configuration space in quantum mechanics. | gpt-6-luna: Metaplectic operators implement linear symplectic transformations of canonical observables in quantum mechanics.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CompanionTheory.ThKR.realMetaplecticRepresentation_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 16,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/RealMetaplecticRepresentation.lean#L351"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Metaplectic representation: existence of a double cover with Weil-type action",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-haiku-5.5: Metaplectic operators implement linear canonical transformations of harmonic-oscillator and Gaussian quantum states on L^2 of configuration space. | gpt-6-luna: The metaplectic representation describes unitary implementations of linear canonical transformations in quantum mechanics.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.metaplecticRepresentation_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/MetaplecticRepresentation.lean#L94"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "inUJ",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Pseudo-unitary groups U(p,q) describe Bogoliubov transformations and SU(1,1) squeezing; their unitary representations are studied in mathematical physics. | gpt-6.2-sol: Bosonic Bogoliubov transformations satisfy this condition in the creation–annihilation basis to preserve the canonical commutation relations.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,946 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/ReciprocityTheory/ReductiveGroups/DiscreteSeries/DefsRep.lean#L14"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "inG",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Lie algebras preserving an indefinite Hermitian form, like su(1,1) or u(p,q), appear in Bogoliubov transformations and pseudo-Hermitian quantum mechanics on Krein spaces. | gpt-6.2-sol: Bosonic Bogoliubov evolution uses generators satisfying this condition to preserve the commutator signature matrix in the creation–annihilation basis.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,330 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Harish-Chandra module theory for unitary representations of real groups",
+    "named_after": "Harish-Chandra",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary irreducible representations of real Lie groups classify symmetry types and state spaces in mathematical quantum mechanics. | gpt-6-luna: Unitary representations of real Lie groups describe continuous symmetries in mathematical physics and quantum mechanics.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CompanionTheory.D.gk.HC.print_harishChandraModules",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 41,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/HarishChandraModulesOn.lean#L43"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of discrete series representations of real unitary groups",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Discrete series representations of real unitary groups underlie the unitary representation theory of symmetry groups used in mathematical physics and quantum mechanics. | gpt-6-luna: Mathematical physics uses unitary representations of groups to model symmetries of quantum systems.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CompanionTheory.RgDs.B.discreteSeriesExists",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 23,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms₂/DsExistsOfDiscreteSeriesExists.lean#L13"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Dixmier-Malliavin factorisation of compactly supported matrix coefficients",
+    "named_after": "Dixmier, Malliavin",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Compactly supported matrix coefficients of Lie groups underlie representation-theoretic treatments of symmetry in mathematical physics, where such factorisations of smooth coefficients arise in harmonic analysis on groups. | gpt-6-luna: Lie-group representations describe symmetries and matrix coefficients in mathematical quantum mechanics.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CompanionTheory.DM.dixmierMalliavinFactorisation_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/IsClosedEmbeddingOfLocallyCompact.lean#L14"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Schur orthogonality for square-integrable unitary representations of locally compact groups",
+    "named_after": "Schur",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Schur orthogonality for irreducible unitary representations underlies the decomposition of matrix elements and wavefunctions in group-theoretic treatments of quantum mechanical symmetries. | gpt-6-luna: Mathematical physics uses unitary group representations to describe symmetries and states, though this orthogonality theorem is not generally used directly.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Published.schurOrthogonalitySquareIntegrable'",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 0,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/SchurOrthogonalitySquareIntegrable.lean#L14"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Irreducible unitary representations of linearly reductive groups are admissible",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary irreducible representations of matrix groups underpin the classification of quantum states and symmetry representations in mathematical physics, where admissibility of such representations is of interest. | gpt-6-luna: Unitary representations of symmetry groups are used to describe symmetries and classify quantum states.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.irreducibleUnitaryAdmissible",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 7,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/IrreducibleUnitaryAdmissible.lean#L19"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Matrix coefficients of K-finite vectors are analytic on the group",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Matrix coefficients of unitary representations of Lie groups, such as spin and rotation groups, underlie transition amplitudes and symmetry representations in quantum mechanics and mathematical physics. | gpt-6-luna: Lie group representations model continuous symmetries and their action on quantum states.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.kFiniteCoefficientsAnalytic",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 7,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/KFiniteCoefficientsAnalytic.lean#L19"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "K-finite vectors of a unitary representation: admissibility, analyticity, density, Lie-stability, irreducibility",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary representations on Hilbert spaces with K-finite vectors and admissibility underpin representation-theoretic methods for symmetry and spectra in mathematical quantum mechanics. | gpt-6-luna: Unitary representations of symmetry groups are used to describe quantum states, conserved quantities, and symmetry sectors.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Published.kFiniteVectors_irreducibleUnitary_unitaryGroupPQ",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 19,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/IsIrrKSubOfIsKTypeOf.lean#L64"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Stone-von Neumann theorem for Heisenberg groups over local fields",
+    "named_after": "Stone, von Neumann",
+    "use": "theory",
+    "how": "claude-haiku-5.5: The Stone-von Neumann uniqueness of the Weyl-Heisenberg representation is the mathematical basis of canonical commutation relations and the Schrodinger representation. | gpt-6-luna: Canonical commutation relations in quantum mechanics are represented using the real Heisenberg group.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Published.StoneVonNeumann_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 9,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GlobalTheta/PlaneFormNondegenerate.lean#L59"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Matrix coefficients of K-finite admissible representations are analytic on UJ",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Matrix coefficients of admissible representations of real reductive groups underlie harmonic analysis on Lie groups that mathematical physicists use in representation-theoretic models of quantum systems. | gpt-6-luna: Lie-group representations are used to describe quantum symmetries and the corresponding state spaces.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Hypotheses₂.admissibleCoefficientsAnalytic",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 14,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/AdmissibleCoefficientsAnalytic.lean#L12"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Character formula for discrete series of SU(n) via Harish-Chandra",
+    "named_after": "Harish-Chandra",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Characters of unitary representations of SU(n)-type groups appear in the representation theory underlying symmetry classification of quantum systems. | gpt-6-luna: Lie-group representations describe continuous symmetries and the associated quantum states and conserved quantities.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.discreteSeriesCharacterSU",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 64,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/DiscreteSeriesCharacterSUTrivialTwo.lean#L65"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Formal degree of discrete series representations (Harish-Chandra's formula)",
+    "named_after": "Harish-Chandra",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Discrete series representations of semisimple Lie groups and their formal degrees underlie harmonic analysis on group representations used in mathematical physics of symmetry and quantum systems. | gpt-6-luna: Unitary representations of Lie groups describe quantum symmetries, though this specific formal-degree formula is not typically used directly.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.ArithmeticGeometryHyps.discreteSeriesFormalDegree",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 60,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GlobalTheta/HcFormalDegreeOfDiscreteSeriesFormalDegree.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Unitary equivalence from infinitesimal equivalence of K-finite modules",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary representations of Lie groups on Hilbert spaces underlie symmetry in quantum mechanics, and this result concerns when algebraic equivalence of K-finite data lifts to unitary equivalence. | gpt-6-luna: Unitary representations of Lie groups describe quantum symmetries, though this result itself is not commonly used in physical applications.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.GKPort.Closure.infinitesimalEquivalence_unitaryGroupPQ",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 15,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/IsAdmissibleSubOfFiniteDimensional.lean#L151"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Weyl dimension formula for GL_n representations via nabla and delta squares",
+    "named_after": "Weyl",
+    "use": "theory",
+    "how": "claude-haiku-5.5: The Weyl dimension formula gives the dimension of GL_n irreducible representations, which physicists use to count multiplet sizes and degeneracies of states in quantum mechanical systems with unitary symmetry. | gpt-6-luna: Mathematical physics studies representations of Lie groups such as GL_n when analyzing symmetries and quantum states.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.ArithmeticGeometryHyps.weylDimensionGL",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 15,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GlobalTheta/FiniteDimensionalNablaSq.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Discrete branching for unitary representations of U(p,q) under interlacing",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Unitary representations of U(p,q) and discrete series branching underlie symmetry analysis of quantum systems with indefinite-signature symmetry groups in mathematical physics. | gpt-6-luna: Unitary representations of symmetry groups are used to describe quantum states and symmetries, including noncompact dynamical symmetries.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.PublishedTheoremHypotheses.discreteBranchingUpq",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 34,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/DiscreteBranchingUpq.lean#L11"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "The Riemann Hypothesis holds for the Riemann zeta function",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: The Hilbert–Pólya and Berry–Keating programs seek a self-adjoint quantum Hamiltonian whose spectrum gives the zeta zeros, which would imply RH. | gpt-6.2-sol: In quantum chaos, Hilbert–Pólya and Berry–Keating approaches seek a self-adjoint operator whose spectrum encodes the nontrivial zeta zeros.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 0 steps from the main theorem",
+    "theorem_of_the_proof": "riemannHypothesis",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 0,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Main.lean"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "The Riemann Hypothesis holds, derived from a supporting result",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: The Hilbert–Pólya and Berry–Keating programs seek a quantum Hamiltonian whose spectrum gives the zeta zeros on the critical line. | gpt-6.2-sol: Mathematical physicists study zeta-zero statistics through quantum-chaotic spectra and seek a self-adjoint operator whose eigenvalues are the zeros’ ordinates.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 1 steps from the main theorem",
+    "theorem_of_the_proof": "rhOfAll",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 0,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Supplements/Kernels/MainTheorems.lean"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "special case": 7,
+   "lemma only": 11,
+   "no match found": 10,
+   "full statement": 2
+  },
+  "one_model_is_enough": {
+   "special case": 15,
+   "no match found": 3,
+   "lemma only": 10,
+   "full statement": 2
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Hilbert spaces and operators",
+   "text": "For every continuous linear functional f on a complex Hilbert space H, there exists a unique vector y in H such that f(x) = <y, x> for all x in H, and the operator norm of f equals the norm of y.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A2",
+   "area": "Hilbert spaces and operators",
+   "text": "For any two vectors x and y in an inner product space, |<x, y>| <= ||x|| ||y||, with equality if and only if x and y are linearly dependent.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "A3",
+   "area": "Hilbert spaces and operators",
+   "text": "Every everywhere-defined symmetric linear operator on a Hilbert space is bounded.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A4",
+   "area": "Hilbert spaces and operators",
+   "text": "A linear operator defined everywhere on a Hilbert space H into H is bounded if and only if its graph is closed in H x H.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A5",
+   "area": "Hilbert spaces and operators",
+   "text": "A densely defined symmetric operator A on a Hilbert space H is self-adjoint if and only if Ran(A + iI) = H and Ran(A - iI) = H.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A6",
+   "area": "Hilbert spaces and operators",
+   "text": "If A is self-adjoint and B is symmetric with A-bound less than 1 (Kato-Rellich), then A+B is self-adjoint on D(A); the bound must be strictly less than 1.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A7",
+   "area": "Hilbert spaces and operators",
+   "text": "Every densely defined closed linear operator T on a Hilbert space H has a unique polar decomposition T = U |T|, where |T| = (T* T)^(1/2) is a positive self-adjoint operator and U is a partial isometry with initial space (ker T)^perp and final space closure(Ran T).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B1",
+   "area": "Spectral theory",
+   "text": "For every bounded self-adjoint operator A on a separable Hilbert space H, there exists a measure space (M, mu), a unitary operator U from H to L^2(M, mu), and a real-valued bounded measurable function f on M such that (U A U^-1 psi)(m) = f(m) psi(m) for all psi in L^2(M, mu).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B2",
+   "area": "Spectral theory",
+   "text": "For every self-adjoint operator A on a Hilbert space H, there exists a unique projection-valued measure E on the Borel sets of R such that A = integral over R of lambda dE(lambda) on the domain D(A).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B3",
+   "area": "Spectral theory",
+   "text": "Stone's theorem: strongly continuous one-parameter unitary groups U(t) correspond bijectively to self-adjoint A via U(t)=exp(itA), with Ax = -i lim_{t->0}(U(t)x - x)/t... sign: if U(t)=e^{itA} then Ax = -i lim (U(t)x-x)/t.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The sign convention is right: if U(t)=e^{itA}, then (U(t)x−x)/t → iAx, so Ax = −i lim. However, the statement never specifies the domain of A (exactly those x for which the limit exists) or the Hilbert space. Without the domain, the formula gives only the action of A, not the self-adjoint operator that the bijection requires.",
+    "precise_statement": "Let H be a Hilbert space and U(t) a strongly continuous one-parameter unitary group on H. Then there is a unique self-adjoint operator A on H with U(t)=e^{itA} for all t. Its domain is D(A) = {x : lim_{t→0}(U(t)x−x)/t exists}, and Ax = −i lim_{t→0}(U(t)x−x)/t there. Conversely, for every self-adjoint A, e^{itA} is a strongly continuous unitary group."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "B4",
+   "area": "Spectral theory",
+   "text": "A real lambda belongs to sigma(A) iff there is a Weyl sequence of unit vectors x_n in D(A) with ||(A-lambda)x_n||->0.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says what A is. The Weyl criterion needs A to be self-adjoint (or at least normal). For a general closed or bounded operator, a Weyl sequence only shows that λ lies in the approximate point spectrum, and the residual spectrum can contain real points that have no Weyl sequence.",
+    "precise_statement": "Let A be a self-adjoint operator on a Hilbert space H with domain D(A). Then a real number λ belongs to σ(A) if and only if there exist unit vectors x_n ∈ D(A) with ||(A − λ)x_n|| → 0. For self-adjoint A the spectrum is real, so this characterizes all of σ(A)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B5",
+   "area": "Spectral theory",
+   "text": "For a bounded self-adjoint A and continuous f on sigma(A), sigma(f(A)) = f(sigma(A)) (spectral mapping theorem).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B6",
+   "area": "Spectral theory",
+   "text": "lambda_n = sup over subspaces V of dimension n-1 of inf of <x,Ax> over unit x in D(A) orthogonal to V (min-max); holds when lambda_n is below the essential spectrum, otherwise it gives the bottom of the essential spectrum.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says that A is self-adjoint and bounded below, and the min-max principle needs both. It also leaves lambda_n undefined: it should be the n-th eigenvalue below the essential spectrum, counted with multiplicity, and it is unclear whether lambda_n names that eigenvalue or the sup-inf value. The statement also omits that in the second case there are at most n-1 eigenvalues below the essential spectrum.",
+    "precise_statement": "Let A be a self-adjoint operator bounded below, and set mu_n = sup over phi_1,...,phi_{n-1} of inf{<x,Ax> : x in D(A), ||x||=1, x orthogonal to phi_1,...,phi_{n-1}}. Then for each n, either (a) there are at least n eigenvalues, counted with multiplicity, below the bottom of the essential spectrum, and mu_n is the n-th of them; or (b) mu_n is the bottom of the essential spectrum, mu_n = mu_{n+1} = ..., and there are at most n-1 eigenvalues, counted with multiplicity, below mu_n."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C1",
+   "area": "Representations of symmetry groups",
+   "text": "If pi is an irreducible unitary representation of a group G on a complex Hilbert space H and T is a bounded linear operator on H commuting with pi(g) for all g in G, then T is a scalar multiple of the identity operator.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C2",
+   "area": "Representations of symmetry groups",
+   "text": "For a compact Hausdorff topological group G, the regular representation of G on L^2(G) decomposes as an orthogonal direct sum of finite-dimensional irreducible unitary representations, with each irreducible representation occurring with multiplicity equal to its dimension.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "C3",
+   "area": "Representations of symmetry groups",
+   "text": "Stone-von Neumann: any irreducible strongly continuous (Weyl-form) representation of the Heisenberg relations with finitely many degrees of freedom is unitarily equivalent to the Schrödinger representation.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C4",
+   "area": "Representations of symmetry groups",
+   "text": "Every bijective transformation on the set of rays of a complex Hilbert space H of dimension at least 2 that preserves transition probabilities |<psi, phi>|^2 is induced by either a unitary or an antiunitary operator on H, unique up to a phase factor.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "C5",
+   "area": "Representations of symmetry groups",
+   "text": "If G is connected and simply connected with H^2(g,R)=0, every continuous projective unitary representation lifts to a continuous unitary representation (Bargmann).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says that G is a (finite-dimensional) Lie group, and it never defines g as its Lie algebra. The symbol H^2(g,R) only makes sense in that setting, and Bargmann's theorem is stated for Lie groups. As written, the hypotheses are not self-contained.",
+    "precise_statement": "Let G be a connected, simply connected (finite-dimensional) Lie group whose Lie algebra g satisfies H^2(g,R)=0. Then every continuous projective unitary representation of G on a Hilbert space lifts to a continuous unitary representation of G on that Hilbert space (Bargmann)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C6",
+   "area": "Representations of symmetry groups",
+   "text": "For each non-negative half-integer j in {0, 1/2, 1, 3/2, ...}, there is a unique irreducible unitary representation of SU(2) of dimension 2j + 1 up to unitary equivalence, and every irreducible unitary representation of SU(2) is of this form.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "D1",
+   "area": "Uncertainty relations and quantum states",
+   "text": "For any two self-adjoint operators A and B on a Hilbert space H and any unit vector psi in D(AB) cap D(BA), the product of their variances satisfies (Delta_psi A)^2 (Delta_psi B)^2 >= (1/4) |<psi, [A, B] psi>|^2 + (1/4) (<psi, {A - <A>, B - <B>} psi>)^2, where [A, B] = AB - BA and {X, Y} = XY + YX.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D2",
+   "area": "Uncertainty relations and quantum states",
+   "text": "For psi in L^2(R) with ||psi||_2=1, ||x psi||_2 ||psi'||_2 >= 1/2, with equality iff psi is a Gaussian c e^{-a x^2}, a>0 (centered, possibly with complex phase constant).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D3",
+   "area": "Uncertainty relations and quantum states",
+   "text": "On a separable complex Hilbert space H of dimension at least 3, every countably additive probability measure on the lattice of closed subspaces of H is given by P -> Tr(rho P) for a unique positive trace-class operator rho with Tr(rho) = 1.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D4",
+   "area": "Uncertainty relations and quantum states",
+   "text": "For trace-class T, Tr(T) equals the sum of its eigenvalues counted with algebraic multiplicity (Lidskii's theorem).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "D5",
+   "area": "Uncertainty relations and quantum states",
+   "text": "The extreme points of the convex set of density operators (positive trace-class operators with trace 1) on a Hilbert space H are precisely the rank-one orthogonal projections.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D6",
+   "area": "Uncertainty relations and quantum states",
+   "text": "Hardy inequality in R^3: integral |psi|^2/|x|^2 dx <= 4 integral |grad psi|^2 dx for psi in H^1(R^3).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R1",
+   "area": "Spectral theorem multiplication form",
+   "text": "Every self-adjoint operator is unitarily equivalent to multiplication by a real measurable function on an L^2 space.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "The statement is true in spirit, but it does not say that the operator acts on a Hilbert space or what measure space carries the L^2 space. For unbounded operators it also omits the essential domain correspondence: U maps D(A) onto {g : fg ∈ L^2}. The source (Reed–Simon, Thm VIII.4) states the result for a separable Hilbert space with a finite measure space.",
+    "precise_statement": "Let A be a self-adjoint (possibly unbounded) operator on a separable Hilbert space H. Then there exist a finite measure space (M, μ), a unitary operator U: H → L^2(M, μ) and a real-valued measurable function f on M such that ψ ∈ D(A) if and only if f·(Uψ) ∈ L^2(M, μ), and U A U^{-1} φ = f φ for every φ ∈ U(D(A)). Without separability the same holds with a (not necessarily σ-finite) measure space."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R2",
+   "area": "Self-adjoint extensions",
+   "text": "A symmetric operator has self-adjoint extensions iff its deficiency indices are equal (von Neumann).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R3",
+   "area": "Compact operators",
+   "text": "Hilbert-Schmidt spectral theorem: a compact self-adjoint operator has an orthonormal eigenbasis with eigenvalues tending to zero.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says the operator acts on a Hilbert space. 'Eigenvalues tending to zero' only makes sense for a countably infinite basis, which needs the space to be separable and infinite-dimensional. Reed–Simon assumes separability throughout; in a non-separable space the eigenbasis is uncountable (the kernel is huge), so one must say instead that only finitely many eigenvalues exceed any ε>0 in absolute value.",
+    "precise_statement": "Let A be a compact self-adjoint operator on a separable infinite-dimensional Hilbert space H. Then H has an orthonormal basis {φ_n}_{n∈ℕ} with Aφ_n = λ_n φ_n, each λ_n real, and λ_n → 0 as n → ∞. For a general Hilbert space, an orthonormal eigenbasis still exists, with real eigenvalues such that for every ε>0 only finitely many basis vectors have |λ|>ε."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R4",
+   "area": "Weyl essential spectrum",
+   "text": "The essential spectrum of a self-adjoint operator is invariant under relatively compact perturbations.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not require the perturbed operator A+C to be self-adjoint, or C to be symmetric. Without that, the essential spectrum of A+C is not defined in the self-adjoint sense, and for non-self-adjoint operators different definitions of essential spectrum need not agree. Weyl's theorem as stated in Reed–Simon IV assumes A and A+C are both self-adjoint.",
+    "precise_statement": "Let A be self-adjoint and let C be symmetric on D(A) and relatively A-compact, i.e. C(A+i)^{-1} is compact. Then A+C is self-adjoint on D(A), and σ_ess(A+C) = σ_ess(A). More generally, this holds whenever A and B are self-adjoint and (A+i)^{-1} − (B+i)^{-1} is compact."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R5",
+   "area": "Peter-Weyl theorem",
+   "text": "Matrix coefficients of irreducible unitary representations of a compact group are dense in C(G) and L^2(G).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The Peter–Weyl density statement concerns the linear span of the matrix coefficients, not the set of matrix coefficients itself. Read literally, the claim fails: on U(1) the coefficients are the functions c·e^{inθ}, and 1+e^{iθ} is at L^2-distance at least 1 from every one of them. The statement also leaves implicit that the norms are the uniform norm on C(G) and the norm of L^2 with respect to normalized Haar measure.",
+    "precise_statement": "Let G be a compact (Hausdorff) group with normalized Haar measure. The linear span of the matrix coefficients g ↦ ⟨π(g)u, v⟩ of the finite-dimensional irreducible unitary representations π of G is dense in C(G) for the uniform norm, and dense in L^2(G)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  }
+ ]
+}

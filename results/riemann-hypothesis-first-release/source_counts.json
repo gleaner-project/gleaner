@@ -1,0 +1,13 @@
+{
+ "what": "Source files, lines and comments of the first release. Made by scripts/count_source.py on the mirror of the first release; no model is used.",
+ "repository": "https://github.com/leanprover-community/riemann-hypothesis (branch original, a mirror of the first release)",
+ "commit": "a172c464f (mirror commit 40e56bab026552e089d7afcfeff08d2defb9c005)",
+ "files": 175190,
+ "lean_files": 175187,
+ "lines": 17374215,
+ "documentation_comments": 0,
+ "module_documentation": 0,
+ "other_block_comments": 0,
+ "lines_with_a_line_comment": 0,
+ "lean_files_with_any_comment": 0
+}

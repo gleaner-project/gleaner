@@ -1,0 +1,304 @@
+{
+ "field": "geometry-graphics-robotics",
+ "name": "Computational geometry, computer graphics and robotics",
+ "arxiv": [
+  "cs.CG",
+  "cs.GR",
+  "cs.RO"
+ ],
+ "scope": "Convex hulls and arrangements, rotations and rigid motions, projective geometry, kinematics on Lie groups.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [
+   "Theorems in discrete geometry",
+   "Rotation in three dimensions",
+   "Theorems in convex geometry"
+  ],
+  "titles": 37
+ },
+ "review": {
+  "ok": 17,
+  "reword": 7,
+  "drop": 1,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Convexity and Polytopes",
+   "need": "If a point x in R^d lies in the convex hull of a set S, then x can be written as a convex combination of at most d + 1 points in S.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Convexity and Polytopes",
+   "need": "If F is a finite family of at least d + 1 convex subsets of R^d such that every d + 1 members of F have a nonempty intersection, then all members of F have a nonempty intersection.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Convexity and Polytopes",
+   "need": "Any set of d + 2 points in R^d can be partitioned into two disjoint subsets whose convex hulls intersect (Radon's theorem).",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is correct as written; no real change needed, but it duplicates nothing.",
+    "before": "Any set of d + 2 points in R^d can be partitioned into two disjoint subsets whose convex hulls intersect."
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Convexity and Polytopes",
+   "need": "If A and B are two disjoint nonempty convex subsets of R^d, then there exists a nonzero vector v in R^d and a real number c such that v . x <= c <= v . y for all x in A and y in B.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Convexity and Polytopes",
+   "need": "Every nonempty compact convex subset of R^d is the convex hull of its extreme points.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A6",
+   "area": "Convexity and Polytopes",
+   "need": "A finite simple graph is the 1-skeleton of a 3-dimensional convex polyhedron if and only if it is planar and 3-vertex-connected.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A7",
+   "area": "Convexity and Polytopes",
+   "need": "The 1-skeleton of any d-dimensional convex polytope is d-vertex-connected (Balinski's theorem).",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as stated; kept.",
+    "before": "The 1-skeleton of any d-dimensional convex polytope is d-vertex-connected."
+   }
+  },
+  {
+   "id": "A8",
+   "area": "Convexity and Polytopes",
+   "need": "For any two nonempty compact subsets A and B of R^d, the d-th root of the Lebesgue measure of their Minkowski sum A + B is at least the sum of the d-th roots of the Lebesgue measures of A and B.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Arrangements and Incidence",
+   "need": "For n points and m lines in R^2, the number of incidences is O(n^(2/3) m^(2/3) + n + m) (Szemerédi–Trotter).",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as stated; kept.",
+    "before": "For any finite set of n points and m lines in the Euclidean plane R^2, the number of point-line incidences is O(n^(2/3) m^(2/3) + n + m)."
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Arrangements and Incidence",
+   "need": "For any finite set of points in the Euclidean plane R^2 that are not all collinear, there exists a line that passes through exactly two of the points.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Arrangements and Incidence",
+   "need": "There exist positive constants c1 and c2 such that for any finite set S of n points in R^2, either there is a line containing at least c1 * n points of S, or the number of distinct lines determined by pairs of points in S is at least c2 * n^2.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Arrangements and Incidence",
+   "need": "For every integer m >= 3, there exists an integer N such that any set of at least N points in general position in the plane contains m points that form the vertices of a convex m-gon.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Arrangements and Incidence",
+   "need": "For any connected planar graph embedded in the plane with V vertices, E edges, and F faces including the outer face, V - E + F = 2.",
+   "source": "Berg et al., Computational Geometry",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Rotations and Rigid Motions",
+   "need": "In 3-dimensional Euclidean space, any displacement of a rigid body such that a point on the rigid body remains fixed is equivalent to a single rotation about some axis that runs through the fixed point.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Rotations and Rigid Motions",
+   "need": "For a vector v in R^3, a unit axis vector k in R^3, and an angle theta, the rotated vector v_rot is given by v_rot = v cos(theta) + (k x v) sin(theta) + k (k . v) (1 - cos(theta)).",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Rotations and Rigid Motions",
+   "need": "Every orientation-preserving rigid displacement in R^3 is a screw motion: rotation about a line followed by translation along that line (Chasles).",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Must exclude reflections; pure translations have an arbitrary axis direction.",
+    "before": "Every rigid body displacement in 3-dimensional Euclidean space can be realized as a rotation about some line followed by a translation along that same line."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Rotations and Rigid Motions",
+   "need": "The group of unit quaternions S^3 is a 2-to-1 covering group of the special orthogonal group SO(3), with antipodal quaternions q and -q mapping to the same rotation matrix.",
+   "source": "Murray et al., A Mathematical Introduction to Robotic Manipulation",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Projective Geometry",
+   "need": "In a projective plane over a field (or any Desarguesian plane), two triangles are perspective from a point iff perspective from a line (Desargues).",
+   "source": "Coxeter, Projective Geometry",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Converse holds by duality; over division rings it holds as well, but Desargues is fine.",
+    "before": "In a projective plane over a division ring, two triangles are perspective from a point if and only if they are perspective from a line."
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Projective Geometry",
+   "need": "In a projective plane over a field, if the six vertices of a hexagon lie alternately on two lines, the three intersection points of opposite sides are collinear (Pappus).",
+   "source": "Coxeter, Projective Geometry",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as stated; kept.",
+    "before": "In a projective plane over a field, if the six vertices of a hexagon lie alternately on two lines, then the three intersection points of the pairs of opposite sides are collinear."
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Projective Geometry",
+   "need": "For any four distinct collinear points in the projective line RP^1, their cross-ratio is invariant under all projective transformations.",
+   "source": "Hartley and Zisserman, Multiple View Geometry",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Kinematics on Lie Groups",
+   "need": "The exponential map from the Lie algebra so(3) of 3x3 skew-symmetric matrices to the special orthogonal group SO(3) is surjective.",
+   "source": "Murray et al., A Mathematical Introduction to Robotic Manipulation",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Kinematics on Lie Groups",
+   "need": "The exponential map from the Lie algebra se(3) of twists to the special Euclidean group SE(3) of rigid-body motions is surjective.",
+   "source": "Murray et al., A Mathematical Introduction to Robotic Manipulation",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Kinematics on Lie Groups",
+   "need": "For any rigid-body transformation g in SE(3) and any twist xi_hat in se(3), the adjoint map Ad_g(xi_hat) = g xi_hat g^(-1) maps se(3) to se(3) and relates spatial and body velocities.",
+   "source": "Murray et al., A Mathematical Introduction to Robotic Manipulation",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Kinematics on Lie Groups",
+   "need": "For X, Y sufficiently small in the Lie algebra of a matrix Lie group, exp(X)exp(Y)=exp(Z) with Z given by the convergent Baker–Campbell–Hausdorff series of nested brackets.",
+   "source": "Hall, Lie Groups, Lie Algebras, and Representations",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as stated; kept.",
+    "before": "For sufficiently small elements X and Y in the Lie algebra of a matrix Lie group, exp(X) exp(Y) = exp(Z) where Z = X + Y + (1/2)[X, Y] + (1/12)([X, [X, Y]] + [Y, [Y, X]]) + ... is given by a convergent series of nested Lie brackets."
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Rodrigues and quaternion rotation",
+   "need": "The rotation matrix of axis k and angle theta is exp(theta K)=I+sin(theta)K+(1-cos(theta))K^2, where K is the skew matrix of k.",
+   "source": "Murray, Li, Sastry, A Mathematical Introduction to Robotic Manipulation",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Euler characteristic of polytopes",
+   "need": "For a 3-polytope, V - E + F = 2; in general the Euler–Poincaré relation holds.",
+   "source": "Ziegler, Lectures on Polytopes",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Upper bound theorem",
+   "need": "A d-polytope with n vertices has O(n^floor(d/2)) faces, with equality for cyclic polytopes.",
+   "source": "Ziegler, Lectures on Polytopes",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Zone theorem",
+   "need": "The zone of a line in an arrangement of n lines in the plane has complexity O(n).",
+   "source": "de Berg et al., Computational Geometry",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Delaunay and Voronoi duality",
+   "need": "The Delaunay triangulation is the projection of the lower convex hull of points lifted to the paraboloid.",
+   "source": "de Berg et al., Computational Geometry",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

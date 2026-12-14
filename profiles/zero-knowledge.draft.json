@@ -1,0 +1,160 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Finite fields and polynomials",
+   "need": "For any finite field F_q, the multiplicative group F_q^* of nonzero elements is cyclic of order q - 1.",
+   "source": "Lidl and Niederreiter, Finite Fields"
+  },
+  {
+   "id": "A2",
+   "area": "Finite fields and polynomials",
+   "need": "For a nonzero polynomial P in F_q[X_1, ..., X_n] of total degree d and any finite subset S of F_q, the probability that P(r_1, ..., r_n) = 0 for uniformly random r_1, ..., r_n in S is at most d / |S|.",
+   "source": "Schwartz (1980), Fast probabilistic algorithms for verification of polynomial identities"
+  },
+  {
+   "id": "A3",
+   "area": "Finite fields and polynomials",
+   "need": "Given n distinct points x_1, ..., x_n in a field F and arbitrary values y_1, ..., y_n in F, there exists a unique polynomial P in F[X] of degree at most n - 1 such that P(x_i) = y_i for all 1 <= i <= n.",
+   "source": "Lidl and Niederreiter, Finite Fields"
+  },
+  {
+   "id": "A4",
+   "area": "Finite fields and polynomials",
+   "need": "For a cyclic subgroup H of F_q^* of order n, the monic polynomial Z_H(X) = X^n - 1 vanishes on H and equals the product of (X - h) over all h in H.",
+   "source": "Lidl and Niederreiter, Finite Fields"
+  },
+  {
+   "id": "A5",
+   "area": "Finite fields and polynomials",
+   "need": "For any function f: {0, 1}^n -> F over a field F, there exists a unique multilinear polynomial f_hat in F[X_1, ..., X_n] (of degree at most 1 in each variable) such that f_hat(x) = f(x) for all x in {0, 1}^n.",
+   "source": "Thaler, Proofs, Arguments, and Zero-Knowledge"
+  },
+  {
+   "id": "B1",
+   "area": "Error-correcting codes",
+   "need": "For any code of length n, size q^k over an alphabet of size q, and minimum Hamming distance d, the minimum distance satisfies d <= n - k + 1.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "B2",
+   "area": "Error-correcting codes",
+   "need": "A Reed-Solomon code of length n and dimension k <= n over a finite field F_q, obtained by evaluating polynomials of degree less than k at n distinct points, is an [n, k, n - k + 1] linear code.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "B3",
+   "area": "Error-correcting codes",
+   "need": "A code with minimum Hamming distance d can uniquely correct up to floor((d - 1) / 2) errors, and no more in the worst case.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "B4",
+   "area": "Error-correcting codes",
+   "need": "For a code of length n and minimum Hamming distance d over an alphabet of size q, any Hamming ball of radius e < n * (1 - sqrt(1 - d / n)) contains at most q * n^2 codewords.",
+   "source": "Guruswami, Rudra, and Sudan, Essential Coding Theory"
+  },
+  {
+   "id": "B5",
+   "area": "Error-correcting codes",
+   "need": "For a Reed-Solomon code V = RS[F_q, L, k] of rate rho = k / |L| and any proximity parameter delta < 1 - sqrt(rho), if an affine line of functions L -> F_q has more than (|L|^2) / (q * epsilon) points within Hamming distance delta of V, then every point on the line is within distance delta of V.",
+   "source": "Ben-Sasson et al. (2020), Proximity Gaps for Reed-Solomon Codes"
+  },
+  {
+   "id": "C1",
+   "area": "Elliptic curves and pairings",
+   "need": "For an elliptic curve E defined over a finite field F_q, the number of F_q-rational points #E(F_q) satisfies |#E(F_q) - (q + 1)| <= 2 * sqrt(q).",
+   "source": "Silverman, The Arithmetic of Elliptic Curves"
+  },
+  {
+   "id": "C2",
+   "area": "Elliptic curves and pairings",
+   "need": "For an elliptic curve E over a finite field F_q, the group E(F_q) of F_q-rational points is isomorphic to Z/n_1 Z x Z/n_2 Z for some positive integers n_1 and n_2 with n_1 dividing n_2.",
+   "source": "Silverman, The Arithmetic of Elliptic Curves"
+  },
+  {
+   "id": "C3",
+   "area": "Elliptic curves and pairings",
+   "need": "For an elliptic curve E over a field K and an integer n coprime to char(K), the Weil pairing e_n: E[n] x E[n] -> mu_n is bilinear, alternating (e_n(P, P) = 1), non-degenerate, and Galois-equivariant.",
+   "source": "Silverman, The Arithmetic of Elliptic Curves"
+  },
+  {
+   "id": "C4",
+   "area": "Elliptic curves and pairings",
+   "need": "For an elliptic curve E over a finite field F_q and an integer n dividing #E(F_q) with n dividing q^k - 1, the reduced Tate pairing E(F_{q^k})[n] x E(F_{q^k})/nE(F_{q^k}) -> mu_n is bilinear and non-degenerate.",
+   "source": "Washington, Elliptic Curves: Number Theory and Cryptography"
+  },
+  {
+   "id": "C5",
+   "area": "Elliptic curves and pairings",
+   "need": "For an elliptic curve E over F_q and a prime r dividing #E(F_q) with r != char(F_q) and r not dividing q - 1, the r-torsion E[r] is contained in E(F_{q^k}) if and only if r divides q^k - 1.",
+   "source": "Washington, Elliptic Curves: Number Theory and Cryptography"
+  },
+  {
+   "id": "D1",
+   "area": "Interactive proofs and commitments",
+   "need": "In the sum-check protocol for a v-variate polynomial g over F_q of individual degree at most d, if the claimed sum is incorrect, a cheating prover convinces the verifier with probability at most v * d / q.",
+   "source": "Lund et al. (1992), Algebraic methods for interactive proof systems"
+  },
+  {
+   "id": "D2",
+   "area": "Interactive proofs and commitments",
+   "need": "For a three-move public-coin interactive protocol with challenge space C, if a prover produces an accepting transcript with probability epsilon, then rewinding with a fresh random challenge yields two accepting transcripts with the same first message and distinct challenges with probability at least epsilon^2 - epsilon / |C|.",
+   "source": "Bellare and Neven (2006), Multi-signatures in the plain public-key model and a general forking lemma"
+  },
+  {
+   "id": "D3",
+   "area": "Interactive proofs and commitments",
+   "need": "For a polynomial P in F_q[X] of degree at most t - 1 with P(0) = s, any t evaluations at distinct nonzero points uniquely determine s, whereas any t - 1 evaluations are statistically independent of s.",
+   "source": "Shamir (1979), How to share a secret"
+  },
+  {
+   "id": "D4",
+   "area": "Interactive proofs and commitments",
+   "need": "For a public-coin interactive proof system with soundness error epsilon, repeating the protocol k times in parallel reduces the soundness error to epsilon^k.",
+   "source": "Goldreich, Foundations of Cryptography"
+  },
+  {
+   "id": "D5",
+   "area": "Interactive proofs and commitments",
+   "need": "For a polynomial P in F_q[X] and a point z in F_q, P(z) = y if and only if there exists a polynomial Q in F_q[X] of degree at most deg(P) - 1 such that P(X) - y = Q(X) * (X - z).",
+   "source": "Kate, Zaverucha, and Goldberg (2010), Constant-size commitments to polynomials and their applications"
+  },
+  {
+   "id": "E1",
+   "area": "Probability and number theory",
+   "need": "When m balls are thrown uniformly and independently into N bins, the probability that at least two balls land in the same bin is at most m * (m - 1) / (2 * N) and at least 1 - exp(-m * (m - 1) / (2 * N)).",
+   "source": "Mitzenmacher and Upfal, Probability and Computing"
+  },
+  {
+   "id": "E2",
+   "area": "Probability and number theory",
+   "need": "For any countable collection of events A_1, A_2, ... in a probability space, the probability of their union satisfies Pr(union_i A_i) <= sum_i Pr(A_i).",
+   "source": "Mitzenmacher and Upfal, Probability and Computing"
+  },
+  {
+   "id": "E3",
+   "area": "Probability and number theory",
+   "need": "For any prime p and any integer a not divisible by p, a^(p - 1) = 1 (mod p).",
+   "source": "Niven, Zuckerman, and Montgomery, An Introduction to the Theory of Numbers"
+  },
+  {
+   "id": "E4",
+   "area": "Probability and number theory",
+   "need": "For pairwise coprime positive integers n_1, ..., n_k, the ring Z / (n_1 * ... * n_k)Z is isomorphic to the direct product (Z / n_1 Z) x ... x (Z / n_k Z).",
+   "source": "Niven, Zuckerman, and Montgomery, An Introduction to the Theory of Numbers"
+  },
+  {
+   "id": "E5",
+   "area": "Probability and number theory",
+   "need": "For any positive integer n and any integer a coprime to n, a^phi(n) = 1 (mod n), where phi(n) is Euler's totient function.",
+   "source": "Niven, Zuckerman, and Montgomery, An Introduction to the Theory of Numbers"
+  }
+ ],
+ "seeds": {
+  "categories": [
+   "Zero-knowledge protocols"
+  ],
+  "titles": 0
+ }
+}

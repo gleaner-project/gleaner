@@ -1,0 +1,48 @@
+[
+ {
+  "step": "list: declarations",
+  "units_in": 1062453,
+  "processed": 1062453,
+  "not_processed": {},
+  "tool": "gleaner_core.py with carry_cost_from_graph.py; dependency graph from https://huggingface.co/datasets/winstonyin-ax/riemann-quiver-graph",
+  "cost_usd": 0,
+  "time": "103 s for the whole of step 1",
+  "date": "2026-12-07"
+ },
+ {
+  "step": "list: statement sets",
+  "units_in": 1062453,
+  "processed": 1055735,
+  "not_processed": {
+   "more than 3000 members": 6718
+  },
+  "tool": "gleaner_core.py with carry_cost_from_graph.py; dependency graph from https://huggingface.co/datasets/winstonyin-ax/riemann-quiver-graph",
+  "cost_usd": 0,
+  "time": "103 s for the whole of step 1",
+  "date": "2026-12-07"
+ },
+ {
+  "step": "list: proof sets",
+  "units_in": 1062453,
+  "processed": 1030063,
+  "not_processed": {
+   "more than 3000 members": 32390
+  },
+  "tool": "gleaner_core.py with carry_cost_from_graph.py; dependency graph from https://huggingface.co/datasets/winstonyin-ax/riemann-quiver-graph",
+  "cost_usd": 0,
+  "time": "103 s for the whole of step 1",
+  "date": "2026-12-07"
+ },
+ {
+  "step": "list: groups",
+  "units_in": 1062453,
+  "processed": 590270,
+  "not_processed": {
+   "standalone, or a statement set that is not enumerated or has more than 30 members": 472183
+  },
+  "tool": "gleaner_core.py with carry_cost_from_graph.py; dependency graph from https://huggingface.co/datasets/winstonyin-ax/riemann-quiver-graph",
+  "cost_usd": 0,
+  "time": "103 s for the whole of step 1",
+  "date": "2026-12-07"
+ }
+]

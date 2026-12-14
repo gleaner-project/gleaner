@@ -1,0 +1,579 @@
+{
+ "field": "statistical-mechanics",
+ "name": "Statistical mechanics",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in statistical-mechanics.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 1
+  },
+  "named_by_one_model_of_two": 13,
+  "results": [
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Weyl integration formula over a compact real form group",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Group integrals of Weyl type arise in partition functions and averages over compact symmetry groups in matrix models. | gpt-6-luna: Group-integral methods in statistical mechanics use the Weyl integration formula in compact-group and unitary matrix models.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.weylIntegrationSum",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 14,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/WeylIntegrationSum.lean#L18"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "no match found": 19,
+   "lemma only": 11
+  },
+  "one_model_is_enough": {
+   "lemma only": 20,
+   "special case": 1,
+   "no match found": 9
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Partition functions and thermodynamics",
+   "text": "For a lattice gas or spin system with a translation-invariant, absolutely summable interaction, the finite-volume pressure (or free energy per site) converges along van Hove sequences of finite boxes to a finite limit independent of the sequence and boundary conditions.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A2",
+   "area": "Partition functions and thermodynamics",
+   "text": "The infinite-volume pressure as a function of the chemical potential or external field is convex, and hence continuous and differentiable almost everywhere.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement assumes the infinite-volume pressure exists and is finite without giving any hypotheses on the system. Ruelle's theorem needs stability and temperedness or regularity conditions on the interaction, and a van Hove limit, for the thermodynamic limit to exist and be finite. Continuity also holds only on the open interval where the pressure is finite.",
+    "precise_statement": "For a lattice or continuous system with a stable, tempered interaction (e.g. an absolutely summable lattice potential), the pressure p(μ) = lim_{Λ↑∞} |Λ|^{-1} log Ξ_Λ(μ) exists along van Hove sequences and is finite for real μ (or field h). It is a convex function, hence continuous and differentiable at all but countably many points."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A3",
+   "area": "Partition functions and thermodynamics",
+   "text": "For a ferromagnetic Ising model with nonnegative pair couplings and uniform complex field, with z = exp(-2 beta h), all zeros of the partition function in z lie on the unit circle |z| = 1 (Lee-Yang theorem).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A4",
+   "area": "Partition functions and thermodynamics",
+   "text": "For a ferromagnetic Ising model on a finite graph with nonnegative couplings and nonnegative external fields, the expectation of any product of spins is nonnegative, and the correlation between any two products of spins is nonnegative.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A5",
+   "area": "Partition functions and thermodynamics",
+   "text": "For any finite-state system, the free energy is the infimum over all probability distributions of the expected energy minus temperature times Shannon entropy, achieved uniquely by the Gibbs distribution.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never defines the free energy (it must be F = -T log Z with Z = Σ_x e^{-H(x)/T}) or the Gibbs distribution, and it does not state the requirement T > 0 under which the minimizer exists and is unique. At T = 0 with a degenerate ground state the minimizer is not unique. For T < 0, which finite spin systems allow, the minimizer is a point mass, not the Gibbs distribution.",
+    "precise_statement": "Let Ω be a finite set, H: Ω → ℝ an energy function, and T > 0, with Boltzmann's constant set to 1. Then for every probability distribution p on Ω, Σ_x p(x)H(x) − T(−Σ_x p(x) log p(x)) ≥ −T log Σ_x e^{−H(x)/T}. Equality holds if and only if p is the Gibbs distribution p(x) = e^{−H(x)/T}/Σ_y e^{−H(y)/T}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B1",
+   "area": "Lattice models and correlations",
+   "text": "If a strictly positive probability measure on a finite distributive lattice satisfies the FKG lattice condition mu(x join y) mu(x meet y) >= mu(x) mu(y), then any two increasing functions are positively correlated.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B2",
+   "area": "Lattice models and correlations",
+   "text": "If two strictly positive probability measures mu_1 and mu_2 on a finite distributive lattice satisfy mu_1(x join y) mu_2(x meet y) >= mu_1(x) mu_2(y) for all x and y, then mu_1 stochastically dominates mu_2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B3",
+   "area": "Lattice models and correlations",
+   "text": "For a ferromagnetic Ising model with zero external field, the truncated four-point correlation function <s_i s_j s_k s_l> - <s_i s_j><s_k s_l> - <s_i s_k><s_j s_l> - <s_i s_l><s_j s_k> is less than or equal to zero.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B4",
+   "area": "Lattice models and correlations",
+   "text": "For a ferromagnetic Ising model with zero field, if a finite set S separates x from y, then <s_x s_y> <= sum over z in S of <s_x s_z><s_z s_y> (Simon-Lieb inequality, with x in S or appropriate boundary convention).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The clause \"with x in S or appropriate boundary convention\" is vague and does not define the setting. If x is in S the inequality is trivial (the z = x term already equals <s_x s_y>), so the real condition is that x, y lie outside S. The statement also never says what \"separates\" means, namely relative to the bond graph of a pair (e.g. nearest-neighbour) ferromagnetic interaction; nor does it fix the volume or boundary conditions.",
+    "precise_statement": "For a ferromagnetic Ising model with pair couplings J_{uv} >= 0 and zero field (in finite volume, or an infinite-volume limit such as the free or plus state), let x, y be sites not in S. Suppose the finite set S separates x from y, meaning every path of nonzero bonds from x to y meets S. Then <s_x s_y> <= sum_{z in S} <s_x s_z> <s_z s_y> (Simon); Lieb's sharpening replaces <s_x s_z> by the correlation in the region enclosed by S containing x."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B5",
+   "area": "Lattice models and correlations",
+   "text": "For a reflection-positive ferromagnetic spin system with O(N) symmetry on Z^d, d >= 3, the infrared bound states that the Fourier transform of the two-point function satisfies <hat{S}(k)> <= C/(beta |k|^2) for small nonzero k (Fröhlich-Simon-Spencer).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The bound is true in spirit, but the statement does not say what C depends on or how Ŝ(k) is defined (finite torus, k ≠ 0, or infinite-volume limit). The |k|^2 form is the nearest-neighbour case, where the sharp statement is Ŝ(k) ≤ N/(2βE(k)) with E(k) = Σ(1 − cos k_i); the restriction d ≥ 3 is not needed for the bound itself, only for deducing long-range order.",
+    "precise_statement": "For the nearest-neighbour classical O(N) Heisenberg model (or any reflection-positive model with Gaussian domination) on the torus (Z/LZ)^d, for every nonzero k in the dual torus, Σ_x e^{ik·x}⟨S_0·S_x⟩ ≤ N/(2β Σ_{i=1}^d (1 − cos k_i)), uniformly in L. The constant is C = N/(2β) up to the |k|^2 approximation of E(k). In d ≥ 3 this bound implies spontaneous magnetization at large β."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C1",
+   "area": "Transfer matrices and exact solutions",
+   "text": "For a finite-state 1D spin system with finite-range interactions, the transfer matrix is positive (or primitive) so Perron-Frobenius gives a simple largest eigenvalue, and the free energy per site is minus (1/beta) times the log of this eigenvalue.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not require the interaction energies to be finite (no hard constraints) or β to be finite and positive. Without these, the transfer matrix need not be positive or primitive: a two-state chain that forbids equal neighbours has T = [[0,1],[1,0]] with eigenvalues ±1, so there is no dominant eigenvalue. It also leaves implicit that the free-energy formula holds only in the thermodynamic limit N→∞, and the hedge 'positive (or primitive)' does not say which applies when (for interaction range r>1 the block transfer matrix is primitive rather than positive).",
+    "precise_statement": "For a 1D spin system with finitely many states per site, translation-invariant finite-range interactions with all energies finite, and 0<β<∞, the (block) transfer matrix has strictly positive entries, or for range r>1 with overlapping blocks is primitive. By Perron–Frobenius it therefore has a simple eigenvalue λ_max>0 strictly exceeding all others in modulus, and the free energy per site in the thermodynamic limit is f = −(1/β) ln λ_max."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C2",
+   "area": "Transfer matrices and exact solutions",
+   "text": "For a 1D finite-state spin system with finite-range interactions and a primitive transfer matrix, correlations decay exponentially, with correlation length 1/log(lambda_1/|lambda_2|) for the second-largest modulus eigenvalue.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Exponential decay at the rate set by lambda_1 and |lambda_2| is only an upper bound for all local observables. It is attained only when the observable has nonzero matrix elements between the leading eigenvector and an eigenvector of modulus |lambda_2|; for other observables correlations decay faster (e.g. energy–energy truncated correlations in the zero-field Ising chain vanish). For range r > 1, distance is also measured in blocks of the transfer matrix, which the statement does not say.",
+    "precise_statement": "For a 1D finite-state spin chain with finite-range interactions whose transfer matrix T (acting on blocks of r consecutive spins) is primitive, with Perron eigenvalue lambda_1 and next-largest modulus |lambda_2| < lambda_1, the truncated correlation of any local observables satisfies |<A_0 B_n> - <A><B>| <= C n^k (|lambda_2|/lambda_1)^n, with n counted in blocks and k one less than the largest Jordan block size for |lambda_2|. Hence the correlation length is xi = 1/ln(lambda_1/|lambda_2|), and this rate is attained for observables with nonzero overlap with a |lambda_2| eigenvector (otherwise decay is faster)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C3",
+   "area": "Transfer matrices and exact solutions",
+   "text": "For the 2D nearest-neighbor Ising model on the square lattice with zero field and couplings J_1, J_2, the free energy per site is given by Onsager's double integral formula, with a logarithmic specific-heat singularity at sinh(2 beta J_1) sinh(2 beta J_2) = 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement names \"Onsager's double integral formula\" without writing it, so the main claim cannot be checked. It also never says what J_1 and J_2 are (horizontal and vertical couplings) or what sign they take. With mixed signs, e.g. J_1>0 and J_2<0, the condition sinh(2βJ_1)sinh(2βJ_2)=1 can never hold, yet the model still has a logarithmic singularity at sinh(2βJ_1)sinh(2β|J_2|)=1.",
+    "precise_statement": "For the zero-field square-lattice Ising model H = -J_1 Σ_{horiz} s_i s_j - J_2 Σ_{vert} s_i s_j, the free energy per site is -βf = ln 2 + (1/(8π²)) ∫_0^{2π}∫_0^{2π} ln[cosh(2βJ_1)cosh(2βJ_2) - sinh(2βJ_1)cos θ_1 - sinh(2βJ_2)cos θ_2] dθ_1 dθ_2. The specific heat has a logarithmic singularity exactly at sinh(2β|J_1|)sinh(2β|J_2|)=1, which for ferromagnetic J_1, J_2 > 0 reads sinh(2βJ_1)sinh(2βJ_2)=1."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C4",
+   "area": "Transfer matrices and exact solutions",
+   "text": "If the R-matrix satisfies the Yang-Baxter equation, together with suitable invertibility conditions, transfer matrices with different spectral parameters commute.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says how the transfer matrix is built from the R-matrix (which local weights, periodic boundary conditions, same horizontal row). \"Suitable invertibility conditions\" is too vague to check; the actual requirement is that the intertwining R-matrix is invertible at the relevant argument.",
+    "precise_statement": "Let L_{a,j}(u) be local Lax operators and R_{ab}(u-v) an invertible matrix satisfying the RLL relation R_{ab}(u-v) L_{a,j}(u) L_{b,j}(v) = L_{b,j}(v) L_{a,j}(u) R_{ab}(u-v) for each site j; for the fundamental model L = R, this is the Yang-Baxter equation. Then the periodic row-to-row transfer matrices t(u) = tr_a L_{a,N}(u)···L_{a,1}(u) satisfy [t(u), t(v)] = 0 for all u, v."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C5",
+   "area": "Transfer matrices and exact solutions",
+   "text": "For the two-dimensional nearest-neighbor Ising model on the square lattice at zero external field, the partition function at inverse temperature beta is related by an explicit factor to the partition function on the dual lattice at dual inverse temperature beta*, where sinh(2 beta J) sinh(2 beta* J) = 1.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D1",
+   "area": "Large deviations and ensembles",
+   "text": "For a sequence of i.i.d. real-valued random variables with finite moment generating function in a neighborhood of the origin, the empirical mean satisfies a large deviation principle with good rate function given by the Legendre-Fenchel transform of the cumulant generating function.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "D2",
+   "area": "Large deviations and ensembles",
+   "text": "For a sequence of i.i.d. random variables taking values in a Polish space, the empirical measure satisfies a large deviation principle in the weak topology with good rate function given by the relative entropy (Kullback-Leibler divergence) with respect to the common law.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D3",
+   "area": "Large deviations and ensembles",
+   "text": "If X_n satisfies an LDP with good rate function I and F is bounded continuous, then lim (1/n) log E[exp(n F(X_n))] = sup_x (F(x) - I(x)) (Varadhan's lemma).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D4",
+   "area": "Large deviations and ensembles",
+   "text": "If the scaled cumulant generating function exists as a limit, is finite and differentiable everywhere, then the Gärtner-Ellis theorem gives an LDP with the Legendre-Fenchel transform as rate function.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D5",
+   "area": "Large deviations and ensembles",
+   "text": "For a lattice spin system with translation-invariant, absolutely summable interaction, the canonical pressure is the Legendre transform of the microcanonical entropy; the ensembles are equivalent at points where entropy is strictly concave/differentiable in energy.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement bundles two facts: the Legendre-transform relation, and an equivalence-of-ensembles claim. The second part is too vague to check. It does not say in what sense the ensembles are equivalent (thermodynamic, macrostate, or measure-level), and the condition \"strictly concave/differentiable\" leaves unclear which hypothesis is required.",
+    "precise_statement": "For a translation-invariant, absolutely summable interaction on Z^d with finite single-spin space, the specific microcanonical entropy s(u) exists and is concave in the energy density u. The pressure satisfies p(β) = sup_u [s(u) − βu], and s is in turn recovered from p by the inverse Legendre transform. If u lies in the interior of the domain of s and β belongs to the superdifferential ∂s(u), then every limit point of the microcanonical measures at energy u is a translation-invariant Gibbs measure for βΦ. In particular, the ensembles are equivalent at energies where s is strictly concave, i.e. where u does not lie inside a phase-coexistence segment."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E1",
+   "area": "Phase transitions and Gibbs measures",
+   "text": "If the Dobrushin interdependence matrix has the sum over x of C(x,y) < 1 (or an equivalent norm bound), then there is a unique Gibbs measure.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never defines C(x,y) or the specification it is built from. It does not say the bound must hold uniformly, i.e. as a supremum strictly below 1, and 'or an equivalent norm bound' is too vague to check. It also leaves out the standing assumptions needed for a Gibbs measure to exist (a quasilocal specification on a standard Borel spin space).",
+    "precise_statement": "Let γ be a quasilocal specification on a countable set S with standard Borel spin space. Let C(x,y) = sup over configurations ω, ω' that agree off y of the total variation distance between γ_x(·|ω) and γ_x(·|ω'), measuring the influence of site y on the conditional law at x. If sup_x Σ_y C(x,y) < 1 (Dobrushin's condition; the transposed condition sup_y Σ_x C(x,y) < 1 also suffices), then γ admits exactly one Gibbs measure."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E2",
+   "area": "Phase transitions and Gibbs measures",
+   "text": "For the two-dimensional nearest-neighbor ferromagnetic Ising model at zero external field and sufficiently low temperature, the infinite-volume Gibbs measures obtained with plus and minus boundary conditions are distinct, so a phase transition occurs.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E3",
+   "area": "Phase transitions and Gibbs measures",
+   "text": "Mermin-Wagner: for 2D systems with continuous symmetry and sufficiently short-range interactions, all Gibbs measures (not only the translation-invariant ones) are invariant under the symmetry group.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The conclusion that every Gibbs measure, not only the translation-invariant ones, is symmetric is a genuine theorem (Dobrushin–Shlosman, Pfister; Georgii Ch. 9). But the statement leaves its key hypotheses vague: 'continuous symmetry' should be the action of a compact connected Lie group on the single-spin space, and 'sufficiently short-range' needs a concrete decay or summability condition. Long-range couplings decaying like |x|^{-α} with α ≤ 4 can break the symmetry in 2D, so the decay condition matters.",
+    "precise_statement": "Let a compact connected Lie group G act (smoothly) on the standard single-spin space E. Let Φ be a G-invariant, translation-invariant interaction on Z^2 that satisfies the smoothness and summability conditions of Georgii Thm. 9.2, e.g. Σ_{A∋0} |A|·diam(A)^2·||Φ_A|| < ∞, or for pair interactions Σ_x |x|^2 J(x) < ∞. Then every Gibbs measure for Φ is invariant under the action of G."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E4",
+   "area": "Phase transitions and Gibbs measures",
+   "text": "For a quasilocal specification, the set of Gibbs measures is convex and compact, a simplex, and each Gibbs measure has a unique decomposition over extreme points; it is nonempty for compact single-spin spaces.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Compactness of the set of Gibbs measures does not hold for every quasilocal specification. Georgii obtains it, along with nonemptiness, only under compactness or Feller-type conditions on the single-spin space. Convexity and the simplex/unique extremal decomposition hold more generally, for standard Borel spin spaces.",
+    "precise_statement": "For a specification γ on a standard Borel single-spin space, G(γ) is convex and is a simplex: every μ in G(γ) has a unique representation as a mixture of extreme Gibbs measures. If moreover the single-spin space is compact metric and γ is quasilocal (Feller), then G(γ) is nonempty and compact in the weak (local) topology."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E5",
+   "area": "Phase transitions and Gibbs measures",
+   "text": "Pirogov-Sinai theory: for finite-range interactions with a Peierls condition on the ground states, at low temperature the extreme periodic Gibbs measures are in bijection with the ground states that have minimal truncated free energy.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the standing hypotheses of the theory. It needs finitely many periodic ground states, a translation-invariant (or periodic) interaction, and a small enough temperature. It also uses \"truncated free energy\" without defining it, and \"bijection with the extreme periodic Gibbs measures\" requires the completeness result (Zahradník), which goes beyond the basic theorem that each stable ground state yields a distinct extremal periodic Gibbs measure.",
+    "precise_statement": "Let Φ be a translation-invariant finite-range interaction on Z^d (d≥2) with finitely many periodic ground states satisfying the Peierls condition. Then there is β0 such that for β>β0 one can define truncated free energies f_q for each ground state q. For each q with f_q = min_r f_r there is an extremal periodic Gibbs measure μ_q, a small perturbation of the ground state q, and these μ_q are distinct. By the completeness theorem, every periodic Gibbs measure is a convex combination of the μ_q."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R1",
+   "area": "Gibbs variational principle",
+   "text": "Translation-invariant Gibbs measures are exactly the equilibrium states, that is, the minimizers of the free-energy density functional (energy density minus temperature times entropy density).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not name the setting the variational principle needs: a lattice Z^d, a suitable single-spin space (e.g. finite), and a translation-invariant, absolutely summable interaction potential. It also leaves unsaid that the minimization is over translation-invariant probability measures; without these the free-energy density functional is not even defined, and the equivalence is not guaranteed.",
+    "precise_statement": "Let Φ be a translation-invariant, absolutely summable potential on the lattice Z^d with finite (or standard Borel with suitable a priori measure) single-spin space, at inverse temperature β. Then a translation-invariant probability measure μ is a Gibbs measure for βΦ if and only if it minimizes, over all translation-invariant probability measures, the free-energy density functional ∫ f_Φ dμ − β^{-1} h(μ) (energy density minus temperature times specific entropy), i.e. attains equality with the pressure."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R2",
+   "area": "Cluster expansion",
+   "text": "At high temperature or small activity, the cluster expansion converges (Kotecký-Preiss criterion), giving analytic pressure and exponential decay of correlations.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not say which system it covers (e.g. a polymer model, or a lattice spin system with a finite-range or summable interaction). It names the Kotecký–Preiss criterion without stating it, and it presents a smallness condition as automatic 'at high temperature'. It also bundles convergence, analyticity of the pressure and decay of correlations into one claim, so as written it cannot be checked.",
+    "precise_statement": "For an abstract polymer model with complex weights w(γ) and a symmetric incompatibility relation, suppose there is a function a ≥ 0 on polymers such that for every polymer γ, Σ_{γ' incompatible with γ} |w(γ')| e^{a(γ')} ≤ a(γ) (Kotecký–Preiss). Then the cluster expansion of log Z_Λ converges absolutely and uniformly in Λ, and for every γ, Σ_{clusters X incompatible with γ} |Ψ(X)| ≤ a(γ). Consequently, for a lattice spin system with a finite-range (or suitably summable) interaction at sufficiently high temperature or small activity, where the polymer weights are small enough for this condition to hold, the pressure is analytic in the parameters and truncated correlations decay exponentially."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "R3",
+   "area": "Random cluster representation",
+   "text": "The Fortuin-Kasteleyn representation expresses Potts and Ising correlations via percolation-type clusters, and gives the FKG property.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is too vague to check. It does not say what the representation is, which parameters it uses, or what correlation identity it gives. It also leaves out the hypothesis needed for the FKG property: the random-cluster measure satisfies FKG only for q ≥ 1, not in general.",
+    "precise_statement": "On a finite graph G, let the q-state Potts model (integer q ≥ 2) have inverse temperature β, and let p = 1 − e^{−β}. The Edwards–Sokal coupling then couples the Potts measure to the random-cluster measure φ_{p,q}, and for vertices x, y: P(σ_x = σ_y) − 1/q = (1 − 1/q) φ_{p,q}(x ↔ y). The Ising model is the case q = 2. For every q ≥ 1, φ_{p,q} satisfies the FKG lattice condition and is therefore positively associated."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R4",
+   "area": "Griffiths inequalities",
+   "text": "For ferromagnetic Ising models, correlations are nonnegative and increase with the couplings and fields.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement restricts only the couplings and leaves the external fields free in sign. Griffiths' inequalities need all fields to be nonnegative as well. \"Correlations\" also needs to be read as the moments ⟨σ_A⟩, and \"increase\" as \"are nondecreasing\".",
+    "precise_statement": "For an Ising model on a finite set with Hamiltonian H = −Σ_A J_A σ_A, where σ_A = ∏_{i∈A} σ_i and all J_A ≥ 0 (this includes pair couplings J_ij ≥ 0 and fields h_i ≥ 0), the Gibbs expectations satisfy ⟨σ_A⟩ ≥ 0 (GKS I) and ⟨σ_Aσ_B⟩ ≥ ⟨σ_A⟩⟨σ_B⟩ (GKS II). Hence each ⟨σ_A⟩ is nonnegative and nondecreasing in every J_B and h_i, and these properties pass to infinite-volume limits."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R5",
+   "area": "Sanov Cramér equivalence",
+   "text": "The Gibbs conditioning principle and the equivalence of ensembles follow from Sanov's theorem.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This is a methodological remark, not a checkable theorem. It does not state what the Gibbs conditioning principle or ensemble equivalence asserts, or under what hypotheses. In Dembo–Zeitouni the derivation needs more than Sanov's theorem: the conditioning set must be closed and convex, I-continuous (infimum of relative entropy over its interior equal to that over its closure, and finite), and the minimizer must be unique.",
+    "precise_statement": "Let Y_1, Y_2, ... be i.i.d. with law μ on a Polish space Σ, and let L_n be their empirical measure. Let A be a closed convex set of probability measures with inf_{A°} H(·|μ) = inf_{A} H(·|μ) < ∞, so that this infimum has a unique minimizer ν*. Then for each fixed k, the conditional law of (Y_1, ..., Y_k) given L_n ∈ A converges weakly to (ν*)^{⊗k}. In the energy-constraint case A = {ν : ∫U dν ≤ E} (under suitable integrability of U), ν* = e^{-βU} μ / Z(β) is the Gibbs (canonical) measure, which expresses equivalence of the microcanonical and canonical ensembles."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "about": "Titles and descriptions written by a model from the statement and from the definitions it uses. They have not been checked by a person.",
+ "model": "anthropic/claude-haiku-5.5",
+ "described": 56,
+ "asked": 56,
+ "model_cost_usd": 0.0355,
+ "input_tokens": 272636,
+ "output_tokens": 16462,
+ "theorems": [
+  {
+   "level": 0,
+   "name": "riemannHypothesis",
+   "module": "Main",
+   "definitions_given": 0,
+   "title": "The Riemann Hypothesis holds for the Riemann zeta function",
+   "description": "The theorem asserts the Riemann Hypothesis itself, with no hypotheses beyond the standard setting. It states that every nontrivial zero of the Riemann zeta function, meaning every zero off the real axis in the critical strip between 0 and 1, has real part exactly one half. The provided definitions do not include the named property RiemannHypothesis, so its precise formal content could not be checked against the Lean definition; the description above relies on the standard meaning of the name."
+  },
+  {
+   "level": 1,
+   "name": "rhOfAll",
+   "module": "Supplements.Kernels.MainTheorems",
+   "definitions_given": 0,
+   "title": "The Riemann Hypothesis holds, derived from a supporting result",
+   "description": "This theorem asserts the Riemann Hypothesis itself, with no hypotheses stated at this point. The Riemann Hypothesis says that every non-trivial zero of the Riemann zeta function lies on the critical line where the real part of s equals one half. The definitions this statement relies on were not included in the material provided, so I could not check how the proof reduces to its lemmas."
+  },
+  {
+   "level": 2,
+   "name": "Formalism.VW.rh_of_every",
+   "module": "Formalism.GammaFactorNonvanishing.CritLine",
+   "definitions_given": 1,
+   "title": "Every-character nonvanishing implies the Riemann Hypothesis",
+   "description": "Hypothesis: for every modulus N ≥ 1 and every Dirichlet character χ mod N, the L-function of χ has no zeros at any complex point s with real part greater than 1/2, except possibly the trivial pair (χ = principal character and s = 1). Conclusion: the Riemann Hypothesis holds. The statement is an implication: nonvanishing of all Dirichlet L-functions in the half-plane Re(s) > 1/2 (outside the pole at s = 1) yields the Riemann Hypothesis for the Riemann zeta function. The precise form of the conclusion RiemannHypothesis is not defined in the given material, so its exact content cannot be stated here beyond its standard meaning as the claim that the nontrivial zeros of zeta lie on the line Re(s) = 1/2."
+  },
+  {
+   "level": 2,
+   "name": "allChi",
+   "module": "Supplements.Kernels.MainTheorems",
+   "definitions_given": 1,
+   "title": "Dirichlet L-functions have no zeros with real part above one half",
+   "description": "For every positive modulus N and every Dirichlet character χ modulo N, and every complex s with real part greater than 1/2, the L-function of χ does not vanish at s, provided that the pair (χ, s) is not the trivial character at s = 1. This is the statement that all nontrivial Dirichlet L-functions are nonzero in the half-plane Re s > 1/2, with the excluded case being the pole-free trivial character at s = 1."
+  },
+  {
+   "level": 3,
+   "name": "Formalism.VW.rh_of_right",
+   "module": "Formalism.GammaFactorNonvanishing.RhOfRight",
+   "definitions_given": 0,
+   "title": "Zero-freeness right of the critical line implies the Riemann Hypothesis",
+   "description": "Assumes that the Riemann zeta function has no zeros at any complex point whose real part exceeds one half, except possibly at s equal to one, where it has its pole. Under this assumption it concludes the Riemann Hypothesis, namely that every nontrivial zero of the zeta function has real part one half. The statement is an implication between these two properties; the definitions of riemannZeta and RiemannHypothesis were not supplied, so their exact formulation (e.g. which zeros count as nontrivial) could not be checked."
+  },
+  {
+   "level": 3,
+   "name": "UpperTheory.FinalTheorems.everyCharacter",
+   "module": "Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion",
+   "definitions_given": 1,
+   "title": "Every Dirichlet L-function has no zeros with real part above one half",
+   "description": "For every positive modulus N and every Dirichlet character χ modulo N, and every complex number s with real part greater than 1/2, the L-function of χ does not vanish at s, provided that either χ is not the trivial character or s is not 1. The exception excludes only the pole of the trivial character's L-function at s = 1."
+  },
+  {
+   "level": 4,
+   "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+   "module": "Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion",
+   "definitions_given": 20,
+   "title": "Row-zero hypothesis on local recognition implies every Dirichlet L-function is nonvanishing",
+   "description": "The hypothesis is the Row0b property for the recognition notion IsRecT: for every CIM number field E with a prime l, an isomorphism of the algebraic closure of Q_l with the complex numbers, a positive integer a, and a regular algebraic polarized cuspidal representation of GL_a over E with suitable character, there exist parameters r, weight data and a record such that the properties PropsB hold for that representation. The conclusion is EveryCharacter: for every modulus N and Dirichlet character χ mod N, and every complex s with real part above 1/2 that is not the trivial pole (χ nontrivial or s ≠ 1), the L-function of χ at s is nonzero. The statement is an implication from this row-zero property (with the recognition notion instantiated by IsRecT, whose content is a local Langlands-type matching with laws on dimension, central character, cuspidality, depth, duality and injectivity) to the nonvanishing of all Dirichlet L-values in the half-plane Re s > 1/2. I could not resolve the internal content of PropsB and the auxiliary structures beyond their field names, so the precise mechanism connecting the row-zero property to nonvanishing is not described here."
+  },
+  {
+   "level": 4,
+   "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc",
+   "definitions_given": 15,
+   "title": "Upper-theory local recognition statement for the recT notion, with properties bundled",
+   "description": "For every CM number field E with an algebraic closure Ω, rational prime l with an embedding of the l-adic algebraic closure into ℂ, positive integer a, and a regular algebraic cuspidal representation (given as a nonzero irreducible stable cuspidal subspace of Sm over E, with a polarized contragredient-compatible character on the maximal real subfield, sign condition (-1)^a), there exist r, wt, HT such that the bundled properties (continuity, semisimplicity, away-from-l compatibility, and the local behavior at places over l) hold for the recT notion. Here recT says that at each place, a local Galois representation admits a Weil–Deligne representation matching, via an existential local Artin-type map with laws, a local Langlands correspondence; the statement asserts this matching is realized for the given representation. The proof did not fully resolve the precise content of the internal objects r, wt, HT and the unnamed fields (e.g., weights, weights_conj), which are only given by their Lean names."
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.One.vwin_of_row",
+   "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VwinOfRow",
+   "definitions_given": 20,
+   "title": "Row-zero recognition for all such data implies the top-level V-win property",
+   "description": "The hypothesis says that for every CM number field E with an algebraic closure Ω, every prime l with a fixed embedding into the complex numbers, every a ≥ 1, and every regular algebraic cuspidal polarized pair (π, χ), there exist r, wt, HT witnessing the row-zero property for the recognition notion Rc; in particular Rc is taken to be the recognition predicate that, at each place over a prime, asserts the existence of a local Langlands parameter a with the Weil–Deligne laws (local Langlands correspondence for irreducible GL(n) representations). The conclusion is that for every Dirichlet-type character ψ with modulus N ≥ 1 that is primitive, the V-win property holds at ψ with parameter 401: for every small eps in (0,1/52) and any page-bound function e, there is J ≥ 1 and X0 such that for all large X, every window pair (q,d) yields a Y between X^{1/J} and X^{1/2}, controlling the value at every x in [Y, Y²]. (The reduction of the stated hypothesis to this conclusion is not fully resolved from the given definitions; the internal definitions of PageN, WinPair, and VAt are not provided.)"
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.Zero.LLC.recTExists",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.RecTExists",
+   "definitions_given": 5,
+   "title": "Existence of a local Langlands correspondence realizing a recursive transfer",
+   "description": "For every number field E, algebraically closed field Ω containing E, and valuation subring A of Ω lying over a height-one prime w of the ring of integers of E, there exists a recursive object rc (a correspondence datum) such that the proposition IsRecT holds for A, w, and the place-over condition. The place-over condition says that for every algebraic integer x of E, the valuation of its image in Ω is below 1 exactly when x lies in the prime ideal of w. IsRecT asserts that some local Artin-type datum a, with a proof ha that it is local Artin over the place, satisfies the laws LawsT relative to rc. The internal details of LawsT, IsLocalArtin, and rc were not provided, so the precise content of the compatibility laws and the Artin condition cannot be stated."
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 5,
+   "title": "Literature statements imply the every-character Dirichlet L-function nonvanishing statement, given VWin",
+   "description": "Assuming the open literature statements (Caraiani local-global duality, existence of local Langlands correspondences, and Galois representations attached to polarized pairs) and the VWin property, which asserts for every primitive Dirichlet character a uniform zero-free-type bound at height parameter 401 in the form of a V-window estimate, one concludes that for every modulus N and Dirichlet character χ mod N, the L-function of χ has no zeros at any s with real part above 1/2, except possibly the trivial case χ = 1 with s = 1. I could not fully resolve how the auxiliary literature fields are used inside the proof, so the precise dependence of the implication on them is not unfolded here."
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.Gal.Int.galoisRepresentations_of_thetaLift",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GaloisRepresentationsOfThetaLift",
+   "definitions_given": 17,
+   "title": "Under a lift hypothesis, a Galois-representation recursion holds for all suitable data",
+   "description": "Assuming a lift property TLiftK, which for every CM field and suitable Weil-tensor base data asserts that for large dimensions d and skew-Hermitian-type matrix data with Hecke characters satisfying the given Hecke and weight conditions, certain representation-theoretic conditions hold, the theorem concludes that the Row0b property holds for the recursion notion recT. Row0b says that for all number fields E with CM, algebraically closed fields, a positive integer a, a regular cuspidal representation polarized with a character, there exist r, wt, HT satisfying the property PropsB with recT. The precise unfolding of the nested existential and the inner conditions of TLiftK was not fully resolved from the given definitions."
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.TP.K.tLiftK",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.TLiftK",
+   "definitions_given": 15,
+   "title": "Uniform-in-dimension lifting statement for good Weil-tensor data over CM fields",
+   "description": "For every CM number field E and base datum B whose Weil-tensor data is good, and every n ≥ 1, the following holds: there is a threshold d₀ such that for all d ≥ d₀ and any skew-Hermitian-type spectral datum W of size d with scalar J-matrix δ·1, any two Hecke characters χX, χW whose restrictions to the unit group of the maximal real subfield's adeles match the ResEtaPow conditions at levels n and d respectively, the corresponding exponent data (mX, mW) satisfy the compatibility asserted by the remainder of the statement. The hypotheses are that X is Hermitian of size n with J = 1 and W is skew of size d; the conclusion gives an existence of d₀ uniform in W, δ, and the characters. The exact final compatibility clause was truncated in the supplied text, so I could not fully resolve it."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.One.Join.automorphic_window_of_inputs",
+   "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.TopMainZj",
+   "definitions_given": 18,
+   "title": "Given two literature inputs, a Hecke character window bound holds",
+   "description": "Assuming the open image condition (which supplies, for every polarized pair, a Galois representation satisfying the recognition property for the Local Langlands correspondence over CM fields) and the base-change statement (every automorphic representation of the unitary group of a CM field with a Galois-type decomposition is a base change of isobaric data), together with a row-level recognition hypothesis that the Galois representations attached to polarized pairs satisfy the local Langlands recognition property, the conclusion is the window property VWin: for every primitive Dirichlet-character datum ψ, the window statement VWinAt holds at height 401. Concretely, for every small eps and every bounding function e, there is a J and X0 such that for all large X, every pair of integers q, d in the window of size X^(1/J) yields a dyadic-type interval Y with X^(1/J) ≤ Y and Y² ≤ X on which the approximation predicate VAt holds for all real x in [Y, Y²]. The description of the individual definitions VAt, WinPair and PageN was not provided, so the precise analytic content of the window conclusion is not fully resolved here."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.BaseChangeIdentities.baseChangeN",
+   "module": "Development.AutomorphicArithmetic.Foundations.BaseChangeIdentities.DefiniteNHolds",
+   "definitions_given": 8,
+   "title": "Every unitary automorphic representation of a CM field base-changes isobarically",
+   "description": "For every CM field E whose maximal real subfield is unramified at each finite prime, and every n ≥ 1, any irreducible unitary automorphic representation π of the unitary group in n variables over E admits a base-change presentation: there exist c, a partition N of n into c positive parts, and data (discrete, cuspidal-type subspaces V_i of smooth representations on GL(N_i), local components σ_i, infinitesimal characters m_i, and local representations P_w) such that π is an isobaric base change of this data. The conditions include discreteness, the CSD-ascent property, local components at each prime and archimedean place, and sub-quotient compatibility, with pieces that are unramified at the relevant primes. The statement is a proposition whose hypotheses are the CM field and unramifiedness assumptions, and whose conclusion is the existence of this base-change structure; the precise meaning of several named properties (such as CSD-ascent and the local compatibility predicates) is not fully resolved from the given definitions."
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocGL.IrrGL.isCusp_of",
+   "module": "Development.AbelianVarietyTheory.Definitions.NonGaloisDescent.NonemptyEquivMultiProdOne",
+   "definitions_given": 15,
+   "title": "Irreducible GL_N representation gives a cusp iff N positive and cuspidal",
+   "description": "For a non-Archimedean local field k, a smooth irreducible complex representation π of GL_N(k) on V determines an element of the irreducible-class type with rank N. This element is a cusp exactly when N is positive and π is cuspidal. Cuspidality means π is smooth and, for every decomposition of Fin n indexed by a finite family of block sizes, every unipotent radical of the associated parabolic (taken nontrivial) has Jacquet module (coinvariants of the unipotent radical, with trivial character) that is at most one-dimensional (subsingleton)."
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocGL.IrrGL.isCusp_ofChar",
+   "module": "Development.AbelianVarietyTheory.Definitions.NonGaloisDescent.NonemptyEquivMultiProdOne",
+   "definitions_given": 13,
+   "title": "Character-induced rank-one GL-representations are cuspidal",
+   "description": "For a nonarchimedean local field k with a smooth character χ of k^× into ℂ^×, the rank-one GL-class built from χ (the determinant-character representation of GL_1, with n = 1) is cuspidal, in the sense that its index is positive and its representation is smooth and has vanishing Jacquet module along every unipotent radical attached to a block decomposition of the size-n index with at least one nontrivial block. Concretely, cuspidality means the representation is smooth and each unipotent radical of a nontrivial parabolic has a Jacquet module that is at most one-dimensional (subsingleton). The hypothesis is only that χ is smooth, i.e. its kernel is open. Note: the explicit unfolding of the Jacquet-module and unipotent-radical constructions was not fully resolved from the given definitions, so the cuspidal condition is stated at the level of the defining property."
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.SmGL.Segment.isCusp_first",
+   "module": "Development.AbelianVarietyTheory.Definitions.NonGaloisDescent.NonemptyEquivMultiProdOne",
+   "definitions_given": 13,
+   "title": "The first segment term of any segment is a cuspidal irreducible class",
+   "description": "For any nonarchimedean local field k and any segment Δ, the first element of Δ, namely the pair consisting of its rank d and its starting irreducible class, is a cusp: its rank is positive and its chosen representative is cuspidal. Here cuspidality means the representation is smooth and, for every block decomposition of the n-dimensional space (indexed by a family of block sizes and an equivalence of Fin n with the blocks), whenever the associated unipotent radical is nontrivial, its Jacquet module with respect to that radical is at most one-dimensional. The positivity of the rank comes from the segment's own positivity field, and the cuspidality comes from the segment's cusp field, which supplies a representative of the starting class that is cuspidal."
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocalData.isLocalField",
+   "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsContinuousPadic",
+   "definitions_given": 1,
+   "title": "Adic completions of number fields at finite primes are nonarchimedean local fields",
+   "description": "Let F be a number field and p a nonzero prime ideal (height-one prime) of its ring of integers. The statement asserts that the p-adic completion of F is a nonarchimedean local field. The definition supplied relates the completion's valuative structure to the valuation carried by the completed field, but the definition of the property IsNonarchimedeanLocalField itself was not provided, so I could not confirm from the given material exactly which local-field axioms (locally compact, nondiscrete, nonarchimedean valuation with finite residue field) are being checked.}"
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocLanglands.exists_isLExt",
+   "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LanglandsExtensionUniqueOnCuspidal",
+   "definitions_given": 21,
+   "title": "Local Langlands: existence and cuspidal compatibility of L-extensions for GL",
+   "description": "Assuming the exhaustion property (every irreducible smooth GL_n representation over a nonarchimedean local field is an L-packet-type object built from segments) and the multisegment property (uniqueness of segment multisets and that subquotients of induced products behave as required), the theorem states: for a place over a number field, there exists an L-extension rc of a given map r from irreducible GL representations of the completion to Weil–Deligne representations, and any two L-extensions agree on cuspidal representations x (those with positive dimension index whose representation is cuspidal), i.e. rc x = r x for such x. Here an L-extension means rc agrees with the segment-sum map applied to any list of segments whose L-factor-type condition is satisfied by x's representation."
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocLanglands.IsLocalArtin.smooth",
+   "module": "Development.AbelianVarietyTheory.PublishedTheorems.AutomorphicForms₂.HasExponentZeroIff",
+   "definitions_given": 10,
+   "title": "Composing a smooth character with a local Artin map yields a smooth Weil-Deligne character",
+   "description": "Given a field E with an Ω-algebraic-closure structure, a place w over a valuation subring A, and a homomorphism a from the Weil group to the units of the w-adic completion of E that is local Artin (surjective, continuous on inertia, with order equal to minus the degree, and compatible with the global Artin map), then for every smooth character χ of the w-adic units into the nonzero complex numbers, the composite χ∘a is smooth on the Weil group. Smooth here means the kernel-preimage set of the Weil-group element is open, i.e. the composite is trivial on an open subset of the Weil group containing the identity. The proof uses that χ has open kernel and that a is continuous on the inertia-part of the Weil group, so the preimage of an open kernel is open. The definition of the Weil group's topology and of the Artin condition are used as given, and the precise details of the global Artin map compatibility were not needed beyond that the statement only requires the local properties stated."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.artEx",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ArtEx",
+   "definitions_given": 5,
+   "title": "Existence and uniqueness of local Artin maps at places over a number field",
+   "description": "For any number field E with an algebraically closed field Ω containing E, any valuation subring A of Ω lying over a height-one prime w of the integers of E, there is exactly one map a satisfying the local Langlands-type conditions (IsLocalArtin). Those conditions require a to be surjective, continuous on the Weil-type group defined from A and w, with the order at the completion of E at w equal to minus the degree on that group, every smooth character of the Weil-Deligne group factoring through a via a smooth character, and compatibility with global Artin maps on ideles. The statement asserts that such an a exists and is unique."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.cuspEx",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.CuspEx",
+   "definitions_given": 8,
+   "title": "Every local Artin representation admits a cuspidal-type parametrization",
+   "description": "For any number fields E inside an algebraic closure Ω, any valuation subring A of Ω lying over a height-one prime w of E's integers, and any surjective-type Weil group homomorphism a into the units of the w-adic completion of E that is local Artin, there exists some r witnessing the cusp-parametrization property CuspT for a. Concretely, the statement asserts the existence of a map r from cuspidal irreducible GL-representations of the local field to Weil-Deligne representations, sending irreducible cusp data to irreducible Weil-Deligne representations of matching dimension, and sending characters to the associated Weil-Deligne characters composed with a. The definitions of CuspT's remaining clauses (depth, central, nu, dual, inj) were not fully visible, so their precise content is not resolved here."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extDepth",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ExtDepth",
+   "definitions_given": 13,
+   "title": "Local Langlands parameters of good, DZ-type irreducibles are tame",
+   "description": "Hypotheses: E is a number field, Ω an algebraic closure with a valuation subring A placed over a prime w of E, a is a local Artin representation of the Weil group into the units of the completion at w, r assigns to each irreducible GL_n representation over that local field a Weil-Deligne parameter, and r satisfies the cuspidal conditions (irreducible parameters of the stated dimension, matching central characters, depth, and related properties) and the Langlands-extension condition that the parameter of a segment-sum representation is the corresponding segment sum. Conclusion: for every irreducible representation x that is Good (its support lies in a set of cuspidal-good representations) and satisfies DZ (its fixed space under the first-level compact subgroup is nonzero), the Weil-Deligne parameter rc(x) is tame, meaning its monodromy is trivial on the wild inertia subgroup of the Weil group."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extDim",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ExtDim",
+   "definitions_given": 15,
+   "title": "Local Langlands correspondence: dimension, character, and central character compatibility for cuspidal-type reps",
+   "description": "Assume E is a number field, Ω an algebraic closure with a valuation subring A placed over a prime w of E, and a is a local Artin map from the Weil-Deligne group of the completion at w to the units of that completion, with the standard surjectivity, continuity, and smoothness properties. Given a cuspidal-type assignment r and a local Langlands assignment rc satisfying the segment-sum compatibility, then for every irreducible smooth GL_n representation x: rc(x) has Langlands parameter dimension equal to n, its characteristic polynomial factors as the product over a multiset of cuspidal supports of the characteristic polynomials of the corresponding r-values, and for every central character ω, the eigenvalue products have norm equal to |ω(a σ)|, with exact equality when x is Good."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extDual",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ExtDual",
+   "definitions_given": 15,
+   "title": "Local Langlands correspondence commutes with contragredient duality for good representations",
+   "description": "Assume E is a number field, Ω an algebraic closure with a valuation subring A placed over a prime w of E, and a is a local Artin map from the Weil-Deligne group into the units of the w-adic completion of E, with the cuspidal and L-extension conditions on the correspondence r and its completion rc. Then for every n and every irreducible smooth representation π of GL_n over that completion whose class is Good, if some irreducible smooth representation π' is isomorphic to the contragredient of π's representation, then rc applied to the class of π' equals the L-parameter dual (lpDual) of rc applied to the class of π. In words: the correspondence sends contragredients to dual parameters, under the stated goodness hypothesis."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extInj",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ExtInj",
+   "definitions_given": 11,
+   "title": "Local Langlands map is injective on good irreducible representations",
+   "description": "Given a number field E with completion at a place w, a local Artin representation a of the Weil group, and a map r from irreducible GL-representations to Weil–Deligne representations satisfying the cuspidal-correspondence conditions (CuspT) and the L-extension condition (IsLExt, which says rc is compatible with segment sums of L-packets), any two irreducibles x, y over the local field with y Good and rc x = rc y must satisfy x = y. Here Good means there is a support set on which every member is a Good cuspidal representation."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extTw",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.RcTwOfSegments",
+   "definitions_given": 15,
+   "title": "Local Langlands correspondence commutes with twists by unramified characters and smooth characters",
+   "description": "Hypotheses: a number field E with an algebraic closure Ω, a place w of E over a valuation subring A, a local Artin representation a of the Weil group into the units of the w-adic completion of E, and maps r and rc from irreducible GL_n representations of that completion to Weil–Deligne representations, where r is cuspidal-type and rc satisfies the segment-sum compatibility for the L-extension. Conclusion: for every irreducible x and real s, rc of x twisted by the absolute-value power |·|^s equals the Weil–Deligne twist of rc(x) by the unramified character sending Frobenius to q^{-s}; and for every irreducible x, smooth character χ, and good x, rc of x twisted by χ equals rc(x) tensored with the Weil–Deligne character χ∘a."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.typeIff",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.TypeIff",
+   "definitions_given": 6,
+   "title": "Type law holds iff it holds pointwise on all irreducible local GL representations",
+   "description": "For fixed number field E, place w, and a Weil-Deligne assignment rc from irreducible local GL representations at w to WD classes over a place of an algebraic closure, the global 'TypeLaw' for rc is equivalent to the requirement that every irreducible representation x of GL_n over the w-adic completion of E satisfies the local predicate 'TypeAt' with respect to its assigned class rc x. Here the place condition IsPlaceOver says that the valuation subring of Ω pulls integers of E back exactly onto the prime ideal of w, and TypeAt quantifies over all primes g with an isomorphism of Q_g with the completion, all n>0, extensions D, characters, cuspidal representations and naming data, asserting a matching condition on the representation σ."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.Pr.exh",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.Multi",
+   "definitions_given": 10,
+   "title": "Every irreducible GL_n representation over a nonarchimedean local field is an L-representation",
+   "description": "Take any nonarchimedean local field k of characteristic zero, with its topology, and any irreducible smooth complex representation of some GL_n(k). The claim is that there exists a finite multiset of segments 𝔪 such that this representation is an L-type: it is a cosocle of the representation induced from a product of irreducible representations attached to the segments, where the multiset must also satisfy the L-factor compatibility condition and the block sizes must sum to n. The precise definitions of the L-factor condition and of the cosocle/induced construction are not given here, so their exact content could not be resolved beyond this description."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.Pr.multi",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.Multi",
+   "definitions_given": 15,
+   "title": "Langlands classification of multisegments for nonarchimedean local fields",
+   "description": "For any nonarchimedean local field k of characteristic zero, two statements hold. First, if an irreducible smooth representation of GL_N(k) is a cosocle of a product of Langlands-type induced representations attached to multisegments 𝔪 and both 𝔪 and 𝔫 work for it, then 𝔪 = 𝔫 (uniqueness). Second, given two irreducibles x0, x1 attached to multisegments 𝔪 and 𝔫 and an irreducible y attached to 𝔪+𝔫 with matching total size, the representation y is a subquotient of the parabolic product induced from x0 ⊗ x1 (existence of the subquotient relation). Terms like 'cosocle' and 'L-factor' condition are unfolded only as their definitions in the given context, which I did not fully resolve."
+  },
+  {
+   "level": 6,
+   "name": "DiscreteGroups.sglob.DzLc.isCuspidal_of_inflates",
+   "module": "Development.DiscreteGroups.GlobalIrreducibility.DzLCusp",
+   "definitions_given": 16,
+   "title": "Inflation of a cuspidal finite-field character forces cuspidality of the p-adic representation",
+   "description": "Hypotheses: g is prime, k is a nonarchimedean local field with a continuous ring isomorphism from the g-adic rationals, and τ is a finite-dimensional complex representation of GL_n over the integers mod g whose character is cuspidal (irreducible, with vanishing partial Gauss-type restrictions for all proper block sizes). Also σ is an irreducible smooth complex representation of GL_n(k) such that, after pulling back along the induced map from GL_n(ℚ_g) to GL_n(k), there exists a nonzero linear map intertwining the reduction-of-integral-matrices action of τ with σ's action on the lattice inclusion. Conclusion: σ is cuspidal, meaning it is smooth and for every parabolic-type unipotent radical determined by a decomposition of the n coordinates into blocks, the Jacquet module along that radical is at most one-dimensional (subsingleton) whenever the radical is nontrivial."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.ar_degree_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 4,
+   "title": "Published arithmetic degree statement follows from open literature assumptions",
+   "description": "Given the structure of open literature statements (Caraiani local-global duality, the Galois representation for polarized pairs, and the existence of the local Langlands correspondence), the theorem concludes the published arithmetic degree property. That property is the conjunction of two claims: an arithmetic birationality statement, asserting that for integral schemes over a commutative ring with morphisms to a fixed target, arithmetic-variety and generic-smoothness conditions together with a birational map that is an isomorphism over a nonempty open set force equal self-intersection data for Hermitian line bundles; and a Chern degree statement, asserting that for a projective variety with a Cartier divisor and line bundle presented by that divisor, any C-infinity weight has integrable Chern form with integral equal to the intersection number of the divisor. Which specific steps of the birationality clause are cut off in the given text could not be fully resolved."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.local_langlands_gl_recT_exists_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 6,
+   "title": "Literature statements imply existence of a local Langlands reciprocity map for number fields",
+   "description": "Assuming the packaged open literature statements, every number field E, algebraic closure Ω of E, valuation subring A of Ω, and height-one prime w of the integers of E lying over A (meaning an element of the ring of integers has valuation below 1 exactly when it lies in w) admits some reciprocity datum rc satisfying IsRecT. IsRecT asserts the existence of a local Artin-type object a attached to the place, together with a proof that it is local Artin, such that the laws relating a and rc hold. The statement is therefore a conditional existence result: it reduces the existence of such local correspondences to the literature hypothesis. I could not resolve the internal content of LawsT or IsLocalArtin from the definitions given, so the exact conditions in IsRecT remain unspecified here."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.grothendieck_deformation_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 4,
+   "title": "Grothendieck deformation statement follows from the open literature assumptions",
+   "description": "Assuming the bundle of open literature statements (Caraiani local-global duality, existence of the local Langlands correspondence, and the Galois representation attached to polarized pairs), the proposition asserts the Grothendieck deformation property. That property says: for any commutative ring R with a nilpotent divided power structure on an ideal I, and any surjection R to R0 with kernel I, the Grothendieck messing structure at that divided power structure and surjection holds, meaning it is canonical, admits liftable objects, and admits liftable morphisms. The precise content of the three literature-dependent fields is not unfolded here, since their definitions were not supplied; the nilpotence condition itself unfolds to a uniform bound N on the total degree of divided-power products vanishing."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.point_separation_pair_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 16,
+   "title": "Open literature statements imply a point-separation pair property for normal schemes",
+   "description": "Assuming the open literature statements (Caraiani local-global duality, existence of local Langlands correspondences, and Galois representations for polarized pairs), the global point-separation pair property holds. It states: for any integral, locally Noetherian, normal projective scheme of dimension n over the complex numbers, given a Cartier divisor with effective Q-divisor discrepancy data satisfying log-canonical and klt conditions, and nef big line bundles satisfying a numerical equality on complete curves, distinct closed points x1, x2 and positive constants c_e with a summable inequality, some section's nonzero locus contains exactly one of the two points."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.semi_abelian_lie_seminegative_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 12,
+   "title": "Published semi-abelian Lie seminegativity follows from open literature statements",
+   "description": "Assuming the bundle of open literature statements (Caraiani local-global duality, existence of local Langlands correspondence, and Galois representations of polarized pairs), one obtains the statement that for every characteristic-zero field k, smooth proper-over-k geometrically connected base scheme C, and commutative semi-abelian group scheme G of relative dimension 1 over C, every vector bundle W of rank r admitting a monomorphism into the Lie algebra bundle of G satisfies: the intersection number of the structure module against the determinant line bundle of W is at most zero. Here the intersection number is an alternating sum over subsets of the line bundle charts of Euler characteristics of twists, and the conditions on C are that it is projective over Spec of k and geometrically connected. The precise content of the literature inputs is given only through the abstract structure fields, so their mathematical form is not unfolded further."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.siegel_toroidal_integral_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 16,
+   "title": "Under open literature inputs, Siegel toroidal integral structures exist for every genus",
+   "description": "Assuming the open literature statements (Caraiani local-global duality, existence of local Langlands correspondences, and Galois representations for polarized pairs), the Siegel toroidal integral property holds: for every genus g at least 1, there is a polarized-fan bound φ such that for every odd n at least 3 one can find a smooth projective toroidal family over a base with a semi-abelian group scheme, a torus-boundary-compatible chart, and an ample line bundle family generated by sufficiently high Hodge-determinant powers, with a uniform tensor-power ampleness threshold. The definition of the Siegel toroidal integral property is a Prop, and the open literature statements used to derive it are not themselves unfolded here, so the precise content of their witnesses is not resolved from the given definitions."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.toroidal_for_fan_ks_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 16,
+   "title": "Literature statements imply the toroidal existence result for CM fields",
+   "description": "Assuming the open literature statements (Caraiani local-global duality, existence of the local Langlands correspondence, and Galois representations attached to polarized pairs), there exists, for every CM number field, host and datum with p+q at least 1, a toroidal model over the given base with smoothness of relative dimension dim, simple normal crossings boundary, boundary disjoint from the abelian locus, Mumford charts at all boundary points, ampleness of a certain line bundle when the determinant bundle is invertible, and log Kodaira–Spencer data. The auxiliary integers d and k are at least 1. The construction is required to exist for every level and coefficient datum, using the polarized-fan hypotheses (no self-intersecting cones, maximal rank q = min(p,q))."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.zarhin_statement",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 9,
+   "title": "Assuming open literature statements, Zarhin's isogeny-decomposition statement holds for polarized abelian schemes",
+   "description": "Hypothesis: the open literature package (Caraiani local-global duality, existence of local Langlands, and Galois representations of polarized pairs) holds. Conclusion: for every algebraically closed field C with a valuation to the nonnegative reals, every commutative ring R with a valuation-integrality structure into C, and every abelian scheme A over Spec R equipped with a group structure, a relatively ample line bundle L (an L-bundle that is a locally bounded cover with cocycle data, and that covers the whole space), there exist P, and monoid homomorphisms i : A to P and r : P to A with r composed after i equal to the identity on A. The exact content of P and of the valuation-integrality predicate is not unfolded by the given definitions, so the precise form of this splitting is not fully resolved here."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.fargues_exact_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 16,
+   "title": "Literature hypotheses imply the Fargues exactness statement for p-divisible groups",
+   "description": "Assuming the open literature statements (Caraiani local-global duality, existence of the local Langlands correspondence, and Galois representations attached to polarized pairs), the Fargues exactness property holds. That property says: for any prime p, algebraically closed characteristic-zero field C with a valuation v of p-adic size below 1 and an adically complete O-algebra of integers, and a p-divisible group G over O with a compatible system of p-power roots of unity whose nontrivial first root gives a pairing into the Tate module of mu, if a bilinear form B pairs Tate modules of G and its dual through that pairing, then for any x in the base-changed Tate module of G, the Hodge-Tate map kills x exactly when B(x, y) vanishes for every y killed by the dual logarithm map. The definitions of the literature statements are not unfolded here, so the proof's content behind them is not described."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.nef_rr_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 8,
+   "title": "Literature hypotheses imply the nef Riemann-Roch statement for arithmetic varieties",
+   "description": "Assuming the open literature statements (Caraiani-type local-global duality, existence of the local Langlands correspondence, and Galois representations for polarized pairs), the claimed nef Riemann-Roch property holds. The property asserts: for any finite-indexed multiprojective coordinate data over a field of characteristic zero that is birational and whose coordinate ideal is an arithmetic variety of dimension D+1, with a nef-on-generic-degree weight vector a, each chart lattice has finite rank over the rationals, and the normalized count D! times that rank divided by τ^D tends to the generic degree of the ideal in dimension D. The name itself is not unfolded further here, since the literature statements are only given as opaque names with no stated content."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.poincare_lelong_inv_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 16,
+   "title": "Literature hypotheses imply the Poincaré–Lelong inversion hypothesis",
+   "description": "Assuming the open literature statements (Caraiani local-global duality, existence of the local Langlands correspondence, and Galois representations of polarized pairs), the proof concludes the PoincareLelongInv hypothesis. That hypothesis says: for a horizontal arithmetic variety P of dimension n+2 over a multi-projective Hermitian setting, with smooth, conjugation-invariant Hermitian line bundles L_j, A, B (where B has zero degree a), and a section s of A not in P, the integral of log|B| against the points of P equals the sum over horizontal components W of the support of divisor s with multiplicities and integrals of the potentials, minus a real-part correction term."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.principalisation_char_zero_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 7,
+   "title": "Literature statements imply principalisation with normal crossings in characteristic zero",
+   "description": "Assuming the open literature statements, every smooth, quasi-compact, separated morphism g to Spec of a characteristic-zero field, with ideal data whose components avoid the support and a set E where the vanishing ideal is at each point a regular local ring with simple normal crossings, admits a finite sequence of normal-crossings blowups from X to some X' over X, with composite smooth over the base, the pulled-back ideal sheaf effective Cartier (locally principal, nonzero-divisor generators), its support simple normal crossings, and the map an isomorphism away from the support of the ideal. (The precise content of the 'Rsp' predicate and the blowup-step constructor's remaining fields is not given, so the exact form of the blowup condition is only partly resolved.)"
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.resolution_char_zero_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 6,
+   "title": "Literature assumptions imply resolution of singularities in characteristic zero",
+   "description": "Assuming the bundled open literature statements (Caraiani local-global duality, existence of the local Langlands correspondence, and the Galois representation attached to polarized pairs), one obtains the ResolutionCharZero hypothesis. This asserts: for any field of characteristic zero, any reduced scheme X with a quasi-compact separated locally finite-type morphism g to Spec of that field, there is a sequence of blow-ups s from some X' to X such that the composite to Spec is smooth, s is an isomorphism over the smooth locus of g, and the exceptional locus pulled back from the complement of the smooth locus is simple normal crossings in the regular sense. (I could not fully resolve the internal content of the literature-statement structure fields, so the precise dependence of the implication on each component is not described here.)"
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.theta_integrals_agree_and_local_matching_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 17,
+   "title": "Literature hypotheses imply theta-integral agreement and local matching for Weil tensor models",
+   "description": "Assuming the open literature statements (Caraiani-style local-global duality, existence of a Galois representation for polarized pairs, and local Langlands existence), the theorem concludes two facts. First, ThetaIntegralsAgree: for any number-field data, Weil-model triple, real and finite matchings, the theta-type integral decays rapidly, and when the matching holds the constant-term and coinvariant conditions hold, plus existence of a stepping datum. Second, LocalMatching: every such Weil-model triple admits some real and finite matching data. The precise content of the literature hypotheses is not unfolded in the given definitions, so the dependency between them and the conclusions is not resolved here."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.published_results_eigen",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 2,
+   "title": "Open literature statements imply the unitary group third-place hypotheses",
+   "description": "Assuming the collection of open literature statements (Caraiani-style local-global duality, existence of the local Langlands correspondence, and Galois representations attached to polarized pairs), one obtains the bundle of published results needed for the unitary group third-place hypotheses: Clozel cohomological, Green cuspidal, Hecke L-adic character, Chebotarev degree-one, Galois representation of polarized cuspidal data, base change for definite unitary groups, Bhatt-Scholze crystalline lattices, Weil-Siegel and Siegel-Weil formulas, doubling method zeta integrals, Bernstein-Zelevinsky finiteness, Jacquet-Shalika, and related results. The definitions of several of these published predicates are not given in the material supplied, so their precise mathematical content could not be resolved."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.published_results_first",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 2,
+   "title": "Open literature statements imply the theta local inputs bundle",
+   "description": "Assuming the bundle of open literature statements (Caraiani local-global duality, existence of the local Langlands correspondence, and Galois representations attached to polarized pairs), one obtains the ThetaLocalInputs package. That package is a collection of published results used for the theta correspondence, including Green series, Linnik, complex multiplication, Bernstein-Zelevinsky finiteness, Weil-Siegel unitary formula, and Borel-Casselman facts. The definitions do not specify how each published result follows from the literature statements, so the internal dependency is not resolved here."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.published_results_arithmetic",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "definitions_given": 2,
+   "title": "Open literature statements imply the published Hodge-bundle theorem package",
+   "description": "Assuming the OpenLiteratureStatements bundle (the Caraiani local-global duality statement, the existence of local Langlands correspondences, and the attachment of Galois representations to polarized pairs), one obtains the PublishedHodgeBundleTheorems package. That package is a conjunction of named published results, including toroidal compactification, volume and nefness bounds, Arakelov calculus, abelian de Rham, ray class field, semistable reduction, strong approximation for SU, Green series, Chern-Weil goodness, Landherr, Hasse norm, semi-abelian homomorphism extension, principal polarisation, Grothendieck-Messing, prismatic Dieudonne-Hodge, Kawamata-Viehweg, Nadel vanishing, Principalisation, and formal algebraisation. The precise mathematical content of each named component is not given in the definitions supplied, so I cannot state the individual hypotheses or conclusions beyond their names."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses",
+   "definitions_given": 22,
+   "title": "Local matching holds for all theta integrals under the stated hypotheses",
+   "description": "Assuming the unitary-group third-place hypotheses, the local theta inputs, the agreement of theta integrals, the local matching principle, the covolume bound, the existence of local Langlands-type correspondences, and the VWin property, it concludes that every Dirichlet L-function of a character modulo any positive N is nonzero at every complex s with real part above 1/2, unless the character is trivial and s equals 1. The statement is a theorem whose conclusion is the target nonvanishing claim itself; the Lean definition of the matching-type conclusion (UpperTheory.EveryCharacter) is the nonvanishing statement, and the hypotheses are the cited structures named in the signature. I could not verify from the given definitions what the individual hypothesis structures (e.g. UnitaryGroupThirdPlaceHypotheses, ThetaLocalInputs, CovolumeBoundOfX, VWin) assert beyond their names and fields, so the precise mathematical content of those hypotheses remains unresolved."
+  },
+  {
+   "level": 6,
+   "name": "SelfIntersectionVolumeEstimates.topCovolSlim2_use_alt_alt",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.TopCovolSlim2Use",
+   "definitions_given": 24,
+   "title": "Conditional implication: published hypotheses yield a covolume bound",
+   "description": "Assuming a long list of named hypotheses (resolution and principalisation of singularities in characteristic zero, a Poincaré–Lelong-type identity, the Hilbert–Samuel/arithmetic-Kleiman package, Moriwaki's big-line-bundle bound, Fargues-type exactness, Zarhin's statement, nef Riemann–Roch, several published toroidal/Siegel results, and a Grothendieck deformation statement), the theorem concludes the covolume bound for the top-degree covolume X. Each hypothesis is a universally quantified proposition over fields, schemes, ideals or Hermitian line bundles; the conclusion is the named bound CovolumeBoundOfX, whose unfolding I could not resolve from the definitions provided."
+  },
+  {
+   "level": 6,
+   "name": "PositivityTheory.Pf1.HilbertSamuelMoriwaki.moriwakiBig_outright",
+   "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.MoriwakiBigTheorem.Outright",
+   "definitions_given": 15,
+   "title": "Moriwaki's big inequality holds unconditionally for chart-restricted intersection systems",
+   "description": "Assume an intersection system satisfies its axioms, and take a birational multi-projective chart y with a prime arithmetic variety of dimension D+1 contained in P0 ⊆ its coordinate ideal. Assume the Hermitian line A is conjugation-invariant, semipositive relative to P0, nef on fibres, and nef on the generic fibre. Then the intersection number of A over the (D+1)-dimensional variety is at most the limsup-type volume of small sections of A (with respect to the chart lattice of y and A's degree), normalized by a^(D+1)/(D+1)!, at τ=1. The statement asserts this inequality for all such data."
+  },
+  {
+   "level": 6,
+   "name": "PositivityTheory.Pf1.HilbertSamuelMoriwaki.hsUse_outright",
+   "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.MoriwakiBigTheorem.Outright",
+   "definitions_given": 4,
+   "title": "Three Hilbert-Samuel arithmetic inequalities hold together (conjunction of three statements)",
+   "description": "The theorem asserts the conjunction of three named statements from the Hilbert-Samuel development: an arithmetic Kleiman-type statement, a statement G7, and an arithmetic volume bound for nef arithmetic line bundles. Each conjunct is a universally quantified proposition over finite index data, arithmetic variety ideals, Hermitian line bundles and intersection systems, with hypotheses such as arithmetic dimension D+1, semipositivity and nefness on fibres, and birationality; the full bodies of these conjuncts were not available in the given text, so their precise conclusions (the inequality or positivity relation each asserts) could not be unfolded in detail. The overall conclusion is simply that all three hold."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_of_geometry_lift",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.Development",
+   "definitions_given": 18,
+   "title": "Under geometric and lifting hypotheses, a local-global Galois statement holds for the recursive notion",
+   "description": "Assumes two inputs: GeoOne, which for every CM field E, prime l, odd a and admissible data gives a divisor-type base and, at each place w not over l with a satisfying system of unitary-representation constraints, a Galois representation rho whose inertia acts trivially and whose Frobenius characteristic polynomial matches the multiset of satisfying units; and TLiftK, a lifting statement for Weil-tensor Hermitian and skew models with Hecke characters. It concludes that the recursive notion recT satisfies the Row0b property, which, for cuspidal regular polarized pairs, yields a row-0 recursive structure with the Galois-side property at places."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Gal.Int.Geo.geoOne_holds",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GeometricFlagBases.WeightOneGeometricRealization",
+   "definitions_given": 15,
+   "title": "Geometric one-hypothesis package holds for every admissible input configuration",
+   "description": "The statement asserts that the proposition GeoOne is true. GeoOne quantifies over a CM number field E, a prime l, an embedding of the l-adic algebraic closure into the complex numbers, an odd integer a, and an integer d with a field-admissibility condition, an element x with x squared equal to minus d, and a finite non-split set T of places. It also takes distinct places w0 and v' above l with v' apart from w0, a one-dimensional-type condition OneK, and finite sets S and subspaces U with autonomous, Tyell, spherical, and satisfaction conditions. Under all these hypotheses it concludes that a virtual base datum VBase exists, and that for every place w with the stated split, unramified-at-l and satisfaction properties there is a base datum whose Galois-side polynomial identity (ESAt) holds at w for the algebraic satisfaction polynomial built from the norm of w and the multiset B. The description is partial: the internal meanings of OneK, LacWtAt, VBase and the remainder of the conclusion were not fully unfolded here."
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.TP.tLift_holds_k",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.TPGHolds",
+   "definitions_given": 15,
+   "title": "Lifting theorem: a uniform threshold d₀ for Hermitian/skew data over CM fields",
+   "description": "For every CM field E with maximal real subfield F, every Weil-type base datum B with the good-K property for complex conjugation, and every rank n ≥ 1 Hermitian lattice X with Jordan-type matrix J = 1 satisfying the Hermitian condition for conjugation, there exists a threshold d₀ such that for all d ≥ d₀ and every skew-Hermitian space W with J = δ·1 satisfying the skew condition, and all Hecke characters χX, χW with the stated residue/eta-power conditions, the conclusion (a statement about these Hecke-character data at degree d, not fully unfolded here) holds. Some sub-definitions (GoodK, the conclusion's full form, ResEtaPow, IsHecke) were not expanded, so the precise final conclusion is not resolved."
+  }
+ ]
+}

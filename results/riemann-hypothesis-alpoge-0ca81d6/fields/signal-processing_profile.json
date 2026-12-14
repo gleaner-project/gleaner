@@ -1,0 +1,311 @@
+{
+ "field": "signal-processing",
+ "name": "Signal processing and time-frequency analysis",
+ "arxiv": [
+  "eess.SP"
+ ],
+ "scope": "Sampling, Fourier and wavelet analysis, filtering, spectral estimation, compressed sensing.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [
+   "Theorems in Fourier analysis"
+  ],
+  "titles": 16
+ },
+ "review": {
+  "ok": 17,
+  "reword": 8,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Fourier analysis",
+   "need": "If f is in L^1(R) and its Fourier transform f_hat is also in L^1(R), then f(t) = integral_{-infty}^{infty} f_hat(xi) e^{2 pi i xi t} d xi for almost every t in R.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Fourier analysis",
+   "need": "The Fourier transform extends uniquely from L^1(R) intersect L^2(R) to a unitary operator on L^2(R), so that ||f||_{L^2} = ||f_hat||_{L^2} for all f in L^2(R).",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Fourier analysis",
+   "need": "For any two functions f and g in L^2(R), the inner product <f, g> equals <f_hat, g_hat> in L^2(R), and similarly for sequences in l^2(Z) and their discrete-time Fourier transforms in L^2([0, 1]).",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Fourier analysis",
+   "need": "If f and g are in L^1(R), then their convolution f * g is in L^1(R) and its Fourier transform satisfies (f * g)_hat(xi) = f_hat(xi) g_hat(xi) for all xi in R.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Fourier analysis",
+   "need": "By Paley-Wiener, f in L^2(R) has Fourier transform supported in [-B,B] iff f is (a.e. equal to) an entire function of exponential type at most 2 pi B.",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs the a.e. equality qualifier; otherwise essentially correct, and the entire-function condition is stated imprecisely.",
+    "before": "A function f in L^2(R) is the restriction to R of an entire function of exponential type at most 2 pi B if and only if its Fourier transform f_hat is supported in [-B, B]."
+   }
+  },
+  {
+   "id": "A6",
+   "area": "Fourier analysis",
+   "need": "For an integrable function f on R^2, the one-dimensional Fourier transform of its Radon transform at angle theta equals the slice of the two-dimensional Fourier transform of f along the line through the origin at angle theta.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Sampling and frames",
+   "need": "If f in L^2(R) has Fourier transform supported in [-B, B], then f is uniquely determined by its samples f(n / (2B)) for n in Z, and f(t) = sum_{n=-infty}^{infty} f(n / (2B)) sinc(2B t - n) with convergence in L^2(R) and uniformly on R.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Sampling and frames",
+   "need": "If f and its Fourier transform f_hat satisfy |f(t)| + |f_hat(t)| <= C (1 + |t|)^{-1 - delta} for some C, delta > 0, then sum_{n=-infty}^{infty} f(t + n) = sum_{k=-infty}^{infty} f_hat(k) e^{2 pi i k t} for all t in R.",
+   "source": "Mallat, A Wavelet Tour of Signal Processing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Sampling and frames",
+   "need": "If Lambda is a set of stable sampling for PW_B (band [-B,B]), then its lower Beurling density is at least 2B (Landau).",
+   "source": "Landau, Acta Mathematica 1967",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as stated; separation is not required. Kept as ok in substance.",
+    "before": "If a discrete set Lambda in R is a set of stable sampling for the Paley-Wiener space PW_B of L^2(R) functions bandlimited to [-B, B], then the lower Beurling density of Lambda is at least 2B."
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Sampling and frames",
+   "need": "If {phi_n} is a frame for a Hilbert space H with frame bounds 0 < A <= B < infty, then the frame operator S f = sum_n <f, phi_n> phi_n is invertible on H, and every f in H admits the reconstruction f = sum_n <f, S^{-1} phi_n> phi_n.",
+   "source": "Christensen, An Introduction to Frames and Riesz Bases",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Sampling and frames",
+   "need": "A sequence {phi_n} in a Hilbert space H is a Riesz basis if and only if it is complete in H and there exist constants 0 < A <= B < infty such that A sum |c_n|^2 <= ||sum c_n phi_n||^2 <= B sum |c_n|^2 for all finite sequences {c_n}.",
+   "source": "Christensen, An Introduction to Frames and Riesz Bases",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Time-frequency and wavelets",
+   "need": "If a Gabor system {e^{2 pi i m b t} g(t - n a)}_{m,n in Z} with a b = 1 forms a Riesz basis for L^2(R), then either t g(t) is not in L^2(R) or xi g_hat(xi) is not in L^2(R).",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Time-frequency and wavelets",
+   "need": "For ||f||_2=1, (int t^2|f|^2 dt)(int xi^2|f_hat|^2 dxi) >= 1/(16 pi^2), with equality iff f(t)=c e^{-a t^2} with a>0 (c complex nonzero).",
+   "source": "Gröchenig, Foundations of Time-Frequency Analysis",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Equality case: Gaussians with c e^{-a t^2}, a>0; the bound itself is correct.",
+    "before": "For any f in L^2(R) with ||f||_{L^2} = 1, the product of the time and frequency variances satisfies (integral t^2 |f(t)|^2 dt) (integral xi^2 |f_hat(xi)|^2 d xi) >= 1 / (16 pi^2), with equality if and only if f is a Gaussian."
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Time-frequency and wavelets",
+   "need": "For any f_1, f_2, g_1, g_2 in L^2(R), the short-time Fourier transforms V_{g_1} f_1 and V_{g_2} f_2 satisfy <V_{g_1} f_1, V_{g_2} f_2>_{L^2(R^2)} = <f_1, f_2>_{L^2(R)} <g_2, g_1>_{L^2(R)}.",
+   "source": "Gröchenig, Foundations of Time-Frequency Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Time-frequency and wavelets",
+   "need": "For psi with 0<C_psi=int |psi_hat(xi)|^2/|xi| dxi<infty, f = (1/C_psi) int int W_psi f(a,b) psi_{a,b} da db/a^2 holds weakly in L^2(R), with the integral over a in R\\{0} for a two-sided psi_hat.",
+   "source": "Mallat, A Wavelet Tour of Signal Processing",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Need C_psi>0 and the correct range of a; normalization depends on convention.",
+    "before": "If psi in L^2(R) satisfies the admissibility condition C_psi = integral_{-infty}^{infty} |psi_hat(xi)|^2 / |xi| d xi < infty, then any f in L^2(R) can be reconstructed weakly from its continuous wavelet transform W_psi f(a, b) via f = (1 / C_psi) integral integral W_psi f(a, b) psi_{a,b} (da db / a^2)."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Time-frequency and wavelets",
+   "need": "For every integer N >= 1, there exists a compactly supported wavelet psi in L^2(R) with N vanishing moments whose dyadic dilations and translations {2^{j/2} psi(2^j t - k)}_{j,k in Z} form an orthonormal basis for L^2(R).",
+   "source": "Daubechies, Ten Lectures on Wavelets",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Filtering and spectral estimation",
+   "need": "For a WSS process with mean-square continuous autocovariance R, Bochner gives a unique finite non-negative Borel spectral measure on R with R(tau)=int e^{2 pi i xi tau} dmu(xi).",
+   "source": "list",
+   "review": {
+    "verdict": "reworded",
+    "reason": "R is the inverse Fourier transform of the measure; the existence of a density is not claimed.",
+    "before": "For a wide-sense stationary random process with continuous autocovariance function R(tau), the power spectral density exists as a non-negative finite Borel measure on R whose Fourier transform is R(tau)."
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Filtering and spectral estimation",
+   "need": "A continuous function R: R -> C with R(0) = 1 is positive definite if and only if it is the Fourier transform of a Borel probability measure on R.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Filtering and spectral estimation",
+   "need": "A linear time-invariant system with impulse response h is bounded-input bounded-output stable on L^infty(R) (or l^infty(Z)) if and only if h is in L^1(R) (respectively l^1(Z)).",
+   "source": "Oppenheim and Schafer, Discrete-Time Signal Processing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Filtering and spectral estimation",
+   "need": "The minimum mean-square linear estimator is the orthogonal projection onto span{Y_k}, characterized by the orthogonality condition; it is unique as a random variable, though the coefficients are unique only if the Y_k are linearly independent.",
+   "source": "Kay, Fundamentals of Statistical Signal Processing",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Uniqueness holds for X_hat, not for the coefficients.",
+    "before": "Given random variables X and Y_1, ..., Y_n in L^2, the minimum mean-square error linear estimator X_hat of X from Y_1, ..., Y_n is uniquely characterized by the orthogonality condition E[(X - X_hat) conj(Y_k)] = 0 for all k = 1, ..., n."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Filtering and spectral estimation",
+   "need": "Szegő: for real f in L^1 (with Hermitian T_n(f)) and F continuous with compact support, or f in L^infty and F continuous on the closure of the range, (1/n) sum F(lambda_k(T_n(f))) -> (1/2pi) int F(f). Here F must be continuous with suitable growth.",
+   "source": "Grenander and Szegő, Toeplitz Forms and Their Applications",
+   "review": {
+    "verdict": "reworded",
+    "reason": "For f only in L^1 the eigenvalues are unbounded, so F needs compact support.",
+    "before": "If f is a real-valued integrable function on [-pi, pi] and T_n(f) is the n-by-n Toeplitz matrix with entries f_hat(j - k), then for any continuous function F on the range of f, lim_{n -> infty} (1/n) sum_{k=1}^n F(lambda_k(T_n(f))) = (1 / 2 pi) integral_{-pi}^{pi} F(f(theta)) d theta."
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Compressed sensing and sparsity",
+   "need": "If A has RIP of order 2s with delta_{2s} < sqrt(2)-1, then every s-sparse x is the unique minimizer of ||z||_1 subject to Az=Ax (Candès).",
+   "source": "Foucart and Rauhut, A Mathematical Introduction to Compressive Sensing",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct in substance; stated with y=Ax, so the minimizer claim is fine.",
+    "before": "If a measurement matrix A in R^{m x N} satisfies the Restricted Isometry Property of order 2s with constant delta_{2s} < sqrt(2) - 1, then for any s-sparse vector x in R^N and y = A x, the unique minimizer of ||z||_1 subject to A z = y is z = x."
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Compressed sensing and sparsity",
+   "need": "A matrix A in R^{m x N} recovers every s-sparse vector x in R^N via l^1 minimization (min ||z||_1 subject to A z = A x) if and only if for every non-zero v in ker(A) and every index set S of size at most s, ||v_S||_1 < ||v_{S^c}||_1.",
+   "source": "Foucart and Rauhut, A Mathematical Introduction to Compressive Sensing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Compressed sensing and sparsity",
+   "need": "For any non-zero vector x in C^N with discrete Fourier transform x_hat in C^N, the cardinalities of their supports satisfy |supp(x)| |supp(x_hat)| >= N.",
+   "source": "Donoho and Stark, SIAM J. Appl. Math. 1989",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Compressed sensing and sparsity",
+   "need": "If a matrix A with unit-norm columns has mutual coherence mu(A) = max_{i != j} |<a_i, a_j>|, then any s-sparse vector x with s < (1 + 1/mu(A)) / 2 is the unique sparsest solution to A z = A x and is uniquely recovered by l^1 minimization.",
+   "source": "Foucart and Rauhut, A Mathematical Introduction to Compressive Sensing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Uncertainty principle sparsity",
+   "need": "Donoho-Stark: a signal concentrated on a set T in time and a set W in frequency to within epsilon needs |T||W| bounded below, and for L^2 functions the constraints bound the concentration.",
+   "source": "Donoho and Stark, Uncertainty principles and signal recovery, 1989",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Johnson-Lindenstrauss RIP",
+   "need": "Subgaussian random m x N matrices satisfy RIP of order s with high probability when m >= C s log(N/s).",
+   "source": "Foucart and Rauhut, A Mathematical Introduction to Compressive Sensing",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Wavelet multiresolution",
+   "need": "Multiresolution analysis yields orthonormal wavelets via the scaling function and a conjugate mirror filter satisfying |m_0(w)|^2+|m_0(w+pi)|^2=1.",
+   "source": "Mallat, A Wavelet Tour of Signal Processing; Daubechies, Ten Lectures on Wavelets",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Balian-Low theorem",
+   "need": "A Gabor orthonormal basis or Riesz basis with ab=1 cannot have g well localized in both time and frequency (stated in C1).",
+   "source": "Gröchenig, Foundations of Time-Frequency Analysis",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Gabor frame density",
+   "need": "A Gabor system with window g in L^2 is a frame only if ab<=1; it cannot be a frame if ab>1 (density theorem).",
+   "source": "Gröchenig, Foundations of Time-Frequency Analysis",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "field": "quasi-monte-carlo",
+ "name": "Quasi-Monte Carlo methods and pseudorandom numbers",
+ "arxiv": [
+  "math.NA",
+  "stat.CO"
+ ],
+ "scope": "Uniform distribution of sequences, discrepancy, exponential sums, lattice rules, pseudorandom number generators.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 13,
+  "reword": 11,
+  "drop": 1,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Uniform distribution of sequences",
+   "need": "A sequence x_1, x_2, ... in [0, 1)^s is uniformly distributed modulo 1 if and only if for every nonzero integer vector h in Z^s, the average of exp(2*pi*i * dot(h, x_n)) for n = 1 to N converges to 0 as N goes to infinity.",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Uniform distribution of sequences",
+   "need": "If 1, alpha_1, ..., alpha_s are linearly independent over the rationals, then the sequence (n*alpha_1 mod 1, ..., n*alpha_s mod 1) for n = 1, 2, ... is uniformly distributed in [0, 1)^s.",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Uniform distribution of sequences",
+   "need": "If for every positive integer h, the difference sequence x_{n+h} - x_n is uniformly distributed modulo 1, then the sequence x_n is uniformly distributed modulo 1.",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Uniform distribution of sequences",
+   "need": "If P is a real polynomial with at least one irrational non-constant coefficient, then P(n) mod 1 is uniformly distributed (Weyl). The degree is irrelevant; the irrational coefficient must be a non-constant one.",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Degree condition is vacuous; the statement is roughly correct but imprecise.",
+    "before": "If P(x) is a real polynomial of degree at least 1 with at least one non-constant coefficient irrational, then the sequence P(n) mod 1 is uniformly distributed in [0, 1)."
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Uniform distribution of sequences",
+   "need": "A sequence x_n in [0, 1)^s is uniformly distributed modulo 1 if and only if for every Riemann-integrable function f on [0, 1]^s, the average of f(x_n) for n = 1 to N converges to the integral of f over [0, 1]^s as N goes to infinity.",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Discrepancy theory",
+   "need": "If f is a function of bounded variation V(f) in the sense of Hardy and Krause on [0, 1]^s, and P is a point set of N points in [0, 1)^s with star discrepancy D_N^*(P), then the absolute integration error |(1/N) sum_{x in P} f(x) - integral_{[0,1]^s} f(u) du| is at most V(f) * D_N^*(P).",
+   "source": "Niederreiter, Random Number Generation and Quasi-Monte Carlo Methods",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Discrepancy theory",
+   "need": "The Erdős–Turán–Koksma inequality: D_N^* <= C_s (1/H + sum over 0<||h||_inf<=H of (1/r(h)) |(1/N) sum exp(2 pi i h.x)|), with r(h)=prod max(1,|h_j|), which holds for the (extreme) discrepancy and hence for the star discrepancy.",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Essentially correct; the constant is better stated as C_s depending on s only. Acceptable.",
+    "before": "For any point set P of N points in [0, 1)^s and any positive integer H, the star discrepancy D_N^*(P) is bounded above by C_s * (1/H + sum_{0 < ||h||_inf <= H} (1 / r(h)) * |(1/N) sum_{x in P} exp(2*pi*i * dot(h, x))|), where r(h) = prod_{j=1}^s max(1, |h_j|) and C_s depends only on s."
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Discrepancy theory",
+   "need": "Roth's theorem: for any N-point set in [0,1)^s with s>=2, the L2 discrepancy is >= c_s (log N)^{(s-1)/2}/N.",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "reworded",
+    "reason": "For s=1 the bound is 1/N, not log-power; stated for s>=2 is cleaner.",
+    "before": "For any dimension s >= 1, there exists a positive constant c_s such that for any N-point set P in [0, 1)^s, the L2 star discrepancy satisfies D_N^{(2)}(P) >= c_s * (log N)^{(s-1)/2} / N."
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Discrepancy theory",
+   "need": "There exists a positive constant c such that for any N-point set P in [0, 1)^2, the star discrepancy satisfies D_N^*(P) >= c * (log N) / N.",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Discrepancy theory",
+   "need": "If b_1, ..., b_s are pairwise coprime integers >= 2, then the first N points of the Halton sequence in bases b_1, ..., b_s have star discrepancy D_N^* <= C(b_1, ..., b_s) * (log N)^s / N + O((log N)^{s-1} / N).",
+   "source": "Niederreiter, Random Number Generation and Quasi-Monte Carlo Methods",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Exponential sums",
+   "need": "Weyl's inequality: |sum_{n=1}^N e(P(n))| << N^{1+epsilon} (1/q + 1/N + q/N^k)^{1/2^{k-1}}, where alpha is the leading coefficient and |alpha-a/q|<=1/q^2.",
+   "source": "Vaughan, The Hardy-Littlewood Method",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Equivalent to Weyl's inequality, but the exponent notation 2^{1-k} is fine; wording is only loosely precise.",
+    "before": "Let P(x) = alpha * x^k + ... be a real polynomial of degree k >= 1, and suppose |alpha - a/q| <= 1/q^2 with gcd(a, q) = 1. Then for any epsilon > 0, |sum_{n=1}^N exp(2*pi*i * P(n))| << N^{1 + epsilon} * (q^{-1} + N^{-1} + q * N^{-k})^{2^{1-k}}."
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Exponential sums",
+   "need": "Let chi be a nontrivial multiplicative character of order d > 1 of the finite field F_q, and let f in F_q[x] be a polynomial of degree m >= 1 that is not of the form c * g(x)^d. Then |sum_{x in F_q} chi(f(x))| <= (m - 1) * sqrt(q).",
+   "source": "Lidl and Niederreiter, Finite Fields",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Exponential sums",
+   "need": "Weil bound: for nontrivial additive character psi of F_q and f of degree m with gcd(m,q)=1, |sum psi(f(x))| <= (m-1) sqrt(q).",
+   "source": "Lidl and Niederreiter, Finite Fields",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as written; only the condition is on the characteristic, with gcd(m,q)=1 sufficient.",
+    "before": "Let psi be a nontrivial additive character of F_q and f in F_q[x] be a polynomial of degree m >= 1 with gcd(m, q) = 1. Then |sum_{x in F_q} psi(f(x))| <= (m - 1) * sqrt(q)."
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Exponential sums",
+   "need": "van der Corput inequality: for 1<=H<=N, |sum z_n|^2 <= ((N+H)/H) sum |z_n|^2 + (2(N+H)/H^2) sum_{h=1}^{H-1} (H-h) Re sum_{n=1}^{N-h} z_{n+h} conj(z_n).",
+   "source": "Kuipers and Niederreiter, Uniform Distribution of Sequences",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct as stated in the standard form; kept.",
+    "before": "For any complex numbers z_1, ..., z_N and any integer H with 1 <= H <= N, |sum_{n=1}^N z_n|^2 <= ((N + H) / H) * sum_{n=1}^N |z_n|^2 + (2 * (N + H) / H^2) * sum_{h=1}^{H-1} (H - h) * Re(sum_{n=1}^{N-h} z_{n+h} * conj(z_n))."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Exponential sums",
+   "need": "Pólya–Vinogradov: |sum_{n=M+1}^{M+N} chi(n)| << sqrt(q) log q for non-principal chi mod q, with an absolute implied constant (e.g. <= sqrt(q) log q holds only for primitive chi up to a constant).",
+   "source": "Montgomery and Vaughan, Multiplicative Number Theory I",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs an implied constant; the inequality without a constant is not standard.",
+    "before": "For any non-principal Dirichlet character chi modulo q and any integers M and N >= 1, |sum_{n=M+1}^{M+N} chi(n)| <= sqrt(q) * log(q)."
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Lattice rules",
+   "need": "Let L be an integration lattice in R^s with dual lattice L^perp, and let f be a 1-periodic function on R^s with absolutely convergent Fourier series f(x) = sum_{h in Z^s} f_hat(h) * exp(2*pi*i * dot(h, x)). Then the quasi-Monte Carlo average of f over L intersect [0, 1)^s minus the integral of f over [0, 1]^s equals sum_{h in L^perp without {0}} f_hat(h).",
+   "source": "Sloan and Joe, Lattice Methods for Multiple Integration",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Lattice rules",
+   "need": "For prime N and alpha>1, there is z with P_alpha(z,N) <= C(s,alpha) (log N)^{s alpha}/N^alpha (Korobov), obtained by averaging; the bound holds for s>=2.",
+   "source": "Niederreiter, Random Number Generation and Quasi-Monte Carlo Methods",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Essentially correct; the result is the averaging bound for Korobov-type z.",
+    "before": "For any dimension s >= 2, any prime N, and any smoothness parameter alpha > 1, there exists an integer vector z in {1, ..., N-1}^s such that the figure of merit P_alpha(z, N) = sum_{h != 0, dot(h, z) = 0 mod N} r(h)^{-alpha} satisfies P_alpha(z, N) <= C(s, alpha) * (log N)^{s * alpha} / N^alpha."
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Lattice rules",
+   "need": "The squared worst-case error of a rank-1 lattice rule in H_{s,alpha,gamma} equals sum over h != 0 with h.z = 0 mod N of the product over j of r_{alpha,gamma_j}(h_j), where r(h_j)=1 if h_j=0 and gamma_j/|h_j|^alpha otherwise; the weights factor holds for the standard normalization.",
+   "source": "Dick, Kuo, and Sloan, High-dimensional integration: The quasi-Monte Carlo way",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The product must include factors 1 for zero components; the existing formula is the same when so read.",
+    "before": "In a weighted Korobov space H_{s, alpha, gamma} of 1-periodic functions with smoothness alpha > 1 and product weights gamma_j, the squared worst-case integration error of a rank-1 lattice rule with generating vector z and N points equals sum_{h != 0, dot(h, z) = 0 mod N} prod_{j: h_j != 0} (gamma_j / |h_j|^alpha)."
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Lattice rules",
+   "need": "Strong polynomial tractability of integration in the weighted Korobov space holds if and only if sum_j gamma_j < infinity.",
+   "source": "Novak and Wozniakowski, Tractability of Multivariate Problems Vol. I",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The correct condition is sum gamma_j < infinity, not gamma_j^{1/alpha}.",
+    "before": "Integration in the weighted Korobov space H_{s, alpha, gamma} with alpha > 1 is strongly polynomially tractable if and only if sum_{j=1}^infinity gamma_j^{1/alpha} < infinity."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Lattice rules",
+   "need": "The squared worst-case error is integral_{[0,1]^{2s}} K(x,y) dx dy - (2/N) sum_{x in P} integral K(x,y) dy + (1/N^2) sum_{x,y in P} K(x,y), with an integrable kernel.",
+   "source": "Dick and Pillichshammer, Digital Nets and Sequences",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Exponent should be [0,1]^{2s}, not 2s as [0,1]^2s; formula otherwise correct.",
+    "before": "For any reproducing kernel Hilbert space H with kernel K on [0, 1]^s and any point set P of N points in [0, 1]^s, the squared worst-case integration error of the equal-weight cubature rule on P is integral_{[0,1]^2s} K(x, y) dx dy - (2/N) sum_{x in P} integral_{[0,1]^s} K(x, y) dy + (1/N^2) sum_{x, y in P} K(x, y)."
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Pseudorandom number generators",
+   "need": "A linear congruential generator x_{n+1} = (a*x_n + c) mod m with m >= 2 and c != 0 has full period m if and only if gcd(c, m) = 1, every prime factor of m divides a - 1, and if 4 divides m then 4 divides a - 1.",
+   "source": "Knuth, The Art of Computer Programming Vol. 2",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Pseudorandom number generators",
+   "need": "A linear feedback shift register of length k over F_2 with nonzero initial state has the maximum possible period 2^k - 1 if and only if its characteristic polynomial is a primitive polynomial of degree k over F_2.",
+   "source": "Lidl and Niederreiter, Finite Fields",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Pseudorandom number generators",
+   "need": "In a maximum-period linear feedback shift register of length k over F_2, every nonzero k-bit tuple appears exactly once in a full period of length 2^k - 1, and every t-bit tuple with 1 <= t <= k appears 2^{k-t} times, except the all-zero tuple which appears 2^{k-t} - 1 times.",
+   "source": "Niederreiter, Random Number Generation and Quasi-Monte Carlo Methods",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E5",
+   "area": "Pseudorandom number generators",
+   "need": "For a linear congruential generator modulo m with multiplier a, the maximum distance between adjacent parallel hyperplanes covering all s-tuples of consecutive normalized outputs (1/m)*(x_n, ..., x_{n+s-1}) equals 1 / ||v||_2, where v is a shortest nonzero vector in the dual lattice of the lattice generated by (1, a, ..., a^{s-1}) and m * e_j.",
+   "source": "Knuth, The Art of Computer Programming Vol. 2",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Koksma–Hlawka inequality",
+   "need": "Sharp error bound |QMC error| <= V_HK(f) D_N^*(P), together with the existence of sequences with D_N^* = O((log N)^s/N).",
+   "source": "Niederreiter, Random Number Generation and Quasi-Monte Carlo Methods",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Digital nets",
+   "need": "A (t,m,s)-net in base b has star discrepancy O(b^t (log N)^{s-1}/N), and Sobol/Niederreiter sequences are (t,s)-sequences.",
+   "source": "Dick and Pillichshammer, Digital Nets and Sequences",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Component-by-component construction",
+   "need": "CBC construction finds a rank-1 lattice with worst-case error O(N^{-1/2 - delta}) in weighted Korobov space.",
+   "source": "Sloan, Kuo, Joe; Nuyens and Cools",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Gauss sum bound",
+   "need": "Quadratic Gauss sums have absolute value sqrt(q), and Kloosterman sums satisfy the Weil bound 2 sqrt(q).",
+   "source": "Lidl and Niederreiter, Finite Fields",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Inversive generators",
+   "need": "Inversive congruential generators have discrepancy of s-tuples O(m^{-1/2} (log m)^s), proved through Kloosterman-type exponential sum bounds.",
+   "source": "Niederreiter, Random Number Generation and Quasi-Monte Carlo Methods",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

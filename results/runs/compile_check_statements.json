@@ -1,0 +1,6 @@
+{
+ "what": "Compile check of the theorem statements of the consolidated version from source (scripts/compile_check_statements.py): each statement is compiled against the base library alone with every definition of the proof removed.",
+ "statements_checked": 569589,
+ "statements_that_compile": 81300,
+ "record": "run of the core and overlap tests, December 2026"
+}

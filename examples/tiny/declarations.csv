@@ -1,0 +1,9 @@
+name,kind,module,start_line,end_line
+Foot,def,Tiny.Defs,1,4
+Parts,def,Tiny.Defs,6,10
+angle_sum,theorem,Tiny.Lemmas,3,5
+Parts.right,theorem,Tiny.Lemmas,7,9
+Parts.similar,theorem,Tiny.Lemmas,11,17
+altitude_sq,theorem,Tiny.Lemmas,19,25
+leg_sq,theorem,Tiny.Lemmas,27,33
+pythagoras,theorem,Tiny.Main,1,8

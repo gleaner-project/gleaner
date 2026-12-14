@@ -1,0 +1,585 @@
+{
+ "field": "quantum-error-correction",
+ "name": "Quantum error correction",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in quantum-error-correction.route.jsonl.",
+  "named_by_both_models": {
+   "result": 1,
+   "theory": 1
+  },
+  "named_by_one_model_of_two": 22,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: The symplectic group Sp(2n, F2), a matrix group preserving the symplectic form J, describes Clifford operations modulo Paulis acting on stabilizer codes. | gpt-6.2-sol: Stabilizer-code methods use finite-field symplectic matrices to represent Clifford actions that preserve Pauli commutation.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 9,634 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 3,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SatakeDualWeyl/Statement.lean#L27"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Stone-von Neumann theorem for Heisenberg groups over local fields",
+    "named_after": "Stone, von Neumann",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Heisenberg-type group representations over local or finite fields underpin the Weyl-Heisenberg (Pauli) frameworks for qudit stabilizer codes. | gpt-6-luna: Stabilizer codes use finite Heisenberg-Weyl groups and their representations to describe error operators and code spaces.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Published.StoneVonNeumann_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 9,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GlobalTheta/PlaneFormNondegenerate.lean#L59"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "no match found": 14,
+   "lemma only": 10,
+   "full statement": 1,
+   "special case": 4
+  },
+  "one_model_is_enough": {
+   "lemma only": 17,
+   "special case": 7,
+   "full statement": 1,
+   "no match found": 4
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Stabiliser formalism",
+   "text": "Knill-Laflamme conditions: A quantum code with orthogonal projection P onto the codespace can correct a set of errors {E_a} if and only if for all a and b, P E_a^* E_b P = c_{ab} P for some Hermitian matrix of scalars c_{ab}.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A2",
+   "area": "Stabiliser formalism",
+   "text": "Discretization of quantum errors: If a quantum error-correcting code can correct a set of errors {E_a}, then it can also correct any error that lies in the complex linear span of {E_a}.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A3",
+   "area": "Stabiliser formalism",
+   "text": "Stabiliser codespace dimension: Every abelian subgroup S of the n-qubit Pauli group that does not contain -I has order 2^(n-k) for some integer k with 0 <= k <= n, and its joint +1 eigenspace has dimension 2^k.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A4",
+   "area": "Stabiliser formalism",
+   "text": "A stabiliser code corrects a set of Pauli errors {E_a} iff for all a,b, E_a^* E_b is in S or outside N(S) (outside means not in N(S)). This is standard; the more precise form: E_a^*E_b not in N(S)\\S.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The condition is the standard Gottesman criterion, but it is true only up to phases, and the statement does not say so. Read literally, E_a^* E_b (complex conjugate rather than adjoint), or an error set containing both X and -X, gives elements such as -I that lie in N(S)\\\\S even though the errors are trivially correctable. The statement also leaves S, N(S) and the ambient Pauli group undefined, and the trailing 'this is standard; the more precise form' is redundant commentary.",
+    "precise_statement": "Let S be an abelian subgroup of the n-qubit Pauli group G_n with -I ∉ S, let C be the code it stabilises, and let N(S) be its normaliser in G_n. Then C corrects a set of Pauli errors {E_a} if, for all a,b, E_a^† E_b ∈ S or E_a^† E_b ∉ N(S). Conversely, when membership in S is taken up to a phase (E_a^†E_b ∈ ⟨iI⟩S), this condition is also necessary."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A5",
+   "area": "Stabiliser formalism",
+   "text": "Distance of a stabiliser code: For a stabiliser code with k > 0 logical qubits, stabiliser S, and normalizer N(S), the minimum distance d is the minimum weight of a Pauli operator in N(S) minus S.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A6",
+   "area": "Stabiliser formalism",
+   "text": "Clifford group generation: The Clifford group on n qubits, defined as the normalizer of the n-qubit Pauli group in the unitary group U(2^n), is generated up to global phases by the Hadamard, phase, and CNOT gates.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A7",
+   "area": "Stabiliser formalism",
+   "text": "No quantum code that can correct (detect) all single-qubit errors, i.e. with local errors, admits a universal transversal logical gate set; transversal gates form a finite group (for finite-dim codes).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the requirement that the code be nontrivial (dimension at least 2); a one-dimensional code trivially has a 'universal' gate set. It also says the transversal gates form a finite group, but only their logical action is finite: the physical transversal unitaries preserving the code include, for example, arbitrary global phases, so they form an infinite group.",
+    "precise_statement": "Let a quantum code of dimension at least 2 be encoded in a finite-dimensional space with a tensor-product decomposition into subsystems, and suppose it can detect arbitrary errors on any single subsystem. Then the logical operations implementable by transversal unitaries (products of unitaries acting on the individual subsystems) form a finite set, up to global phase, so the transversal logical gates cannot be universal."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B1",
+   "area": "Symplectic geometry",
+   "text": "The n-qubit Pauli group modulo its center {±1, ±i} is isomorphic to F_2^(2n), and two Paulis commute iff their symplectic inner product is 0.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B2",
+   "area": "Symplectic geometry",
+   "text": "Symplectic representation of stabiliser codes: An [[n, k, d]] stabiliser code corresponds to an (n-k)-dimensional totally isotropic subspace C of F_2^(2n) with respect to the symplectic inner product, where the normalizer corresponds to the symplectic dual C^perp and d is the minimum symplectic weight of a vector in C^perp minus C.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B3",
+   "area": "Symplectic geometry",
+   "text": "Symplectic basis extension: Any totally isotropic subspace of a finite-dimensional symplectic vector space over a finite field can be extended to a maximal totally isotropic (Lagrangian) subspace of half the ambient dimension.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "B4",
+   "area": "Symplectic geometry",
+   "text": "Symplectic group action: The Clifford group on n qubits modulo the Pauli group and global phases is isomorphic to the symplectic group Sp(2n, F_2), which acts transitively on the nonzero vectors of F_2^(2n).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B5",
+   "area": "Symplectic geometry",
+   "text": "For odd prime p, the n-qudit Weyl-Heisenberg group modulo its center is isomorphic to F_p^(2n) with commutation given by the symplectic form (up to phases ω^form).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "B6",
+   "area": "Symplectic geometry",
+   "text": "B(z) = (K/2^n)(1+3z)^n A((1-z)/(1+3z)) where K=2^k, with A the weight enumerator of the stabiliser and B of the normalizer; equivalently the normalizer enumerator is (2^n/... ) rescaled by |S|=2^(n-k).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The main identity is right for stabiliser codes, but A and B are never defined: it should say they are the counts of Pauli elements of each weight, taken modulo phase, written as A(z)=Σ A_j z^j. The trailing 'equivalently … (2^n/... ) rescaled by |S|=2^(n-k)' clause is garbled and cannot be checked as written.",
+    "precise_statement": "For an [[n,k]] stabiliser code with stabiliser S (|S|=2^{n-k}) and normaliser N(S) (|N(S)|=2^{n+k}), let A_j and B_j be the numbers of elements of weight j in S and N(S), counted modulo phases, with A(z)=Σ_j A_j z^j and B(z)=Σ_j B_j z^j. Then B(z) = (1/|S|)(1+3z)^n A((1-z)/(1+3z)) = (2^k/2^n)(1+3z)^n A((1-z)/(1+3z)); in homogeneous form, B(x,y) = 2^{-(n-k)} A(x+3y, x−y)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C1",
+   "area": "CSS codes",
+   "text": "Given C_2 ⊆ C_1 classical codes, with C_2^perp... the CSS code has parameters [[n, k_1 - k_2, d]] with d >= min(d(C_1\\C_2), d(C_2^perp\\C_1^perp)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The hypothesis is cut off (\"with C_2^perp...\"). The statement also never says that C_1 and C_2 are binary linear codes of length n with dimensions k_1 and k_2, so n, k_1 and k_2 are undefined. The distance bound itself is correct; in fact it holds with equality when d(C_1\\\\C_2) is read as the minimum weight of a word in C_1 but not in C_2.",
+    "precise_statement": "Let C_2 ⊆ C_1 ⊆ F_2^n be binary linear codes of dimensions k_2 < k_1. The CSS code CSS(C_1, C_2) is an [[n, k_1 − k_2, d]] stabilizer code with d = min{wt(c) : c ∈ (C_1 \\\\ C_2) ∪ (C_2^⊥ \\\\ C_1^⊥)}. In particular, d ≥ min(d(C_1), d(C_2^⊥))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C2",
+   "area": "CSS codes",
+   "text": "Dual-containing CSS codes: If C is a classical [n, k, d] linear code over F_2 that contains its dual C^perp, then C and C^perp define an [[n, 2k - n, d']] CSS code with minimum distance d' >= d.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C3",
+   "area": "CSS codes",
+   "text": "GF(4) additive code equivalence: A binary stabiliser code of length n is equivalent to an additive code over F_4 of length n that is self-orthogonal with respect to the trace-alternating inner product tr(x y^2 + x^2 y).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The form as written is identically zero, so the self-orthogonality condition excludes nothing. For x, y in F_4 the element x y^2 + x^2 y = tr(x y^2) already lies in F_2, and the trace F_4→F_2 of any element of F_2 is a + a^2 = 0. The correct symplectic form is the trace-Hermitian product sum_i tr(u_i v̄_i) = sum_i (u_i v_i^2 + u_i^2 v_i), with no extra trace applied, and the statement also omits the sum over the n coordinates.",
+    "precise_statement": "Identify Paulis X, Z, Y with ω, ω̄, 1 in F_4 (mod phases). An [[n,k]] binary stabiliser code then corresponds to an additive (F_2-linear) code C ⊆ F_4^n with 2^{n-k} codewords that is self-orthogonal under the trace-Hermitian inner product u * v = sum_{i=1}^n tr(u_i v_i^2) = sum_i (u_i v_i^2 + u_i^2 v_i). Equivalently, the stabiliser is abelian iff C ⊆ C^{⊥*}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C4",
+   "area": "CSS codes",
+   "text": "CSS transversal CNOT: For any CSS code, applying bitwise CNOT gates between corresponding physical qubits of two codeblocks implements a transversal logical CNOT gate between the encoded logical qubits.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C5",
+   "area": "CSS codes",
+   "text": "A CSS code corresponds to a 3-term chain complex F_2^{m_Z}→F_2^n→F_2^{m_X}, with qubits on the middle term and logicals given by homology/cohomology H_1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what the two boundary maps are: they should be H_Z^T and H_X. It also leaves m_Z and m_X undefined and does not say which logical operators correspond to homology and which to cohomology, so the claimed correspondence cannot be checked as written.",
+    "precise_statement": "Let a CSS code on n qubits have X-check matrix H_X (m_X × n) and Z-check matrix H_Z (m_Z × n) over F_2 with H_X H_Z^T = 0. It corresponds to the chain complex F_2^{m_Z} --H_Z^T--> F_2^n --H_X--> F_2^{m_X}, with qubits on the middle term. Logical Z operators are classes in H_1 = ker H_X / im H_Z^T, logical X operators are classes in the cohomology H^1 = ker H_Z / im H_X^T, and the number of logical qubits is k = dim H_1 = n − rank H_X − rank H_Z."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "C6",
+   "area": "CSS codes",
+   "text": "Triorthogonality: for rows of the matrix of X-stabilisers and logical X operators, the pairwise overlaps are even and triple overlaps are even; this is sufficient for transversal T (with suitable conditions), not necessary in general.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The definition leaves out the weight-parity conditions in Bravyi–Haah: logical-X rows must have odd weight and stabiliser rows even weight. Without them, even pairwise and triple overlaps do not give a logical T. The phrase \"with suitable conditions\" is too vague to check, and it does not say which code is meant (stabilisers taken from G0, and from the orthogonal complement of G for Z) or what transversal T implements.",
+    "precise_statement": "A binary matrix G whose rows split into G1 (k odd-weight rows) and G0 (even-weight rows) is triorthogonal if every pair and every triple of distinct rows has even overlap. For the CSS code with X-stabilisers G0, logical X operators G1 and Z-stabilisers spanned by the orthogonal complement of the row space of G, transversal T^{⊗n} implements a logical T or T† on each of the k logical qubits, up to a Clifford correction. Triorthogonality is sufficient for this but not necessary."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D1",
+   "area": "Quantum code bounds",
+   "text": "Quantum Singleton bound: Any [[n, k, d]] quantum error-correcting code satisfies n - k >= 2(d - 1).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D2",
+   "area": "Quantum code bounds",
+   "text": "Quantum Hamming bound: Any non-degenerate [[n, k, d]] quantum code over a q-dimensional qudit alphabet with t = floor((d - 1) / 2) satisfies q^k sum_{j=0}^t binom(n, j) (q^2 - 1)^j <= q^n.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "D3",
+   "area": "Quantum code bounds",
+   "text": "If sum_{j=1}^{d-1} binom(n,j)3^j < (2^(n+k)-1)... i.e. (2^{n+k}-1)/(2^{n}-1)... stabiliser codes exist when binom-sum < 2^(n-k) up to normalisation.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is garbled and does not state a single condition. It offers a ratio (2^{n+k}-1)/(2^n-1) that is not the bound, then a vague 'binom-sum < 2^(n-k) up to normalisation'. The code parameters n, k, d are never introduced, so no precise inequality can be checked.",
+    "precise_statement": "(Quantum Gilbert–Varshamov bound, Calderbank–Rains–Shor–Sloane; normalization recalled from the counting argument, not checked against the paper.) For integers n > k ≥ 0 and d ≥ 2, an [[n,k,d]] qubit stabilizer code exists whenever ((2^{n+k} − 1)/(2^{2n} − 1)) · Σ_{j=1}^{d−1} 3^j C(n,j) < 1. A sufficient form of this condition is Σ_{j=1}^{d−1} 3^j C(n,j) < 2^{n−k}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D4",
+   "area": "Quantum code bounds",
+   "text": "Asymptotic quantum Gilbert-Varshamov bound: For any relative distance delta in (0, 3/4), there exists an infinite family of [[n, k, d]] stabiliser codes with rate R = k/n and d/n >= delta satisfying R >= 1 - H_2(delta) - delta log_2(3), where H_2 is the binary entropy function.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The range δ ∈ (0, 3/4) is wrong. For stabiliser codes the quantum Singleton bound gives d ≤ n/2 + 1, so no infinite family can have d/n ≥ δ when δ > 1/2. The GV right-hand side is only positive, and the bound only meaningful, for δ below about 0.189.",
+    "precise_statement": "For every δ with 0 < δ < δ_GV ≈ 0.189, where δ_GV is the root of 1 − H_2(δ) − δ log_2 3 = 0, there exist infinite families of [[n, k, d]] stabiliser codes with d/n ≥ δ and rate k/n ≥ 1 − H_2(δ) − δ log_2 3 − o(1), where H_2 is the binary entropy function."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D6",
+   "area": "Quantum code bounds",
+   "text": "For any quantum code, the shadow enumerator S(z) = (1/K)(1+3z)^n A((z-1)/(1+3z)) has non-negative coefficients (Rains).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The polynomial A, and the symbols n and K, are never defined. The inequality only holds when A(z) = Σ A_i z^i is Rains' (first) quantum weight enumerator of an ((n,K)) code with A_i ≥ 0. Without that definition the claim cannot be checked. The prefactor 1/K is not Rains' normalization (his is a power of 2 times a constant), though any positive constant leaves non-negativity unaffected.",
+    "precise_statement": "Let Q be an ((n,K)) quantum code with projector P, and let A(z) = Σ_i A_i z^i be its Rains weight enumerator, where A_i = (1/K^2) Σ_{wt(E)=i} |Tr(EP)|^2 over n-qubit Pauli errors E. Then the shadow enumerator S(z) = c (1+3z)^n A((z-1)/(1+3z)), for a positive normalization constant c, has non-negative coefficients (Rains)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R1",
+   "area": "Linear programming bound",
+   "text": "Quantum LP bound: A_j, B_j, S_j nonnegative with A_0=1, B_j>=A_j, B_j=A_j for j<d, and MacWilliams transform constraints.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement only lists constraints. It never says what A_j, B_j and S_j are (the stabilizer, normalizer and shadow weight distributions of a code with given n, k), never gives the MacWilliams and shadow transforms, and never states a conclusion about the existence of codes.",
+    "precise_statement": "If an additive [[n,k,d]] quantum code exists, let A_j and B_j be the number of weight-j elements in its stabilizer S and its normalizer S^⊥, so A(x,y)=Σ A_j x^{n-j} y^j and B(x,y) similarly, and let S_j be the coefficients of S(x,y)=2^{-(n-k)}A(x+3y,y-x). Then A_0=B_0=1, Σ_j A_j=2^{n-k}, B(x,y)=2^{-(n-k)}A(x+3y,x-y), B_j≥A_j≥0 for all j, B_j=A_j for 1≤j<d, and S_j≥0. Hence if this linear system in A_j, B_j, S_j has no solution, no such code exists."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R2",
+   "area": "Hashing bound",
+   "text": "Random stabiliser codes achieve rate 1 - H(p) - p log2 3 on the depolarising channel.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The formula depends on a parametrisation of the depolarising channel that the statement never fixes. It holds when X, Y and Z each occur with probability p/3; under the other common convention, ρ ↦ (1−p)ρ + p I/2, it is wrong. Also, H is not defined, and 'achieve rate R' should say that every rate below R is achievable with error probability vanishing as n → ∞, not that R itself is attained.",
+    "precise_statement": "Consider the depolarising channel that leaves a qubit unchanged with probability 1−p and applies each of X, Y, Z with probability p/3. For every R < 1 − H(p) − p log2 3, where H is the binary entropy, there exist [[n, k]] stabiliser codes with k/n ≥ R whose block error probability tends to 0 as n → ∞; random stabiliser codes have this property with high probability (the hashing bound)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R3",
+   "area": "Gottesman-Knill theorem",
+   "text": "Clifford circuits with Pauli measurements on stabiliser inputs are efficiently classically simulable.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R4",
+   "area": "Hypergraph product codes",
+   "text": "Hypergraph product of two classical codes gives a quantum LDPC CSS code with k=k1k2+k1^Tk2^T and distance min(d1,d2).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The distance claim leaves out the transpose codes. The hypergraph product has distance min(d1, d2, d1^T, d2^T), where d_i^T is the distance of ker H_i^T. This can be smaller than min(d1, d2) when the parity-check matrices have redundant rows. The symbols k1^T and k2^T are also used without definition, and LDPC-ness requires sparse input check matrices.",
+    "precise_statement": "For classical codes with parity-check matrices H_i (m_i × n_i), let k_i, d_i be the dimension and distance of ker H_i, and k_i^T, d_i^T those of ker H_i^T (with d_i^T = ∞ if k_i^T = 0). The hypergraph product is a CSS code [[n1n2 + m1m2, k1k2 + k1^T k2^T, min(d1, d2, d1^T, d2^T)]], and it is LDPC whenever H1 and H2 have bounded row and column weights."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R5",
+   "area": "Quantum Gilbert-Varshamov",
+   "text": "Existence of degenerate codes with rate approaching hashing bound.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This is a phrase, not a checkable theorem. It names no channel, no definition of the hashing bound, and no precise claim (approach versus exceed, which noise range). It also misattributes the result: Calderbank–Shor 1996 gives a rate bound for nondegenerate CSS codes, while the degenerate-code result on the hashing bound is DiVincenzo–Shor–Smolin 1998.",
+    "precise_statement": "For the depolarizing channel with error probability p, random stabilizer codes achieve every rate below the hashing bound 1 − H2(p) − p·log2 3; Calderbank–Shor (1996) showed that, for the channel flipping each qubit independently with probability p, CSS codes achieve asymptotic rate 1 − 2H2(p). DiVincenzo–Shor–Smolin (1998) showed that degenerate codes (random stabilizer codes concatenated with repetition codes) achieve positive rates strictly above the hashing bound for p near the bound's zero (≈0.189), so the hashing bound is not the quantum capacity."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  }
+ ]
+}

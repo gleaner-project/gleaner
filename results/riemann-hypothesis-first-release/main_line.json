@@ -1,0 +1,594 @@
+{
+ "main_theorem": "riemannHypothesis",
+ "levels": 51,
+ "theorems_on_the_main_line": 634620,
+ "theorems": 825378,
+ "theorems_per_level": [
+  1,
+  1,
+  2,
+  2,
+  2,
+  5,
+  43,
+  248,
+  643,
+  2018,
+  5495,
+  10479,
+  16564,
+  23907,
+  30335,
+  36147,
+  41431,
+  44851,
+  45730,
+  45021,
+  44047,
+  42174,
+  39096,
+  34641,
+  30711,
+  26039,
+  21361,
+  17390,
+  14513,
+  11674,
+  10158,
+  8030,
+  6597,
+  5161,
+  4457,
+  3337,
+  2728,
+  2187,
+  1611,
+  1242,
+  909,
+  670,
+  613,
+  560,
+  662,
+  448,
+  352,
+  178,
+  79,
+  34,
+  21,
+  15
+ ],
+ "theorems_by_top_folder": {
+  "Development": 446831,
+  "Formalism": 118635,
+  "GroundTheory": 34682,
+  "ReciprocityTheory": 23601,
+  "CompanionTheory": 8513,
+  "PositivityTheory": 2133,
+  "Lemmata": 222,
+  "Supplements": 2,
+  "Main": 1
+ },
+ "first_levels": [
+  {
+   "level": 0,
+   "name": "riemannHypothesis",
+   "module": "Main",
+   "statement_set": "0",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 1,
+   "name": "rhOfAll",
+   "module": "Supplements.Kernels.MainTheorems",
+   "statement_set": "0",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 2,
+   "name": "Formalism.VW.rh_of_every",
+   "module": "Formalism.GammaFactorNonvanishing.CritLine",
+   "statement_set": "1",
+   "proof_set": "2",
+   "cites": 1
+  },
+  {
+   "level": 2,
+   "name": "allChi",
+   "module": "Supplements.Kernels.MainTheorems",
+   "statement_set": "1",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 3,
+   "name": "Formalism.VW.rh_of_right",
+   "module": "Formalism.GammaFactorNonvanishing.RhOfRight",
+   "statement_set": "0",
+   "proof_set": "0",
+   "cites": 0
+  },
+  {
+   "level": 3,
+   "name": "UpperTheory.FinalTheorems.everyCharacter",
+   "module": "Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion",
+   "statement_set": "1",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 4,
+   "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+   "module": "Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion",
+   "statement_set": "645",
+   "proof_set": ">3000",
+   "cites": 3
+  },
+  {
+   "level": 4,
+   "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc",
+   "statement_set": "645",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.One.vwin_of_row",
+   "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VwinOfRow",
+   "statement_set": "683",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.Zero.LLC.recTExists",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.RecTExists",
+   "statement_set": "200",
+   "proof_set": ">3000",
+   "cites": 17
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "687",
+   "proof_set": ">3000",
+   "cites": 21
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.Gal.Int.galoisRepresentations_of_thetaLift",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GaloisRepresentationsOfThetaLift",
+   "statement_set": "777",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 5,
+   "name": "UpperTheory.TP.K.tLiftK",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.TLiftK",
+   "statement_set": "154",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.One.Join.automorphic_window_of_inputs",
+   "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.TopMainZj",
+   "statement_set": "810",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.BaseChangeIdentities.baseChangeN",
+   "module": "Development.AutomorphicArithmetic.Foundations.BaseChangeIdentities.DefiniteNHolds",
+   "statement_set": "242",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocGL.IrrGL.isCusp_of",
+   "module": "Development.AbelianVarietyTheory.Definitions.NonGaloisDescent.NonemptyEquivMultiProdOne",
+   "statement_set": "21",
+   "proof_set": "30",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocGL.IrrGL.isCusp_ofChar",
+   "module": "Development.AbelianVarietyTheory.Definitions.NonGaloisDescent.NonemptyEquivMultiProdOne",
+   "statement_set": "30",
+   "proof_set": "47",
+   "cites": 3
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.SmGL.Segment.isCusp_first",
+   "module": "Development.AbelianVarietyTheory.Definitions.NonGaloisDescent.NonemptyEquivMultiProdOne",
+   "statement_set": "22",
+   "proof_set": "29",
+   "cites": 2
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocalData.isLocalField",
+   "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsContinuousPadic",
+   "statement_set": "1",
+   "proof_set": "6",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocLanglands.exists_isLExt",
+   "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LanglandsExtensionUniqueOnCuspidal",
+   "statement_set": "137",
+   "proof_set": "268",
+   "cites": 6
+  },
+  {
+   "level": 6,
+   "name": "GlobalTheory.LocLanglands.IsLocalArtin.smooth",
+   "module": "Development.AbelianVarietyTheory.PublishedTheorems.AutomorphicForms\u2082.HasExponentZeroIff",
+   "statement_set": "35",
+   "proof_set": "47",
+   "cites": 0
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.artEx",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ArtEx",
+   "statement_set": "36",
+   "proof_set": ">3000",
+   "cites": 4
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.cuspEx",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.CuspEx",
+   "statement_set": "158",
+   "proof_set": ">3000",
+   "cites": 23
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extDepth",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ExtDepth",
+   "statement_set": "206",
+   "proof_set": ">3000",
+   "cites": 8
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extDim",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ExtDim",
+   "statement_set": "206",
+   "proof_set": ">3000",
+   "cites": 7
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extDual",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ExtDual",
+   "statement_set": "206",
+   "proof_set": ">3000",
+   "cites": 6
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extInj",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.ExtInj",
+   "statement_set": "206",
+   "proof_set": ">3000",
+   "cites": 11
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.extTw",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.RcTwOfSegments",
+   "statement_set": "206",
+   "proof_set": ">3000",
+   "cites": 11
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.typeIff",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.TypeIff",
+   "statement_set": "75",
+   "proof_set": "214",
+   "cites": 7
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.Pr.exh",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.Multi",
+   "statement_set": "62",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Zero.LLC.Pr.multi",
+   "module": "Development.AutomorphicArithmetic.Foundations.LocalLanglands.Multi",
+   "statement_set": "63",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "DiscreteGroups.sglob.DzLc.isCuspidal_of_inflates",
+   "module": "Development.DiscreteGroups.GlobalIrreducibility.DzLCusp",
+   "statement_set": "25",
+   "proof_set": "76",
+   "cites": 2
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.ar_degree_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "816",
+   "proof_set": ">3000",
+   "cites": 6
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.local_langlands_gl_recT_exists_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "647",
+   "proof_set": ">3000",
+   "cites": 13
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.grothendieck_deformation_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "710",
+   "proof_set": ">3000",
+   "cites": 3
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.point_separation_pair_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "762",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.semi_abelian_lie_seminegative_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "743",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.siegel_toroidal_integral_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "860",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.toroidal_for_fan_ks_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "948",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.zarhin_statement",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "669",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.fargues_exact_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "804",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.nef_rr_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "671",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.poincare_lelong_inv_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "675",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.principalisation_char_zero_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "657",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.resolution_char_zero_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "655",
+   "proof_set": ">3000",
+   "cites": 1
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.theta_integrals_agree_and_local_matching_of_literature",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "880",
+   "proof_set": ">3000",
+   "cites": 3
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.published_results_eigen",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": ">3000",
+   "proof_set": ">3000",
+   "cites": 60
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.published_results_first",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "1959",
+   "proof_set": ">3000",
+   "cites": 53
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.LiteratureTheorems.published_results_arithmetic",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin",
+   "statement_set": "1462",
+   "proof_set": ">3000",
+   "cites": 28
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses",
+   "statement_set": ">3000",
+   "proof_set": ">3000",
+   "cites": 4
+  },
+  {
+   "level": 6,
+   "name": "SelfIntersectionVolumeEstimates.topCovolSlim2_use_alt_alt",
+   "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.TopCovolSlim2Use",
+   "statement_set": ">3000",
+   "proof_set": ">3000",
+   "cites": 13
+  },
+  {
+   "level": 6,
+   "name": "PositivityTheory.Pf1.HilbertSamuelMoriwaki.moriwakiBig_outright",
+   "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.MoriwakiBigTheorem.Outright",
+   "statement_set": "48",
+   "proof_set": ">3000",
+   "cites": 5
+  },
+  {
+   "level": 6,
+   "name": "PositivityTheory.Pf1.HilbertSamuelMoriwaki.hsUse_outright",
+   "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.MoriwakiBigTheorem.Outright",
+   "statement_set": "62",
+   "proof_set": ">3000",
+   "cites": 5
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_of_geometry_lift",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.Development",
+   "statement_set": "821",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.Gal.Int.Geo.geoOne_holds",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GeometricFlagBases.WeightOneGeometricRealization",
+   "statement_set": "467",
+   "proof_set": ">3000",
+   "cites": 2
+  },
+  {
+   "level": 6,
+   "name": "UpperTheory.TP.tLift_holds_k",
+   "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ThetaParseval.ThetaKernels.TPGHolds",
+   "statement_set": "154",
+   "proof_set": ">3000",
+   "cites": 4
+  }
+ ],
+ "top_folders": {
+  "CompanionTheory": [
+   11776,
+   9453,
+   2323,
+   1187,
+   8513
+  ],
+  "Development": [
+   693769,
+   566083,
+   127686,
+   80153,
+   446831
+  ],
+  "Formalism": [
+   240186,
+   163123,
+   77063,
+   18074,
+   118635
+  ],
+  "GroundTheory": [
+   75280,
+   55807,
+   19473,
+   7221,
+   34682
+  ],
+  "Lemmata": [
+   251,
+   245,
+   6,
+   211,
+   222
+  ],
+  "Main": [
+   5,
+   5,
+   0,
+   1,
+   1
+  ],
+  "PositivityTheory": [
+   4744,
+   2751,
+   1993,
+   332,
+   2133
+  ],
+  "ReciprocityTheory": [
+   36434,
+   27907,
+   8527,
+   4058,
+   23601
+  ],
+  "Statements": [
+   4,
+   0,
+   4,
+   0,
+   0
+  ],
+  "Supplements": [
+   4,
+   4,
+   0,
+   2,
+   2
+  ]
+ },
+ "second_level_folders": 335
+}

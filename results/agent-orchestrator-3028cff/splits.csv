@@ -1,0 +1,156 @@
+name,proof_set,length
+packages/cli/src/commands/dashboard:registerDashboard,larger,30 lines or more
+packages/cli/src/commands/dashboard:looksLikeStaleBuild,empty,10 to 29 lines
+packages/cli/src/commands/init:findFreePort,1 to 10,at most 9 lines
+packages/cli/src/commands/init:prompt,empty,at most 9 lines
+packages/cli/src/commands/init:detectDefaultBranch,1 to 10,30 lines or more
+packages/cli/src/commands/init:registerInit,larger,30 lines or more
+packages/cli/src/commands/init:handleAutoMode,larger,30 lines or more
+packages/cli/src/commands/open:openInTerminal,1 to 10,10 to 29 lines
+packages/cli/src/commands/open:registerOpen,larger,30 lines or more
+packages/cli/src/commands/review-check:checkPRReviews,1 to 10,30 lines or more
+packages/cli/src/commands/review-check:registerReviewCheck,larger,30 lines or more
+packages/cli/src/commands/send:hasQueuedMessage,empty,at most 9 lines
+packages/cli/src/commands/send:sleep,empty,at most 9 lines
+packages/cli/src/commands/send:registerSend,larger,30 lines or more
+packages/cli/src/commands/session:registerSession,larger,30 lines or more
+packages/cli/src/commands/spawn:registerSpawn,larger,10 to 29 lines
+packages/cli/src/commands/spawn:registerBatchSpawn,larger,30 lines or more
+packages/cli/src/commands/start:startDashboard,1 to 10,10 to 29 lines
+packages/cli/src/commands/start:stopDashboard,1 to 10,10 to 29 lines
+packages/cli/src/commands/start:registerStart,larger,30 lines or more
+packages/cli/src/commands/start:registerStop,larger,30 lines or more
+packages/cli/src/commands/status:printTableHeader,1 to 10,10 to 29 lines
+packages/cli/src/commands/status:registerStatus,larger,30 lines or more
+packages/cli/src/commands/status:showFallbackStatus,larger,30 lines or more
+packages/cli/src/lib/dashboard-rebuild:findRunningDashboardPid,1 to 10,at most 9 lines
+packages/cli/src/lib/dashboard-rebuild:findProcessWebDir,1 to 10,10 to 29 lines
+packages/cli/src/lib/dashboard-rebuild:waitForPortFree,1 to 10,at most 9 lines
+packages/cli/src/lib/dashboard-rebuild:cleanNextCache,empty,at most 9 lines
+packages/cli/src/lib/format:header,empty,at most 9 lines
+packages/cli/src/lib/format:banner,empty,at most 9 lines
+packages/cli/src/lib/format:formatAge,empty,at most 9 lines
+packages/cli/src/lib/format:statusColor,empty,10 to 29 lines
+packages/cli/src/lib/format:padCol,1 to 10,10 to 29 lines
+packages/cli/src/lib/session-utils:escapeRegex,empty,at most 9 lines
+packages/cli/src/lib/session-utils:matchesPrefix,1 to 10,at most 9 lines
+packages/cli/src/lib/shell:execSilent,1 to 10,at most 9 lines
+packages/cli/src/lib/shell:tmux,1 to 10,at most 9 lines
+packages/cli/src/lib/shell:git,1 to 10,at most 9 lines
+packages/cli/src/lib/shell:gh,1 to 10,at most 9 lines
+packages/cli/src/lib/shell:getTmuxSessions,1 to 10,at most 9 lines
+packages/cli/src/lib/shell:getTmuxActivity,1 to 10,at most 9 lines
+packages/cli/src/lib/web-dir:isPortAvailable,empty,10 to 29 lines
+packages/cli/src/lib/web-dir:findAvailablePortPair,1 to 10,10 to 29 lines
+packages/cli/src/lib/web-dir:buildDashboardEnv,1 to 10,30 lines or more
+packages/cli/src/lib/web-dir:findWebDir,1 to 10,10 to 29 lines
+packages/core/src/config:expandHome,empty,at most 9 lines
+packages/core/src/config:findConfigFile,empty,30 lines or more
+packages/core/src/config:findConfig,1 to 10,at most 9 lines
+packages/core/src/lifecycle-manager:parseDuration,empty,10 to 29 lines
+packages/core/src/metadata:parseMetadataFile,empty,10 to 29 lines
+packages/core/src/metadata:serializeMetadata,empty,at most 9 lines
+packages/core/src/paths:generateConfigHash,empty,at most 9 lines
+packages/core/src/paths:generateProjectId,empty,at most 9 lines
+packages/core/src/paths:generateInstanceId,1 to 10,at most 9 lines
+packages/core/src/paths:generateSessionPrefix,empty,10 to 29 lines
+packages/core/src/paths:getProjectBaseDir,1 to 10,at most 9 lines
+packages/core/src/paths:getSessionsDir,1 to 10,at most 9 lines
+packages/core/src/paths:getWorktreesDir,1 to 10,at most 9 lines
+packages/core/src/paths:getArchiveDir,1 to 10,at most 9 lines
+packages/core/src/paths:getOriginFilePath,1 to 10,at most 9 lines
+packages/core/src/paths:generateSessionName,empty,at most 9 lines
+packages/core/src/paths:generateTmuxName,1 to 10,at most 9 lines
+packages/core/src/paths:parseTmuxName,empty,10 to 29 lines
+packages/core/src/paths:expandHome,empty,at most 9 lines
+packages/core/src/paths:validateAndStoreOrigin,1 to 10,10 to 29 lines
+packages/core/src/session-manager:escapeRegex,empty,at most 9 lines
+packages/core/src/session-manager:getNextSessionNumber,1 to 10,10 to 29 lines
+packages/core/src/session-manager:safeJsonParse,empty,at most 9 lines
+packages/core/src/tmux:tmux,empty,10 to 29 lines
+packages/core/src/tmux:isTmuxAvailable,1 to 10,at most 9 lines
+packages/core/src/tmux:hasSession,1 to 10,at most 9 lines
+packages/core/src/tmux:sendKeys,1 to 10,30 lines or more
+packages/core/src/tmux:capturePane,1 to 10,at most 9 lines
+packages/core/src/tmux:killSession,1 to 10,at most 9 lines
+packages/core/src/tmux:getPaneTTY,1 to 10,at most 9 lines
+packages/core/src/types:isIssueNotFoundError,empty,10 to 29 lines
+packages/core/src/utils:shellEscape,empty,at most 9 lines
+packages/core/src/utils:escapeAppleScript,empty,at most 9 lines
+packages/core/src/utils:validateUrl,empty,at most 9 lines
+packages/core/src/utils:readLastLine,empty,30 lines or more
+packages/core/src/utils:readLastJsonlEntry,1 to 10,10 to 29 lines
+packages/plugins/agent-aider/src/index:hasRecentCommits,1 to 10,10 to 29 lines
+packages/plugins/agent-aider/src/index:getChatHistoryMtime,empty,10 to 29 lines
+packages/plugins/agent-claude-code/src/index:toClaudeProjectPath,empty,at most 9 lines
+packages/plugins/agent-claude-code/src/index:findLatestSessionFile,empty,10 to 29 lines
+packages/plugins/agent-claude-code/src/index:setupHookInWorkspace,1 to 10,30 lines or more
+packages/plugins/agent-codex/src/index:atomicWriteFile,empty,at most 9 lines
+packages/plugins/agent-codex/src/index:setupCodexWorkspace,1 to 10,30 lines or more
+packages/plugins/notifier-desktop/src/index:sendNotification,1 to 10,30 lines or more
+packages/plugins/notifier-slack/src/index:postToWebhook,empty,10 to 29 lines
+packages/plugins/notifier-webhook/src/index:isRetryableStatus,empty,at most 9 lines
+packages/plugins/runtime-process/src/index:assertValidSessionId,1 to 10,at most 9 lines
+packages/plugins/runtime-tmux/src/index:assertValidSessionId,1 to 10,at most 9 lines
+packages/plugins/runtime-tmux/src/index:tmux,1 to 10,at most 9 lines
+packages/plugins/scm-github/src/index:gh,1 to 10,10 to 29 lines
+packages/plugins/scm-github/src/index:parseDate,empty,at most 9 lines
+packages/plugins/terminal-iterm2/src/index:runAppleScript,empty,at most 9 lines
+packages/plugins/terminal-iterm2/src/index:shellEscape,empty,at most 9 lines
+packages/plugins/terminal-iterm2/src/index:findAndSelectExistingTab,1 to 10,10 to 29 lines
+packages/plugins/terminal-iterm2/src/index:hasExistingTab,1 to 10,10 to 29 lines
+packages/plugins/terminal-iterm2/src/index:openNewTab,1 to 10,10 to 29 lines
+packages/plugins/terminal-iterm2/src/index:isMacOS,empty,at most 9 lines
+packages/plugins/tracker-github/src/index:gh,1 to 10,10 to 29 lines
+packages/plugins/tracker-linear/src/index:getApiKey,empty,at most 9 lines
+packages/plugins/workspace-clone/src/index:git,1 to 10,at most 9 lines
+packages/plugins/workspace-clone/src/index:assertSafePathSegment,1 to 10,at most 9 lines
+packages/plugins/workspace-clone/src/index:expandPath,empty,at most 9 lines
+packages/plugins/workspace-worktree/src/index:git,1 to 10,at most 9 lines
+packages/plugins/workspace-worktree/src/index:assertSafePathSegment,1 to 10,at most 9 lines
+packages/plugins/workspace-worktree/src/index:expandPath,empty,at most 9 lines
+packages/web/e2e/lib/browser:pathToName,empty,at most 9 lines
+packages/web/e2e/lib/server:probePort,empty,10 to 29 lines
+packages/web/e2e/lib/server:waitForServer,1 to 10,at most 9 lines
+packages/web/e2e/screenshot:parseArgs,empty,30 lines or more
+packages/web/e2e/screenshot:main,1 to 10,10 to 29 lines
+packages/web/server/terminal-websocket:waitForTtyd,empty,30 lines or more
+packages/web/server/terminal-websocket:shutdown,larger,10 to 29 lines
+packages/web/server/tmux-utils:validateSessionId,1 to 10,at most 9 lines
+packages/web/server/tmux-utils:findTmux,empty,10 to 29 lines
+packages/web/server/tmux-utils:resolveTmuxSession,1 to 10,30 lines or more
+packages/web/src/app/api/events/route:GET,larger,30 lines or more
+packages/web/src/app/api/prs/[id]/merge/route:POST,larger,30 lines or more
+packages/web/src/app/api/sessions/[id]/kill/route:POST,larger,10 to 29 lines
+packages/web/src/app/api/sessions/[id]/message/route:POST,larger,30 lines or more
+packages/web/src/app/api/sessions/[id]/restore/route:POST,larger,10 to 29 lines
+packages/web/src/app/api/sessions/[id]/route:GET,larger,30 lines or more
+packages/web/src/app/api/sessions/[id]/send/route:POST,larger,30 lines or more
+packages/web/src/app/api/sessions/route:GET,larger,30 lines or more
+packages/web/src/app/api/spawn/route:POST,larger,30 lines or more
+packages/web/src/app/dev/terminal-test/page:TerminalTestPageContent,1 to 10,30 lines or more
+packages/web/src/app/dev/terminal-test/page:TerminalTestPage,1 to 10,at most 9 lines
+packages/web/src/app/icon:stringToHue,empty,at most 9 lines
+packages/web/src/app/icon:Icon,larger,10 to 29 lines
+packages/web/src/app/layout:generateMetadata,larger,10 to 29 lines
+packages/web/src/app/layout:RootLayout,1 to 10,at most 9 lines
+packages/web/src/app/page:generateMetadata,larger,at most 9 lines
+packages/web/src/app/page:Home,larger,30 lines or more
+packages/web/src/app/sessions/[id]/page:truncate,empty,at most 9 lines
+packages/web/src/app/sessions/[id]/page:SessionPage,larger,30 lines or more
+packages/web/src/app/test-direct/page:TestDirectPageContent,1 to 10,30 lines or more
+packages/web/src/app/test-direct/page:TestDirectPage,1 to 10,at most 9 lines
+packages/web/src/components/DynamicFavicon:generateFaviconSvg,empty,at most 9 lines
+packages/web/src/components/PRStatus:getSizeLabel,empty,at most 9 lines
+packages/web/src/components/SessionCard:DetailSection,empty,10 to 29 lines
+packages/web/src/components/SessionDetail:humanizeStatus,empty,at most 9 lines
+packages/web/src/components/SessionDetail:relativeTime,empty,10 to 29 lines
+packages/web/src/components/SessionDetail:cleanBugbotComment,empty,10 to 29 lines
+packages/web/src/components/SessionDetail:askAgentToFix,1 to 10,10 to 29 lines
+packages/web/src/components/SessionDetail:ClientTimestamps,1 to 10,30 lines or more
+packages/web/src/lib/cache:prCacheKey,empty,at most 9 lines
+packages/web/src/lib/cn:cn,empty,at most 9 lines
+packages/web/src/lib/format:humanizeBranch,empty,10 to 29 lines
+packages/web/src/lib/validation:validateString,empty,10 to 29 lines
+packages/web/src/lib/validation:validateIdentifier,1 to 10,10 to 29 lines
+packages/web/src/lib/validation:stripControlChars,empty,at most 9 lines

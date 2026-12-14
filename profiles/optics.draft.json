@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Fourier optics",
+   "need": "For two integrable functions f and g on R^2, the 2D Fourier transform of their convolution f * g equals the pointwise product of their 2D Fourier transforms F(f) and F(g).",
+   "source": "Goodman, Introduction to Fourier Optics"
+  },
+  {
+   "id": "A2",
+   "area": "Fourier optics",
+   "need": "For any square-integrable complex optical field u in L^2(R^2), the L^2 norm of u equals the L^2 norm of its 2D Fourier transform U, up to the normalization constant of the transform.",
+   "source": "Goodman, Introduction to Fourier Optics"
+  },
+  {
+   "id": "A3",
+   "area": "Fourier optics",
+   "need": "If a 2D optical field u in L^2(R^2) has a Fourier transform supported within [-B_x, B_x] x [-B_y, B_y], then u is uniquely determined by and can be reconstructed from its samples on a rectangular grid with spacings 1/(2 B_x) and 1/(2 B_y) via sinc interpolation.",
+   "source": "Goodman, Introduction to Fourier Optics"
+  },
+  {
+   "id": "A4",
+   "area": "Fourier optics",
+   "need": "In the far-field limit where the Fresnel number is much less than 1, the complex amplitude diffracted by a planar aperture with transmittance t(x, y) is proportional to the 2D Fourier transform of t evaluated at spatial frequencies x'/(lambda z) and y'/(lambda z).",
+   "source": "Goodman, Introduction to Fourier Optics"
+  },
+  {
+   "id": "A5",
+   "area": "Fourier optics",
+   "need": "For two complementary planar screens whose aperture transmittance functions sum to 1 everywhere, the sum of the diffracted scalar fields behind the two screens equals the unobstructed incident field.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "B1",
+   "area": "Diffraction and propagation",
+   "need": "Any solution to the homogeneous Helmholtz equation (nabla^2 + k^2) u = 0 in the half-space z > 0 that satisfies the outgoing radiation condition can be uniquely represented as a 2D Fourier integral of plane waves and evanescent waves propagating or decaying in the +z direction.",
+   "source": "Goodman, Introduction to Fourier Optics"
+  },
+  {
+   "id": "B2",
+   "area": "Diffraction and propagation",
+   "need": "If u satisfies the homogeneous Helmholtz equation in a bounded domain D with smooth boundary, then the value of u at any interior point of D is given by a surface integral over the boundary of D involving u, its normal derivative, and the free-space Green's function.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "B3",
+   "area": "Diffraction and propagation",
+   "need": "A solution u to the exterior Helmholtz equation (nabla^2 + k^2) u = f with compactly supported source f in R^3 is unique if u satisfies the Sommerfeld radiation condition lim_{r -> infinity} r (du/dr - i k u) = 0 uniformly in all directions.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "B4",
+   "area": "Diffraction and propagation",
+   "need": "The Fresnel diffraction operator mapping an initial transverse field u(x, y, 0) in L^2(R^2) to u(x, y, z) under the paraxial wave equation is a unitary operator on L^2(R^2) for every propagation distance z > 0.",
+   "source": "Goodman, Introduction to Fourier Optics"
+  },
+  {
+   "id": "B5",
+   "area": "Diffraction and propagation",
+   "need": "The Hermite-Gaussian modes, which are exact solutions to the paraxial wave equation, form a complete orthonormal basis for L^2(R^2) at any fixed propagation plane z.",
+   "source": "Saleh and Teich, Fundamentals of Photonics"
+  },
+  {
+   "id": "C1",
+   "area": "Coherence theory",
+   "need": "For a wide-sense stationary random optical field, the power spectral density is the Fourier transform of the temporal autocorrelation function.",
+   "source": "Mandel and Wolf, Optical Coherence and Quantum Optics"
+  },
+  {
+   "id": "C2",
+   "area": "Coherence theory",
+   "need": "Under paraxial and quasi-monochromatic conditions, the mutual intensity between two points in an observation plane illuminated by a spatially incoherent planar source is proportional to the 2D Fourier transform of the source intensity distribution.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "C3",
+   "area": "Coherence theory",
+   "need": "The mutual coherence function Gamma(r1, r2, tau) of a stationary optical field is non-negative definite, and consequently the magnitude of the complex degree of coherence |gamma(r1, r2, tau)| is bounded above by 1.",
+   "source": "Mandel and Wolf, Optical Coherence and Quantum Optics"
+  },
+  {
+   "id": "C4",
+   "area": "Coherence theory",
+   "need": "Any cross-spectral density function W(r1, r2, omega) that is Hilbert-Schmidt and non-negative definite admits a convergent Mercer series expansion into orthonormal coherent modes with non-negative real eigenvalues.",
+   "source": "Mandel and Wolf, Optical Coherence and Quantum Optics"
+  },
+  {
+   "id": "C5",
+   "area": "Coherence theory",
+   "need": "For a paraxial wave field propagating in free space, the Wigner distribution function W(x, p, z) is invariant along straight-line geometric rays, satisfying W(x, p, z) = W(x - z p / k, p, 0).",
+   "source": "Bastiaans, Wigner distribution function and its application to first-order optics"
+  },
+  {
+   "id": "D1",
+   "area": "Geometric optics",
+   "need": "For an asymptotic solution u(r) ~ A(r) exp(i k S(r)) to the Helmholtz equation (nabla^2 + k^2 n(r)^2) u = 0 in the high-frequency limit k -> infinity, the phase function S satisfies the eikonal equation |grad S|^2 = n^2.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "D2",
+   "area": "Geometric optics",
+   "need": "In the high-frequency asymptotic expansion of the Helmholtz equation, the leading-order amplitude A satisfies the transport equation div(A^2 grad S) = 0, which expresses conservation of energy flux along ray tubes.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "D3",
+   "area": "Geometric optics",
+   "need": "A curve r(s) parameterized by arc length s is a stationary point of the optical path length functional int n(r(s)) ds if and only if it satisfies the ray equation d/ds (n dr/ds) = grad n.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "D4",
+   "area": "Geometric optics",
+   "need": "For a 2D oscillatory integral int g(x) exp(i k f(x)) dx with smooth functions f and g, if f has only non-degenerate critical points in the support of g, then as k -> infinity the integral has an asymptotic expansion of order O(1/k) determined by the values of f, g, and the Hessian of f at those critical points.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "D5",
+   "area": "Geometric optics",
+   "need": "For any rotationally symmetric paraxial optical system between media of refractive indices n1 and n2, the 2x2 ray-transfer matrix M = [[A, B], [C, D]] satisfies det(M) = A D - B C = n1 / n2.",
+   "source": "Saleh and Teich, Fundamentals of Photonics"
+  },
+  {
+   "id": "E1",
+   "area": "Polarization and electromagnetism",
+   "need": "For a monochromatic plane electromagnetic wave in a homogeneous, isotropic, source-free medium, the electric field E, magnetic field H, and wavevector k are mutually orthogonal.",
+   "source": "Jackson, Classical Electrodynamics"
+  },
+  {
+   "id": "E2",
+   "area": "Polarization and electromagnetism",
+   "need": "For any electromagnetic field in a bounded region V with smooth boundary, the surface integral of the Poynting vector E x H over the boundary equals the negative of the rate of change of stored electromagnetic energy in V minus the rate of work done on charges in V.",
+   "source": "Jackson, Classical Electrodynamics"
+  },
+  {
+   "id": "E3",
+   "area": "Polarization and electromagnetism",
+   "need": "A linear, non-depolarizing, lossless optical element acting on transverse monochromatic plane waves is represented by a 2x2 unitary Jones matrix.",
+   "source": "Saleh and Teich, Fundamentals of Photonics"
+  },
+  {
+   "id": "E4",
+   "area": "Polarization and electromagnetism",
+   "need": "For any quasi-monochromatic electromagnetic wave, the four real Stokes parameters satisfy S0^2 >= S1^2 + S2^2 + S3^2, with equality if and only if the wave is completely polarized.",
+   "source": "Born and Wolf, Principles of Optics"
+  },
+  {
+   "id": "E5",
+   "area": "Polarization and electromagnetism",
+   "need": "If a linear optical susceptibility chi(omega) corresponds to a causal response function, is analytic in the upper half of the complex omega-plane, and decays sufficiently fast as |omega| -> infinity, then its real and imaginary parts are Hilbert transforms of each other.",
+   "source": "Jackson, Classical Electrodynamics"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

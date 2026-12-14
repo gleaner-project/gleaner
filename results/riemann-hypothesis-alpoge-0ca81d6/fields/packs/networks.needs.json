@@ -1,0 +1,581 @@
+{
+ "field": "networks",
+ "name": "Network science and spectral graph theory",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in networks.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 4,
+  "results": []
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 13,
+   "no match found": 17
+  },
+  "one_model_is_enough": {
+   "lemma only": 15,
+   "special case": 3,
+   "no match found": 12
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Eigenvalues of graphs",
+   "text": "For connected G, lambda_1 is simple with a strictly positive eigenvector, and average degree <= lambda_1 <= d_max, with equality on either side iff G is regular. (d_min <= lambda_1 holds, but average degree is the sharper bound.)",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A2",
+   "area": "Eigenvalues of graphs",
+   "text": "A connected graph G is bipartite iff its adjacency spectrum is symmetric about 0 (equivalently -lambda_1 is an eigenvalue).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "A3",
+   "area": "Eigenvalues of graphs",
+   "text": "For a graph G with combinatorial Laplacian L = D - A, the multiplicity of 0 as an eigenvalue of L equals the number of connected components of G.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A4",
+   "area": "Eigenvalues of graphs",
+   "text": "For a connected graph G on n vertices with Laplacian eigenvalues 0 = mu_1 < mu_2 <= ... <= mu_n, the number of spanning trees of G equals (1/n) * (mu_2 * mu_3 * ... * mu_n).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A5",
+   "area": "Eigenvalues of graphs",
+   "text": "For any graph G with Laplacian L and any nonzero vector x in R^n, x^T L x = sum_{(u,v) in E} (x_u - x_v)^2, and the second smallest eigenvalue mu_2 equals the minimum of (x^T L x) / (x^T x) over all nonzero vectors x orthogonal to the all-ones vector.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement joins two separate facts: the quadratic-form identity and the Courant–Fischer characterization of mu_2. It also says \"any graph\" but uses the unweighted form of the sum, which fails for weighted graphs, a case Spielman treats throughout, unless the weights w_{uv} are included.",
+    "precise_statement": "Let G = (V, E) be an undirected graph on n vertices with nonnegative edge weights w_{uv} (w = 1 for unweighted graphs) and Laplacian L = D − A. Then for every x in R^n, x^T L x = sum_{(u,v) in E} w_{uv} (x_u − x_v)^2, so L is positive semidefinite with L1 = 0. (Separate fact, from Courant–Fischer:) its second smallest eigenvalue is mu_2 = min over nonzero x with x ⟂ 1 of x^T L x / x^T x."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A6",
+   "area": "Eigenvalues of graphs",
+   "text": "If H is an induced subgraph of a graph G on n vertices obtained by deleting one vertex, and the adjacency eigenvalues of G and H are lambda_1 >= ... >= lambda_n and nu_1 >= ... >= nu_{n-1} respectively, then lambda_1 >= nu_1 >= lambda_2 >= ... >= nu_{n-1} >= lambda_n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A7",
+   "area": "Eigenvalues of graphs",
+   "text": "For a d-regular graph G on n vertices with smallest adjacency eigenvalue lambda_n < 0, the independence number alpha(G) satisfies alpha(G) <= n * (-lambda_n) / (d - lambda_n).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B1",
+   "area": "Random walks and mixing",
+   "text": "For a connected, non-bipartite finite graph G, the simple random walk with transition matrix P = D^{-1} A has a unique stationary distribution pi given by pi(v) = deg(v) / (2 * |E|), and the distribution at time t converges to pi as t tends to infinity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B2",
+   "area": "Random walks and mixing",
+   "text": "For the lazy walk on a connected d-regular graph, ||P^t(u,.)-pi||_TV <= (1/2) sqrt(n) lambda_2^t, where lambda_2 is the second largest eigenvalue.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B3",
+   "area": "Random walks and mixing",
+   "text": "For any two vertices u and v in a connected graph G with m edges, the commute time C(u, v) of a simple random walk equals 2 * m * R_eff(u, v), where R_eff(u, v) is the effective resistance between u and v when each edge has unit resistance.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B4",
+   "area": "Random walks and mixing",
+   "text": "For any connected graph G with n vertices and m edges, the cover time of a simple random walk starting from any vertex is at most 2 * m * (n - 1).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B5",
+   "area": "Random walks and mixing",
+   "text": "t_cov <= t_hit * H_n, where H_n is the n-th harmonic number (Matthews bound, up to the indexing convention).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what t_cov, t_hit and n are: no chain, no irreducibility or finiteness hypothesis, and no definition of the two times. This matters because the bound needs t_hit to be the maximal expected hitting time max_{x,y} E_x(τ_y), not an average one. The phrase 'up to the indexing convention' is also vague.",
+    "precise_statement": "Let (X_t) be an irreducible Markov chain on a finite state space Ω with |Ω| = n. Let t_hit = max_{x,y∈Ω} E_x(τ_y) and t_cov = max_{x∈Ω} E_x(τ_cov), where τ_cov is the first time every state has been visited. Then t_cov ≤ t_hit(1 + 1/2 + ... + 1/n) = t_hit·H_n, and in fact the bound holds with H_{n-1}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "B6",
+   "area": "Random walks and mixing",
+   "text": "A Markov chain on a finite state space with transition matrix P and distribution pi satisfies pi(x) P(x, y) = pi(y) P(y, x) for all x, y if and only if D_pi^{1/2} P D_pi^{-1/2} is a symmetric matrix, which implies all eigenvalues of P are real.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "D_pi^{-1/2} exists only if pi(x) > 0 for every x, and the statement never assumes this. With that assumption the equivalence and the real-eigenvalue conclusion are correct. Without it the symmetric matrix is undefined, and detailed balance can hold while P has non-real eigenvalues: take pi concentrated on an absorbing state, with a 3-cycle among the other states that leaks into it.",
+    "precise_statement": "Let P be a transition matrix on a finite state space and pi a probability distribution with pi(x) > 0 for all x. Then pi(x)P(x,y) = pi(y)P(y,x) for all x, y if and only if D_pi^{1/2} P D_pi^{-1/2} is symmetric. In that case P is similar to a real symmetric matrix, so all eigenvalues of P are real."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C1",
+   "area": "Expanders",
+   "text": "For the normalized Laplacian, nu_2/2 <= h(G) <= sqrt(2 nu_2), with h the conductance (Cheeger inequality).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C2",
+   "area": "Expanders",
+   "text": "|e(S,T) - d|S||T|/n| <= lambda sqrt(|S||T|(1-|S|/n)(1-|T|/n)) <= lambda sqrt(|S||T|), with e(S,T) counting ordered pairs (s,t), s in S, t in T, adjacent.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This is the expander mixing lemma, and the inequality itself is true, but G, n, d and lambda are never defined. The statement also never says that G is d-regular or that lambda is the largest absolute value of a nontrivial adjacency eigenvalue; the bound depends on both.",
+    "precise_statement": "Let G be a d-regular graph on n vertices with adjacency eigenvalues d = λ1 ≥ λ2 ≥ ... ≥ λn, and let λ = max(|λ2|, |λn|). Then for all vertex subsets S, T ⊆ V, |e(S,T) − d|S||T|/n| ≤ λ sqrt(|S||T|(1−|S|/n)(1−|T|/n)) ≤ λ sqrt(|S||T|), where e(S,T) is the number of ordered pairs (s,t) with s ∈ S, t ∈ T and st an edge."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C3",
+   "area": "Expanders",
+   "text": "Alon-Boppana: for fixed d, any d-regular graph on n vertices has lambda_2 >= 2 sqrt(d-1) - o_n(1).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C4",
+   "area": "Expanders",
+   "text": "For primes p, q congruent to 1 mod 4 (distinct, q a quadratic residue condition), LPS Ramanujan graphs are (p+1)-regular with nontrivial |lambda| <= 2 sqrt(p).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The phrase \"q a quadratic residue condition\" never says which condition is meant or what it controls. That condition (the Legendre symbol (p/q)) decides whether the graph is non-bipartite on PSL(2,q) or bipartite on PGL(2,q), and so whether -(p+1) counts as a trivial eigenvalue. The construction itself, a Cayley graph with p+1 generators coming from the quaternion solutions of a^2+b^2+c^2+d^2=p, is also not specified.",
+    "precise_statement": "Let p and q be distinct primes with p ≡ q ≡ 1 (mod 4). The LPS graph X^{p,q} is the Cayley graph built from the p+1 normalized integer solutions of a^2+b^2+c^2+d^2=p, and it is (p+1)-regular. If (p/q)=1 it is a non-bipartite graph on PSL(2,F_q) with q(q^2-1)/2 vertices; if (p/q)=-1 it is a bipartite graph on PGL(2,F_q) with q(q^2-1) vertices. In both cases every eigenvalue λ ≠ ±(p+1) satisfies |λ| ≤ 2√p, so the graph is Ramanujan."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C5",
+   "area": "Expanders",
+   "text": "For any fixed d >= 3 and epsilon > 0, a uniformly random d-regular graph on n vertices has all nontrivial adjacency eigenvalues bounded in absolute value by 2 * sqrt(d - 1) + epsilon with probability tending to 1 as n tends to infinity.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C6",
+   "area": "Expanders",
+   "text": "|N(S)| >= d^2 |S| / (lambda^2 + (d^2 - lambda^2) alpha) with lambda = max(|lambda_2|,|lambda_n|).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never defines its symbols. It does not say that G is a d-regular graph on n vertices, that λ_i are its adjacency eigenvalues, that S is an arbitrary vertex subset, that α = |S|/n, or that N(S) is the neighbourhood of S. With the intended reading it is Tanner's theorem and is true.",
+    "precise_statement": "Let G be a d-regular graph on n vertices with adjacency eigenvalues d = λ_1 ≥ λ_2 ≥ … ≥ λ_n, and let λ = max(|λ_2|, |λ_n|). Then every vertex set S with |S| = αn satisfies |N(S)| ≥ d^2|S| / (λ^2 + (d^2 − λ^2)α), where N(S) is the set of vertices adjacent to some vertex of S (Tanner)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D1",
+   "area": "Flows and cuts",
+   "text": "In any directed or undirected capacitated network with source s and sink t, the maximum value of an s-t flow equals the minimum capacity of an s-t cut.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D2",
+   "area": "Flows and cuts",
+   "text": "In any finite graph G and any two non-adjacent vertices s and t, the minimum number of vertices whose removal disconnects s from t equals the maximum number of pairwise internally vertex-disjoint s-t paths.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D3",
+   "area": "Flows and cuts",
+   "text": "For any undirected graph G with non-negative edge capacities, there exists a weighted tree T on the same vertex set such that for every pair of vertices u and v, the minimum u-v cut capacity in G equals the minimum edge weight on the unique u-v path in T.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D4",
+   "area": "Flows and cuts",
+   "text": "For any undirected graph G on n vertices with edge capacities, the ratio of the sparsest cut to the maximum concurrent multicommodity flow with all-pairs unit demands is at most O(log n).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D5",
+   "area": "Flows and cuts",
+   "text": "A multigraph G contains k edge-disjoint spanning trees if and only if for every partition P of the vertex set V(G) into r parts, the number of edges crossing P is at least k * (r - 1).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D6",
+   "area": "Flows and cuts",
+   "text": "In a connected graph G with positive edge resistances r_e, among all unit flows from source s to sink t, the unique electrical flow induced by harmonic potentials minimizes the total energy sum_e r_e * f(e)^2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R1",
+   "area": "Cheeger for graphs",
+   "text": "Discrete Cheeger inequality for regular graphs: (d-lambda_2)/2 <= h(G) <= sqrt(2 d (d-lambda_2)).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The symbols d, lambda_2 and h(G) are never defined. The inequality holds only for one reading: d the degree of a finite d-regular graph, lambda_2 the second-largest adjacency eigenvalue, and h(G) the unnormalized edge expansion. Under the normalized conductance or the normalized Laplacian, both common in network science, the stated bounds are wrong.",
+    "precise_statement": "Let G be a finite d-regular graph on n vertices, and let lambda_2 be the second-largest eigenvalue of its adjacency matrix. Let h(G) = min over vertex sets S with 0 < |S| <= n/2 of |E(S, V\\\\S)|/|S|, the edge expansion. Then (d - lambda_2)/2 <= h(G) <= sqrt(2d(d - lambda_2))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R2",
+   "area": "Mixing time",
+   "text": "Relaxation time bounds mixing: t_mix(eps) <= (1/gap) log(1/(eps pi_min)) for reversible chains.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "In Levin–Peres–Wilmer, 'gap' is the spectral gap 1−λ₂. The bound needs the absolute spectral gap γ* = 1 − max{|λ| : λ ≠ 1}, or else an assumption of laziness or aperiodicity, plus irreducibility. As written, the statement fails for periodic chains.",
+    "precise_statement": "Let P be a reversible, irreducible transition matrix on a finite state space with stationary distribution π. Let γ* = 1 − max{|λ| : λ an eigenvalue of P, λ ≠ 1} be the absolute spectral gap and t_rel = 1/γ*. Then t_mix(ε) ≤ t_rel · log(1/(ε π_min)), where π_min = min_x π(x); for a lazy chain γ* equals the spectral gap 1 − λ₂."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R3",
+   "area": "Matrix-tree theorem",
+   "text": "Number of spanning trees equals any cofactor of the Laplacian.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This is the Matrix-Tree theorem with its objects left undefined. It does not say which graph's spanning trees are counted or which Laplacian is meant. The claim holds for the combinatorial Laplacian L = D − A of a finite graph, but not for the normalized Laplacian, which is also standard in network science.",
+    "precise_statement": "Let G be a finite (multi)graph without loops, with combinatorial Laplacian L = D − A, where D is the diagonal degree matrix and A the adjacency matrix. Then every cofactor (−1)^{i+j} det L(i|j) of L equals the number of spanning trees of G. In particular, this holds when the cofactor is the determinant of L with any one row and the corresponding column deleted."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "R4",
+   "area": "Interlacing and Hoffman",
+   "text": "Hoffman bound: chromatic number >= 1 - lambda_1/lambda_n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says that lambda_1 and lambda_n are the largest and smallest eigenvalues of the adjacency matrix, or which graphs it applies to. It also omits the requirement that the graph have at least one edge: for an edgeless graph lambda_n = 0, so the right-hand side is undefined.",
+    "precise_statement": "Let G be a finite simple graph with at least one edge, and let lambda_1 >= ... >= lambda_n be the eigenvalues of its adjacency matrix. Then the chromatic number satisfies chi(G) >= 1 - lambda_1/lambda_n (here lambda_n < 0)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R5",
+   "area": "Sparsifiers",
+   "text": "Every graph has a (1±eps) spectral sparsifier with O(n/eps^2) edges.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  }
+ ]
+}

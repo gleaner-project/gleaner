@@ -1,0 +1,162 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Convexity and Polytopes",
+   "need": "If a point x in R^d lies in the convex hull of a set S, then x can be written as a convex combination of at most d + 1 points in S.",
+   "source": "list"
+  },
+  {
+   "id": "A2",
+   "area": "Convexity and Polytopes",
+   "need": "If F is a finite family of at least d + 1 convex subsets of R^d such that every d + 1 members of F have a nonempty intersection, then all members of F have a nonempty intersection.",
+   "source": "list"
+  },
+  {
+   "id": "A3",
+   "area": "Convexity and Polytopes",
+   "need": "Any set of d + 2 points in R^d can be partitioned into two disjoint subsets whose convex hulls intersect.",
+   "source": "list"
+  },
+  {
+   "id": "A4",
+   "area": "Convexity and Polytopes",
+   "need": "If A and B are two disjoint nonempty convex subsets of R^d, then there exists a nonzero vector v in R^d and a real number c such that v . x <= c <= v . y for all x in A and y in B.",
+   "source": "list"
+  },
+  {
+   "id": "A5",
+   "area": "Convexity and Polytopes",
+   "need": "Every nonempty compact convex subset of R^d is the convex hull of its extreme points.",
+   "source": "list"
+  },
+  {
+   "id": "A6",
+   "area": "Convexity and Polytopes",
+   "need": "A finite simple graph is the 1-skeleton of a 3-dimensional convex polyhedron if and only if it is planar and 3-vertex-connected.",
+   "source": "list"
+  },
+  {
+   "id": "A7",
+   "area": "Convexity and Polytopes",
+   "need": "The 1-skeleton of any d-dimensional convex polytope is d-vertex-connected.",
+   "source": "list"
+  },
+  {
+   "id": "A8",
+   "area": "Convexity and Polytopes",
+   "need": "For any two nonempty compact subsets A and B of R^d, the d-th root of the Lebesgue measure of their Minkowski sum A + B is at least the sum of the d-th roots of the Lebesgue measures of A and B.",
+   "source": "list"
+  },
+  {
+   "id": "B1",
+   "area": "Arrangements and Incidence",
+   "need": "For any finite set of n points and m lines in the Euclidean plane R^2, the number of point-line incidences is O(n^(2/3) m^(2/3) + n + m).",
+   "source": "list"
+  },
+  {
+   "id": "B2",
+   "area": "Arrangements and Incidence",
+   "need": "For any finite set of points in the Euclidean plane R^2 that are not all collinear, there exists a line that passes through exactly two of the points.",
+   "source": "list"
+  },
+  {
+   "id": "B3",
+   "area": "Arrangements and Incidence",
+   "need": "There exist positive constants c1 and c2 such that for any finite set S of n points in R^2, either there is a line containing at least c1 * n points of S, or the number of distinct lines determined by pairs of points in S is at least c2 * n^2.",
+   "source": "list"
+  },
+  {
+   "id": "B4",
+   "area": "Arrangements and Incidence",
+   "need": "For every integer m >= 3, there exists an integer N such that any set of at least N points in general position in the plane contains m points that form the vertices of a convex m-gon.",
+   "source": "list"
+  },
+  {
+   "id": "B5",
+   "area": "Arrangements and Incidence",
+   "need": "For any connected planar graph embedded in the plane with V vertices, E edges, and F faces including the outer face, V - E + F = 2.",
+   "source": "Berg et al., Computational Geometry"
+  },
+  {
+   "id": "C1",
+   "area": "Rotations and Rigid Motions",
+   "need": "In 3-dimensional Euclidean space, any displacement of a rigid body such that a point on the rigid body remains fixed is equivalent to a single rotation about some axis that runs through the fixed point.",
+   "source": "list"
+  },
+  {
+   "id": "C2",
+   "area": "Rotations and Rigid Motions",
+   "need": "For a vector v in R^3, a unit axis vector k in R^3, and an angle theta, the rotated vector v_rot is given by v_rot = v cos(theta) + (k x v) sin(theta) + k (k . v) (1 - cos(theta)).",
+   "source": "list"
+  },
+  {
+   "id": "C3",
+   "area": "Rotations and Rigid Motions",
+   "need": "Every rigid body displacement in 3-dimensional Euclidean space can be realized as a rotation about some line followed by a translation along that same line.",
+   "source": "list"
+  },
+  {
+   "id": "C4",
+   "area": "Rotations and Rigid Motions",
+   "need": "If two convex polyhedra in R^3 have combinatorially equivalent face lattices and their corresponding faces are congruent, then the two polyhedra are congruent.",
+   "source": "list"
+  },
+  {
+   "id": "C5",
+   "area": "Rotations and Rigid Motions",
+   "need": "The group of unit quaternions S^3 is a 2-to-1 covering group of the special orthogonal group SO(3), with antipodal quaternions q and -q mapping to the same rotation matrix.",
+   "source": "Murray et al., A Mathematical Introduction to Robotic Manipulation"
+  },
+  {
+   "id": "D1",
+   "area": "Projective Geometry",
+   "need": "In a projective plane over a division ring, two triangles are perspective from a point if and only if they are perspective from a line.",
+   "source": "Coxeter, Projective Geometry"
+  },
+  {
+   "id": "D2",
+   "area": "Projective Geometry",
+   "need": "In a projective plane over a field, if the six vertices of a hexagon lie alternately on two lines, then the three intersection points of the pairs of opposite sides are collinear.",
+   "source": "Coxeter, Projective Geometry"
+  },
+  {
+   "id": "D3",
+   "area": "Projective Geometry",
+   "need": "For any four distinct collinear points in the projective line RP^1, their cross-ratio is invariant under all projective transformations.",
+   "source": "Hartley and Zisserman, Multiple View Geometry"
+  },
+  {
+   "id": "E1",
+   "area": "Kinematics on Lie Groups",
+   "need": "The exponential map from the Lie algebra so(3) of 3x3 skew-symmetric matrices to the special orthogonal group SO(3) is surjective.",
+   "source": "Murray et al., A Mathematical Introduction to Robotic Manipulation"
+  },
+  {
+   "id": "E2",
+   "area": "Kinematics on Lie Groups",
+   "need": "The exponential map from the Lie algebra se(3) of twists to the special Euclidean group SE(3) of rigid-body motions is surjective.",
+   "source": "Murray et al., A Mathematical Introduction to Robotic Manipulation"
+  },
+  {
+   "id": "E3",
+   "area": "Kinematics on Lie Groups",
+   "need": "For any rigid-body transformation g in SE(3) and any twist xi_hat in se(3), the adjoint map Ad_g(xi_hat) = g xi_hat g^(-1) maps se(3) to se(3) and relates spatial and body velocities.",
+   "source": "Murray et al., A Mathematical Introduction to Robotic Manipulation"
+  },
+  {
+   "id": "E4",
+   "area": "Kinematics on Lie Groups",
+   "need": "For sufficiently small elements X and Y in the Lie algebra of a matrix Lie group, exp(X) exp(Y) = exp(Z) where Z = X + Y + (1/2)[X, Y] + (1/12)([X, [X, Y]] + [Y, [Y, X]]) + ... is given by a convergent series of nested Lie brackets.",
+   "source": "Hall, Lie Groups, Lie Algebras, and Representations"
+  }
+ ],
+ "seeds": {
+  "categories": [
+   "Theorems in discrete geometry",
+   "Rotation in three dimensions",
+   "Theorems in convex geometry"
+  ],
+  "titles": 37
+ }
+}

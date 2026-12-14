@@ -1,0 +1,15 @@
+# Gleaner. The query tools (scripts/gleaner_query.py, scripts/search_cards.py) need only the Python standard library.
+
+# Step 1, the core (scripts/gleaner_core.py). Tested with Python 3.10, duckdb 1.5.6, numpy 2.2.6, scipy 1.15.3.
+duckdb
+numpy
+scipy
+
+# Entry files and the Parquet copy of the cards (scripts/make_agent_files.py).
+pyarrow
+
+# Optional, for the other steps:
+#   mcp                    the MCP server (scripts/gleaner_mcp.py)
+#   modal                  compile checks and the vector index in the cloud (scripts/run_on_modal.py, scripts/lookup_compile.py)
+#   sentence-transformers  the vector index for search by meaning (scripts/search_index_on_modal.py), with torch and transformers
+# The Lean checks need elan and a built copy of Mathlib at the commit named in the version record.

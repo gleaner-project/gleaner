@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Generalisation bounds",
+   "need": "Hoeffding's inequality: if X_1, ..., X_m are independent random variables with a_i <= X_i <= b_i almost surely, then for any t > 0, the probability that the sum of (X_i - E[X_i]) exceeds t is at most exp(-2 t^2 / sum_{i=1}^m (b_i - a_i)^2).",
+   "source": "Shalev-Shwartz and Ben-David, Understanding Machine Learning"
+  },
+  {
+   "id": "A2",
+   "area": "Generalisation bounds",
+   "need": "Vapnik-Chervonenkis generalization bound: for a binary hypothesis class H of finite VC dimension d, with probability at least 1 - delta over an i.i.d. sample of size m, every h in H has true risk minus empirical risk at most O(sqrt((d ln(m/d) + ln(1/delta)) / m)).",
+   "source": "Vapnik, Statistical Learning Theory"
+  },
+  {
+   "id": "A3",
+   "area": "Generalisation bounds",
+   "need": "Sauer-Shelah lemma: if a hypothesis class H of binary functions has VC dimension d, then for any sample size m >= d, the growth function Pi_H(m) is at most sum_{i=0}^d (m choose i), which is bounded by (e m / d)^d.",
+   "source": "Shalev-Shwartz and Ben-David, Understanding Machine Learning"
+  },
+  {
+   "id": "A4",
+   "area": "Generalisation bounds",
+   "need": "Rademacher complexity generalization bound: if the loss function is bounded in [0, 1], then with probability at least 1 - delta over an i.i.d. sample S of size m, every h in H satisfies L(h) <= L_S(h) + 2 R_m(l o H) + sqrt(ln(1/delta) / (2m)), where R_m is the Rademacher complexity.",
+   "source": "Bartlett and Mendelson, Rademacher and Gaussian Complexities"
+  },
+  {
+   "id": "A5",
+   "area": "Generalisation bounds",
+   "need": "McDiarmid's bounded differences inequality: if f(X_1, ..., X_m) is a function of independent random variables such that changing X_i changes f by at most c_i, then P(f - E[f] >= t) <= exp(-2 t^2 / sum_{i=1}^m c_i^2) for all t > 0.",
+   "source": "Mohri, Rostamizadeh, and Talwalkar, Foundations of Machine Learning"
+  },
+  {
+   "id": "A6",
+   "area": "Generalisation bounds",
+   "need": "PAC-Bayes generalization bound: for any fixed prior distribution P over a hypothesis space H and any delta in (0, 1), with probability at least 1 - delta over an i.i.d. sample of size m, every posterior distribution Q over H satisfies E_{h~Q}[L(h) - L_S(h)] <= sqrt((KL(Q || P) + ln(2 sqrt(m) / delta)) / (2m)) for [0,1]-valued losses.",
+   "source": "McAllester, PAC-Bayesian Model Averaging"
+  },
+  {
+   "id": "A7",
+   "area": "Generalisation bounds",
+   "need": "Massart's finite lemma: for any finite set A of vectors in R^m, the empirical Rademacher complexity of A is at most max_{a in A} ||a||_2 * sqrt(2 ln |A|) / m.",
+   "source": "Shalev-Shwartz and Ben-David, Understanding Machine Learning"
+  },
+  {
+   "id": "B1",
+   "area": "Kernels and RKHS",
+   "need": "Moore-Aronszajn theorem: for every symmetric positive definite kernel k: X x X -> R, there exists a unique Hilbert space H of functions on X for which k is the reproducing kernel.",
+   "source": "Aronszajn, Theory of Reproducing Kernels"
+  },
+  {
+   "id": "B2",
+   "area": "Kernels and RKHS",
+   "need": "Representer theorem: for a reproducing kernel Hilbert space H with kernel k, any minimizer of the regularized empirical risk sum_{i=1}^m L(y_i, f(x_i)) + lambda g(||f||_H) where g is strictly increasing lies in the linear span of {k(., x_1), ..., k(., x_m)}.",
+   "source": "Scholkopf, Herbrich, and Smola, A Generalized Representer Theorem"
+  },
+  {
+   "id": "B3",
+   "area": "Kernels and RKHS",
+   "need": "Mercer's theorem: if k: X x X -> R is a continuous symmetric positive definite kernel on a compact domain X with a finite Borel measure, then k(x, y) = sum_{j=1}^infinity lambda_j phi_j(x) phi_j(y) where the eigenvalues lambda_j >= 0 and the series converges absolutely and uniformly.",
+   "source": "Mercer, Functions of Positive and Negative Type"
+  },
+  {
+   "id": "B4",
+   "area": "Kernels and RKHS",
+   "need": "Reproducing property: in a reproducing kernel Hilbert space H with kernel k, for every function f in H and every point x in X, f(x) = <f, k(., x)>_H.",
+   "source": "Steinwart and Christmann, Support Vector Machines"
+  },
+  {
+   "id": "B5",
+   "area": "Kernels and RKHS",
+   "need": "Rademacher complexity of an RKHS ball: for a reproducing kernel Hilbert space H with kernel k and a sample x_1, ..., x_m, the empirical Rademacher complexity of the ball {f in H : ||f||_H <= B} is at most B * sqrt(sum_{i=1}^m k(x_i, x_i)) / m.",
+   "source": "Mohri, Rostamizadeh, and Talwalkar, Foundations of Machine Learning"
+  },
+  {
+   "id": "B6",
+   "area": "Kernels and RKHS",
+   "need": "Bochner's theorem: a continuous shift-invariant kernel k(x, y) = psi(x - y) on R^d is positive definite if and only if psi is the Fourier transform of a finite non-negative Borel measure on R^d.",
+   "source": "Rudin, Fourier Analysis on Groups"
+  },
+  {
+   "id": "C1",
+   "area": "Approximation by networks",
+   "need": "Universal approximation theorem: if sigma: R -> R is a continuous non-polynomial activation function, then single-hidden-layer neural networks of the form sum_{i=1}^n c_i sigma(w_i . x + b_i) are dense in C(K) with respect to the uniform norm for every compact set K in R^d.",
+   "source": "Cybenko, Approximation by Superpositions of a Sigmoidal Function; Pinkus, Approximation Theory of the MLP Model"
+  },
+  {
+   "id": "C2",
+   "area": "Approximation by networks",
+   "need": "Barron's theorem: if a function f on R^d has a Fourier transform F(f) satisfying integral |w| |F(f)(w)| dw <= C_f < infinity, then on any bounded domain, f can be approximated in L^2 by a single-hidden-layer sigmoidal network of width n with error O(C_f / sqrt(n)).",
+   "source": "Barron, Universal Approximation Bounds for Superpositions of a Sigmoidal Function"
+  },
+  {
+   "id": "C3",
+   "area": "Approximation by networks",
+   "need": "Yarotsky's approximation theorem: for any function f in the Sobolev space W^{n, infinity}([0, 1]^d) with norm at most 1, there exists a ReLU neural network of depth O(ln(1/epsilon)) and O(epsilon^{-d/n} ln(1/epsilon)) weights that approximates f uniformly within epsilon.",
+   "source": "Yarotsky, Error Bounds for Approximations with Deep ReLU Networks"
+  },
+  {
+   "id": "C4",
+   "area": "Approximation by networks",
+   "need": "Telgarsky's depth separation theorem: for every integer k >= 1, there exists a function computable by a ReLU network of depth k^3 and constant width that cannot be approximated within L^1([0, 1]) error 1/64 by any ReLU network of depth k and width at most 2^k.",
+   "source": "Telgarsky, Benefits of Depth in Neural Networks"
+  },
+  {
+   "id": "C5",
+   "area": "Approximation by networks",
+   "need": "Universal approximation for narrow deep ReLU networks: ReLU neural networks of width d + 4 and arbitrary depth are dense in L^1(R^d).",
+   "source": "Lu, Pu, Wang, Hu, and Wang, The Expressive Power of Neural Networks: A View from the Width"
+  },
+  {
+   "id": "C6",
+   "area": "Approximation by networks",
+   "need": "Kolmogorov-Arnold representation theorem: every continuous function f: [0, 1]^d -> R can be written as f(x_1, ..., x_d) = sum_{q=0}^{2d} Phi_q(sum_{p=1}^d phi_{q, p}(x_p)) for some continuous univariate functions Phi_q and phi_{q, p}.",
+   "source": "Kolmogorov, On the Representation of Continuous Functions of Many Variables"
+  },
+  {
+   "id": "D1",
+   "area": "Convergence of gradient methods",
+   "need": "Gradient descent for L-smooth convex functions: if f: R^d -> R is convex and L-smooth with minimizer x*, then gradient descent with constant step size eta <= 1/L satisfies f(x_t) - f(x*) <= ||x_0 - x*||_2^2 / (2 eta t) for all t >= 1.",
+   "source": "Nesterov, Introductory Lectures on Convex Optimization"
+  },
+  {
+   "id": "D2",
+   "area": "Convergence of gradient methods",
+   "need": "Gradient descent for L-smooth mu-strongly convex functions: if f: R^d -> R is L-smooth and mu-strongly convex with minimizer x*, then gradient descent with step size eta = 2 / (L + mu) satisfies ||x_t - x*||_2 <= ((L - mu) / (L + mu))^t ||x_0 - x*||_2.",
+   "source": "Nesterov, Introductory Lectures on Convex Optimization"
+  },
+  {
+   "id": "D3",
+   "area": "Convergence of gradient methods",
+   "need": "Nesterov's accelerated gradient descent: if f: R^d -> R is convex and L-smooth with minimizer x*, then Nesterov's accelerated gradient method achieves f(x_t) - f(x*) <= 2 L ||x_0 - x*||_2^2 / (t + 1)^2 for all t >= 1.",
+   "source": "Nesterov, A Method for Solving the Convex Programming Problem with Convergence Rate O(1/k^2)"
+  },
+  {
+   "id": "D4",
+   "area": "Convergence of gradient methods",
+   "need": "Stochastic gradient descent for convex Lipschitz functions: if f is convex on a bounded domain of diameter D and stochastic gradients have second moment bounded by G^2, then SGD with step size eta = D / (G sqrt(t)) satisfies E[f(x_avg)] - f(x*) <= D G / sqrt(t) for the averaged iterate x_avg.",
+   "source": "Bubeck, Convex Optimization: Algorithms and Complexity"
+  },
+  {
+   "id": "D5",
+   "area": "Convergence of gradient methods",
+   "need": "Linear convergence under the Polyak-Lojasiewicz inequality: if f: R^d -> R is L-smooth and satisfies ||grad f(x)||_2^2 >= 2 mu (f(x) - f*) for all x, then gradient descent with step size eta = 1/L satisfies f(x_t) - f* <= (1 - mu / L)^t (f(x_0) - f*).",
+   "source": "Karimi, Nutini, and Schmidt, Linear Convergence of Gradient and Proximal-Gradient Methods Under the Polyak-Lojasiewicz Condition"
+  },
+  {
+   "id": "D6",
+   "area": "Convergence of gradient methods",
+   "need": "Gradient descent for L-smooth non-convex functions: if f: R^d -> R is L-smooth and bounded below by f*, then gradient descent with step size eta <= 1/L satisfies min_{0 <= k < t} ||grad f(x_k)||_2^2 <= 2 (f(x_0) - f*) / (eta t).",
+   "source": "Nesterov, Introductory Lectures on Convex Optimization"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "artifact": "agent-orchestrator-3028cff",
+ "repository": "https://github.com/ComposioHQ/agent-orchestrator",
+ "commit": "3028cff4ab807c22bc24540285e131b737130787",
+ "version_kind": "state of the main branch on 25 February 2026",
+ "toolchain": "TypeScript 5.9.3 (compiler API)",
+ "base_library": "TypeScript standard library and third-party packages",
+ "base_commit": "not pinned",
+ "main_results": [],
+ "licence": "MIT",
+ "sources": [],
+ "kinds_with_a_body": [
+  "function"
+ ]
+}

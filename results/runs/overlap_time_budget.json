@@ -1,0 +1,9 @@
+{
+ "what": "Cards for which one of the automation steps of the overlap check exceeded its time budget, and the second run of those steps with four times the budget (400,000 heartbeats).",
+ "cards_over_budget_in_the_first_run": 1206,
+ "cards_over_budget_in_the_first_run_source": "count of timeouts in the first run of the overlap check (run record of 9 December 2026)",
+ "run_again_with_four_times_the_budget": 1194,
+ "proved_in_the_second_run": 0,
+ "still_over_budget": 462,
+ "pieces_stopped_after_28_minutes": 5
+}

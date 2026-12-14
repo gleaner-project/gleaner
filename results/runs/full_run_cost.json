@@ -1,0 +1,25 @@
+{
+ "modal_compile_checks": {
+  "container_hours": 64.2,
+  "of_which_finished_chunks": 54.5,
+  "pieces": 3.0,
+  "stopped_runs_upper_estimate": 6.6,
+  "dollars_per_hour_list_price": 0.2222,
+  "dollars": 14.27
+ },
+ "modal_vectors_and_retrieval": {
+  "gpu_seconds": 5133,
+  "dollars_per_hour_list_price": 2.254,
+  "dollars": 3.21
+ },
+ "openrouter": {
+  "concept_descriptions_new": 3.5,
+  "concept_description_checks": 2.54,
+  "card_description_checks": 0.11,
+  "price_test": 0.0047,
+  "dollars": 6.15
+ },
+ "total_dollars": 23.63,
+ "note": "Computed from running times and list prices, and from the cost field of every OpenRouter answer. Not reconciled with the bills.",
+ "what": "Cost of the full run of 9 December 2026 in US dollars: compilation on Modal at running time times list price, and the cost field of every OpenRouter answer."
+}

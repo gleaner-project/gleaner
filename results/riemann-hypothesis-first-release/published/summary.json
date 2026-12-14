@@ -1,0 +1,30 @@
+{
+ "namespace": "GlobalTheory.Published",
+ "definitions_in_namespace": 646,
+ "named_propositions": 460,
+ "stated_as": {
+  "exact": 190,
+  "conclusion": 207,
+  "other": 9,
+  "none": 54
+ },
+ "used_by_a_main_result": 252,
+ "stated_as_and_used_by_a_main_result": {
+  "exact": 187,
+  "conclusion": 65,
+  "other": 0,
+  "none": 0
+ },
+ "statement_carry": {
+  "zero": 8,
+  "at_most_10": 58,
+  "median": 63,
+  "not_enumerated": 0
+ },
+ "folder": "PublishedTheorems",
+ "folder_declarations": 7343,
+ "folder_theorems": 5039,
+ "folder_standalone_theorems": 464,
+ "folder_used_by_main": 5004,
+ "folder_subfolders": 58
+}

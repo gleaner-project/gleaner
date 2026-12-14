@@ -1,0 +1,583 @@
+{
+ "field": "information-theory",
+ "name": "Information theory",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in information-theory.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 6,
+  "results": []
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "no match found": 18,
+   "lemma only": 11,
+   "full statement": 1
+  },
+  "one_model_is_enough": {
+   "lemma only": 19,
+   "special case": 1,
+   "no match found": 9,
+   "full statement": 1
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Information Measures",
+   "text": "For any two discrete probability distributions P and Q on the same finite or countable alphabet, the Kullback-Leibler divergence D(P || Q) is non-negative, and equals zero if and only if P equals Q.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A2",
+   "area": "Information Measures",
+   "text": "For any n discrete random variables X_1, ..., X_n with finite entropies, the joint entropy H(X_1, ..., X_n) equals the sum from i = 1 to n of the conditional entropies H(X_i | X_1, ..., X_{i-1}).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A3",
+   "area": "Information Measures",
+   "text": "For any two discrete random variables X and Y with finite entropies, the conditional entropy H(X | Y) is less than or equal to H(X), with equality if and only if X and Y are independent.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A4",
+   "area": "Information Measures",
+   "text": "If three random variables X, Y, Z form a Markov chain X -> Y -> Z, then the mutual information satisfies I(X; Z) <= I(X; Y) and I(X; Z) <= I(Y; Z).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A5",
+   "area": "Information Measures",
+   "text": "For any random variables X_1, ..., X_n and Y, the mutual information I(X_1, ..., X_n; Y) equals the sum from i = 1 to n of I(X_i; Y | X_1, ..., X_{i-1}).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B1",
+   "area": "Information Inequalities",
+   "text": "For any non-negative real numbers a_1, ..., a_n and b_1, ..., b_n, the sum over i of a_i log(a_i / b_i) is greater than or equal to (sum_i a_i) log((sum_i a_i) / (sum_i b_i)), with equality if and only if a_i / b_i is constant across all i.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "With non-negative (possibly zero) entries, terms such as 0·log(0/0) and a·log(a/0) are undefined, and the statement does not give the conventions that make the inequality meaningful. The equality condition 'a_i/b_i constant' is also ill-defined when a_i = b_i = 0. For example, a = (1,0), b = (1,0) gives equality (0 = 0), yet the ratios 1 and 0/0 are not a constant.",
+    "precise_statement": "Use the conventions 0·log(0/b) = 0 for b ≥ 0 and a·log(a/0) = +∞ for a > 0. Then for non-negative a_1,…,a_n and b_1,…,b_n, Σ a_i log(a_i/b_i) ≥ (Σ a_i) log(Σ a_i / Σ b_i). For positive a_i and b_i, equality holds if and only if a_i/b_i is the same for all i; with zero entries allowed, the condition is that a_i = c·b_i for all i with some constant c."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "B2",
+   "area": "Information Inequalities",
+   "text": "Fano's inequality: H(X|Y) <= H_b(P_e) + P_e log_2(M-1), where X takes values in a finite alphabet of size M and P_e = P(X_hat(Y) != X).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The bound with log_2(M-1) needs the estimator X_hat(Y) to take values in the alphabet of X. The statement places no restriction on the range of X_hat, and without it the inequality can fail. For an arbitrary estimator only the weaker bound with log_2 M holds.",
+    "precise_statement": "Let X take values in a finite set 𝒳 with |𝒳| = M ≥ 2, and let X_hat = g(Y) for some function g: 𝒴 → 𝒳 (or let X → Y → X_hat be a Markov chain with X_hat taking values in 𝒳). With P_e = P(X_hat ≠ X) and H_b the binary entropy in bits, H(X|Y) ≤ H_b(P_e) + P_e log_2(M−1). If X_hat may take values outside 𝒳, one has instead H(X|Y) ≤ H_b(P_e) + P_e log_2 M."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B3",
+   "area": "Information Inequalities",
+   "text": "For any two probability distributions P and Q on the same measurable space, the total variation distance d_TV(P, Q) satisfies d_TV(P, Q) <= sqrt(D(P || Q) / 2), where D(P || Q) is the Kullback-Leibler divergence in nats.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B4",
+   "area": "Information Inequalities",
+   "text": "For any two probability distributions P and Q on the same measurable space, the total variation distance satisfies d_TV(P, Q) <= sqrt(1 - exp(-D(P || Q))), where D(P || Q) is the Kullback-Leibler divergence in nats.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B5",
+   "area": "Information Inequalities",
+   "text": "For independent X, Y in R^n with finite differential entropies, N(X) = exp(2h(X)/n)/(2 pi e) satisfies N(X+Y) >= N(X) + N(Y) (entropy power inequality), with equality iff X and Y are Gaussian with proportional covariances.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B6",
+   "area": "Information Inequalities",
+   "text": "Let X_1, ..., X_n be discrete random variables with finite entropies, and let S_1, ..., S_m be subsets of {1, ..., n} such that every element i in {1, ..., n} belongs to at least k of the subsets. Then k H(X_1, ..., X_n) <= sum_{j=1}^m H(X_{S_j}).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B7",
+   "area": "Information Inequalities",
+   "text": "Among all continuous random vectors X in R^n with a given covariance matrix K, the differential entropy h(X) is maximized by the multivariate normal distribution with covariance K, achieving h(X) = (1/2) log((2 pi e)^n det(K)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C1",
+   "area": "Source Coding",
+   "text": "If X_1, X_2, ... are independent and identically distributed discrete random variables with finite entropy H(X), then -(1/n) log p(X_1, ..., X_n) converges in probability to H(X) as n tends to infinity.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C2",
+   "area": "Source Coding",
+   "text": "For any uniquely decodable code over an alphabet of size D with codeword lengths l_1, ..., l_m, the sum over i of D^(-l_i) is at most 1; conversely, if a sequence of positive integers l_1, ..., l_m satisfies this inequality, there exists a prefix-free code with those codeword lengths.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C3",
+   "area": "Source Coding",
+   "text": "For an i.i.d. source with entropy H, for any R > H there exist block codes of rate at most R with error probability tending to 0; for any R < H every sequence of codes has error probability tending to 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The converse clause never says the codes have rate at most R, so as literally read it covers every code, including the identity code with zero error. The statement also leaves 'block code' and 'error probability' unspecified: it should say fixed-length codes, a finite alphabet (or at least finite entropy), and that rate and H use the same logarithm base.",
+    "precise_statement": "Let X_1, X_2, ... be i.i.d. on a finite alphabet with entropy H (bits). For any R > H there exist fixed-length block codes mapping X^n to {0,1}^{⌈nR⌉} whose decoding error probability tends to 0 as n→∞. Conversely, for any R < H, every sequence of fixed-length codes with at most 2^{nR} codewords has error probability tending to 1 (strong converse)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C4",
+   "area": "Source Coding",
+   "text": "For any discrete random variable X with entropy H_D(X) in base D, the minimum expected codeword length L* of a prefix-free code over a D-ary alphabet satisfies H_D(X) <= L* < H_D(X) + 1.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement covers every discrete random variable, including those with countably infinite support and infinite entropy. In that case H_D(X) = L* = ∞, so the strict upper bound L* < H_D(X) + 1 fails. The statement needs a finite alphabet, or at least H_D(X) < ∞.",
+    "precise_statement": "Let X be a random variable on a finite (or countable) alphabet with finite entropy H_D(X), and let D ≥ 2. Then the minimum expected codeword length L* over all prefix-free (or uniquely decodable) D-ary codes for X satisfies H_D(X) ≤ L* < H_D(X) + 1."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D1",
+   "area": "Channel Coding",
+   "text": "For a DMC with capacity C = max I(X;Y), every rate R < C is achievable with maximal error probability tending to 0; any sequence of codes with rate R > C has error probability bounded away from 0 (strong converse).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The converse is mislabelled. Error probability 'bounded away from 0' for R > C is the weak converse (P_e ≥ 1 − C/R − o(1)), while the strong converse for a DMC says the error probability tends to 1. As written, the statement names one theorem but asserts a weaker one.",
+    "precise_statement": "For a discrete memoryless channel with capacity C = max_{p(x)} I(X;Y), every rate R < C is achievable with maximal error probability tending to 0. Conversely, for any sequence of (2^{nR}, n) codes with R > C, the average error probability tends to 1 as n → ∞ (strong converse), and in particular it is bounded away from 0 (weak converse)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D2",
+   "area": "Channel Coding",
+   "text": "For an additive white Gaussian noise channel with bandwidth B, average signal power P, and noise power spectral density N_0, the channel capacity in bits per second is C = B log_2(1 + P / (N_0 B)).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D3",
+   "area": "Channel Coding",
+   "text": "For a binary symmetric channel with crossover probability p in [0, 1], the channel capacity in bits per channel use is C = 1 - H_b(p), where H_b is the binary entropy function.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D4",
+   "area": "Channel Coding",
+   "text": "A DMS with entropy rate H can be sent over a DMC with capacity C with vanishing error if H < C; conversely, vanishing error requires H <= C.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says how source symbols map to channel uses. The condition H < C compares entropy per source symbol with capacity per channel use, so it only makes sense if exactly one source symbol is sent per channel use (k source symbols over n uses, with k = n), or if both quantities are expressed per unit time. As written, the rate-matching assumption is missing and the comparison is not well defined.",
+    "precise_statement": "Let a discrete memoryless source with entropy H (bits per source symbol) be transmitted over a discrete memoryless channel with capacity C (bits per channel use), using block codes that map n source symbols to n channel uses. If H < C, there exist such codes whose probability of error tends to 0 as n tends to infinity. Conversely, if codes with error probability tending to 0 exist, then H <= C. (More generally, with k source symbols per n channel uses, the condition is kH < nC.)"
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E1",
+   "area": "Rate-Distortion Theory",
+   "text": "For an independent and identically distributed source X and a bounded single-letter distortion measure d(x, x_hat), the minimum achievable rate R(D) at expected distortion at most D is given by the minimum of I(X; X_hat) over all conditional distributions p(x_hat | x) such that E[d(X, X_hat)] <= D.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E2",
+   "area": "Large Deviations",
+   "text": "Sanov's theorem: for a set E of distributions on a finite alphabet equal to the closure of its interior, (1/n) log Q^n(P_n in E) -> -inf_{P in E} D(P||Q).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The closure-of-interior condition gives the limit only when Q has full support (or when E is the closure of its interior relative to the face of distributions supported on supp Q). Without that assumption, every interior point of E can have infinite divergence, while the infimum is attained at a boundary point on the face that no empirical type reaches.",
+    "precise_statement": "Let X_1,…,X_n be i.i.d. ~ Q on a finite alphabet with Q(x)>0 for all x, let P_n be the empirical distribution, and let E be a set of distributions equal to the closure of its interior (in the simplex). Then (1/n) log Q^n(P_n ∈ E) → −inf_{P∈E} D(P||Q)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E3",
+   "area": "Large Deviations",
+   "text": "Chernoff-Stein lemma: if alpha_n <= epsilon for epsilon in (0,1), then lim -(1/n) log beta_n = D(P_1||P_2), where beta_n is the minimum Type II error.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never sets up the problem. It does not say that X_1,...,X_n are i.i.d., what P_1 and P_2 are (the distributions under H_1 and H_2), or what alpha_n is. It also fails to say that beta_n is minimized over all tests whose Type I error is at most epsilon, and it omits the finiteness assumption D(P_1||P_2) < infinity that Cover and Thomas state.",
+    "precise_statement": "Let X_1,...,X_n be i.i.d. ~ Q, and test H_1: Q = P_1 against H_2: Q = P_2, where D(P_1||P_2) < infinity. For an acceptance region A_n, let alpha_n = P_1^n(A_n^c) and beta_n = P_2^n(A_n), and for epsilon in (0,1/2) let beta_n^epsilon = min{ beta_n : A_n with alpha_n < epsilon }. Then lim_{n→∞} (1/n) log beta_n^epsilon = -D(P_1||P_2). In fact this holds for every epsilon in (0,1)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "E4",
+   "area": "Method of Types",
+   "text": "For sequences of length n over a finite alphabet of size |X|, the number of distinct empirical distributions (type classes) is at most (n + 1)^|X|.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "E5",
+   "area": "Method of Types",
+   "text": "For independent and identically distributed sequences of length n drawn from a distribution Q on a finite alphabet, the probability Q^n(T(P)) of the type class T(P) of empirical distribution P satisfies (n + 1)^(-|X|) exp(-n D(P || Q)) <= Q^n(T(P)) <= exp(-n D(P || Q)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R1",
+   "area": "Data processing inequality",
+   "text": "For any channel (kernel) applied to both P and Q, D(P||Q) does not increase; likewise I(X;Z) <= I(X;Y) under processing.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The mutual-information part never states the hypothesis it needs: X → Y → Z must form a Markov chain, i.e. Z is generated from Y alone and is conditionally independent of X given Y. 'Under processing' is too vague to check, and the statement also packs two separate inequalities into one item.",
+    "precise_statement": "If P_Y = W∘P_X and Q_Y = W∘Q_X for the same Markov kernel W, then D(P_Y||Q_Y) ≤ D(P_X||Q_X). Separately, if X → Y → Z is a Markov chain (Z depends on X only through Y), then I(X;Z) ≤ I(X;Y)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R2",
+   "area": "Convexity of information measures",
+   "text": "D(P||Q) is jointly convex in (P,Q); I(X;Y) is concave in p(x) for fixed p(y|x) and convex in p(y|x) for fixed p(x).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "Each claim is true, but the statement packs separate theorems into one entry: joint convexity of relative entropy (Cover & Thomas Thm 2.7.2) and the concavity/convexity of mutual information (Thm 2.7.4). It also leaves the setting implicit: distributions on a common finite alphabet, and the ranges over which convexity is taken.",
+    "precise_statement": "(1) For probability mass functions on a common finite alphabet, D(P||Q) is convex in the pair (P,Q): D(λP1+(1−λ)P2 || λQ1+(1−λ)Q2) ≤ λD(P1||Q1)+(1−λ)D(P2||Q2) for 0≤λ≤1. (2) For (X,Y) with joint pmf p(x)p(y|x) on finite alphabets, I(X;Y) is a concave function of p(x) for fixed p(y|x), and a convex function of p(y|x) for fixed p(x)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R3",
+   "area": "Channel capacity converse",
+   "text": "Fano plus data processing give n R <= n C + 1 + P_e n R, hence P_e is bounded away from 0 if R > C.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The inequality and its conclusion are right, but the statement is a proof sketch. It never defines n, R, C or P_e, and it leaves out the setup: a discrete memoryless channel, W uniform over 2^{nR} messages, P_e the average error probability. It also does not say that 'bounded away from 0' means P_e ≥ 1 − C/R − 1/(nR), which is a positive bound only for large n.",
+    "precise_statement": "For a discrete memoryless channel with capacity C, let W be uniform over 2^{nR} messages and consider any (2^{nR}, n) code, with or without feedback, with average error probability P_e^{(n)}. Fano's inequality and the data-processing inequality give nR ≤ 1 + P_e^{(n)} nR + nC, so P_e^{(n)} ≥ 1 − C/R − 1/(nR). Hence if R > C, then liminf_{n→∞} P_e^{(n)} ≥ 1 − C/R > 0."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R4",
+   "area": "Source-channel separation",
+   "text": "Separate source and channel coding is optimal for a DMS over a DMC.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says in what sense separation is 'optimal'. It holds only in the asymptotic sense of which sources can be sent reliably at all. It fails for error exponents and at finite blocklength, where joint source-channel coding can do strictly better. The statement also omits the condition H < C and the matching of source and channel rates.",
+    "precise_statement": "Let a discrete memoryless source V with entropy H(V) be sent over a discrete memoryless channel of capacity C, one source symbol per channel use. If H(V) < C, a separate source code and channel code achieve arbitrarily small error probability as the block length grows. If H(V) > C, no code of any kind, joint or separate, drives the error probability to zero. So separation loses nothing in the asymptotic reliable-transmission sense; the lossy analogue holds with R(D) in place of H(V)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R5",
+   "area": "Gaussian rate-distortion",
+   "text": "For a Gaussian N(0, sigma^2) source with squared-error distortion, R(D) = (1/2) log(sigma^2/D) for 0 < D <= sigma^2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  }
+ ]
+}

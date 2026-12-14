@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Point groups and representations",
+   "need": "Every finite subgroup of the 3-dimensional rotation group SO(3) is isomorphic to a cyclic group C_n, a dihedral group D_n, the tetrahedral group T, the octahedral group O, or the icosahedral group I.",
+   "source": "Tinkham, Group Theory and Quantum Mechanics"
+  },
+  {
+   "id": "A2",
+   "area": "Point groups and representations",
+   "need": "Every finite-dimensional complex representation of a finite point group G is completely reducible into a direct sum of irreducible unitary representations.",
+   "source": "Cotton, Chemical Applications of Group Theory"
+  },
+  {
+   "id": "A3",
+   "area": "Point groups and representations",
+   "need": "If Gamma_1 and Gamma_2 are two inequivalent irreducible complex representations of a finite group G and a linear operator A satisfies A Gamma_1(g) = Gamma_2(g) A for all g in G, then A = 0.",
+   "source": "Tinkham, Group Theory and Quantum Mechanics"
+  },
+  {
+   "id": "A4",
+   "area": "Point groups and representations",
+   "need": "If Gamma is an irreducible complex representation of a finite group G and a linear operator A commutes with Gamma(g) for all g in G, then A is a scalar multiple of the identity operator.",
+   "source": "Tinkham, Group Theory and Quantum Mechanics"
+  },
+  {
+   "id": "A5",
+   "area": "Point groups and representations",
+   "need": "For inequivalent unitary irreducible representations Gamma_i and Gamma_j of a finite group G of order |G| with dimensions l_i and l_j, the matrix elements satisfy sum_{g in G} conj(Gamma_i(g)_{mu,nu}) Gamma_j(g)_{alpha,beta} = (|G| / l_i) delta_{i,j} delta_{mu,alpha} delta_{nu,beta}.",
+   "source": "Cotton, Chemical Applications of Group Theory"
+  },
+  {
+   "id": "A6",
+   "area": "Point groups and representations",
+   "need": "For a finite point group G of order |G|, the dimensions l_i of its distinct irreducible complex representations satisfy sum_i l_i^2 = |G|.",
+   "source": "Cotton, Chemical Applications of Group Theory"
+  },
+  {
+   "id": "B1",
+   "area": "Character tables and products",
+   "need": "The number of distinct irreducible complex representations of a finite point group G equals the number of conjugacy classes of G.",
+   "source": "Cotton, Chemical Applications of Group Theory"
+  },
+  {
+   "id": "B2",
+   "area": "Character tables and products",
+   "need": "For irreducible characters chi_i and chi_j of a finite group G of order |G|, the character inner product satisfies sum_{g in G} conj(chi_i(g)) chi_j(g) = |G| delta_{i,j}.",
+   "source": "Cotton, Chemical Applications of Group Theory"
+  },
+  {
+   "id": "B3",
+   "area": "Character tables and products",
+   "need": "For any two elements g and h of a finite group G, the sum over all irreducible characters chi_i of G satisfies sum_i conj(chi_i(g)) chi_i(h) = |G| / |C(g)| if g and h are in the same conjugacy class C(g), and 0 otherwise.",
+   "source": "Tinkham, Group Theory and Quantum Mechanics"
+  },
+  {
+   "id": "B4",
+   "area": "Character tables and products",
+   "need": "For a unitary representation U of a finite group G on a Hilbert space and an irreducible character chi_i of dimension l_i, the operator P_i = (l_i / |G|) sum_{g in G} conj(chi_i(g)) U(g) is an orthogonal projection onto the subspace transforming according to the i-th irreducible representation.",
+   "source": "Tinkham, Group Theory and Quantum Mechanics"
+  },
+  {
+   "id": "B5",
+   "area": "Character tables and products",
+   "need": "The character of the direct product representation Gamma_1 x Gamma_2 of a group G is the pointwise product of the characters: chi_{1 x 2}(g) = chi_1(g) chi_2(g) for all g in G.",
+   "source": "Cotton, Chemical Applications of Group Theory"
+  },
+  {
+   "id": "B6",
+   "area": "Character tables and products",
+   "need": "For an irreducible complex representation Gamma of a finite group G with character chi, the Frobenius-Schur indicator (1/|G|) sum_{g in G} chi(g^2) equals 1 if Gamma is real, -1 if Gamma is pseudoreal, and 0 if Gamma is complex.",
+   "source": "Bunker and Jensen, Molecular Symmetry and Spectroscopy"
+  },
+  {
+   "id": "C1",
+   "area": "Symmetry and selection rules",
+   "need": "Any bijective transformation on the space of pure quantum states (rays in a Hilbert space) that preserves transition probabilities |<psi|phi>|^2 is induced by either a unitary linear operator or an antiunitary antilinear operator, unique up to a phase factor.",
+   "source": "Messiah, Quantum Mechanics"
+  },
+  {
+   "id": "C2",
+   "area": "Symmetry and selection rules",
+   "need": "If a Hamiltonian H commutes with a unitary representation U of a finite point group G, then each eigenspace of H is invariant under U(G) and decomposes into a direct sum of irreducible representations of G, so every energy level has degeneracy at least the dimension of an irreducible representation.",
+   "source": "Tinkham, Group Theory and Quantum Mechanics"
+  },
+  {
+   "id": "C3",
+   "area": "Symmetry and selection rules",
+   "need": "If psi_i, O, and psi_j transform under irreducible representations Gamma_i, Gamma_O, and Gamma_j of a point group G, respectively, then the matrix element <psi_i | O | psi_j> is zero unless the triple tensor product conj(Gamma_i) x Gamma_O x Gamma_j contains the totally symmetric representation.",
+   "source": "Cotton, Chemical Applications of Group Theory"
+  },
+  {
+   "id": "C4",
+   "area": "Symmetry and selection rules",
+   "need": "For a finite point group G, if operators T_k transform as an irreducible representation Gamma_O and states |i, mu> and |j, nu> transform as irreducible representations Gamma_i and Gamma_j, then <i, mu | T_k | j, nu> is a linear combination of Clebsch-Gordan coupling coefficients for Gamma_O x Gamma_j -> Gamma_i with reduced matrix elements independent of mu, k, and nu.",
+   "source": "Tinkham, Group Theory and Quantum Mechanics"
+  },
+  {
+   "id": "C5",
+   "area": "Symmetry and selection rules",
+   "need": "A nonlinear polyatomic molecule in an orbitally degenerate electronic state belonging to a multidimensional irreducible representation of its point group is unstable with respect to at least one non-totally-symmetric nuclear displacement that lowers the symmetry and splits the degeneracy.",
+   "source": "Jahn and Teller, Proc. R. Soc. Lond. A 1937"
+  },
+  {
+   "id": "C6",
+   "area": "Symmetry and selection rules",
+   "need": "For a representation Gamma of a group G with character chi, the characters of the symmetric square and antisymmetric square representations are chi_+(g) = (1/2)(chi(g)^2 + chi(g^2)) and chi_-(g) = (1/2)(chi(g)^2 - chi(g^2)).",
+   "source": "Cotton, Chemical Applications of Group Theory"
+  },
+  {
+   "id": "D1",
+   "area": "Variational principles",
+   "need": "For a self-adjoint Hamiltonian H bounded from below with ground-state energy E_0, the Rayleigh quotient <psi | H | psi> / <psi | psi> is greater than or equal to E_0 for all nonzero psi in the domain of H, with equality if and only if psi is a ground-state eigenvector.",
+   "source": "Szabo and Ostlund, Modern Quantum Chemistry"
+  },
+  {
+   "id": "D2",
+   "area": "Variational principles",
+   "need": "If H is a self-adjoint operator bounded from below with eigenvalues E_0 <= E_1 <= ... <= E_{n-1} and H_n is the restriction of H to an n-dimensional subspace, then the eigenvalues e_0 <= e_1 <= ... <= e_{n-1} of H_n satisfy E_k <= e_k for all 0 <= k < n.",
+   "source": "Szabo and Ostlund, Modern Quantum Chemistry"
+  },
+  {
+   "id": "D3",
+   "area": "Variational principles",
+   "need": "If a family of self-adjoint Hamiltonians H(lambda) depends smoothly on a real parameter lambda and psi(lambda) is a normalized eigenvector with nondegenerate eigenvalue E(lambda), then dE(lambda)/d(lambda) = <psi(lambda) | dH(lambda)/d(lambda) | psi(lambda)>.",
+   "source": "Szabo and Ostlund, Modern Quantum Chemistry"
+  },
+  {
+   "id": "D4",
+   "area": "Variational principles",
+   "need": "If |Phi_0> is a single-determinant Hartree-Fock ground-state wavefunction and |Phi_a^r> is a singly excited Slater determinant obtained by replacing occupied spin-orbital a with virtual spin-orbital r, then the Hamiltonian matrix element <Phi_0 | H | Phi_a^r> is zero.",
+   "source": "Szabo and Ostlund, Modern Quantum Chemistry"
+  },
+  {
+   "id": "E1",
+   "area": "Many-electron wavefunctions",
+   "need": "For a normalized N-electron Slater determinant |Phi> built from orthonormal spin-orbitals {phi_i} and a Hamiltonian H = sum_i h(i) + sum_{i<j} v(i,j) of one- and two-electron operators, the expectation value <Phi | H | Phi> equals sum_i <phi_i | h | phi_i> + sum_{i<j} (<phi_i phi_j | v | phi_i phi_j> - <phi_i phi_j | v | phi_j phi_i>).",
+   "source": "Szabo and Ostlund, Modern Quantum Chemistry"
+  },
+  {
+   "id": "E2",
+   "area": "Many-electron wavefunctions",
+   "need": "Given a finite set of linearly independent vectors {v_i} with positive-definite overlap matrix S_{ij} = <v_i | v_j>, the transformed vectors w_j = sum_i (S^{-1/2})_{ij} v_i are orthonormal and minimize sum_i ||w_i - v_i||^2 among all orthonormal bases spanning the same subspace.",
+   "source": "Szabo and Ostlund, Modern Quantum Chemistry"
+  },
+  {
+   "id": "E3",
+   "area": "Many-electron wavefunctions",
+   "need": "For a system of interacting electrons in an external potential v(r) with a nondegenerate ground state, the ground-state electron density rho(r) uniquely determines the external potential v(r) up to an additive constant.",
+   "source": "Hohenberg and Kohn, Phys. Rev. 1964"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

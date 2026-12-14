@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Partition functions and thermodynamics",
+   "need": "For a lattice gas or spin system with a translation-invariant, absolutely summable interaction, the finite-volume pressure (or free energy per site) converges along van Hove sequences of finite boxes to a finite limit independent of the sequence and boundary conditions.",
+   "source": "Ruelle, Statistical Mechanics"
+  },
+  {
+   "id": "A2",
+   "area": "Partition functions and thermodynamics",
+   "need": "The infinite-volume pressure as a function of the chemical potential or external field is convex, and hence continuous and differentiable almost everywhere.",
+   "source": "Ruelle, Statistical Mechanics"
+  },
+  {
+   "id": "A3",
+   "area": "Partition functions and thermodynamics",
+   "need": "For a ferromagnetic Ising model on a finite graph with arbitrary nonnegative pair couplings and uniform complex magnetic field z = exp(-2 beta h), all zeros of the partition function lie on the unit circle |z| = 1.",
+   "source": "Lee and Yang, 1952; Friedli and Velenik, Statistical Mechanics of Lattice Systems"
+  },
+  {
+   "id": "A4",
+   "area": "Partition functions and thermodynamics",
+   "need": "For a ferromagnetic Ising model on a finite graph with nonnegative couplings and nonnegative external fields, the expectation of any product of spins is nonnegative, and the correlation between any two products of spins is nonnegative.",
+   "source": "Griffiths, 1967; Kelly and Sherman, 1968"
+  },
+  {
+   "id": "A5",
+   "area": "Partition functions and thermodynamics",
+   "need": "For any finite-state system, the free energy is the infimum over all probability distributions of the expected energy minus temperature times Shannon entropy, achieved uniquely by the Gibbs distribution.",
+   "source": "Ruelle, Statistical Mechanics"
+  },
+  {
+   "id": "B1",
+   "area": "Lattice models and correlations",
+   "need": "If a probability measure on a finite distributive lattice satisfies the FKG lattice condition (log-supermodularity), then any two increasing functions are positively correlated.",
+   "source": "Fortuin, Kasteleyn, and Ginibre, 1971"
+  },
+  {
+   "id": "B2",
+   "area": "Lattice models and correlations",
+   "need": "If two strictly positive probability measures mu_1 and mu_2 on a finite distributive lattice satisfy mu_1(x join y) mu_2(x meet y) >= mu_1(x) mu_2(y) for all x and y, then mu_1 stochastically dominates mu_2.",
+   "source": "Holley, 1974"
+  },
+  {
+   "id": "B3",
+   "area": "Lattice models and correlations",
+   "need": "For a ferromagnetic Ising model with zero external field, the truncated four-point correlation function <s_i s_j s_k s_l> - <s_i s_j><s_k s_l> - <s_i s_k><s_j s_l> - <s_i s_l><s_j s_k> is less than or equal to zero.",
+   "source": "Lebowitz, 1974"
+  },
+  {
+   "id": "B4",
+   "area": "Lattice models and correlations",
+   "need": "For a ferromagnetic Ising model on a graph, if a finite set S separates vertex x from vertex y, then the two-point correlation <s_x s_y> is bounded above by the sum over z in the boundary of S of <s_x s_z> <s_z s_y>.",
+   "source": "Simon, 1980; Lieb, 1980"
+  },
+  {
+   "id": "B5",
+   "area": "Lattice models and correlations",
+   "need": "For a reflection-positive ferromagnetic spin system (such as the Ising or O(N) model) on Z^d with d >= 3, the Fourier transform of the two-point correlation function is bounded above by C / (beta * |k|^2) for small nonzero wavevectors k.",
+   "source": "Fröhlich, Simon, and Spencer, 1976"
+  },
+  {
+   "id": "C1",
+   "area": "Transfer matrices and exact solutions",
+   "need": "For a finite-state one-dimensional spin system with finite-range interactions, the transfer matrix is strictly positive (or primitive), so it has a unique largest positive eigenvalue that is simple, and the free energy per site in the thermodynamic limit is the logarithm of this eigenvalue.",
+   "source": "Baxter, Exactly Solved Models in Statistical Mechanics"
+  },
+  {
+   "id": "C2",
+   "area": "Transfer matrices and exact solutions",
+   "need": "For a one-dimensional finite-state spin system with finite-range interactions, the two-point correlation function decays exponentially with distance, with correlation length determined by the ratio of the largest to the second-largest eigenvalue modulus of the transfer matrix.",
+   "source": "Baxter, Exactly Solved Models in Statistical Mechanics"
+  },
+  {
+   "id": "C3",
+   "area": "Transfer matrices and exact solutions",
+   "need": "For the two-dimensional nearest-neighbor Ising model on the square lattice with zero magnetic field and couplings J_1, J_2, the infinite-volume free energy per site is given explicitly by Onsager's double integral formula, and exhibits a logarithmic singularity in the specific heat at sinh(2 beta J_1) sinh(2 beta J_2) = 1.",
+   "source": "Onsager, 1944; Baxter, Exactly Solved Models in Statistical Mechanics"
+  },
+  {
+   "id": "C4",
+   "area": "Transfer matrices and exact solutions",
+   "need": "If the local Boltzmann weights (R-matrices) of a two-dimensional vertex model satisfy the Yang-Baxter equation, then the row-to-row transfer matrices at different spectral parameters commute.",
+   "source": "Baxter, Exactly Solved Models in Statistical Mechanics"
+  },
+  {
+   "id": "C5",
+   "area": "Transfer matrices and exact solutions",
+   "need": "For the two-dimensional nearest-neighbor Ising model on the square lattice at zero external field, the partition function at inverse temperature beta is related by an explicit factor to the partition function on the dual lattice at dual inverse temperature beta*, where sinh(2 beta J) sinh(2 beta* J) = 1.",
+   "source": "Kramers and Wannier, 1941; Baxter, Exactly Solved Models in Statistical Mechanics"
+  },
+  {
+   "id": "D1",
+   "area": "Large deviations and ensembles",
+   "need": "For a sequence of i.i.d. real-valued random variables with finite moment generating function in a neighborhood of the origin, the empirical mean satisfies a large deviation principle with good rate function given by the Legendre-Fenchel transform of the cumulant generating function.",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications"
+  },
+  {
+   "id": "D2",
+   "area": "Large deviations and ensembles",
+   "need": "For a sequence of i.i.d. random variables taking values in a Polish space, the empirical measure satisfies a large deviation principle in the weak topology with good rate function given by the relative entropy (Kullback-Leibler divergence) with respect to the common law.",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications"
+  },
+  {
+   "id": "D3",
+   "area": "Large deviations and ensembles",
+   "need": "If a sequence of probability measures satisfies a large deviation principle with good rate function I and F is a bounded continuous function, then the limit of (1/n) log E[exp(n F(X_n))] equals the supremum over x of (F(x) - I(x)).",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications"
+  },
+  {
+   "id": "D4",
+   "area": "Large deviations and ensembles",
+   "need": "If the scaled cumulant generating function of a sequence of random vectors converges to a finite, differentiable function, then the sequence satisfies a large deviation principle with rate function given by its Legendre-Fenchel transform.",
+   "source": "Dembo and Zeitouni, Large Deviations Techniques and Applications"
+  },
+  {
+   "id": "D5",
+   "area": "Large deviations and ensembles",
+   "need": "For a lattice spin system with translation-invariant, absolutely summable interaction, the microcanonical entropy density and the canonical free energy are Legendre-Fenchel transforms of each other, and at points of differentiability of the entropy, the microcanonical and canonical measures have the same thermodynamic limits.",
+   "source": "Georgii, Gibbs Measures and Phase Transitions"
+  },
+  {
+   "id": "E1",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "If the total influence of all other sites on a single site's conditional distribution in a spin system (Dobrushin's interdependence matrix) has operator norm strictly less than 1, then there exists a unique infinite-volume Gibbs measure.",
+   "source": "Dobrushin, 1968; Georgii, Gibbs Measures and Phase Transitions"
+  },
+  {
+   "id": "E2",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "For the two-dimensional nearest-neighbor ferromagnetic Ising model at zero external field and sufficiently low temperature, the infinite-volume Gibbs measures obtained with plus and minus boundary conditions are distinct, so a phase transition occurs.",
+   "source": "Peierls, 1936; Friedli and Velenik, Statistical Mechanics of Lattice Systems"
+  },
+  {
+   "id": "E3",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "For a two-dimensional lattice spin system with continuous compact symmetry group (such as the XY or Heisenberg model) and sufficiently short-range interactions, every translation-invariant Gibbs measure is invariant under the symmetry group, so spontaneous magnetization cannot occur at any positive temperature.",
+   "source": "Mermin and Wagner, 1966; Georgii, Gibbs Measures and Phase Transitions"
+  },
+  {
+   "id": "E4",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "The set of all infinite-volume Gibbs measures for a given specification is a non-empty, convex, compact Choquet simplex, and every Gibbs measure has a unique integral representation over the extreme Gibbs measures (pure phases).",
+   "source": "Georgii, Gibbs Measures and Phase Transitions"
+  },
+  {
+   "id": "E5",
+   "area": "Phase transitions and Gibbs measures",
+   "need": "For a finite-state lattice spin system with finite-range interactions having finitely many periodic ground states satisfying the Peierls condition, at sufficiently low temperature the set of extreme periodic Gibbs measures is in bijection with the ground states that minimize the free energy.",
+   "source": "Pirogov and Sinai, 1975; Friedli and Velenik, Statistical Mechanics of Lattice Systems"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

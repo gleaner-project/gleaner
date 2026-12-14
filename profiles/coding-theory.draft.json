@@ -1,0 +1,161 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Bounds on codes",
+   "need": "For any q-ary code of length n, size M, and minimum Hamming distance d, M <= q^(n - d + 1).",
+   "source": "list"
+  },
+  {
+   "id": "A2",
+   "area": "Bounds on codes",
+   "need": "For any q-ary code of length n, size M, and minimum Hamming distance d, M * sum_{i=0}^{floor((d-1)/2)} C(n, i) * (q - 1)^i <= q^n.",
+   "source": "list"
+  },
+  {
+   "id": "A3",
+   "area": "Bounds on codes",
+   "need": "For any q-ary code of length n, size M, and minimum Hamming distance d satisfying d > (1 - 1/q) * n, M <= floor(d / (d - (1 - 1/q) * n)).",
+   "source": "list"
+  },
+  {
+   "id": "A4",
+   "area": "Bounds on codes",
+   "need": "For any q-ary code of length n, minimum Hamming distance d, and integer radius r < (1 - 1/q) * n such that r^2 - 2*(1 - 1/q)*n*r + (1 - 1/q)*n*d > 0, the code size M satisfies M <= (q^n / V_q(n, r)) * (n * d * (1 - 1/q)) / (r^2 - 2*(1 - 1/q)*n*r + (1 - 1/q)*n*d), where V_q(n, r) is the volume of a q-ary Hamming ball of radius r.",
+   "source": "list"
+  },
+  {
+   "id": "A5",
+   "area": "Bounds on codes",
+   "need": "For any positive integers n, d <= n, and integer q >= 2, there exists a q-ary code of length n and minimum Hamming distance at least d with size M >= q^n / sum_{i=0}^{d-1} C(n, i) * (q - 1)^i.",
+   "source": "list"
+  },
+  {
+   "id": "A6",
+   "area": "Bounds on codes",
+   "need": "For any prime power q and positive integers k <= n and d such that sum_{i=0}^{d-2} C(n-1, i) * (q - 1)^i < q^(n - k), there exists a q-ary linear [n, k, d'] code with minimum Hamming distance d' >= d.",
+   "source": "list"
+  },
+  {
+   "id": "A7",
+   "area": "Bounds on codes",
+   "need": "For any q-ary linear [n, k, d] code with k >= 1, the length n satisfies n >= sum_{i=0}^{k-1} ceil(d / q^i).",
+   "source": "list"
+  },
+  {
+   "id": "A8",
+   "area": "Bounds on codes",
+   "need": "For any binary constant-weight code of length n, weight w, and minimum Hamming distance 2*delta, if w^2 > n * (w - delta), then its maximum size A(n, 2*delta, w) satisfies A(n, 2*delta, w) <= floor(n * delta / (w^2 - n * (w - delta))).",
+   "source": "list"
+  },
+  {
+   "id": "A9",
+   "area": "Bounds on codes",
+   "need": "For any rate R in (0, 1) and prime power q, there exists an infinite family of q-ary concatenated linear codes with rate R and relative minimum distance delta >= max_{R <= r <= 1} (1 - R/r) * H_q^(-1)(1 - r), where H_q is the q-ary entropy function.",
+   "source": "list"
+  },
+  {
+   "id": "B1",
+   "area": "Linear and cyclic codes",
+   "need": "For any q-ary linear [n, k] code C, its dual code C^perp is a linear [n, n - k] code.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "B2",
+   "area": "Linear and cyclic codes",
+   "need": "A linear code C with parity-check matrix H has minimum Hamming distance at least d if and only if every d - 1 columns of H are linearly independent.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "B3",
+   "area": "Linear and cyclic codes",
+   "need": "For any q-ary linear [n, k] code C with weight enumerator W_C(x, y), the weight enumerator of its dual code C^perp satisfies W_{C^perp}(x, y) = q^(-k) * W_C(x + (q - 1)*y, x - y).",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "B4",
+   "area": "Linear and cyclic codes",
+   "need": "A linear code C of length n over F_q is cyclic if and only if, under the correspondence (c_0, ..., c_{n-1}) -> c_0 + c_1*x + ... + c_{n-1}*x^(n-1), C is an ideal in the quotient ring F_q[x] / (x^n - 1).",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "B5",
+   "area": "Linear and cyclic codes",
+   "need": "Let C be a cyclic code of length n over F_q with gcd(n, q) = 1 and generator polynomial g(x). If there exist integers b and delta >= 1 and a primitive n-th root of unity alpha in an extension field of F_q such that g(alpha^i) = 0 for all i in {b, b + 1, ..., b + delta - 2}, then the minimum Hamming distance of C is at least delta.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "B6",
+   "area": "Linear and cyclic codes",
+   "need": "For any prime power q, length n <= q, and dimension 1 <= k <= n, a Reed-Solomon code of length n and dimension k over F_q has minimum Hamming distance d = n - k + 1, achieving the Singleton bound.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  },
+  {
+   "id": "C1",
+   "area": "Algebraic-geometry codes",
+   "need": "Let X be a smooth projective curve of genus g over F_q, P_1, ..., P_n distinct F_q-rational points, and G a divisor on X with support disjoint from {P_1, ..., P_n} such that 2*g - 2 < deg(G) < n. Then the algebraic-geometry code C_L(D, G) has dimension k = deg(G) + 1 - g and minimum Hamming distance d >= n - deg(G).",
+   "source": "Stichtenoth, Algebraic Function Fields and Codes"
+  },
+  {
+   "id": "C2",
+   "area": "Algebraic-geometry codes",
+   "need": "For any prime power q = p^(2m) >= 49 and any delta in (0, 1 - 1/(sqrt(q) - 1)), there exists an infinite family of q-ary linear codes with relative minimum distance at least delta and rate R >= 1 - delta - 1/(sqrt(q) - 1), exceeding the Gilbert-Varshamov bound on an interval.",
+   "source": "Tsfasman, Vladut, and Zink, Modular curves, Shimura curves, and Goppa codes"
+  },
+  {
+   "id": "D1",
+   "area": "Lattice codes",
+   "need": "For any full-rank lattice L in R^n and any convex, origin-symmetric body K subset R^n with volume vol(K) > 2^n * det(L), K contains at least one nonzero lattice point of L.",
+   "source": "Conway and Sloane, Sphere Packings, Lattices and Groups"
+  },
+  {
+   "id": "D2",
+   "area": "Lattice codes",
+   "need": "For any dimension n >= 2, there exists a full-rank lattice L in R^n whose packing density Delta(L) satisfies Delta(L) >= zeta(n) / 2^(n-1), where zeta is the Riemann zeta function.",
+   "source": "Conway and Sloane, Sphere Packings, Lattices and Groups"
+  },
+  {
+   "id": "D3",
+   "area": "Lattice codes",
+   "need": "For any dimension n, the sphere-packing density Delta_n of R^n satisfies (1/n) * log_2(Delta_n) <= -0.5990 + o(1) as n -> infinity.",
+   "source": "Conway and Sloane, Sphere Packings, Lattices and Groups"
+  },
+  {
+   "id": "E1",
+   "area": "Information theory and decoding",
+   "need": "For any discrete memoryless channel with capacity C, for every rate R < C there exists a sequence of codes of rate at least R whose decoding error probability tends to 0 as the block length tends to infinity; conversely, for any R > C, the error probability is bounded away from 0.",
+   "source": "list"
+  },
+  {
+   "id": "E2",
+   "area": "Information theory and decoding",
+   "need": "For any i.i.d. discrete source with entropy H, for every rate R > H there exists a sequence of source codes of rate at most R with error probability tending to 0 as block length tends to infinity; conversely, no code with rate R < H can achieve vanishing error probability.",
+   "source": "list"
+  },
+  {
+   "id": "E3",
+   "area": "Information theory and decoding",
+   "need": "A uniquely decodable q-ary code with codeword lengths l_1, l_2, ..., l_m exists if and only if sum_{i=1}^m q^(-l_i) <= 1.",
+   "source": "list"
+  },
+  {
+   "id": "E4",
+   "area": "Information theory and decoding",
+   "need": "For any two discrete probability distributions P and Q on the same finite or countable alphabet, the Kullback-Leibler divergence D(P || Q) = sum_x P(x) * log(P(x) / Q(x)) >= 0, with equality if and only if P = Q.",
+   "source": "list"
+  },
+  {
+   "id": "E5",
+   "area": "Information theory and decoding",
+   "need": "A code C with minimum Hamming distance d can uniquely correct up to floor((d - 1) / 2) Hamming errors, and cannot uniquely correct all error patterns of weight floor((d - 1) / 2) + 1.",
+   "source": "MacWilliams and Sloane, The Theory of Error-Correcting Codes"
+  }
+ ],
+ "seeds": {
+  "categories": [
+   "Coding theory",
+   "Error detection and correction"
+  ],
+  "titles": 16
+ }
+}

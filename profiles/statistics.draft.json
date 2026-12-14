@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Point Estimation",
+   "need": "Under regularity conditions on a parametric family of densities f(x; theta) allowing differentiation under the integral sign, the variance of any unbiased estimator T(X) of g(theta) is at least [g'(theta)]^2 / I(theta), where I(theta) is the Fisher information.",
+   "source": "Casella and Berger, Statistical Inference"
+  },
+  {
+   "id": "A2",
+   "area": "Point Estimation",
+   "need": "If T(X) is a sufficient statistic for theta and U(X) is an unbiased estimator of g(theta) with finite variance, then the conditional expectation E[U(X) | T(X)] is an unbiased estimator of g(theta) with variance less than or equal to Var(U(X)).",
+   "source": "Casella and Berger, Statistical Inference"
+  },
+  {
+   "id": "A3",
+   "area": "Point Estimation",
+   "need": "If T(X) is a complete sufficient statistic for theta and U(X) is an unbiased estimator of g(theta), then E[U(X) | T(X)] is the unique uniformly minimum variance unbiased estimator of g(theta).",
+   "source": "Lehmann and Casella, Theory of Point Estimation"
+  },
+  {
+   "id": "A4",
+   "area": "Point Estimation",
+   "need": "In a linear model Y = X beta + epsilon where E[epsilon] = 0, Cov(epsilon) = sigma^2 I, and X has full column rank, the ordinary least squares estimator of c^T beta has the minimum variance among all linear unbiased estimators.",
+   "source": "Lehmann and Casella, Theory of Point Estimation"
+  },
+  {
+   "id": "A5",
+   "area": "Point Estimation",
+   "need": "Under regularity conditions on an i.i.d. parametric model f(x; theta) including identifiability, smoothness, and positive Fisher information I(theta_0), the maximum likelihood estimator theta_hat_n is consistent and sqrt(n)(theta_hat_n - theta_0) converges in distribution to N(0, I(theta_0)^(-1)).",
+   "source": "van der Vaart, Asymptotic Statistics"
+  },
+  {
+   "id": "B1",
+   "area": "Hypothesis Testing",
+   "need": "For testing a simple null hypothesis H0: theta = theta_0 against a simple alternative H1: theta = theta_1, any test of size alpha that rejects H0 when the likelihood ratio f(x; theta_1) / f(x; theta_0) > k and accepts when < k maximizes power among all tests of size at most alpha.",
+   "source": "Lehmann and Romano, Testing Statistical Hypotheses"
+  },
+  {
+   "id": "B2",
+   "area": "Hypothesis Testing",
+   "need": "For a family of densities with a monotone likelihood ratio in a statistic T(X), the test that rejects H0: theta <= theta_0 in favor of H1: theta > theta_0 when T(X) > c (with randomization at c if needed) is uniformly most powerful at its size.",
+   "source": "Lehmann and Romano, Testing Statistical Hypotheses"
+  },
+  {
+   "id": "B3",
+   "area": "Hypothesis Testing",
+   "need": "Under regularity conditions on a nested parametric model, if the true parameter lies in the null hypothesis of dimension r within a full parameter space of dimension p, then twice the log-likelihood ratio statistic converges in distribution to chi-squared with p - r degrees of freedom.",
+   "source": "van der Vaart, Asymptotic Statistics"
+  },
+  {
+   "id": "B4",
+   "area": "Hypothesis Testing",
+   "need": "If X_1, ..., X_n are i.i.d. N(mu, sigma^2), then sqrt(n)(X_bar - mu) / S, where X_bar is the sample mean and S^2 is the sample variance with denominator n - 1, follows a Student's t-distribution with n - 1 degrees of freedom.",
+   "source": "Casella and Berger, Statistical Inference"
+  },
+  {
+   "id": "B5",
+   "area": "Hypothesis Testing",
+   "need": "If Z_1, ..., Z_n are i.i.d. N(0, 1) and Z^T Z is decomposed as a sum of k quadratic forms Z^T A_i Z whose ranks sum to n, then the quadratic forms are independent and each Z^T A_i Z follows a chi-squared distribution with degrees of freedom equal to the rank of A_i.",
+   "source": "Shao, Mathematical Statistics"
+  },
+  {
+   "id": "C1",
+   "area": "Limit Theorems",
+   "need": "If X_1, X_2, ... are i.i.d. random variables, then the sample mean (X_1 + ... + X_n) / n converges almost surely to a finite constant mu if and only if E[|X_1|] < infinity, in which case mu = E[X_1].",
+   "source": "Durrett, Probability: Theory and Examples"
+  },
+  {
+   "id": "C2",
+   "area": "Limit Theorems",
+   "need": "If X_1, X_2, ... are i.i.d. random variables with finite mean mu and finite positive variance sigma^2, then sqrt(n)(X_bar_n - mu) / sigma converges in distribution to the standard normal distribution N(0, 1).",
+   "source": "Durrett, Probability: Theory and Examples"
+  },
+  {
+   "id": "C3",
+   "area": "Limit Theorems",
+   "need": "If X_n converges in distribution to X and Y_n converges in probability to a constant c, then X_n + Y_n converges in distribution to X + c and X_n Y_n converges in distribution to c X.",
+   "source": "van der Vaart, Asymptotic Statistics"
+  },
+  {
+   "id": "C4",
+   "area": "Limit Theorems",
+   "need": "If sqrt(n)(X_n - theta) converges in distribution to N(0, Sigma) and g is differentiable at theta with Jacobian Dg(theta), then sqrt(n)(g(X_n) - g(theta)) converges in distribution to N(0, Dg(theta) Sigma Dg(theta)^T).",
+   "source": "van der Vaart, Asymptotic Statistics"
+  },
+  {
+   "id": "C5",
+   "area": "Limit Theorems",
+   "need": "For i.i.d. real-valued random variables X_1, ..., X_n with cumulative distribution function F, the empirical distribution function F_n converges uniformly to F almost surely, meaning sup_x |F_n(x) - F(x)| converges to 0 almost surely.",
+   "source": "van der Vaart, Asymptotic Statistics"
+  },
+  {
+   "id": "D1",
+   "area": "Exponential Families",
+   "need": "In a natural exponential family with density h(x) exp(eta^T T(x) - A(eta)), if eta is in the interior of the natural parameter space, then A(eta) is infinitely differentiable, E[T(X)] = grad A(eta), and Cov(T(X)) = Hess A(eta).",
+   "source": "Lehmann and Casella, Theory of Point Estimation"
+  },
+  {
+   "id": "D2",
+   "area": "Exponential Families",
+   "need": "In a full-rank natural exponential family with density h(x) exp(eta^T T(x) - A(eta)), if the natural parameter space contains a non-empty open set, then T(X) is a complete sufficient statistic for eta.",
+   "source": "Lehmann and Casella, Theory of Point Estimation"
+  },
+  {
+   "id": "D3",
+   "area": "Exponential Families",
+   "need": "A statistic T(X) is sufficient for a family of densities f(x; theta) if and only if f(x; theta) can be factored as g(T(x); theta) h(x) for some non-negative functions g and h.",
+   "source": "Casella and Berger, Statistical Inference"
+  },
+  {
+   "id": "D4",
+   "area": "Exponential Families",
+   "need": "Under regularity conditions including a fixed support independent of the parameter, if a family of distributions admits a sufficient statistic whose dimension remains bounded as the sample size grows, then the family must be an exponential family.",
+   "source": "Shao, Mathematical Statistics"
+  },
+  {
+   "id": "D5",
+   "area": "Exponential Families",
+   "need": "For a natural exponential family, the log-likelihood function is concave in the natural parameter eta, and strictly concave if the family is minimal.",
+   "source": "Shao, Mathematical Statistics"
+  },
+  {
+   "id": "E1",
+   "area": "Bayesian Inference",
+   "need": "Given a prior density pi(theta) and a likelihood f(x | theta), if the marginal density m(x) = integral f(x | theta) pi(theta) d theta is positive and finite, then the posterior density is pi(theta | x) = f(x | theta) pi(theta) / m(x).",
+   "source": "Robert, The Bayesian Choice"
+  },
+  {
+   "id": "E2",
+   "area": "Bayesian Inference",
+   "need": "Under regularity conditions on a smooth, identifiable parametric model and a prior with positive continuous density at the true parameter theta_0, the posterior distribution converges in total variation distance to N(theta_hat_n, (n I(theta_0))^(-1)) in probability.",
+   "source": "van der Vaart, Asymptotic Statistics"
+  },
+  {
+   "id": "E3",
+   "area": "Bayesian Inference",
+   "need": "In a dominated parametric model with a prior distribution pi on the parameter space, if the parameter is identifiable, then the posterior distribution is consistent at pi-almost every parameter value.",
+   "source": "Ghosal and van der Vaart, Fundamentals of Nonparametric Bayesian Inference"
+  },
+  {
+   "id": "E4",
+   "area": "Bayesian Inference",
+   "need": "For a natural exponential family f(x | eta) = h(x) exp(eta^T T(x) - A(eta)), the family of priors proportional to exp(eta^T tau_0 - n_0 A(eta)) is conjugate, meaning the posterior belongs to the same family with updated hyperparameters tau_0 + sum T(x_i) and n_0 + n.",
+   "source": "Robert, The Bayesian Choice"
+  },
+  {
+   "id": "E5",
+   "area": "Bayesian Inference",
+   "need": "Under a strictly convex loss function, if a Bayes estimator with respect to a prior pi is unique up to null sets, then it is admissible.",
+   "source": "Lehmann and Casella, Theory of Point Estimation"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

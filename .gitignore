@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Scratch folders of the compile check
+work/
+*.work/
+
+# Lean and Lake build output
+.lake/
+
+# macOS
+.DS_Store
+
+# Local secrets: never commit
+config.env
+*.env
+
+# Stray files set aside for manual deletion
+_to_delete/

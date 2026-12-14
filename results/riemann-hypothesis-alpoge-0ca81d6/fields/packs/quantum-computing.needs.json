@@ -1,0 +1,630 @@
+{
+ "field": "quantum-computing",
+ "name": "Quantum computing and quantum algorithms",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in quantum-computing.route.jsonl.",
+  "named_by_both_models": {
+   "result": 1,
+   "theory": 4
+  },
+  "named_by_one_model_of_two": 49,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Unitary groups U(n), defined by g* g = I with complex conjugation as σ, are the groups of quantum gates. | gpt-6.2-sol: Quantum circuit gates are complex unitary matrices, obtained by taking σ as complex conjugation and J as the identity.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 9,634 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 3,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SatakeDualWeyl/Statement.lean#L27"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "IsHaarOn",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Haar-random unitaries and integration over matrix groups underlie unitary designs, randomized benchmarking and random circuit analysis. | gpt-6.2-sol: Randomized benchmarking uses unitary designs to reproduce the Haar averages that define ideal unitary twirling.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,272 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/HermitianCurvature/StatementB.lean#L91"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of the real metaplectic (Weil) representation of the symplectic group",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Gaussian unitaries on continuous-variable quantum systems are the metaplectic representation of symplectic transformations, studied as the theoretical basis of bosonic Gaussian quantum computing. | gpt-6-luna: Continuous-variable quantum computing uses Gaussian operations represented by metaplectic operators on bosonic modes.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CompanionTheory.ThKR.realMetaplecticRepresentation_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 16,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/RealMetaplecticRepresentation.lean#L351"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Metaplectic representation: existence of a double cover with Weil-type action",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Continuous-variable quantum computation uses symplectic Gaussian unitaries whose Weil-type metaplectic representation underlies their implementation. | gpt-6-luna: Continuous-variable quantum computing uses Gaussian operations represented by symplectic transformations and their unitary metaplectic lifts.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.metaplecticRepresentation_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/MetaplecticRepresentation.lean#L94"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Stone-von Neumann theorem for Heisenberg groups over local fields",
+    "named_after": "Stone, von Neumann",
+    "use": "theory",
+    "how": "claude-haiku-5.5: The Heisenberg-Weyl group and its unique irreducible representation underlie the qudit Pauli operators and the finite-field analogue used in stabilizer and Weyl-operator formalisms. | gpt-6-luna: Finite-dimensional quantum systems use Heisenberg-Weyl operators and their representation theory in stabilizer and Clifford methods.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Published.StoneVonNeumann_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 9,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GlobalTheta/PlaneFormNondegenerate.lean#L59"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "no match found": 17,
+   "lemma only": 11,
+   "special case": 1
+  },
+  "one_model_is_enough": {
+   "no match found": 11,
+   "lemma only": 14,
+   "special case": 4
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Quantum circuits",
+   "text": "Solovay-Kitaev: if a finite gate set closed under inverses generates a dense subgroup of SU(2), any gate can be approximated to precision epsilon using O(log^c(1/epsilon)) gates, with c approximately 3.97 (c<4); c close to 1 is achievable for some sets.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The first clause is the Solovay–Kitaev theorem (in Nielsen and Chuang's version, c ≈ 3.97). The final clause is a different result that is not part of that theorem or source: O(log(1/ε)) gate counts for special gate sets such as Clifford+T, due to Kliuchnikov–Maslov–Mosca, Ross–Selinger and Harrow–Recht–Chuang. So the statement bundles two facts.",
+    "precise_statement": "Solovay–Kitaev: if a finite set of gates in SU(2) is closed under inverses and generates a dense subgroup of SU(2), then every U ∈ SU(2) can be approximated to within ε (in operator norm) by a product of O(log^c(1/ε)) gates from the set. Nielsen and Chuang's construction gives c ≈ 3.97, and the approximating sequence can be found efficiently. (Separately, for certain gate sets such as Clifford+T, length O(log(1/ε)) is achievable, which matches the Ω(log(1/ε)) lower bound.)"
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A2",
+   "area": "Quantum circuits",
+   "text": "Every unitary operator on n qubits can be decomposed exactly into a finite product of CNOT gates and single-qubit unitary gates.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A3",
+   "area": "Quantum circuits",
+   "text": "Gottesman-Knill theorem: Any quantum circuit consisting solely of Clifford gates (Hadamard, phase, and CNOT), computational basis state preparations, and computational basis measurements can be simulated classically in polynomial time.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A4",
+   "area": "Quantum circuits",
+   "text": "No-cloning: no unitary U on H tensor H and fixed state |0> satisfies U(|psi>|0>)=|psi>|psi> for all |psi> in H, when dim H >= 2.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "A5",
+   "area": "Quantum circuits",
+   "text": "Stinespring: every CPTP map on operators of H is realized by a unitary on H tensor E with E initialized in a fixed pure state, followed by tracing out E (dim E at most d^2).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B1",
+   "area": "Quantum Fourier transform",
+   "text": "The quantum Fourier transform on Z/NZ, mapping |j> to (1/sqrt(N)) sum_{k=0}^{N-1} exp(2 pi i j k / N) |k>, is a unitary operator on C^N.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B2",
+   "area": "Quantum Fourier transform",
+   "text": "If U is a unitary operator with eigenstate |u> and eigenvalue exp(2 pi i phi), then quantum phase estimation with t ancilla qubits outputs an estimate of phi accurate to within 2^{-n} with probability at least 1 - epsilon, provided t = n + ceil(log_2(2 + 1/(2 epsilon))).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The bound matches Nielsen and Chuang (Eq. 5.35), but the statement never says that the target register is prepared in the eigenstate |u> or that controlled-U^{2^j} operations are available. It only says that U has an eigenstate. It also leaves implicit that phi is taken in [0,1) and that accuracy is measured modulo 1.",
+    "precise_statement": "Let U be unitary with eigenvector |u>, U|u> = e^{2 pi i phi}|u> and phi in [0,1). Suppose phase estimation is run with t ancilla qubits, the target register prepared in |u>, and controlled-U^{2^j} gates available for j = 0, ..., t-1. If t = n + ceil(log_2(2 + 1/(2 epsilon))), then the measured t-bit output phi~ satisfies |phi~ - phi| < 2^{-n} (mod 1) with probability at least 1 - epsilon."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B3",
+   "area": "Quantum Fourier transform",
+   "text": "If x/2^n is a rational approximation to s/r such that |x/2^n - s/r| <= 1/(2 r^2), then s/r appears as a convergent of the continued fraction expansion of x/2^n.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Legendre's theorem (Hardy & Wright, Thm 184) needs the strict inequality |α − s/r| < 1/(2r^2). With the non-strict '≤' as written, s/r can fail to be a convergent of the usual continued fraction expansion of x/2^n.",
+    "precise_statement": "Let s/r be a rational number with r ≥ 1 and let α = x/2^n. If |α − s/r| < 1/(2r^2), then s/r (in lowest terms) is a convergent of the continued fraction expansion of α."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B4",
+   "area": "Quantum Fourier transform",
+   "text": "In Shor's order-finding, for each k coprime-or-not in 0..r-1, measuring gives x with |x/Q - k/r| <= 1/(2Q) with probability at least 4/(pi^2 r) per k, so total probability is at least 4/pi^2.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never defines Q (a power of 2 with N^2 <= Q < 2N^2) or the setup. The constant 4/(pi^2 r) per k is only approximate when r does not divide Q: the register holds about Q/r terms, which gives a bound of the form 4/(pi^2 r)(1 - O(r/Q)), and Shor's paper actually proves at least 1/(3r^2) per state, i.e. at least 1/(3r) per k.",
+    "precise_statement": "In Shor's order-finding with Q = 2^q, N^2 <= Q < 2N^2, and r the order of a mod N, for each k in {0,...,r-1} the probability of measuring an x with |x/Q - k/r| <= 1/(2Q) is at least 4/(pi^2 r) - O(1/Q) (Shor's bound: at least 1/(3r)), equal to 1/r when r divides Q. Summing over k, the total probability of such an x is at least about 4/pi^2 (at least 1/3 by Shor's bound)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B5",
+   "area": "Quantum Fourier transform",
+   "text": "The QFT on 2^n states maps |j_1...j_n> to a tensor product of n single-qubit states (|0>+exp(2 pi i 0.j_k...j_n)|1>)/sqrt2, up to qubit ordering.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C1",
+   "area": "Hidden subgroup problems",
+   "text": "For a finite Abelian group G, Fourier sampling identifies the hidden subgroup H with high probability using O(log |G|) evaluations of f.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The function f and the hiding condition are never defined: f must be constant on each coset of H and take distinct values on distinct cosets. The statement also does not say that the evaluations are quantum (superposition) queries to f. The O(log|G|) query bound is true once this setup is stated.",
+    "precise_statement": "Let G be a finite Abelian group, H ≤ G, and f: G → S a function that is constant on each coset of H and distinct on different cosets, accessible by a quantum oracle |g⟩|y⟩ ↦ |g⟩|y⊕f(g)⟩. Then repeated Fourier sampling (prepare a uniform superposition, query f, apply the QFT over G, measure) yields uniformly random characters in H^⊥. After O(log|G|) quantum queries these characters generate H^⊥, and hence determine H, with probability at least 1 − 1/poly(|G|)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C2",
+   "area": "Hidden subgroup problems",
+   "text": "Ettinger-Hoyer-Knill: for any finite group G, the hidden subgroup problem can be solved with O(log |G|) queries, though post-processing may be exponential time.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C3",
+   "area": "Hidden subgroup problems",
+   "text": "The regular representation of a finite group G decomposes as a direct sum of irreps, each irrep V_rho appearing with multiplicity dim rho; the Fourier transform is a unitary isomorphism from C[G] onto the direct sum of End(V_rho) (suitably normalized).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "C4",
+   "area": "Hidden subgroup problems",
+   "text": "When Fourier sampling is applied to a coset state of a subgroup H of a finite Abelian group G, the resulting character chi is distributed uniformly over the annihilator H^perp of H in the dual group of G.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C5",
+   "area": "Hidden subgroup problems",
+   "text": "Graph isomorphism for n-vertex graphs reduces to the hidden subgroup problem over S_{2n} (or the wreath product S_n wr S_2), though the standard Fourier sampling approach fails.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The reduction of graph isomorphism to the HSP over S_{2n} or S_n wr S_2 is correct. The clause \"the standard Fourier sampling approach fails\" is too vague to check: it does not say which measurement model fails, or in what sense. It is also a separate, later result, not part of the reduction.",
+    "precise_statement": "For connected n-vertex graphs G1, G2, the graphs are isomorphic iff the hidden subgroup Aut(G1 ⊔ G2) ≤ S_n wr S_2 ≤ S_{2n}, hidden by the function π ↦ π(G1 ⊔ G2), contains an element that swaps the two components; so GI reduces to the HSP over these groups. Moore–Russell–Schulman showed that weak Fourier sampling, and strong Fourier sampling measuring single coset states, give exponentially small information about such hidden subgroups. Hallgren et al. showed that any successful measurement must be entangled across Ω(n log n) coset states."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D1",
+   "area": "Quantum walks",
+   "text": "For the Hadamard walk on Z, the standard deviation of the position after t steps grows linearly in t (about 0.54 t), versus sqrt(t) classically.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Linear growth of the spread holds for every initial coin state, but the constant does not. About 0.54 t (√(1−1/√2) t) is the root-mean-square displacement, which is independent of the coin state. The standard deviation equals this only when the mean is zero, for example with the symmetric coin state (|R⟩+i|L⟩)/√2. Starting from |R⟩ the mean drifts by about 0.29 t and the standard deviation is about 0.45 t; the statement does not specify the initial state.",
+    "precise_statement": "For the Hadamard walk on Z started at the origin with coin state α|L⟩+β|R⟩, E[X_t²] ~ (1−1/√2) t² for every initial coin state, so the root-mean-square displacement is about 0.54 t. For the symmetric initial coin state (|R⟩+i|L⟩)/√2 the mean is 0, so the standard deviation is about 0.54 t, compared with √t for the simple classical random walk."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D2",
+   "area": "Quantum walks",
+   "text": "For reversible P with spectral gap delta, the eigenphases theta of Szegedy's walk W(P) other than the trivial ones satisfy |theta| >= 2 sqrt(delta); the phase gap is quadratically larger than the spectral gap.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The bound needs δ to be the absolute gap 1 − max_{λ≠1}|λ| (or P ergodic or lazy). Under the usual gap 1 − λ₂, an eigenvalue −1 of P produces a nonstationary eigenvalue 1 (phase 0) of W(P) on span(A)+span(B). The statement also leaves \"trivial\" eigenphases undefined and does not fix the convention for W(P).",
+    "precise_statement": "Let P be an ergodic reversible Markov chain with absolute spectral gap δ = 1 − max_{λ≠1}|λ|, and let W(P) = ref(B)ref(A) be Szegedy's walk. On span(A)+span(B), the eigenvalues of W(P) are 1 (stationary state) and e^{±2iθ_j} with cos θ_j = λ_j. Hence every nontrivial eigenphase satisfies |2θ_j| ≥ 2√(2δ) ≥ 2√δ, so the phase gap is of order √δ."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D4",
+   "area": "Quantum walks",
+   "text": "On the glued-trees graph of depth n, a continuous-time quantum walk from the entrance reaches the exit in time poly(n), whereas any classical algorithm needs exponentially many queries (Childs et al.).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement leaves out the conditions the theorem depends on. The graph must be two binary trees whose leaves are joined by a uniformly random cycle (plain leaf-to-leaf gluing admits a polynomial-time classical traversal), and the graph must be given only through an oracle with random vertex names. The quantum walk does not deterministically 'reach' the exit: it finds it with probability at least 1/poly(n) after running for a suitably chosen poly(n) time.",
+    "precise_statement": "Let G_n be two depth-n binary trees whose 2·2^n leaves are connected by a uniformly random cycle alternating between the trees, with vertices given random labels and accessible only via an adjacency-list oracle, and with the entrance root's name known. A continuous-time quantum walk run for a suitable poly(n) time, followed by a measurement, outputs the exit root's name with probability at least 1/poly(n). By contrast, any classical algorithm making at most 2^{n/6} oracle queries finds the exit with probability at most 4·2^{-n/6}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D5",
+   "area": "Quantum walks",
+   "text": "A continuous-time quantum walk with oracle Hamiltonian on the complete graph finds the marked vertex in time (pi/2)sqrt(N)/ (with suitable gamma = 1/N) with probability 1 - O(1/N).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The Hamiltonian is never specified, and the running time depends on how it is normalised: neither the graph term (Laplacian or adjacency) nor the coefficient of the oracle term is fixed. The time expression \"(pi/2)sqrt(N)/\" also has a dangling division, so the exact claim cannot be checked as written.",
+    "precise_statement": "On the complete graph with N vertices and one marked vertex w, take H = -γL - |w><w|, where L is the graph Laplacian and γ = 1/N. Up to an irrelevant multiple of the identity this equals -|s><s| - |w><w|, with |s> the uniform superposition. Starting from |s> and evolving for time t = (π/2)√N, measuring yields w with probability 1 - O(1/N), and in fact probability 1 up to the rounding of t."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "E1",
+   "area": "Quantum complexity",
+   "text": "BBBV lower bound: Any quantum algorithm that searches an unsorted database of N items for a marked item with bounded error requires Omega(sqrt(N)) queries to the database oracle.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E2",
+   "area": "Quantum complexity",
+   "text": "A quantum algorithm making T queries to an n-bit input has acceptance probability equal to a real multilinear-equivalent polynomial in x of degree at most 2T.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "E3",
+   "area": "Quantum complexity",
+   "text": "Ambainis adversary bound: for a relation R between f^{-1}(0) and f^{-1}(1) with m, m' minimum degrees and l, l' maximum degrees by index i, Q(f) = Omega(sqrt(m m'/(l l'))).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never defines l and l'. \"Maximum degrees by index i\" leaves out the key condition: l is the maximum, over x and i, of the number of related y with x_i ≠ y_i, and l' is the same for y. It also does not say that m and m' are minimum degrees on the sides X and Y of R, or that Q(f) is bounded-error quantum query complexity.",
+    "precise_statement": "Let f be a Boolean function, X ⊆ f^{-1}(0), Y ⊆ f^{-1}(1), and R ⊆ X×Y such that every x∈X is related to at least m inputs y∈Y and every y∈Y is related to at least m' inputs x∈X. Suppose also that for every x∈X and index i at most l inputs y with (x,y)∈R have x_i≠y_i, and for every y∈Y and index i at most l' inputs x with (x,y)∈R have x_i≠y_i. Then the bounded-error quantum query complexity satisfies Q_2(f) = Ω(√(m m'/(l l')))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E4",
+   "area": "Quantum complexity",
+   "text": "Every language decidable by a uniform family of polynomial-size quantum circuits with bounded error is in PSPACE.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E5",
+   "area": "Quantum complexity",
+   "text": "Simon's problem: classical randomized algorithms require Omega(2^{n/2}) queries; a quantum algorithm solves it with O(n) queries.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The bounds are the right ones, but the statement never defines Simon's problem: the oracle, the promise, or what must be output. It also never states the error model for the classical or the quantum algorithm (bounded error versus exact).",
+    "precise_statement": "Let f:{0,1}^n→{0,1}^n be given as an oracle, with the promise that there is s∈{0,1}^n such that f(x)=f(y) iff x⊕y∈{0,s}; the task is to find s. Any classical randomized algorithm that finds s with bounded error (say success probability ≥ 2/3) needs Ω(2^{n/2}) queries to f. Simon's quantum algorithm finds s with bounded error using O(n) queries plus poly(n) classical post-processing (and an exact version using O(n) queries also exists)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R1",
+   "area": "Grover search",
+   "text": "Grover's algorithm finds a marked item among N with O(sqrt(N)) queries; amplitude amplification rotates by angle 2 arcsin(sqrt(p)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement joins two separate facts. It also leaves out that Grover succeeds only with high probability rather than with certainty, and it never defines p (the initial success probability of the state-preparation algorithm A). Both claims are true once these are stated.",
+    "precise_statement": "(1) If an oracle marks M ≥ 1 of N items, Grover's algorithm makes about (π/4)·sqrt(N/M) oracle queries, which is O(sqrt(N)), and then outputs a marked item with probability at least 1 − M/N; when M is unknown, randomized variants still use O(sqrt(N)) expected queries. (2) Let A be an algorithm whose output is good with probability p = sin²θ. Each amplitude-amplification iterate Q = −A S_0 A^{-1} S_χ rotates the state by angle 2θ = 2·arcsin(sqrt(p)) in the plane spanned by the good and bad components."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R2",
+   "area": "BQP containments",
+   "text": "BQP is contained in PP and in PSPACE; P is contained in BQP.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R3",
+   "area": "Hidden subgroup dihedral",
+   "text": "The dihedral hidden subgroup problem is solvable in subexponential time 2^{O(sqrt(log N))} by Kuperberg's algorithm.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The complexity claim matches Kuperberg's result, but the statement never defines N (the dihedral group D_N of order 2N). It also does not say that the algorithm is quantum, or that it needs 2^{O(sqrt(log N))} quantum queries and quantum space as well as time.",
+    "precise_statement": "For the dihedral group D_N of order 2N, Kuperberg's quantum algorithm (2005) solves the hidden subgroup problem with 2^{O(sqrt(log N))} quantum time, queries and space. This is subexponential in the input size log N."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R4",
+   "area": "Quantum query composition",
+   "text": "Quantum query complexity equals the general adversary bound up to constants, via the span program and dual adversary characterization.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not say which query complexity it means or for what kind of problem. The characterization holds for bounded-error (two-sided, e.g. error 1/3) query complexity of functions, possibly partial. It fails for exact or zero-error complexity, and relations are not covered. The 'general adversary bound' (the adversary bound with negative weights allowed) is also never defined.",
+    "precise_statement": "For every function f: D → E with D ⊆ Σ^n, partial functions included, the bounded-error quantum query complexity satisfies Q_{1/3}(f) = Θ(ADV^±(f)). Here ADV^±(f) = max_{Γ} ||Γ|| / max_j ||Γ ∘ Δ_j||, maximized over nonzero real symmetric matrices Γ indexed by D with Γ[x,y] = 0 whenever f(x) = f(y). The upper bound comes from Reichardt's span-program and dual-adversary construction (Reichardt 2011; Lee–Mittal–Reichardt–Špalek–Szegedy 2011 for general input and output alphabets)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R5",
+   "area": "Element distinctness",
+   "text": "Element distinctness is solvable with O(N^{2/3}) queries using a quantum walk, which is optimal.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  }
+ ]
+}

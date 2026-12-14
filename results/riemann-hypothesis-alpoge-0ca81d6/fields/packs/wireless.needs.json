@@ -1,0 +1,574 @@
+{
+ "field": "wireless",
+ "name": "Wireless communication",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in wireless.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 9,
+  "results": []
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "no match found": 13,
+   "lemma only": 16,
+   "special case": 1
+  },
+  "one_model_is_enough": {
+   "lemma only": 24,
+   "special case": 5,
+   "no match found": 1
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "MIMO channel capacity",
+   "text": "Capacity is log det(I + (P/n_T) H H^*) averaged over H: E[log det(I + (P/n_T) H H^*)], achieved by x ~ CN(0,(P/n_T)I) (Telatar). Without CSIT this input is optimal.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the hypotheses Telatar's result rests on: H has i.i.d. CN(0,1) (Rayleigh) entries, the receiver knows H, and fading is ergodic. Without them, the isotropic input CN(0,(P/n_T)I) is generally not optimal when the transmitter lacks CSI, and the expression is not the capacity.",
+    "precise_statement": "For the ergodic channel y = Hx + n with n ~ CN(0,I), H having i.i.d. CN(0,1) entries and known perfectly at the receiver but not at the transmitter, and power constraint E[x^*x] ≤ P: the capacity is E[log det(I_{n_R} + (P/n_T) H H^*)], achieved by x ~ CN(0,(P/n_T) I_{n_T})."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A2",
+   "area": "MIMO channel capacity",
+   "text": "For H of full rank (or generic i.i.d. Rayleigh), lim C(SNR)/log SNR = min(n_T,n_R), the number of degrees of freedom.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The deterministic full-rank case is right. For i.i.d. Rayleigh fading, the statement omits the model: C must be the ergodic capacity of the fast-fading channel y = Hx + w with H known at the receiver. Without receiver CSI the high-SNR behaviour is different; for i.i.d. fast fading, capacity grows only like log log SNR. C, SNR and the dimensions of H are also left undefined.",
+    "precise_statement": "Consider y = Hx + w with H an n_R x n_T matrix, w ~ CN(0, I), total power constraint P and SNR = P/N_0. If H is deterministic and full rank, the capacity C(SNR) = max over Tr Q <= SNR of log det(I + H Q H^*) satisfies C(SNR)/log SNR -> min(n_T, n_R). If H has i.i.d. CN(0,1) entries in fast fading and H is known at the receiver, the ergodic capacity C(SNR) = E[log det(I + (SNR/n_T) H H^*)] satisfies the same limit, so the channel has min(n_T, n_R) degrees of freedom."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A3",
+   "area": "MIMO channel capacity",
+   "text": "The capacity is max over Q >= 0 with tr Q <= P of log det(I + H Q H^*), achieved by water-filling over the right singular vectors, with powers (mu - 1/sigma_i^2)^+.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never defines the channel it refers to: y = Hx + n with unit-variance circularly symmetric complex Gaussian noise and H fixed and known at both ends. It also leaves sigma_i (the singular values of H) and the constant mu undefined. The formula as given holds only for unit noise covariance; with noise variance N0, 1/sigma_i^2 becomes N0/sigma_i^2.",
+    "precise_statement": "For the deterministic channel y = Hx + n, where H is an r x t complex matrix known to transmitter and receiver, n ~ CN(0, I_r), and the input satisfies E[x^*x] <= P, the capacity is C = max_{Q >= 0, tr Q <= P} log det(I_r + H Q H^*). The maximizer is Q = V diag(p_i) V^*, where H = U Sigma V^* is an SVD with nonzero singular values sigma_i, p_i = (mu - 1/sigma_i^2)^+, and mu is chosen so that sum_i p_i = P; this gives C = sum_i log(1 + sigma_i^2 p_i)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "A4",
+   "area": "MIMO channel capacity",
+   "text": "For an i.i.d. Rayleigh block-fading n_R by n_T MIMO channel with block length T >= n_T + n_R - 1, the optimal diversity gain d*(r) at multiplexing gain r in [0, min(n_T, n_R)] is the piecewise linear function connecting the points (k, (n_T - k)(n_R - k)) for integers k = 0, 1, ..., min(n_T, n_R).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not say that the receiver knows the channel realization (coherent detection). Zheng–Tse prove the piecewise-linear tradeoff under that assumption, and without it the noncoherent tradeoff is different (e.g., n_T = n_R = 1, T = 1 gives no positive multiplexing gain). The statement also leaves implicit that d*(r) is the SNR exponent of the error probability of the best scheme family with rate r log SNR, coded over a single block.",
+    "precise_statement": "For an n_R × n_T MIMO channel Y = sqrt(SNR/n_T) H X + W, with H having i.i.d. CN(0,1) entries, H constant over a block of length T and known at the receiver but not at the transmitter, and additive white Gaussian noise: if T ≥ n_T + n_R − 1, the optimal diversity gain d*(r) is the piecewise-linear curve connecting (k, (n_T − k)(n_R − k)) for k = 0, …, min(n_T, n_R). Here d*(r) is the largest SNR exponent of the error probability achievable by schemes with rate r log SNR."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A5",
+   "area": "MIMO channel capacity",
+   "text": "For H with i.i.d. entries of variance 1/n_T, the ESD of H H^* converges a.s. to Marchenko-Pastur with ratio n_R/n_T, assuming finite variance.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never fixes the dimensions of H (n_R × n_T) or the asymptotic regime. The Marchenko–Pastur limit needs n_R, n_T → ∞ with n_R/n_T → β ∈ (0, ∞); a limit law 'with ratio n_R/n_T' is meaningless while that ratio still varies with n. The entries are also normally assumed to have zero mean (centered).",
+    "precise_statement": "Let H be an n_R × n_T matrix with i.i.d. complex entries of mean zero and variance 1/n_T. As n_R, n_T → ∞ with n_R/n_T → β ∈ (0, ∞), the empirical spectral distribution of H H^* converges almost surely to the Marchenko–Pastur law with ratio parameter β. This law has an atom of mass 1 − 1/β at zero when β > 1 and density on [(1 − √β)^2, (1 + √β)^2]."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A6",
+   "area": "MIMO channel capacity",
+   "text": "The PEP is bounded by (prod_{i=1}^r lambda_i)^{-n_R} (SNR/(4 n_T))^{-r n_R}, with lambda_i the nonzero eigenvalues of (X1-X2)(X1-X2)^*, for Rayleigh fading.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The bound is right in form, but the statement never fixes the model it needs: quasi-static flat Rayleigh fading with i.i.d. CN(0,1) gains, ML decoding with perfect receiver CSI, the power normalization that makes SNR/n_T the right per-antenna factor, or that r is the rank of the difference matrix. Without that normalization the constant SNR/(4 n_T) cannot be checked.",
+    "precise_statement": "For a quasi-static flat-fading channel with n_T transmit and n_R receive antennas, i.i.d. CN(0,1) path gains, perfect CSI at the receiver and ML decoding, assume the codeword symbols are normalized so that each transmit antenna radiates average energy E_s/n_T, and let SNR = E_s/N_0. Let A = (X1−X2)(X1−X2)^* have rank r and nonzero eigenvalues λ_1,…,λ_r. Then P(X1→X2) ≤ ∏_{i=1}^r (1+λ_i SNR/(4n_T))^{−n_R} ≤ (∏_{i=1}^r λ_i)^{−n_R} (SNR/(4n_T))^{−r n_R}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A7",
+   "area": "MIMO channel capacity",
+   "text": "For a 2 by n_R MIMO channel, the Alamouti space-time block code mapping two complex symbols s_1, s_2 to the 2 by 2 matrix [[s_1, -s_2^*], [s_2, s_1^*]] is proportional to a unitary matrix and achieves full diversity order 2 n_R with linear maximum-likelihood decoding.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The algebra is right: the code matrix X satisfies X^H X = (|s_1|^2+|s_2|^2) I, and ML detection decouples into per-symbol decisions after linear combining. But diversity order 2 n_R is only defined and only achieved under a fading model the statement never gives: quasi-static flat fading with independent Rayleigh paths across all 2 n_R antenna pairs, perfect CSI at the receiver, and symbols from a fixed finite constellation. With fully correlated fading, for example, the diversity order is only n_R or 1.",
+    "precise_statement": "Assume a 2 by n_R channel with quasi-static flat fading, i.i.d. complex Gaussian (Rayleigh) path gains known at the receiver, and s_1, s_2 drawn from a fixed finite constellation. Then the Alamouti matrix X = [[s_1, -s_2^*], [s_2, s_1^*]] satisfies X^H X = (|s_1|^2+|s_2|^2) I_2. Maximum-likelihood detection reduces to separate symbol-by-symbol decisions after linear combining, and the code achieves diversity order 2 n_R."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "B1",
+   "area": "Fading channel capacity",
+   "text": "For a flat-fading SISO channel y_i = h_i x_i + w_i with stationary ergodic fading h_i known at the receiver, unit-variance complex Gaussian noise w_i, and average power constraint P, the ergodic capacity is E[log(1 + P |h|^2)].",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The formula is the receiver-only CSI capacity, but the statement only says h_i is known at the receiver and does not exclude transmitter knowledge; with CSI at both ends the capacity is the larger water-filling value. It also omits that the noise is i.i.d. circularly symmetric and independent of the fading and the input.",
+    "precise_statement": "For y_i = h_i x_i + w_i with stationary ergodic fading h_i known perfectly at the receiver but not at the transmitter, w_i i.i.d. CN(0,1) independent of the fading and the input, and average power constraint E|x_i|^2 ≤ P, the ergodic capacity is C = E[log(1 + P|h|^2)], achieved by i.i.d. CN(0,P) inputs."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B2",
+   "area": "Fading channel capacity",
+   "text": "With CSI at both ends, C = E[log(1 + P(h)|h|^2)] with P(h) = (1/gamma_0 - 1/|h|^2)^+ and E[P(h)] = P.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The water-filling formula is right in substance, but the statement leaves its setting undefined. It does not state that noise has unit variance, that the fading is stationary and ergodic, or that h is the channel gain and P the average power. The formula P(h)|h|^2 is only correct if noise variance is normalized to 1; otherwise |h|^2 must be replaced by |h|^2/N_0. It also does not say that gamma_0 is the cutoff threshold fixed by the power constraint.",
+    "precise_statement": "For a flat-fading channel y = h x + n with n ~ CN(0, N_0), stationary ergodic fading gain h known to both transmitter and receiver, and average power constraint E[P(h)] <= P, the ergodic capacity is C = E[log2(1 + P(h)|h|^2/N_0)]. It is achieved by the water-filling allocation P(h) = (1/gamma_0 - N_0/|h|^2)^+, where the cutoff gamma_0 is chosen so that E[P(h)] = P."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B3",
+   "area": "Fading channel capacity",
+   "text": "For any flat-fading SISO channel with receiver-side channel state information and unit-variance noise, the ergodic capacity E[log(1 + P |h|^2)] is at most log(1 + P E[|h|^2]), with equality if and only if |h|^2 is deterministic almost surely.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B4",
+   "area": "Fading channel capacity",
+   "text": "For a slow Rayleigh fading SISO channel y = h x + w with E[|h|^2] = 1, unit-variance noise, and SNR P, the outage probability at rate R is P(log(1 + P |h|^2) < R) = 1 - exp(-(2^R - 1)/P).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B5",
+   "area": "Fading channel capacity",
+   "text": "For Rayleigh fading, channel-inversion (zero-outage) capacity is zero, since E[1/|h|^2] is infinite.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B6",
+   "area": "Fading channel capacity",
+   "text": "The degraded broadcast capacity region uses R_k <= log(1 + alpha_k P/(N_k + P sum_{j>k} alpha_j)), with superposition coding where the stronger users cancel the weaker users' signals.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says the channel is Gaussian, never orders the noise variances N_k, and never defines the power fractions alpha_k. Under the usual labelling N_1 <= N_2 <= ... (user 1 strongest), the interference sum must run over j<k (stronger users not cancelled), so the sum over j>k is right only if users are indexed from weakest to strongest. The real-valued Gaussian formula in Cover and Thomas also carries a factor 1/2.",
+    "precise_statement": "For the K-user Gaussian degraded broadcast channel Y_k = X + Z_k with power constraint P and noise variances N_1 <= ... <= N_K (user 1 strongest), the capacity region is the union over alpha_k >= 0 with sum_k alpha_k = 1 of the rate tuples with R_k <= (1/2) log(1 + alpha_k P/(N_k + P sum_{j<k} alpha_j)). It is achieved by superposition coding with successive decoding, where each user decodes and cancels the signals of all weaker (noisier) users and treats the stronger users' signals as noise; in the complex case the factor 1/2 is dropped."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C1",
+   "area": "Division algebra codes",
+   "text": "For a division algebra D, an injective ring homomorphism (a regular representation) phi: D -> M_n(C) gives phi(x) invertible for nonzero x, so any finite subset has full diversity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C2",
+   "area": "Division algebra codes",
+   "text": "The cyclic algebra of degree n is division if gamma^{k} is not a norm from E for any k = 1..., n-1 (sufficient; necessary and sufficient when n is prime).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The mathematics is right, but the symbols are not defined. The statement never introduces the base field F, the cyclic extension E/F of degree n with generator σ, or γ ∈ F*, and it does not say which norm N_{E/F} is meant or how the cyclic algebra is built from these data.",
+    "precise_statement": "Let E/F be a cyclic Galois extension of degree n with Galois group generated by σ, let γ ∈ F*, and let A = (E/F, σ, γ) = E ⊕ eE ⊕ … ⊕ e^{n-1}E with e^n = γ and λe = eσ(λ) for λ ∈ E. If γ^k ∉ N_{E/F}(E*) for every k = 1, …, n−1, then A is a division algebra. When n is prime, A is a division algebra if and only if γ ∉ N_{E/F}(E*)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C3",
+   "area": "Division algebra codes",
+   "text": "If A = (E/F, sigma, gamma) is a cyclic division algebra of degree n over a number field F, and O_E is the ring of integers of E with gamma in O_F without 0, then for any nonzero element x in the natural order O_E + e O_E + ... + e^{n-1} O_E, the reduced norm Nrd_{A/F}(x) is a nonzero element of O_F; in particular, when F = Q(i) or Q(omega), |Nrd_{A/F}(x)| >= 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C4",
+   "area": "Division algebra codes",
+   "text": "Full-rate cyclic-division-algebra codes with non-vanishing determinant achieve the optimal DMT for all n_R (Elia et al.), though the DMT holds for the code's lattice-style construction.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The theorem is true in spirit, but the statement leaves out what it needs. It does not define n_T or the block length T = n_T. It does not say the information symbols are QAM (or HEX) points with SNR-dependent scaling, or that the result assumes ML decoding over the quasi-static Rayleigh channel. The trailing clause \"though the DMT holds for the code's lattice-style construction\" is too vague to be checked.",
+    "precise_statement": "Consider a quasi-static Rayleigh-fading n_T x n_R MIMO channel. Let a space-time code have block length T = n_T and be built from a cyclic division algebra of degree n_T over Q(i) (or Q(ω)), with n_T^2 QAM (or HEX) information symbols per codeword (full rate) and the non-vanishing determinant property. Under ML decoding this code achieves the optimal Zheng–Tse diversity-multiplexing tradeoff d*(r) for every number of receive antennas n_R."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C5",
+   "area": "Division algebra codes",
+   "text": "For every positive integer n, there exists a cyclic division algebra of degree n over Q(i) (and over Q(omega)), which yields a full-rate, full-diversity n by n space-time code with non-vanishing determinant.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C6",
+   "area": "Division algebra codes",
+   "text": "Every finite division ring is a field.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "D1",
+   "area": "Lattice codes",
+   "text": "A lattice sequence exists with vanishing error probability if V^{2/n} > 2 pi e sigma^2 (Poltyrev); no such sequence exists if V^{2/n} < 2 pi e sigma^2.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The result is right in substance, but the setting and symbols are never defined. V (the fundamental-cell volume of the n-dimensional lattice), σ² (the noise variance per dimension) and the unconstrained AWGN model with ML decoding are not stated. It is also unclear how the condition on V^{2/n} is to hold along a sequence whose dimension n goes to infinity.",
+    "precise_statement": "For the unconstrained AWGN channel y = x + z with x in an n-dimensional lattice Λ_n and z ~ N(0, σ²I_n), let V(Λ_n) be the volume of a fundamental cell. For any fixed μ > 1 there exist lattices Λ_n with V(Λ_n)^{2/n} = 2πeσ²μ whose ML decoding error probability tends to 0 as n → ∞. Conversely, if V(Λ_n)^{2/n} ≤ 2πeσ²μ for a fixed μ < 1, the error probability is bounded away from 0, and in fact tends to 1."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D2",
+   "area": "Lattice codes",
+   "text": "For the power-constrained AWGN channel y = x + w with power constraint P and noise variance N, there exists a sequence of nested lattice codes (Lambda_c subset Lambda_s) with lattice decoding that achieves the capacity (1/2) log(1 + P/N).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement leaves out the ingredients that make the Erez–Zamir result work: MMSE scaling of the received signal by α = P/(P+N), a dither, and a shaping lattice that is good for quantization while the fine lattice is good for AWGN coding. Plain Euclidean lattice decoding of y is known to reach only (1/2) log(P/N). The lattices are also undefined, and the inclusion as written (Λ_c ⊂ Λ_s) appears reversed: the coarse shaping lattice must lie inside the fine coding lattice.",
+    "precise_statement": "For the AWGN channel y = x + w with input power P and noise variance N, there exist nested lattice pairs Λ_s ⊂ Λ_c ⊂ R^n. Here the coarse shaping lattice Λ_s has second moment P and is Rogers-good and good for quantization, and the fine coding lattice Λ_c is Poltyrev-good. Transmitting x = [c − u] mod Λ_s with a dither u, and decoding by lattice decoding of [αy + u] mod Λ_s with α = P/(P+N), achieves every rate below (1/2) log(1 + P/N) with error probability tending to zero as n → ∞."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D3",
+   "area": "Lattice codes",
+   "text": "Minkowski: a convex body symmetric about the origin with vol(K) > 2^n det(Lambda) contains a nonzero lattice point.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what n and Lambda are. The theorem needs Lambda to be a full-rank lattice in R^n, with K a convex body in the same R^n, and \"lattice point\" must mean a point of Lambda. If Lambda has rank less than n, the claim fails: in R^2 take Lambda = Z e1 and the box |x|<0.4, |y|<100, which has area 80 > 4 but contains no nonzero point of Lambda.",
+    "precise_statement": "Let Lambda be a full-rank lattice in R^n with covolume det(Lambda), and let K ⊂ R^n be a convex set symmetric about the origin. If vol(K) > 2^n det(Lambda), then K contains a nonzero point of Lambda. If K is also compact, the conclusion holds under vol(K) ≥ 2^n det(Lambda)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "D4",
+   "area": "Lattice codes",
+   "text": "Siegel mean value theorem: the average of sum over nonzero lattice points of f over unimodular lattices is the integral of f, giving lattices with density at least zeta(n)/2^{n-1}.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement combines two facts: Siegel's mean value theorem and the Minkowski–Hlawka bound. It also omits the hypotheses: n ≥ 2, f Riemann-integrable (e.g. bounded with compact support), and averaging with respect to the normalized Haar probability measure on SL_n(R)/SL_n(Z). Moreover, the ζ(n) factor does not follow from the stated sum over all nonzero points; it needs the version over primitive points, whose average is ∫f/ζ(n). The stated sum only yields a density of 2^{1-n}.",
+    "precise_statement": "Siegel: for n ≥ 2 and f: R^n → R Riemann-integrable with compact support, ∫ Σ_{v∈Λ\\\\{0}} f(v) dμ(Λ) = ∫_{R^n} f(x) dx, where μ is the Haar probability measure on the space SL_n(R)/SL_n(Z) of unimodular lattices. Restricting the sum to primitive vectors gives the average ∫f/ζ(n), and applying this to the indicator of a ball yields Minkowski–Hlawka: for n ≥ 2 there exist lattice sphere packings in R^n with density at least ζ(n)/2^{n-1}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D5",
+   "area": "Lattice codes",
+   "text": "The ML error probability is at most the union bound, the sum over nonzero x of Q(||x||/(2 sigma)).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what x ranges over (nonzero points of a lattice Λ used as an infinite constellation), what channel or noise is assumed (AWGN with variance σ² per real dimension), or that Q is the Gaussian tail function. Without these, 'the ML error probability' and the sum have no fixed meaning.",
+    "precise_statement": "Let Λ ⊂ R^n be a lattice used over an AWGN channel y = λ + z with z ~ N(0, σ² I_n), and let Q(t) = P(N(0,1) > t). Then the probability that maximum-likelihood (nearest-lattice-point) decoding errs satisfies P_e ≤ Σ_{x ∈ Λ, x ≠ 0} Q(||x||/(2σ)), and the sum may be restricted to the Voronoi-relevant vectors of Λ."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D6",
+   "area": "Lattice codes",
+   "text": "G(Lambda) >= G(B_n) and G(B_n) -> 1/(2 pi e) as n -> infinity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never defines G (normalized second moment), Lambda or B_n, and never says that Lambda has the same dimension n as the ball. Without that link the inequality can fail: E8 has G ≈ 0.0717, which is less than G(B_1) = 1/12. It also joins two separate facts in one line.",
+    "precise_statement": "Let G(·) denote the normalized second moment, G(Λ) = (1/n)∫_V ||x||² dx / V(Λ)^{1+2/n}, where V is the Voronoi cell of Λ and V(Λ) its volume. For every lattice Λ in R^n, G(Λ) ≥ G(B_n), where B_n is the n-dimensional Euclidean ball (with G(B_n) computed by the same formula). Moreover, G(B_n) decreases to 1/(2πe) as n → ∞."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R1",
+   "area": "Gaussian MIMO broadcast",
+   "text": "The MIMO broadcast channel capacity region is achieved by dirty-paper coding and equals the union of dual MAC regions.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The phrase \"union of dual MAC regions\" is never defined: it should be the union of the transposed-channel MAC capacity regions over user powers summing to P. The statement also omits that the channel is Gaussian with a total-power (or covariance) constraint; under per-antenna power constraints the plain sum-power duality does not apply as stated.",
+    "precise_statement": "For the Gaussian MIMO broadcast channel y_k = H_k x + z_k with z_k ~ CN(0, I) and total power constraint tr(E[xx^H]) ≤ P, the capacity region equals the dirty-paper coding region (Weingarten–Steinberg–Shamai 2006). By uplink–downlink duality, this region equals the union, over user powers P_1 + ... + P_K = P, of the capacity regions of the dual Gaussian MAC with channel matrices H_k^H and individual power constraints P_k."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R2",
+   "area": "MMSE-GDFE lattice decoding",
+   "text": "Lattice decoding with MMSE-GDFE achieves the optimal DMT for any n_R.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement leaves out what El Gamal–Caire–Damen actually require. The result holds for a suitably chosen (random, dithered, nested) LAST code ensemble on the coherent quasi-static Rayleigh-fading n_T×n_R MIMO channel with CSI at the receiver, with block length T ≥ n_T+n_R−1, and not for arbitrary lattice codes. As written, the code, channel model and block-length condition are all unspecified.",
+    "precise_statement": "For the coherent quasi-static Rayleigh-fading n_T×n_R MIMO channel with perfect CSI at the receiver and block length T ≥ n_T+n_R−1, there exist (random, dithered, nested) lattice space-time (LAST) codes such that MMSE-GDFE front-end lattice decoding achieves the optimal Zheng–Tse diversity-multiplexing tradeoff d*(r) for all n_T, n_R and 0 ≤ r ≤ min(n_T,n_R)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R3",
+   "area": "Sphere decoding",
+   "text": "Sphere decoding solves the ML closest-point problem with expected complexity polynomial at high SNR.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Under the Hassibi-Vikalo model (i.i.d. Gaussian channel and noise, radius chosen from the noise statistics), the expected complexity is not polynomial in the dimension at any fixed SNR, however high. It is exponential in the dimension m, with an exponent that shrinks as SNR grows. Hassibi-Vikalo show only that over a range of practical dimensions and SNRs the expected flop count behaves like a low-order polynomial (often roughly cubic); the statement also never says what the complexity is polynomial in.",
+    "precise_statement": "For y = Hs + v with H having i.i.d. Gaussian entries, Gaussian noise, and a sphere radius chosen so the transmitted point lies inside with high probability, the expected complexity of sphere decoding can be computed in closed form. Over a wide range of SNRs and moderate dimensions it is well approximated by a low-order polynomial (often roughly cubic) in the dimension. For any fixed SNR, however, it grows exponentially in the dimension, with an exponent that decreases as SNR increases."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R4",
+   "area": "Rank criterion",
+   "text": "Full diversity n_T n_R requires every nonzero difference X1-X2 to have full rank n_T.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not say what X1, X2, n_T and n_R are, and it omits the channel model under which the rank criterion holds. It needs distinct n_T×T codeword matrices, quasi-static flat Rayleigh fading that is i.i.d. across antenna pairs, and the pairwise error probability under ML decoding at high SNR.",
+    "precise_statement": "Consider a space-time code whose codewords are n_T×T matrices (T ≥ n_T), sent over a quasi-static flat-fading channel with i.i.d. CN(0,1) gains between the n_T transmit and n_R receive antennas, with ML decoding. The code achieves the maximum diversity order n_T n_R if and only if the difference X1−X2 of every pair of distinct codewords has rank n_T. More generally, the diversity order equals n_R times the minimum rank of X1−X2 over all such pairs."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R5",
+   "area": "Wiener-Khinchin capacity",
+   "text": "Capacity of a Gaussian channel with colored noise or ISI is given by water-filling over the spectrum.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is too vague to check. It gives no input power constraint, no model (stationary Gaussian noise with known PSD N(f), known LTI filter H(f)), and no capacity formula or water level. 'Given by water-filling over the spectrum' names a method rather than stating a result.",
+    "precise_statement": "For a time-invariant channel Y = h*X + Z with known frequency response H(f), stationary Gaussian noise Z with power spectral density N(f), and average input power constraint P, the capacity (per unit time, real-valued signals) is C = (1/2)∫ log2(1 + (ν − N(f)/|H(f)|^2)^+ |H(f)|^2/N(f)) df. The water level ν is chosen so that ∫ (ν − N(f)/|H(f)|^2)^+ df = P, and capacity is achieved by Gaussian input with PSD (ν − N(f)/|H(f)|^2)^+."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  }
+ ]
+}

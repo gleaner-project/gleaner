@@ -1,0 +1,58 @@
+{
+ "what": "Proving theorems of the case again from their Lean statement: a model writes a proof, Lean compiles it, the errors go back to the model, at most 4 attempts (rounds 1 and 2 Claude Haiku 5.5, rounds 3 and 4 Claude Sonnet 5.5). A: standalone theorems whose proof needs only the base library. B: standalone theorems whose proof uses content of the proof. 100 theorems each, drawn at random. Costs in US dollars, as reported by the model calls.",
+ "A": {
+  "statements": 100,
+  "solved": 75,
+  "solved_share_ci95": [
+   0.657,
+   0.825
+  ],
+  "solved_in_round": {
+   "1": 45,
+   "2": 12,
+   "3": 12,
+   "4": 6
+  },
+  "total_cost": 3.5433,
+  "mean": 0.0354,
+  "median": 0.0029,
+  "ci95_of_mean": [
+   0.0254,
+   0.0465
+  ],
+  "per_solved": 0.0472,
+  "mean_cost_of_solved": 0.0139,
+  "mean_cost_of_unsolved": 0.1,
+  "max": 0.2138
+ },
+ "B": {
+  "statements": 100,
+  "solved": 39,
+  "solved_share_ci95": [
+   0.3,
+   0.488
+  ],
+  "solved_in_round": {
+   "1": 15,
+   "2": 5,
+   "3": 12,
+   "4": 7
+  },
+  "total_cost": 6.588,
+  "mean": 0.0659,
+  "median": 0.0345,
+  "ci95_of_mean": [
+   0.052,
+   0.0803
+  ],
+  "per_solved": 0.1689,
+  "mean_cost_of_solved": 0.0298,
+  "mean_cost_of_unsolved": 0.089,
+  "max": 0.2204
+ },
+ "cost_per_line_of_a_proved_proof": {
+  "A": 0.0018,
+  "B": 0.0016,
+  "note": "cost of the proved theorems divided by the lines of their proofs"
+ }
+}

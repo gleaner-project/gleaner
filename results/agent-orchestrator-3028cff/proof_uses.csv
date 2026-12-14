@@ -1,0 +1,159 @@
+name,uses
+packages/cli/src/commands/dashboard:registerDashboard,packages/cli/src/commands/dashboard:looksLikeStaleBuild packages/cli/src/lib/dashboard-rebuild:findRunningDashboardPid packages/cli/src/lib/dashboard-rebuild:findProcessWebDir packages/cli/src/lib/dashboard-rebuild:waitForPortFree packages/cli/src/lib/dashboard-rebuild:cleanNextCache packages/cli/src/lib/web-dir:buildDashboardEnv packages/cli/src/lib/web-dir:findWebDir packages/core/src/config:loadConfig
+packages/cli/src/commands/init:findFreePort,packages/cli/src/lib/web-dir:isPortAvailable
+packages/cli/src/commands/init:detectDefaultBranch,packages/cli/src/lib/shell:git packages/cli/src/lib/shell:gh
+packages/cli/src/commands/init:detectEnvironment,packages/cli/src/commands/init:detectDefaultBranch packages/cli/src/lib/shell:execSilent packages/cli/src/lib/shell:git packages/cli/src/lib/shell:gh
+packages/cli/src/commands/init:registerInit,packages/cli/src/commands/init:findFreePort packages/cli/src/commands/init:prompt packages/cli/src/commands/init:detectEnvironment packages/cli/src/commands/init:handleAutoMode packages/cli/src/lib/shell:execSilent
+packages/cli/src/commands/init:handleAutoMode,packages/cli/src/commands/init:findFreePort packages/cli/src/commands/init:detectEnvironment packages/cli/src/lib/project-detection:detectProjectType packages/cli/src/lib/project-detection:generateRulesFromTemplates packages/cli/src/lib/project-detection:formatProjectTypeForDisplay
+packages/cli/src/commands/open:openInTerminal,packages/cli/src/lib/shell:exec
+packages/cli/src/commands/open:registerOpen,packages/cli/src/commands/open:openInTerminal packages/cli/src/lib/session-utils:matchesPrefix packages/cli/src/lib/shell:getTmuxSessions packages/core/src/config:loadConfig
+packages/cli/src/commands/review-check:checkPRReviews,packages/cli/src/lib/shell:gh
+packages/cli/src/commands/review-check:registerReviewCheck,packages/cli/src/commands/review-check:checkPRReviews packages/cli/src/lib/create-session-manager:getSessionManager packages/cli/src/lib/shell:exec packages/core/src/config:loadConfig
+packages/cli/src/commands/send:resolveSessionContext,packages/cli/src/lib/create-session-manager:getSessionManager packages/cli/src/lib/plugins:getAgentByName packages/core/src/config:loadConfig
+packages/cli/src/commands/send:registerSend,packages/cli/src/commands/send:resolveSessionContext packages/cli/src/commands/send:isActive packages/cli/src/commands/send:hasQueuedMessage packages/cli/src/commands/send:sleep packages/cli/src/lib/shell:exec packages/cli/src/lib/shell:tmux
+packages/cli/src/commands/session:registerSession,packages/cli/src/lib/create-session-manager:getSessionManager packages/cli/src/lib/format:formatAge packages/cli/src/lib/shell:git packages/cli/src/lib/shell:getTmuxActivity packages/core/src/config:loadConfig
+packages/cli/src/commands/spawn:spawnSession,packages/cli/src/lib/create-session-manager:getSessionManager packages/cli/src/lib/shell:exec
+packages/cli/src/commands/spawn:registerSpawn,packages/cli/src/commands/spawn:spawnSession packages/core/src/config:loadConfig
+packages/cli/src/commands/spawn:registerBatchSpawn,packages/cli/src/commands/spawn:spawnSession packages/cli/src/lib/create-session-manager:getSessionManager packages/cli/src/lib/format:banner packages/core/src/config:loadConfig
+packages/cli/src/commands/start:startDashboard,packages/cli/src/lib/web-dir:buildDashboardEnv
+packages/cli/src/commands/start:stopDashboard,packages/cli/src/lib/shell:exec
+packages/cli/src/commands/start:registerStart,packages/cli/src/commands/start:resolveProject packages/cli/src/commands/start:startDashboard packages/cli/src/lib/create-session-manager:getSessionManager packages/cli/src/lib/dashboard-rebuild:cleanNextCache packages/cli/src/lib/web-dir:findWebDir packages/core/src/config:loadConfig packages/core/src/orchestrator-prompt:generateOrchestratorPrompt
+packages/cli/src/commands/start:registerStop,packages/cli/src/commands/start:resolveProject packages/cli/src/commands/start:stopDashboard packages/cli/src/lib/create-session-manager:getSessionManager packages/core/src/config:loadConfig
+packages/cli/src/commands/status:gatherSessionInfo,packages/cli/src/lib/format:formatAge packages/cli/src/lib/shell:git packages/cli/src/lib/shell:getTmuxActivity
+packages/cli/src/commands/status:printTableHeader,packages/cli/src/lib/format:padCol
+packages/cli/src/commands/status:printSessionRow,packages/cli/src/lib/format:ciStatusIcon packages/cli/src/lib/format:reviewDecisionIcon packages/cli/src/lib/format:activityIcon packages/cli/src/lib/format:padCol
+packages/cli/src/commands/status:registerStatus,packages/cli/src/commands/status:gatherSessionInfo packages/cli/src/commands/status:printTableHeader packages/cli/src/commands/status:printSessionRow packages/cli/src/commands/status:showFallbackStatus packages/cli/src/lib/create-session-manager:getSessionManager packages/cli/src/lib/format:header packages/cli/src/lib/format:banner packages/cli/src/lib/plugins:getAgentByName packages/cli/src/lib/plugins:getSCM packages/core/src/config:loadConfig
+packages/cli/src/commands/status:showFallbackStatus,packages/cli/src/lib/format:banner packages/cli/src/lib/format:formatAge packages/cli/src/lib/plugins:getAgentByName packages/cli/src/lib/shell:getTmuxSessions packages/cli/src/lib/shell:getTmuxActivity
+packages/cli/src/lib/create-session-manager:getRegistry,packages/core/src/plugin-registry:createPluginRegistry
+packages/cli/src/lib/create-session-manager:getSessionManager,packages/cli/src/lib/create-session-manager:getRegistry packages/core/src/session-manager:createSessionManager
+packages/cli/src/lib/dashboard-rebuild:findRunningDashboardPid,packages/cli/src/lib/shell:execSilent
+packages/cli/src/lib/dashboard-rebuild:findProcessWebDir,packages/cli/src/lib/shell:execSilent
+packages/cli/src/lib/dashboard-rebuild:waitForPortFree,packages/cli/src/lib/dashboard-rebuild:findRunningDashboardPid
+packages/cli/src/lib/project-detection:generateRulesFromTemplates,packages/cli/src/lib/project-detection:generateTestCommands
+packages/cli/src/lib/session-utils:matchesPrefix,packages/cli/src/lib/session-utils:escapeRegex
+packages/cli/src/lib/session-utils:findProjectForSession,packages/cli/src/lib/session-utils:matchesPrefix
+packages/cli/src/lib/shell:execSilent,packages/cli/src/lib/shell:exec
+packages/cli/src/lib/shell:tmux,packages/cli/src/lib/shell:execSilent
+packages/cli/src/lib/shell:git,packages/cli/src/lib/shell:exec
+packages/cli/src/lib/shell:gh,packages/cli/src/lib/shell:execSilent
+packages/cli/src/lib/shell:getTmuxSessions,packages/cli/src/lib/shell:tmux
+packages/cli/src/lib/shell:getTmuxActivity,packages/cli/src/lib/shell:tmux
+packages/cli/src/lib/web-dir:findAvailablePortPair,packages/cli/src/lib/web-dir:isPortAvailable
+packages/cli/src/lib/web-dir:buildDashboardEnv,packages/cli/src/lib/web-dir:findAvailablePortPair
+packages/core/src/config:expandPaths,packages/core/src/config:expandHome
+packages/core/src/config:applyProjectDefaults,packages/core/src/paths:generateSessionPrefix
+packages/core/src/config:validateProjectUniqueness,packages/core/src/paths:generateSessionPrefix
+packages/core/src/config:findConfig,packages/core/src/config:findConfigFile
+packages/core/src/config:loadConfig,packages/core/src/config:findConfigFile packages/core/src/config:validateConfig
+packages/core/src/config:loadConfigWithPath,packages/core/src/config:findConfigFile packages/core/src/config:validateConfig
+packages/core/src/config:validateConfig,packages/core/src/config:expandPaths packages/core/src/config:applyProjectDefaults packages/core/src/config:validateProjectUniqueness packages/core/src/config:applyDefaultReactions
+packages/core/src/config:getDefaultConfig,packages/core/src/config:validateConfig
+packages/core/src/lifecycle-manager:createEvent,packages/core/src/lifecycle-manager:inferPriority
+packages/core/src/lifecycle-manager:createLifecycleManager,packages/core/src/lifecycle-manager:parseDuration packages/core/src/lifecycle-manager:inferPriority packages/core/src/lifecycle-manager:createEvent packages/core/src/lifecycle-manager:statusToEventType packages/core/src/lifecycle-manager:eventToReactionKey packages/core/src/metadata:updateMetadata packages/core/src/paths:getSessionsDir
+packages/core/src/metadata:metadataPath,packages/core/src/metadata:validateSessionId
+packages/core/src/metadata:readMetadata,packages/core/src/metadata:parseMetadataFile packages/core/src/metadata:metadataPath
+packages/core/src/metadata:readMetadataRaw,packages/core/src/metadata:parseMetadataFile packages/core/src/metadata:metadataPath
+packages/core/src/metadata:writeMetadata,packages/core/src/metadata:serializeMetadata packages/core/src/metadata:metadataPath
+packages/core/src/metadata:updateMetadata,packages/core/src/metadata:parseMetadataFile packages/core/src/metadata:serializeMetadata packages/core/src/metadata:metadataPath
+packages/core/src/metadata:deleteMetadata,packages/core/src/metadata:metadataPath
+packages/core/src/metadata:readArchivedMetadataRaw,packages/core/src/metadata:parseMetadataFile packages/core/src/metadata:validateSessionId
+packages/core/src/metadata:reserveSessionId,packages/core/src/metadata:metadataPath
+packages/core/src/paths:generateInstanceId,packages/core/src/paths:generateConfigHash packages/core/src/paths:generateProjectId
+packages/core/src/paths:getProjectBaseDir,packages/core/src/paths:generateInstanceId packages/core/src/paths:expandHome
+packages/core/src/paths:getSessionsDir,packages/core/src/paths:getProjectBaseDir
+packages/core/src/paths:getWorktreesDir,packages/core/src/paths:getProjectBaseDir
+packages/core/src/paths:getArchiveDir,packages/core/src/paths:getSessionsDir
+packages/core/src/paths:getOriginFilePath,packages/core/src/paths:getProjectBaseDir
+packages/core/src/paths:generateTmuxName,packages/core/src/paths:generateConfigHash
+packages/core/src/paths:validateAndStoreOrigin,packages/core/src/paths:getProjectBaseDir packages/core/src/paths:getOriginFilePath
+packages/core/src/plugin-registry:createPluginRegistry,packages/core/src/plugin-registry:makeKey packages/core/src/plugin-registry:extractPluginConfig
+packages/core/src/prompt-builder:buildPrompt,packages/core/src/prompt-builder:buildConfigLayer packages/core/src/prompt-builder:readUserRules
+packages/core/src/session-manager:getNextSessionNumber,packages/core/src/session-manager:escapeRegex
+packages/core/src/session-manager:metadataToSession,packages/core/src/session-manager:safeJsonParse packages/core/src/session-manager:validateStatus
+packages/core/src/session-manager:createSessionManager,packages/core/src/metadata:readMetadataRaw packages/core/src/metadata:writeMetadata packages/core/src/metadata:updateMetadata packages/core/src/metadata:deleteMetadata packages/core/src/metadata:readArchivedMetadataRaw packages/core/src/metadata:listMetadata packages/core/src/metadata:reserveSessionId packages/core/src/paths:generateConfigHash packages/core/src/paths:getProjectBaseDir packages/core/src/paths:getSessionsDir packages/core/src/paths:generateTmuxName packages/core/src/paths:validateAndStoreOrigin packages/core/src/prompt-builder:buildPrompt packages/core/src/session-manager:getNextSessionNumber packages/core/src/session-manager:safeJsonParse packages/core/src/session-manager:metadataToSession packages/core/src/types:isRestorable packages/core/src/types:isIssueNotFoundError
+packages/core/src/tmux:isTmuxAvailable,packages/core/src/tmux:tmux
+packages/core/src/tmux:listSessions,packages/core/src/tmux:tmux
+packages/core/src/tmux:hasSession,packages/core/src/tmux:tmux
+packages/core/src/tmux:newSession,packages/core/src/tmux:tmux packages/core/src/tmux:sendKeys
+packages/core/src/tmux:sendKeys,packages/core/src/tmux:tmux
+packages/core/src/tmux:capturePane,packages/core/src/tmux:tmux
+packages/core/src/tmux:killSession,packages/core/src/tmux:tmux
+packages/core/src/tmux:getPaneTTY,packages/core/src/tmux:tmux
+packages/core/src/types:isRestorable,packages/core/src/types:isTerminalSession
+packages/core/src/utils:readLastJsonlEntry,packages/core/src/utils:readLastLine
+packages/plugins/agent-aider/src/index:createAiderAgent,packages/core/src/utils:shellEscape packages/plugins/agent-aider/src/index:hasRecentCommits packages/plugins/agent-aider/src/index:getChatHistoryMtime
+packages/plugins/agent-aider/src/index:create,packages/plugins/agent-aider/src/index:createAiderAgent
+packages/plugins/agent-claude-code/src/index:createClaudeCodeAgent,packages/core/src/utils:shellEscape packages/core/src/utils:readLastJsonlEntry packages/plugins/agent-claude-code/src/index:toClaudeProjectPath packages/plugins/agent-claude-code/src/index:findLatestSessionFile packages/plugins/agent-claude-code/src/index:parseJsonlFileTail packages/plugins/agent-claude-code/src/index:extractSummary packages/plugins/agent-claude-code/src/index:extractCost packages/plugins/agent-claude-code/src/index:findClaudeProcess packages/plugins/agent-claude-code/src/index:classifyTerminalOutput packages/plugins/agent-claude-code/src/index:setupHookInWorkspace
+packages/plugins/agent-claude-code/src/index:create,packages/plugins/agent-claude-code/src/index:createClaudeCodeAgent
+packages/plugins/agent-codex/src/index:setupCodexWorkspace,packages/plugins/agent-codex/src/index:atomicWriteFile
+packages/plugins/agent-codex/src/index:createCodexAgent,packages/core/src/utils:shellEscape packages/plugins/agent-codex/src/index:setupCodexWorkspace
+packages/plugins/agent-codex/src/index:create,packages/plugins/agent-codex/src/index:createCodexAgent
+packages/plugins/agent-opencode/src/index:createOpenCodeAgent,packages/core/src/utils:shellEscape
+packages/plugins/agent-opencode/src/index:create,packages/plugins/agent-opencode/src/index:createOpenCodeAgent
+packages/plugins/notifier-composio/src/index:formatActionsText,packages/plugins/notifier-composio/src/index:formatNotifyText
+packages/plugins/notifier-composio/src/index:create,packages/plugins/notifier-composio/src/index:loadComposioSDK packages/plugins/notifier-composio/src/index:formatNotifyText packages/plugins/notifier-composio/src/index:formatActionsText packages/plugins/notifier-composio/src/index:buildToolArgs
+packages/plugins/notifier-desktop/src/index:sendNotification,packages/core/src/utils:escapeAppleScript
+packages/plugins/notifier-desktop/src/index:create,packages/plugins/notifier-desktop/src/index:shouldPlaySound packages/plugins/notifier-desktop/src/index:formatTitle packages/plugins/notifier-desktop/src/index:formatMessage packages/plugins/notifier-desktop/src/index:formatActionsMessage packages/plugins/notifier-desktop/src/index:sendNotification
+packages/plugins/notifier-slack/src/index:create,packages/core/src/utils:validateUrl packages/plugins/notifier-slack/src/index:buildBlocks packages/plugins/notifier-slack/src/index:postToWebhook
+packages/plugins/notifier-webhook/src/index:postWithRetry,packages/plugins/notifier-webhook/src/index:isRetryableStatus
+packages/plugins/notifier-webhook/src/index:create,packages/core/src/utils:validateUrl packages/plugins/notifier-webhook/src/index:postWithRetry packages/plugins/notifier-webhook/src/index:serializeEvent
+packages/plugins/runtime-process/src/index:create,packages/plugins/runtime-process/src/index:assertValidSessionId
+packages/plugins/runtime-tmux/src/index:create,packages/plugins/runtime-tmux/src/index:assertValidSessionId packages/plugins/runtime-tmux/src/index:tmux
+packages/plugins/scm-github/src/index:createGitHubSCM,packages/plugins/scm-github/src/index:gh packages/plugins/scm-github/src/index:repoFlag packages/plugins/scm-github/src/index:parseDate
+packages/plugins/scm-github/src/index:create,packages/plugins/scm-github/src/index:createGitHubSCM
+packages/plugins/terminal-iterm2/src/index:findAndSelectExistingTab,packages/core/src/utils:escapeAppleScript packages/plugins/terminal-iterm2/src/index:runAppleScript
+packages/plugins/terminal-iterm2/src/index:hasExistingTab,packages/core/src/utils:escapeAppleScript packages/plugins/terminal-iterm2/src/index:runAppleScript
+packages/plugins/terminal-iterm2/src/index:openNewTab,packages/core/src/utils:escapeAppleScript packages/plugins/terminal-iterm2/src/index:runAppleScript packages/plugins/terminal-iterm2/src/index:shellEscape
+packages/plugins/terminal-iterm2/src/index:create,packages/plugins/terminal-iterm2/src/index:findAndSelectExistingTab packages/plugins/terminal-iterm2/src/index:hasExistingTab packages/plugins/terminal-iterm2/src/index:openNewTab packages/plugins/terminal-iterm2/src/index:getSessionName packages/plugins/terminal-iterm2/src/index:isMacOS
+packages/plugins/tracker-github/src/index:createGitHubTracker,packages/plugins/tracker-github/src/index:gh packages/plugins/tracker-github/src/index:mapState
+packages/plugins/tracker-github/src/index:create,packages/plugins/tracker-github/src/index:createGitHubTracker
+packages/plugins/tracker-linear/src/index:createDirectTransport,packages/plugins/tracker-linear/src/index:getApiKey
+packages/plugins/tracker-linear/src/index:createLinearTracker,packages/plugins/tracker-linear/src/index:mapLinearState
+packages/plugins/tracker-linear/src/index:create,packages/plugins/tracker-linear/src/index:createDirectTransport packages/plugins/tracker-linear/src/index:createComposioTransport packages/plugins/tracker-linear/src/index:createLinearTracker
+packages/plugins/workspace-clone/src/index:create,packages/plugins/workspace-clone/src/index:git packages/plugins/workspace-clone/src/index:assertSafePathSegment packages/plugins/workspace-clone/src/index:expandPath
+packages/plugins/workspace-worktree/src/index:create,packages/plugins/workspace-worktree/src/index:git packages/plugins/workspace-worktree/src/index:assertSafePathSegment packages/plugins/workspace-worktree/src/index:expandPath
+packages/web/e2e/lib/browser:captureScreenshots,packages/web/e2e/lib/browser:pathToName
+packages/web/e2e/lib/server:waitForServer,packages/web/e2e/lib/server:probePort
+packages/web/e2e/lib/server:ensureServer,packages/web/e2e/lib/server:probePort packages/web/e2e/lib/server:waitForServer
+packages/web/e2e/screenshot:main,packages/web/e2e/lib/browser:captureScreenshots packages/web/e2e/lib/server:ensureServer packages/web/e2e/screenshot:parseArgs
+packages/web/server/direct-terminal-ws:createDirectTerminalServer,packages/web/server/tmux-utils:validateSessionId packages/web/server/tmux-utils:findTmux packages/web/server/tmux-utils:resolveTmuxSession
+packages/web/src/app/api/events/route:GET,packages/web/src/lib/serialize:sessionToDashboard packages/web/src/lib/services:getServices packages/web/src/lib/types:getAttentionLevel
+packages/web/src/app/api/prs/[id]/merge/route:POST,packages/web/src/lib/services:getServices packages/web/src/lib/services:getSCM
+packages/web/src/app/api/sessions/[id]/kill/route:POST,packages/web/src/lib/services:getServices packages/web/src/lib/validation:validateIdentifier
+packages/web/src/app/api/sessions/[id]/message/route:POST,packages/web/src/lib/services:getServices packages/web/src/lib/validation:validateString packages/web/src/lib/validation:validateIdentifier packages/web/src/lib/validation:stripControlChars
+packages/web/src/app/api/sessions/[id]/restore/route:POST,packages/web/src/lib/serialize:sessionToDashboard packages/web/src/lib/services:getServices packages/web/src/lib/validation:validateIdentifier
+packages/web/src/app/api/sessions/[id]/route:GET,packages/web/src/lib/serialize:resolveProject packages/web/src/lib/serialize:sessionToDashboard packages/web/src/lib/serialize:enrichSessionPR packages/web/src/lib/serialize:enrichSessionsMetadata packages/web/src/lib/services:getServices packages/web/src/lib/services:getSCM
+packages/web/src/app/api/sessions/[id]/send/route:POST,packages/web/src/lib/services:getServices packages/web/src/lib/validation:validateString packages/web/src/lib/validation:validateIdentifier packages/web/src/lib/validation:stripControlChars
+packages/web/src/app/api/sessions/route:GET,packages/web/src/lib/serialize:resolveProject packages/web/src/lib/serialize:sessionToDashboard packages/web/src/lib/serialize:enrichSessionPR packages/web/src/lib/serialize:enrichSessionsMetadata packages/web/src/lib/serialize:computeStats packages/web/src/lib/services:getServices packages/web/src/lib/services:getSCM
+packages/web/src/app/api/spawn/route:POST,packages/web/src/lib/serialize:sessionToDashboard packages/web/src/lib/services:getServices packages/web/src/lib/validation:validateIdentifier
+packages/web/src/app/dev/terminal-test/page:TerminalTestPageContent,packages/web/src/components/DirectTerminal:DirectTerminal packages/web/src/components/Terminal:Terminal
+packages/web/src/app/dev/terminal-test/page:TerminalTestPage,packages/web/src/app/dev/terminal-test/page:TerminalTestPageContent
+packages/web/src/app/icon:Icon,packages/web/src/app/icon:stringToHue
+packages/web/src/app/page:Home,packages/web/src/components/Dashboard:Dashboard packages/web/src/lib/cache:prCacheKey packages/web/src/lib/serialize:resolveProject packages/web/src/lib/serialize:sessionToDashboard packages/web/src/lib/serialize:enrichSessionPR packages/web/src/lib/serialize:enrichSessionsMetadata packages/web/src/lib/serialize:computeStats packages/web/src/lib/services:getServices packages/web/src/lib/services:getSCM
+packages/web/src/app/sessions/[id]/page:buildSessionTitle,packages/web/src/app/sessions/[id]/page:truncate
+packages/web/src/app/sessions/[id]/page:SessionPage,packages/web/src/app/sessions/[id]/page:buildSessionTitle packages/web/src/components/SessionDetail:SessionDetail packages/web/src/lib/types:getAttentionLevel
+packages/web/src/app/test-direct/page:TestDirectPageContent,packages/web/src/components/DirectTerminal:DirectTerminal
+packages/web/src/app/test-direct/page:TestDirectPage,packages/web/src/app/test-direct/page:TestDirectPageContent
+packages/web/src/components/ActivityDot:ActivityDot,packages/web/src/lib/cn:cn
+packages/web/src/components/AttentionZone:AttentionZone,packages/web/src/components/SessionCard:SessionCard
+packages/web/src/components/Dashboard:Dashboard,packages/web/src/components/AttentionZone:AttentionZone packages/web/src/components/Dashboard:StatusLine packages/web/src/components/Dashboard:mergeScore packages/web/src/components/DynamicFavicon:DynamicFavicon packages/web/src/components/PRStatus:PRTableRow packages/web/src/lib/types:isPRRateLimited packages/web/src/lib/types:getAttentionLevel
+packages/web/src/components/DirectTerminal:DirectTerminal,packages/web/src/lib/cn:cn
+packages/web/src/components/DynamicFavicon:computeHealth,packages/web/src/lib/types:getAttentionLevel
+packages/web/src/components/DynamicFavicon:DynamicFavicon,packages/web/src/components/DynamicFavicon:computeHealth packages/web/src/components/DynamicFavicon:generateFaviconSvg
+packages/web/src/components/PRStatus:PRStatus,packages/web/src/components/CIBadge:CIBadge packages/web/src/components/PRStatus:getSizeLabel packages/web/src/lib/types:isPRRateLimited
+packages/web/src/components/PRStatus:PRTableRow,packages/web/src/components/CIBadge:CIBadge packages/web/src/components/PRStatus:getSizeLabel packages/web/src/lib/types:isPRRateLimited
+packages/web/src/components/SessionCard:SessionCard,packages/web/src/components/ActivityDot:ActivityDot packages/web/src/components/CIBadge:CICheckList packages/web/src/components/PRStatus:PRStatus packages/web/src/components/SessionCard:DetailSection packages/web/src/components/SessionCard:getAlerts packages/web/src/lib/cn:cn packages/web/src/lib/format:getSessionTitle packages/web/src/lib/types:isPRRateLimited packages/web/src/lib/types:getAttentionLevel
+packages/web/src/components/SessionCard:getAlerts,packages/web/src/lib/types:isPRRateLimited
+packages/web/src/components/SessionDetail:askAgentToFix,packages/web/src/components/SessionDetail:cleanBugbotComment
+packages/web/src/components/SessionDetail:SessionDetail,packages/web/src/components/ActivityDot:ActivityDot packages/web/src/components/DirectTerminal:DirectTerminal packages/web/src/components/SessionDetail:buildGitHubBranchUrl packages/web/src/components/SessionDetail:buildGitHubRepoUrl packages/web/src/components/SessionDetail:OrchestratorStatusStrip packages/web/src/components/SessionDetail:ClientTimestamps packages/web/src/components/SessionDetail:PRCard
+packages/web/src/components/SessionDetail:ClientTimestamps,packages/web/src/components/SessionDetail:humanizeStatus packages/web/src/components/SessionDetail:relativeTime
+packages/web/src/components/SessionDetail:PRCard,packages/web/src/components/CIBadge:CICheckList packages/web/src/components/SessionDetail:cleanBugbotComment packages/web/src/components/SessionDetail:askAgentToFix packages/web/src/components/SessionDetail:IssuesList packages/web/src/lib/cn:cn
+packages/web/src/components/Terminal:Terminal,packages/web/src/lib/cn:cn
+packages/web/src/lib/format:getSessionTitle,packages/web/src/lib/format:humanizeBranch
+packages/web/src/lib/serialize:sessionToDashboard,packages/web/src/lib/serialize:basicPRToDashboard
+packages/web/src/lib/serialize:enrichSessionPR,packages/web/src/lib/cache:prCacheKey
+packages/web/src/lib/serialize:enrichSessionsMetadata,packages/web/src/lib/serialize:resolveProject packages/web/src/lib/serialize:enrichSessionIssue packages/web/src/lib/serialize:enrichSessionAgentSummary packages/web/src/lib/serialize:enrichSessionIssueTitle
+packages/web/src/lib/services:getServices,packages/web/src/lib/services:initServices
+packages/web/src/lib/services:initServices,packages/core/src/config:loadConfig packages/core/src/plugin-registry:createPluginRegistry packages/core/src/session-manager:createSessionManager
+packages/web/src/lib/types:getAttentionLevel,packages/web/src/lib/types:isPRRateLimited
+packages/web/src/lib/validation:validateIdentifier,packages/web/src/lib/validation:validateString

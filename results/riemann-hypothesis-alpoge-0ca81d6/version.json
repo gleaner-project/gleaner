@@ -1,0 +1,18 @@
+{
+ "artifact": "rh-alpoge-0ca81d6",
+ "repository": "https://github.com/leanprover-community/riemann-hypothesis (branch alpoge)",
+ "commit": "0ca81d6329f57a9987329221c974350bdc370e4d",
+ "version_kind": "consolidated",
+ "toolchain": "Lean v4.37.0-rc1",
+ "base_library": "Mathlib",
+ "base_commit": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+ "main_results": [
+  "riemannHypothesis",
+  "riemannZeta_eq_zero_re",
+  "LFunction_ne_zero_of_half_lt_re",
+  "LFunction_eq_zero_re",
+  "LFunction_eq_zero_re_of_isPrimitive"
+ ],
+ "licence": "none",
+ "sources": []
+}

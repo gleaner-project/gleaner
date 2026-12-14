@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Fixed points",
+   "need": "Brouwer fixed-point theorem: Every continuous function from a nonempty compact convex subset of Euclidean space to itself has at least one fixed point.",
+   "source": "Border, Fixed Point Theorems with Applications to Economics and Game Theory"
+  },
+  {
+   "id": "A2",
+   "area": "Fixed points",
+   "need": "Kakutani fixed-point theorem: Every upper hemicontinuous correspondence from a nonempty compact convex subset of Euclidean space to itself with nonempty closed convex values has at least one fixed point.",
+   "source": "Border, Fixed Point Theorems with Applications to Economics and Game Theory"
+  },
+  {
+   "id": "A3",
+   "area": "Fixed points",
+   "need": "Banach fixed-point theorem: Every contraction mapping on a nonempty complete metric space has a unique fixed point.",
+   "source": "Stokey and Lucas, Recursive Methods in Economic Dynamics"
+  },
+  {
+   "id": "A4",
+   "area": "Fixed points",
+   "need": "Tarski fixed-point theorem: Every order-preserving function on a nonempty complete lattice has a nonempty complete lattice of fixed points, and in particular a least and a greatest fixed point.",
+   "source": "Topkis, Supermodularity and Complementarity"
+  },
+  {
+   "id": "A5",
+   "area": "Fixed points",
+   "need": "Berge maximum theorem: If a continuous real-valued function is maximized over a compact-valued continuous correspondence, then the maximum value function is continuous and the argmax correspondence is upper hemicontinuous and compact-valued.",
+   "source": "Berge, Topological Spaces"
+  },
+  {
+   "id": "B1",
+   "area": "Equilibrium existence",
+   "need": "Nash's theorem: Every finite normal-form game has at least one mixed-strategy Nash equilibrium.",
+   "source": "Nash, Non-Cooperative Games"
+  },
+  {
+   "id": "B2",
+   "area": "Equilibrium existence",
+   "need": "Glicksberg's theorem: Every normal-form game with nonempty compact convex strategy spaces in a locally convex Hausdorff space and continuous quasi-concave payoff functions has a pure-strategy Nash equilibrium.",
+   "source": "Glicksberg, A Further Generalization of the Kakutani Fixed Point Theorem"
+  },
+  {
+   "id": "B3",
+   "area": "Equilibrium existence",
+   "need": "Arrow-Debreu equilibrium existence: In a private ownership economy where consumers have continuous, strictly convex, locally nonsatiated preferences and positive endowments, and production sets are closed and convex with no free lunch, a Walrasian equilibrium exists.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory"
+  },
+  {
+   "id": "B4",
+   "area": "Equilibrium existence",
+   "need": "Debreu-Mantel-Sonnenschein theorem: For any continuous function on the interior of the price simplex that is homogeneous of degree zero, satisfies Walras's law, and is bounded below, and any compact subset of the interior, there exists an exchange economy with at least as many consumers as goods whose aggregate excess demand equals that function on the compact subset.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory"
+  },
+  {
+   "id": "B5",
+   "area": "Equilibrium existence",
+   "need": "Gale-Shapley stable matching theorem: In every two-sided one-to-one matching market with strict preferences, the set of stable matchings is nonempty.",
+   "source": "Gale and Shapley, College Admissions and the Stability of Marriage"
+  },
+  {
+   "id": "C1",
+   "area": "Convexity and separation",
+   "need": "Hyperplane separation theorem: Two disjoint nonempty convex subsets of Euclidean space can be separated by a hyperplane; if one is compact and the other is closed, they can be strictly separated.",
+   "source": "Rockafellar, Convex Analysis"
+  },
+  {
+   "id": "C2",
+   "area": "Convexity and separation",
+   "need": "Farkas' lemma: For a real matrix A and vector b, either there exists a nonnegative vector x such that Ax = b, or there exists a vector y such that y^T A >= 0 and y^T b < 0, but not both.",
+   "source": "Rockafellar, Convex Analysis"
+  },
+  {
+   "id": "C3",
+   "area": "Convexity and separation",
+   "need": "Karush-Kuhn-Tucker theorem: If a differentiable objective function and differentiable inequality constraints satisfy a constraint qualification at a local maximum, then there exist nonnegative multipliers satisfying complementary slackness and stationarity of the Lagrangian; if the objective is concave and the constraints are convex, these conditions are sufficient for a global maximum.",
+   "source": "Boyd and Vandenberghe, Convex Optimization"
+  },
+  {
+   "id": "C4",
+   "area": "Convexity and separation",
+   "need": "Envelope theorem: For a parameterized optimization problem where the objective and constraints are continuously differentiable and the value function is differentiable at a parameter value, the derivative of the value function equals the partial derivative of the Lagrangian with respect to the parameter evaluated at the optimal solution.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory"
+  },
+  {
+   "id": "C5",
+   "area": "Convexity and separation",
+   "need": "First and Second Welfare Theorems: Every Walrasian equilibrium allocation in an economy with locally nonsatiated preferences is Pareto efficient; conversely, any Pareto efficient allocation in an economy with convex preferences and convex production sets can be supported as a Walrasian equilibrium with transfers.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory"
+  },
+  {
+   "id": "D1",
+   "area": "Social choice",
+   "need": "Arrow's impossibility theorem: With at least three alternatives and finitely many voters, any social welfare function that satisfies unrestricted domain, weak Pareto, and independence of irrelevant alternatives must be a dictatorship.",
+   "source": "Arrow, Social Choice and Individual Values"
+  },
+  {
+   "id": "D2",
+   "area": "Social choice",
+   "need": "Gibbard-Satterthwaite theorem: With at least three alternatives and finitely many voters, any onto, strategy-proof social choice function with unrestricted domain must be dictatorial.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory"
+  },
+  {
+   "id": "D3",
+   "area": "Social choice",
+   "need": "May's theorem: With two alternatives and an odd number of voters, majority rule is the unique social welfare function satisfying anonymity, neutrality, and positive responsiveness.",
+   "source": "May, A Set of Independent Necessary and Sufficient Conditions for Simple Majority Decision"
+  },
+  {
+   "id": "D4",
+   "area": "Social choice",
+   "need": "Median voter theorem: If voter preferences over a one-dimensional policy space are single-peaked and the number of voters is odd, then the median of the voters' ideal points is the unique Condorcet winner.",
+   "source": "Black, On the Rationale of Group Decision-making"
+  },
+  {
+   "id": "D5",
+   "area": "Social choice",
+   "need": "Sen's theorem: There is no social decision function satisfying unrestricted domain, weak Pareto, and minimal liberalism.",
+   "source": "Sen, The Impossibility of a Paretian Liberal"
+  },
+  {
+   "id": "E1",
+   "area": "Mechanism design",
+   "need": "Revelation principle: Any social choice function that can be implemented in dominant strategies or Bayesian Nash equilibrium by some mechanism can also be truthfully implemented in dominant strategies or Bayesian Nash equilibrium by a direct revelation mechanism.",
+   "source": "Myerson, Incentive Compatibility and the Bargaining Problem"
+  },
+  {
+   "id": "E2",
+   "area": "Mechanism design",
+   "need": "Revenue equivalence theorem: In any symmetric independent private values auction where bidders are risk-neutral and the lowest type's expected payoff is zero, any two mechanisms that allocate the good to the same bidder in equilibrium yield the same expected revenue to the seller.",
+   "source": "Myerson, Optimal Auction Design"
+  },
+  {
+   "id": "E3",
+   "area": "Mechanism design",
+   "need": "Vickrey-Clarke-Groves theorem: In a quasilinear environment, any mechanism that chooses an efficient allocation and charges each agent the externality their participation imposes on other agents is dominant-strategy incentive compatible.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory"
+  },
+  {
+   "id": "E4",
+   "area": "Mechanism design",
+   "need": "Myerson-Satterthwaite theorem: In a bilateral trade setting with independent private values and overlapping supports, no mechanism can be simultaneously Bayesian incentive compatible, individually rational, ex-post efficient, and budget balanced.",
+   "source": "Myerson and Satterthwaite, Efficient Mechanisms for Bilateral Trading"
+  },
+  {
+   "id": "E5",
+   "area": "Mechanism design",
+   "need": "Holmstrom's theorem: In a moral hazard team problem with differentiable production and effort costs, there is no sharing rule that is simultaneously budget balanced and induces an efficient Nash equilibrium effort profile.",
+   "source": "Holmstrom, Moral Hazard in Teams"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

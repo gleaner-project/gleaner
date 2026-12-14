@@ -1,0 +1,88 @@
+{
+ "entries": 536,
+ "theorems": 300,
+ "definitions": 236,
+ "definitions_that_are_instances": 0,
+ "names_declared_more_than_once": 0,
+ "edges": 1242,
+ "theorems_standalone": 155,
+ "theorem_statement_carry": {
+  "<=0": 0.5167,
+  "<=1": 0.6567,
+  "<=2": 0.6833,
+  "<=3": 0.69,
+  "<=5": 0.72,
+  "<=10": 0.8467,
+  "<=20": 0.9467,
+  "<=30": 0.9933
+ },
+ "theorem_proof_carry": {
+  "<=0": 0.2033,
+  "<=1": 0.3633,
+  "<=3": 0.4667,
+  "<=5": 0.5733,
+  "<=10": 0.6967,
+  "<=20": 0.7967,
+  "<=50": 0.91,
+  "<=100": 0.9233,
+  "<=500": 1.0,
+  "<=3000": 1.0
+ },
+ "standalone_theorem_proof_carry": {
+  "<=0": 0.3935,
+  "<=1": 0.5871,
+  "<=3": 0.6839,
+  "<=5": 0.7806,
+  "<=10": 0.8194,
+  "<=100": 0.8839
+ },
+ "definitions_bringing_nothing": 155,
+ "definition_statement_carry": {
+  "<=0": 0.6568,
+  "<=3": 0.8432,
+  "<=10": 0.9322
+ },
+ "statement_sets_not_enumerated": 0,
+ "proof_sets_not_enumerated": 0,
+ "theorems_needing_only_base_definitions": 49,
+ "theorem_proof_uses": {
+  "<=0": 0.4733,
+  "<=3": 0.8967,
+  "<=10": 0.9967
+ },
+ "concepts": 117,
+ "concepts_built_from_base_library": 68,
+ "concepts_with_100_or_more_dependents": 0,
+ "entries_covered_by_most_needed_concepts": {
+  "100": 220,
+  "1000": 224,
+  "5000": 224,
+  "20000": 224
+ },
+ "standalone_theorem_splits": {
+  "larger | 30 lines or more": 21,
+  "empty | 10 to 29 lines": 19,
+  "1 to 10 | at most 9 lines": 35,
+  "empty | at most 9 lines": 38,
+  "1 to 10 | 30 lines or more": 11,
+  "1 to 10 | 10 to 29 lines": 20,
+  "larger | 10 to 29 lines": 6,
+  "empty | 30 lines or more": 4,
+  "larger | at most 9 lines": 1
+ },
+ "groups": 122,
+ "entries_in_groups": 224,
+ "groups_with_2_or_more": 40,
+ "groups_with_5_or_more": 6,
+ "entries_in_groups_with_5_or_more": 54,
+ "largest_group": 12,
+ "used_by_main": 0,
+ "theorems_not_used_by_main": 300,
+ "standalone_theorems_not_used_by_main": 155,
+ "seconds": 0,
+ "theorem_proof_carry_lines": {
+  "p50": 28,
+  "p75": 199,
+  "p90": 876
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "field": "numerical-analysis",
+ "name": "Numerical analysis and scientific computing",
+ "arxiv": [
+  "math.NA",
+  "cs.NA"
+ ],
+ "scope": "Approximation, interpolation and quadrature, numerical linear algebra, error bounds, discretisation of differential equations.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 21,
+  "reword": 4,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Approximation and interpolation",
+   "need": "Every continuous real-valued function on a closed bounded interval [a, b] can be uniformly approximated to any desired accuracy by a polynomial.",
+   "source": "Trefethen, Approximation Theory and Approximation Practice",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Approximation and interpolation",
+   "need": "If f is (n+1)-times continuously differentiable on [a, b] and p is the unique polynomial of degree at most n interpolating f at n+1 distinct nodes x_0, ..., x_n in [a, b], then for every x in [a, b] there exists xi in (a, b) such that f(x) - p(x) = (f^(n+1)(xi) / (n+1)!) * prod_{i=0}^n (x - x_i).",
+   "source": "Süli and Mayers, An Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Approximation and interpolation",
+   "need": "Chebyshev equioscillation: p of degree at most n is best uniform approximation to continuous f iff f-p attains its max modulus with alternating signs at n+2 ordered points.",
+   "source": "Trefethen, Approximation Theory and Approximation Practice",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Equality as stated fails when the error is zero; the condition should be on the maximum modulus ||f-p||, and f need not be strictly better.",
+    "before": "A polynomial p of degree at most n is the best uniform approximation on [a, b] to a continuous function f if and only if there exist n+2 points a <= x_0 < x_1 < ... < x_{n+1} <= b such that f(x_i) - p(x_i) = (-1)^i * sigma * ||f - p||_inf for all i = 0, ..., n+1, where sigma is +1 or -1."
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Approximation and interpolation",
+   "need": "If p_n is the degree-n polynomial interpolant of a continuous function f on [a, b] and p_n^* is the best uniform polynomial approximation of degree n, then ||f - p_n||_inf <= (1 + Lambda_n) * ||f - p_n^*||_inf, where Lambda_n is the Lebesgue constant of the interpolation nodes.",
+   "source": "Trefethen, Approximation Theory and Approximation Practice",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Approximation and interpolation",
+   "need": "If V is a closed subspace of a Hilbert space H and f is in H, then there exists a unique v in V minimizing ||f - v||, and it is characterized by the orthogonality condition that f - v is orthogonal to every element of V.",
+   "source": "Süli and Mayers, An Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Numerical integration",
+   "need": "If L is a linear functional of the suitable form (e.g. built from point evaluations and integrals) vanishing on polynomials of degree at most k, then for f in C^(k+1)[a,b], L(f) = integral f^(k+1)(t) K(t) dt with K(t) = (1/k!) L_x((x-t)_+^k).",
+   "source": "Süli and Mayers, An Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs L to commute with the integral in Taylor's formula; arbitrary linear functionals fail.",
+    "before": "If L is a linear functional on C^(k+1)[a, b] that vanishes on all polynomials of degree at most k, then for every f in C^(k+1)[a, b], L(f) = integral_a^b f^(k+1)(t) K(t) dt, where K(t) = (1/k!) L_x((x - t)_+^k) is the Peano kernel."
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Numerical integration",
+   "need": "An n-point Gaussian quadrature rule with respect to a positive weight function w on [a, b], using the roots of the degree-n orthogonal polynomial for w as nodes, integrates all polynomials of degree at most 2n - 1 exactly.",
+   "source": "Süli and Mayers, An Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Numerical integration",
+   "need": "All weights of an n-point Gaussian quadrature rule with respect to a positive weight function on [a, b] are strictly positive, and their sum equals the integral of the weight function over [a, b].",
+   "source": "Süli and Mayers, An Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Numerical integration",
+   "need": "If f is twice continuously differentiable on [a, b], then the error of the composite trapezoidal rule with m equal subintervals of length h = (b - a)/m is -((b - a)/12) * h^2 * f''(xi) for some xi in (a, b).",
+   "source": "Süli and Mayers, An Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Numerical integration",
+   "need": "If f is (2m+2)-times continuously differentiable on [a, b] and h = (b - a)/n, then the difference between the composite trapezoidal rule and the integral of f over [a, b] equals a sum of even-order derivative differences at a and b weighted by Bernoulli numbers and powers of h, plus a remainder proportional to h^(2m+2) * f^(2m+2)(xi).",
+   "source": "Stoer and Bulirsch, Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Numerical linear algebra",
+   "need": "Every m-by-n real or complex matrix A can be factored as A = U * Sigma * V^*, where U is m-by-m unitary, V is n-by-n unitary, and Sigma is m-by-n diagonal with non-negative real entries in non-increasing order.",
+   "source": "Trefethen and Bau, Numerical Linear Algebra",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Numerical linear algebra",
+   "need": "For any matrix A with rank at least k, truncated SVD A_k is a best rank-k approximation in spectral and Frobenius norms (Eckart-Young-Mirsky); the spectral error is sigma_{k+1}, the Frobenius error is sqrt(sum_{j>k} sigma_j^2).",
+   "source": "Trefethen and Bau, Numerical Linear Algebra",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Best approximation need not be unique; the statement is acceptable but should say 'a best' and give the Frobenius error.",
+    "before": "For any matrix A of rank at least k, the best rank-k approximation to A in both the spectral norm and the Frobenius norm is given by truncating its singular value decomposition to the k largest singular values, with error equal to sigma_{k+1} in the spectral norm."
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Numerical linear algebra",
+   "need": "If A is a diagonalizable n-by-n matrix with A = V * D * V^(-1) and E is an n-by-n perturbation matrix, then every eigenvalue mu of A + E satisfies min_{lambda in spec(A)} |mu - lambda| <= kappa_p(V) * ||E||_p, where kappa_p(V) = ||V||_p * ||V^(-1)||_p is the condition number of V.",
+   "source": "Golub and Van Loan, Matrix Computations",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Numerical linear algebra",
+   "need": "If A is an invertible n-by-n matrix, A * x = b, and (A + dA) * (x + dx) = b + db with ||A^(-1)|| * ||dA|| < 1, then ||dx|| / ||x|| <= (kappa(A) / (1 - kappa(A) * ||dA|| / ||A||)) * (||dA|| / ||A|| + ||db|| / ||b||).",
+   "source": "Golub and Van Loan, Matrix Computations",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Numerical linear algebra",
+   "need": "Every eigenvalue of an n-by-n complex matrix A lies within at least one Gershgorin disc D(a_ii, R_i) in the complex plane, where R_i = sum_{j != i} |a_ij|; moreover, if a union of k discs is disjoint from the remaining n - k discs, it contains exactly k eigenvalues counted with algebraic multiplicity.",
+   "source": "Golub and Van Loan, Matrix Computations",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Iterative methods and nonlinear equations",
+   "need": "If T is a contraction mapping on a non-empty complete metric space X, meaning d(T(x), T(y)) <= q * d(x, y) for some q < 1 and all x, y in X, then T has a unique fixed point x^* in X, and the iteration x_{k+1} = T(x_k) converges to x^* for any starting point x_0 in X.",
+   "source": "Süli and Mayers, An Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Iterative methods and nonlinear equations",
+   "need": "If f is twice continuously differentiable in a neighborhood of a simple root x^* (so f(x^*) = 0 and f'(x^*) != 0), then there exists a neighborhood of x^* such that for any initial guess x_0 in that neighborhood, Newton's method converges quadratically to x^*.",
+   "source": "Süli and Mayers, An Introduction to Numerical Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Iterative methods and nonlinear equations",
+   "need": "If A is an n-by-n symmetric positive definite matrix with condition number kappa, then the k-th iterate x_k of the conjugate gradient method for A * x = b satisfies ||x_k - x^*||_A <= 2 * ((sqrt(kappa) - 1) / (sqrt(kappa) + 1))^k * ||x_0 - x^*||_A.",
+   "source": "Trefethen and Bau, Numerical Linear Algebra",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Iterative methods and nonlinear equations",
+   "need": "For an invertible n-by-n matrix A and right-hand side b, the k-th iterate x_k of GMRES minimizes the Euclidean norm of the residual ||b - A * x||_2 over all x in x_0 + K_k(A, r_0), where K_k(A, r_0) is the k-th Krylov subspace generated by A and r_0 = b - A * x_0.",
+   "source": "Trefethen and Bau, Numerical Linear Algebra",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Discretisation of differential equations",
+   "need": "Given a properly posed linear initial-value problem and a consistent finite-difference approximation, stability of the scheme is both necessary and sufficient for convergence as the mesh size tends to zero.",
+   "source": "Strikwerda, Finite Difference Schemes and Partial Differential Equations",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Discretisation of differential equations",
+   "need": "A linear multistep method for ordinary differential equations is convergent if and only if it is both consistent (order at least 1) and zero-stable (all roots of its first characteristic polynomial have modulus at most 1, with roots of modulus 1 being simple).",
+   "source": "Hairer, Nørsett, and Wanner, Solving Ordinary Differential Equations I",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Discretisation of differential equations",
+   "need": "An A-stable linear multistep method for ordinary differential equations cannot have order of accuracy greater than 2, and the trapezoidal rule has the smallest error constant among all A-stable second-order linear multistep methods.",
+   "source": "Hairer and Wanner, Solving Ordinary Differential Equations II",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Discretisation of differential equations",
+   "need": "Let V be a Hilbert space, a(u, v) a continuous coercive bilinear form on V with continuity constant M and coercivity constant alpha, and V_h a closed subspace of V; then the Galerkin solution u_h in V_h to a(u, v) = L(v) satisfies ||u - u_h||_V <= (M / alpha) * inf_{v_h in V_h} ||u - v_h||_V.",
+   "source": "Brenner and Scott, The Mathematical Theory of Finite Element Methods",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E5",
+   "area": "Discretisation of differential equations",
+   "need": "Courant-Friedrichs-Lewy: for an explicit scheme to be convergent, the numerical domain of dependence must contain the analytical domain of dependence (a necessary condition, not sufficient).",
+   "source": "Strikwerda, Finite Difference Schemes and Partial Differential Equations",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Statement is nearly right but should say necessary condition and hold for the mesh ratio fixed.",
+    "before": "For an explicit finite-difference scheme for a hyperbolic partial differential equation to be convergent, its numerical domain of dependence must contain the analytical domain of dependence of the PDE as the mesh size tends to zero."
+   }
+  },
+  {
+   "id": "E6",
+   "area": "Discretisation of differential equations",
+   "need": "If V is a Hilbert space, a(u, v) is a continuous coercive bilinear form on V, and L is a continuous linear functional on V, then there exists a unique u in V such that a(u, v) = L(v) for all v in V, and ||u||_V <= (1 / alpha) * ||L||_{V'}.",
+   "source": "Brenner and Scott, The Mathematical Theory of Finite Element Methods",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Floating-point error analysis",
+   "need": "Backward stability: the computed result is the exact result for slightly perturbed data; with unit roundoff u, fl(x op y) = (x op y)(1+delta), |delta| <= u.",
+   "source": "Higham, Accuracy and Stability of Numerical Algorithms",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "QR and least squares",
+   "need": "The least squares solution satisfies the normal equations A^*A x = A^*b; Householder QR computes it backward stably.",
+   "source": "Trefethen and Bau, Numerical Linear Algebra",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Fast Fourier transform",
+   "need": "The DFT of length n can be computed in O(n log n) operations by recursive splitting.",
+   "source": "Cooley and Tukey 1965",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Runge-Kutta convergence",
+   "need": "A one-step method with local error O(h^(p+1)) and Lipschitz increment function has global error O(h^p).",
+   "source": "Hairer, Norsett, Wanner, Solving ODEs I",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Lax equivalence for PDE",
+   "need": "Von Neumann analysis: a constant-coefficient scheme is stable in L2 iff the amplification factor satisfies |g(theta)| <= 1 + C*dt.",
+   "source": "Strikwerda, Finite Difference Schemes and PDEs",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

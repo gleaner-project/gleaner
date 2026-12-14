@@ -1,0 +1,443 @@
+[
+ {
+  "id": "n01",
+  "type": "number",
+  "question": "How many declarations (definitions and theorems) does the first release of the proof contain?",
+  "gold": 1062453,
+  "fact": "first_release.declarations"
+ },
+ {
+  "id": "n02",
+  "type": "number",
+  "question": "How many theorems does the first release of the proof contain?",
+  "gold": 825378,
+  "fact": "first_release.theorems"
+ },
+ {
+  "id": "n03",
+  "type": "number",
+  "question": "How many dependencies between declarations does the first release have?",
+  "gold": 15301601,
+  "fact": "first_release.dependencies"
+ },
+ {
+  "id": "n04",
+  "type": "number",
+  "question": "What percentage of the theorems of the first release are standalone, meaning that their statement needs only the base library?",
+  "gold": 13.5,
+  "fact": "standalone_theorem_share"
+ },
+ {
+  "id": "n05",
+  "type": "number",
+  "question": "What percentage of the theorems are standalone or need only concepts defined directly from the base library?",
+  "gold": 28.5,
+  "fact": "standalone_or_base_concepts_share"
+ },
+ {
+  "id": "n06",
+  "type": "number",
+  "question": "What percentage of the theorems have a statement set of at most 10 declarations?",
+  "gold": 56.4,
+  "fact": "statement_set_at_most_10_share"
+ },
+ {
+  "id": "n07",
+  "type": "number",
+  "question": "Among the standalone theorems of the first release, what percentage have an empty proof set?",
+  "gold": 69.5,
+  "fact": "standalone_proof_set_empty_share"
+ },
+ {
+  "id": "n08",
+  "type": "number",
+  "question": "For what percentage of the theorems does the proof cite at most 3 theorems of the proof directly?",
+  "gold": 80.7,
+  "fact": "proof_cites_at_most_3_share"
+ },
+ {
+  "id": "n09",
+  "type": "number",
+  "question": "How many concepts does the proof introduce?",
+  "gold": 128956,
+  "fact": "concepts"
+ },
+ {
+  "id": "n10",
+  "type": "number",
+  "question": "How many of the concepts are defined directly from the base library?",
+  "gold": 33636,
+  "fact": "concepts_built_from_base_library"
+ },
+ {
+  "id": "n11",
+  "type": "number",
+  "question": "How many concepts are needed by 100 or more declarations?",
+  "gold": 5672,
+  "fact": "concepts_needed_by_100_or_more"
+ },
+ {
+  "id": "n12",
+  "type": "number",
+  "question": "What percentage of the grouped declarations do the 1,000 most needed concepts cover?",
+  "gold": 57.5,
+  "fact": "top_1000_concepts_coverage_share"
+ },
+ {
+  "id": "n13",
+  "type": "number",
+  "question": "What percentage of the grouped declarations do the 5,000 most needed concepts cover?",
+  "gold": 74.6,
+  "fact": "top_5000_concepts_coverage_share"
+ },
+ {
+  "id": "n14",
+  "type": "number",
+  "question": "How many groups of declarations with the same statement set are there?",
+  "gold": 269917,
+  "fact": "groups"
+ },
+ {
+  "id": "n15",
+  "type": "number",
+  "question": "How many declarations belong to a group?",
+  "gold": 590270,
+  "fact": "grouped_declarations"
+ },
+ {
+  "id": "n16",
+  "type": "number",
+  "question": "For how many standalone theorems do both the statement and the reference proof need only the base library?",
+  "gold": 77301,
+  "fact": "standalone_theorems_with_base_only_proof"
+ },
+ {
+  "id": "n17",
+  "type": "number",
+  "question": "How many cards (standalone theorem statements of the consolidated version) does the catalogue hold?",
+  "gold": 81300,
+  "fact": "cards"
+ },
+ {
+  "id": "n18",
+  "type": "number",
+  "question": "How many cards carry at least one use tag of an applied field?",
+  "gold": 2160,
+  "fact": "cards_with_use_tag"
+ },
+ {
+  "id": "n19",
+  "type": "number",
+  "question": "How many theorem statements of the consolidated version did the compile check examine?",
+  "gold": 569589,
+  "fact": "consolidated.statements_checked"
+ },
+ {
+  "id": "n20",
+  "type": "number",
+  "question": "How many applied fields have a page of results?",
+  "gold": 30,
+  "fact": "fields"
+ },
+ {
+  "id": "n21",
+  "type": "number",
+  "question": "How many needs do the field profiles contain in total?",
+  "gold": 930,
+  "fact": "field_needs"
+ },
+ {
+  "id": "n22",
+  "type": "number",
+  "question": "For how many needs of the field profiles is there a matching theorem (full statement, special case or lemma) that both judging models accept?",
+  "gold": 536,
+  "fact": "field_needs_matched_share#numerator"
+ },
+ {
+  "id": "n23",
+  "type": "number",
+  "question": "How many needs of the cryptography profile are answered by a full statement or a special case?",
+  "gold": 34,
+  "fact": "field.cryptography.statement_level"
+ },
+ {
+  "id": "n24",
+  "type": "number",
+  "question": "For what percentage of plain-language queries is the target within the first ten results of the default search?",
+  "gold": 96,
+  "fact": "search.target_top_ten_share"
+ },
+ {
+  "id": "n25",
+  "type": "number",
+  "question": "What did it cost, in US dollars, to write the descriptions of the cards?",
+  "gold": 7.36,
+  "fact": "descriptions.cost_usd"
+ },
+ {
+  "id": "f26",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: The covolume of a sublattice equals the index of the sublattice times the covolume of the lattice.",
+  "gold": [
+   "covol_div_covol_eq_relIndex",
+   "covolume_div_covolume",
+   "covolume_eq_relIndex_mul",
+   "covolume_eq_relIndex_mul_of_haar",
+   "covolume_index"
+  ],
+  "need": "cryptography:L2"
+ },
+ {
+  "id": "f27",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: Hilbert-Schmidt spectral theorem: a compact self-adjoint operator has an orthonormal eigenbasis with eigenvalues tending to zero.",
+  "gold": [
+   "exists_eigenbasis_of_isometry",
+   "exists_hilbertBasis_eigenvectors",
+   "exists_hilbertBasis_eigenvectors_hasSum",
+   "exists_takagi_family",
+   "spectral_ne"
+  ],
+  "need": "quantum-mechanics:R3"
+ },
+ {
+  "id": "f28",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: If pi is an irreducible unitary representation of a group G on a complex Hilbert space H and T is a bounded linear operator on H commuting with pi(g) for all g in G, then T is a scalar multiple of the identity operator.",
+  "gold": [
+   "hilbert_schur",
+   "schur",
+   "schur_bounded",
+   "schur_scalar",
+   "schur_unitary_irreducible"
+  ],
+  "need": "quantum-mechanics:C1"
+ },
+ {
+  "id": "f29",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: Hadamard's inequality: the absolute value of the determinant of a matrix is at most the product of the Euclidean norms of its rows.",
+  "gold": [
+   "UpperTheory.V.KH.det_natAbs_le_prod_l1_norms",
+   "det_norm_le_prod_rows",
+   "hadamard_det_le",
+   "norm_det_le_prod_col",
+   "norm_det_le_prod_row",
+   "norm_det_le_prod_row_norms"
+  ],
+  "need": "cryptography:L3"
+ },
+ {
+  "id": "f30",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: Within a finite basis, the variational problem becomes the generalized eigenproblem HC = SCE, with S the overlap matrix.",
+  "gold": [
+   "simdiag",
+   "simultaneous_diagonalisation",
+   "simultaneous_normal_form_majorant"
+  ],
+  "need": "quantum-chemistry:R5"
+ },
+ {
+  "id": "f31",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: If Gamma is an irreducible complex representation of a finite group G and a linear operator A commutes with Gamma(g) for all g in G, then A is a scalar multiple of the identity operator.",
+  "gold": [
+   "scalar_of_commute",
+   "scalar_of_surj",
+   "schur",
+   "schur_scalar"
+  ],
+  "need": "quantum-chemistry:A4"
+ },
+ {
+  "id": "f32",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: Fermat's Little Theorem: If p is a prime number and a is an integer not divisible by p, then a^(p-1) = 1 (mod p).",
+  "gold": [
+   "fermat",
+   "main",
+   "pow_pred",
+   "unit_of_not_dvd"
+  ],
+  "need": "algorithms:D3"
+ },
+ {
+  "id": "f33",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: If a prime p divides the product ab of two integers a and b, then p divides a or p divides b.",
+  "gold": [
+   "exists_le_associated_of_dvd_prod_primes",
+   "not_dvd_mul'",
+   "prime_dvd_int_of_cast_eq_mul"
+  ],
+  "need": "computer-algebra:C2"
+ },
+ {
+  "id": "f34",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: Kronecker's first limit formula: for E(z,s)=sum' y^s/|mz+n|^{2s}, E(z,s)=pi/(s-1)+2pi(gamma-log2-log(sqrt(y)|eta(z)|^2))+O(s-1).",
+  "gold": [
+   "tendsto_realEisenstein_sub_pole"
+  ],
+  "need": "high-energy-theory:A1"
+ },
+ {
+  "id": "f35",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: Fourier-Motzkin elimination: the system has a solution iff the system obtained by keeping the inequalities not involving x and adding all positive combinations of each lower-bound/upper-bound pair has a solution.",
+  "gold": [
+   "basic",
+   "fm_scalar",
+   "fm_scalarR"
+  ],
+  "need": "formal-verification:D4"
+ },
+ {
+  "id": "f36",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: Chinese remainder theorem: If n_1, ..., n_k are pairwise coprime positive integers, then for any integers a_1, ..., a_k, the system of congruences x = a_i (mod n_i) for i = 1, ..., k has a unique solution modulo N = n_1 * ... * n_k.",
+  "gold": [
+   "chineseRemainder_fst_snd_eq_castHom",
+   "crt",
+   "crt_apply",
+   "exists_common",
+   "exists_unit_three",
+   "sc1",
+   "tm_surj",
+   "wDvdQS_crt"
+  ],
+  "need": "formal-verification:B1"
+ },
+ {
+  "id": "f37",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: The number pi(x) of primes less than or equal to x is asymptotic to x / ln(x) as x approaches infinity.",
+  "gold": [
+   "small_nat"
+  ],
+  "need": "computer-algebra:C7"
+ },
+ {
+  "id": "f38",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: Minkowski-Weyl: a subset of R^n is a polyhedron (finite intersection of closed half-spaces) iff it equals conv(finite set) + cone(finite set).",
+  "gold": [
+   "cone_orthant_fg"
+  ],
+  "need": "integer-programming:A7"
+ },
+ {
+  "id": "f39",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: For any square-integrable complex optical field u in L^2(R^2), the L^2 norm of u equals the L^2 norm of its 2D Fourier transform U, up to the normalization constant of the transform.",
+  "gold": [
+   "eLpNorm_fourier_schwartz",
+   "fourier_ae_eq",
+   "integral_inner_of_isometric",
+   "plancherel"
+  ],
+  "need": "optics:A2"
+ },
+ {
+  "id": "f40",
+  "type": "find_theorem",
+  "question": "Does the catalogue contain a theorem that states the following fact or a special case of it? If so, give the Lean name of one such theorem. Fact: E[sum X_i] = sum E[X_i] for any random variables, with no independence required; used with indicator variables.",
+  "gold": [
+   "int_list",
+   "integral_listSum",
+   "integral_map_sum",
+   "integral_tsum_dom"
+  ],
+  "need": "algorithms:R1"
+ },
+ {
+  "id": "c41",
+  "type": "card_location",
+  "question": "In which file and at which line of the consolidated version is the theorem `_root_.GlobalTheory.T.exists_orthogonalProjection_posDef_sesquilinear_finiteDim` declared?",
+  "gold": {
+   "file": "KTypeProjectionOfKFinite.lean",
+   "line": 163
+  }
+ },
+ {
+  "id": "c42",
+  "type": "card_location",
+  "question": "In which file and at which line of the consolidated version is the theorem `exists_hilbertBasis_eigenvectors_hasSum` declared?",
+  "gold": {
+   "file": "CompactSelfAdjoint.lean",
+   "line": 157
+  }
+ },
+ {
+  "id": "c43",
+  "type": "card_location",
+  "question": "In which file and at which line of the consolidated version is the theorem `hensel` declared?",
+  "gold": {
+   "file": "EmbeddingSeparatingGroup.lean",
+   "line": 274
+  }
+ },
+ {
+  "id": "c44",
+  "type": "card_location",
+  "question": "In which file and at which line of the consolidated version is the theorem `sum_unitsChar_mul_inv` declared?",
+  "gold": {
+   "file": "CuspidalCharacterLabelUniqueGLn.lean",
+   "line": 81
+  }
+ },
+ {
+  "id": "c45",
+  "type": "card_location",
+  "question": "In which file and at which line of the consolidated version is the theorem `sc1` declared?",
+  "gold": {
+   "file": "XiDist.lean",
+   "line": 66
+  }
+ },
+ {
+  "id": "u46",
+  "type": "theorem_use",
+  "question": "According to the catalogue, which need of which applied field does the theorem `exists_ne_zero_mem_norm_sq_le_gram_det_div_relIndex` answer? Give the field and the identifier of the need.",
+  "gold": [
+   "cryptography:L8",
+   "integer-programming:C3",
+   "quasi-monte-carlo:E5"
+  ]
+ },
+ {
+  "id": "u47",
+  "type": "theorem_use",
+  "question": "According to the catalogue, which need of which applied field does the theorem `integral_conj_character_mul_character_self` answer? Give the field and the identifier of the need.",
+  "gold": [
+   "high-energy-theory:E5",
+   "quantum-mechanics:C2",
+   "quantum-mechanics:R5"
+  ]
+ },
+ {
+  "id": "u48",
+  "type": "theorem_use",
+  "question": "According to the catalogue, which need of which applied field does the theorem `hadamard_det_le` answer? Give the field and the identifier of the need.",
+  "gold": [
+   "cryptography:L3"
+  ]
+ },
+ {
+  "id": "u49",
+  "type": "theorem_use",
+  "question": "According to the catalogue, which need of which applied field does the theorem `absNorm_mul_sqrt` answer? Give the field and the identifier of the need.",
+  "gold": [
+   "cryptography:I1"
+  ]
+ },
+ {
+  "id": "u50",
+  "type": "theorem_use",
+  "question": "According to the catalogue, which need of which applied field does the theorem `nat_frac` answer? Give the field and the identifier of the need.",
+  "gold": [
+   "formal-verification:C1"
+  ]
+ }
+]

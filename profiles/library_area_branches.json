@@ -1,0 +1,365 @@
+{
+ "version": "0.1",
+ "about": "Library area of the base library (Mathlib) to arXiv mathematics category. The first code is the branch a statement is listed under; the others are accepted alternatives. An area that is not listed falls back to its top-level folder.",
+ "areas": {
+  "Algebra.Ring": [
+   "RA",
+   "AC"
+  ],
+  "Algebra.Group": [
+   "GR"
+  ],
+  "LinearAlgebra.Matrix": [
+   "RA"
+  ],
+  "Algebra.Module": [
+   "RA",
+   "AC"
+  ],
+  "Algebra.Algebra": [
+   "RA",
+   "AC"
+  ],
+  "NumberTheory.NumberField": [
+   "NT"
+  ],
+  "Analysis.Normed": [
+   "FA"
+  ],
+  "Basic.Real": [
+   "CA"
+  ],
+  "Data.Fintype": [
+   "CO"
+  ],
+  "Basic.Complex": [
+   "CV"
+  ],
+  "RingTheory.Ideal": [
+   "AC"
+  ],
+  "Topology.Defs": [
+   "GN"
+  ],
+  "AlgebraicGeometry.Scheme": [
+   "AG"
+  ],
+  "Algebra.Field": [
+   "AC",
+   "NT"
+  ],
+  "RingTheory.Valuation": [
+   "AC",
+   "NT"
+  ],
+  "Algebra.Category": [
+   "CT"
+  ],
+  "NumberTheory.Padics": [
+   "NT"
+  ],
+  "Topology.Algebra": [
+   "GN",
+   "FA"
+  ],
+  "RingTheory.DedekindDomain": [
+   "AC",
+   "NT"
+  ],
+  "Algebra.Polynomial": [
+   "AC",
+   "RA"
+  ],
+  "Algebra.MvPolynomial": [
+   "AC"
+  ],
+  "Data.Finset": [
+   "CO"
+  ],
+  "MeasureTheory.Measure": [
+   "FA",
+   "PR"
+  ],
+  "RingTheory.MvPowerSeries": [
+   "AC"
+  ],
+  "Data.ZMod": [
+   "NT"
+  ],
+  "Algebra.MonoidAlgebra": [
+   "RA"
+  ],
+  "Topology.Category": [
+   "GN",
+   "CT"
+  ],
+  "CategoryTheory.Comma": [
+   "CT"
+  ],
+  "RingTheory.PowerSeries": [
+   "AC"
+  ],
+  "Data.Nat": [
+   "NT",
+   "CO"
+  ],
+  "Basic.Logic": [
+   "LO"
+  ],
+  "RingTheory.LocalRing": [
+   "AC"
+  ],
+  "Data.Set": [
+   "LO"
+  ],
+  "LinearAlgebra.TensorProduct": [
+   "RA"
+  ],
+  "CategoryTheory.Monoidal": [
+   "CT"
+  ],
+  "Data.Finsupp": [
+   "RA",
+   "CO"
+  ],
+  "MeasureTheory.MeasurableSpace": [
+   "FA",
+   "PR"
+  ],
+  "Combinatorics.Quiver": [
+   "CO",
+   "CT"
+  ],
+  "Analysis.SpecialFunctions": [
+   "CA"
+  ],
+  "Data.Matrix": [
+   "RA"
+  ],
+  "Algebra.BigOperators": [
+   "CO",
+   "RA"
+  ],
+  "Data.Multiset": [
+   "CO"
+  ],
+  "Analysis.InnerProductSpace": [
+   "FA"
+  ],
+  "Algebra.Order": [
+   "RA"
+  ],
+  "Order.Filter": [
+   "GN"
+  ],
+  "AlgebraicGeometry.IdealSheaf": [
+   "AG"
+  ],
+  "Logic.Equiv": [
+   "LO"
+  ],
+  "Order.TypeTags": [
+   "RA"
+  ],
+  "Algebra.Homology": [
+   "KT",
+   "AT"
+  ],
+  "CategoryTheory.Limits": [
+   "CT"
+  ],
+  "AlgebraicGeometry.EllipticCurve": [
+   "AG",
+   "NT"
+  ],
+  "AlgebraicGeometry.Morphisms": [
+   "AG"
+  ],
+  "Analysis.Complex": [
+   "CV"
+  ],
+  "MeasureTheory.Constructions": [
+   "FA",
+   "PR"
+  ],
+  "Data.Fin": [
+   "CO"
+  ],
+  "FieldTheory.IntermediateField": [
+   "AC",
+   "NT"
+  ],
+  "CategoryTheory.Functor": [
+   "CT"
+  ],
+  "Algebra.TrivSqZeroExt": [
+   "RA"
+  ],
+  "RepresentationTheory.Rep": [
+   "RT"
+  ],
+  "Order.Monotone": [
+   "CO",
+   "RA"
+  ],
+  "Basic.Finite": [
+   "CO"
+  ],
+  "Topology.MetricSpace": [
+   "GN",
+   "MG"
+  ],
+  "RingTheory.Spectrum": [
+   "AC",
+   "AG"
+  ],
+  "RingTheory.SimpleRing": [
+   "RA"
+  ],
+  "MeasureTheory.Group": [
+   "FA",
+   "GR"
+  ],
+  "SetTheory.Cardinal": [
+   "LO"
+  ],
+  "MeasureTheory.Function": [
+   "FA"
+  ],
+  "RingTheory.WittVector": [
+   "AC",
+   "NT"
+  ],
+  "CategoryTheory.Category": [
+   "CT"
+  ],
+  "Basic.ENNReal": [
+   "CA",
+   "FA"
+  ],
+  "LinearAlgebra.Quotient": [
+   "RA"
+  ],
+  "NumberTheory.DirichletCharacter": [
+   "NT"
+  ],
+  "Logic.Function": [
+   "LO"
+  ],
+  "Analysis.Calculus": [
+   "CA"
+  ],
+  "Basic.NNReal": [
+   "CA"
+  ],
+  "Analysis.Distribution": [
+   "FA",
+   "AP"
+  ],
+  "NumberTheory.ModularForms": [
+   "NT"
+  ],
+  "NumberTheory.LSeries": [
+   "NT"
+  ],
+  "Algebra.Lie": [
+   "RA",
+   "RT"
+  ],
+  "Geometry.Manifold": [
+   "DG"
+  ],
+  "Analysis.Asymptotics": [
+   "CA"
+  ],
+  "Analysis.Analytic": [
+   "CV",
+   "CA"
+  ]
+ },
+ "top_level": {
+  "Algebra": [
+   "RA"
+  ],
+  "LinearAlgebra": [
+   "RA"
+  ],
+  "NumberTheory": [
+   "NT"
+  ],
+  "Analysis": [
+   "FA",
+   "CA"
+  ],
+  "Data": [
+   "CO"
+  ],
+  "RingTheory": [
+   "AC"
+  ],
+  "Topology": [
+   "GN"
+  ],
+  "AlgebraicGeometry": [
+   "AG"
+  ],
+  "MeasureTheory": [
+   "FA",
+   "PR"
+  ],
+  "CategoryTheory": [
+   "CT"
+  ],
+  "Order": [
+   "CO",
+   "RA"
+  ],
+  "Logic": [
+   "LO"
+  ],
+  "FieldTheory": [
+   "AC",
+   "NT"
+  ],
+  "RepresentationTheory": [
+   "RT"
+  ],
+  "SetTheory": [
+   "LO"
+  ],
+  "Combinatorics": [
+   "CO"
+  ],
+  "GroupTheory": [
+   "GR"
+  ],
+  "Geometry": [
+   "DG",
+   "MG"
+  ],
+  "AlgebraicTopology": [
+   "AT"
+  ],
+  "Probability": [
+   "PR"
+  ],
+  "Dynamics": [
+   "DS"
+  ],
+  "Computability": [
+   "LO"
+  ],
+  "ModelTheory": [
+   "LO"
+  ],
+  "InformationTheory": [
+   "IT"
+  ],
+  "Condensed": [
+   "CT"
+  ],
+  "Basic": [
+   "GM"
+  ]
+ }
+}

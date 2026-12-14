@@ -1,0 +1,8 @@
+{
+ "what": "Comparison of the two ways of deciding whether a statement is standalone: compiling it from source against the base library alone (consolidated version, a sample checked on 6 December 2026) and the dependency graph of the first release. Statements are matched by name.",
+ "matched_statements": 15279,
+ "both_standalone": 2103,
+ "both_not_standalone": 13144,
+ "standalone_by_source_check_only": 12,
+ "standalone_by_graph_only": 20
+}

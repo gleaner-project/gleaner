@@ -1,0 +1,2132 @@
+{
+ "field": "cryptography",
+ "name": "Cryptography, including post-quantum cryptography",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in cryptography.route.jsonl.",
+  "named_by_both_models": {
+   "result": 4,
+   "theory": 61
+  },
+  "named_by_one_model_of_two": 115,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "dual",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Dual lattices are central to lattice-based post-quantum cryptography: transference theorems, LWE/SIS duality, and Gaussian sampling on dual lattices. | gpt-6.2-sol: Lattice cryptography uses the dual lattice to analyze Gaussian smoothing and in Regev’s reduction to learning with errors.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,489 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/HermitianLattices/StatementLat.lean#L31"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "GLint",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Unimodular matrices GL_n(Z) inside GL_n(Q) relate lattice bases in lattice-based cryptography, for example in public-key versus secret basis constructions. | gpt-6.2-sol: Lattice reduction uses unimodular integer matrices to change bases without changing the lattice, including in the analysis of lattice-based cryptosystems.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 2,060 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SatakeDualWeyl/Statement.lean#L197"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "Dirichlet L-functions have no zeros with real part above one half",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: GRH-conditional running-time and correctness bounds are used for number-theoretic cryptographic algorithms, such as computing class groups and finding primitive roots or non-residues. | gpt-6.2-sol: In elliptic-curve point decompression over prime fields, the hypothesis gives a deterministic bound for finding the quadratic nonresidue needed by Tonelli–Shanks.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 2 steps from the main theorem",
+    "theorem_of_the_proof": "allChi",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Supplements/Kernels/MainTheorems.lean"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "Every Dirichlet L-function has no zeros with real part above one half",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Assumed in analyses of primality testing, in finding nonresidues for square roots modulo p, and in class-group-based cryptosystems. | gpt-6.2-sol: In RSA security analysis, it gives a deterministic polynomial-time reduction from factoring the modulus to recovering the private exponent.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 3 steps from the main theorem",
+    "theorem_of_the_proof": "UpperTheory.FinalTheorems.everyCharacter",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "herm",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Hermitian forms over CM fields define module/Hermitian lattices used in lattice-based schemes and the module lattice isomorphism problem. | gpt-6.2-sol: In cyclotomic Ring-LWE, canonical-embedding geometry uses the trace of the rank-one CM pairing.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 6,123 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/FundamentalDomains/Signature.lean#L14"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "IsUStab",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: The module lattice isomorphism problem behind Hawk-type schemes concerns hermitian module lattices over CM fields and their isometries. | gpt-6.2-sol: Module-lattice cryptography works with lattices over cyclotomic CM fields, with Euclidean metrics obtained by tracing Hermitian forms.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,259 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/FundamentalDomains/Signature.lean#L54"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "splitTorus",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Algebraic tori over finite fields underlie torus-based cryptosystems such as CEILIDH and XTR, and their compression of discrete-log groups. | gpt-6.2-sol: Torus-based public-key cryptography uses finite-field algebraic tori that become split over extension fields.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 2,425 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SemiabelianSchemes/SplitTori/SplitTorusAff.lean#L36"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "map",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Lattice-based schemes like Kyber/Dilithium use primitive roots of unity modulo q for NTT-based polynomial arithmetic in cyclotomic rings. | gpt-6.2-sol: Residue-number-system implementations of lattice cryptography use Chinese remainder projections to carry primitive transform roots to primitive roots in the component fields.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,497 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/Definitions/Divisors/PullHlComp.lean#L26"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Published package of de Rham properties for abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian schemes over rings underlie the abelian varieties (Jacobians, Jacobians of hyperelliptic curves) used in isogeny- and pairing-based cryptography, so their de Rham and polarisation structure is of interest there. | gpt-6-luna: Elliptic curves and some higher-dimensional abelian varieties are used in public-key cryptography.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.T.abelianScheme_firstDeRham_structure",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 118,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CrysToDRBijective.lean#L65"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of Siegel toroidal integral models with ample line bundles",
+    "named_after": "Siegel",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Siegel modular varieties and their integral models underlie isogeny-based and abelian-variety cryptosystems, so this integral-model construction is of interest for the arithmetic of these objects. | gpt-6-luna: Cryptography uses abelian varieties, especially elliptic curves and Jacobians, as groups for constructing cryptographic systems.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.siegelToroidalIntegral_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 212,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms₂/SiegelToroidalIntegral.lean#L145"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Freeness and cup-product structure of de Rham H^1 for abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over rings underlie isogeny- and pairing-based cryptosystems, so the de Rham H^1 structure of abelian schemes is of interest to those working with the underlying objects. | gpt-6-luna: Elliptic curves used in public-key cryptography are abelian varieties, though this de Rham cohomology result is not used directly.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.AbelianPrim.abelianDeRham_free",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 49,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CrysToDRBijective.lean#L24"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Base change for de Rham primitive submodules of abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over rings and their de Rham cohomology underpin isogeny- and pairing-based cryptosystems, so base change behaviour of these objects is of interest there. | gpt-6-luna: Elliptic curves, which are abelian varieties, are used in elliptic-curve cryptography.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.AbelianBaseChange.abelianDeRham_baseChange_of_smoothLift",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 49,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CrysToDRBijective.lean#L40"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Negativity of intersection number of determinant bundle on semi-abelian Lie-dual subsheaves",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Semi-abelian varieties and their Lie algebras underpin the abelian-variety and torus-based constructions studied in cryptography, so intersection-theoretic results on such group schemes are of interest there. | gpt-6-luna: Elliptic curves, which are abelian varieties, are used in elliptic-curve public-key cryptography.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Nef.semiAbelianLieSeminegative",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 95,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/InterNumDetNonposSplitTorus.lean#L23"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Hodge decomposition for de Rham cohomology of abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian schemes and their de Rham cohomology underpin the algebraic geometry of abelian varieties used in isogeny- and Jacobian-based cryptosystems, though the Hodge decomposition itself is not applied directly. | gpt-6-luna: Elliptic-curve cryptography uses elliptic curves, which are one-dimensional abelian varieties.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.AbelianHodge.abelianDeRham_hodge",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 67,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CrysToDRBijective.lean#L33"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Rigidity of de Rham cohomology of abelian schemes under nilpotent thickenings",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over rings and their deformations underlie isogeny- and pairing-based cryptosystems, so this rigidity result concerns objects cryptographers study, though not used directly. | gpt-6-luna: Elliptic-curve cryptography works with elliptic curves, which are one-dimensional abelian varieties, though it does not use this cohomological rigidity result.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Published.AbelianDeRham.rigid_of_free_of_crystallineDeRham",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 39,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CrysToDRBijective.lean#L47"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Polarization forms on abelian schemes: isotropy of Hodge filtration and perfect pairing",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties and their polarizations underlie isogeny-based and pairing-based cryptosystems, so the polarization-form structure studied here is of interest to that community. | gpt-6-luna: Elliptic-curve cryptography works with elliptic curves, which are abelian varieties equipped with polarizations.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "PositivityTheory.DualRT.duality",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 78,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CrysToDRBijective.lean#L55"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Extension of homomorphisms between semi-abelian schemes over normal bases",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Semi-abelian schemes and their homomorphisms underlie the algebraic-geometry study of abelian varieties and torus-like group schemes that some cryptographic constructions draw on, though the extension result itself is not used. | gpt-6-luna: Elliptic-curve cryptography works with elliptic curves, which are examples of abelian varieties related to the result.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.SAH.semiAbelianHomExtension",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 10,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/SemiabelianTori/GeometricallyConnectedSplitTorusAff.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Abelian Hodge–de Rham theorem over arbitrary base rings",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties of dimension g over finite rings underlie isogeny- and pairing-based cryptosystems, whose de Rham and Hodge cohomology structure this base-change result describes. | gpt-6-luna: Elliptic-curve cryptography works with elliptic curves, which are one-dimensional abelian varieties.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.AbCoh.abelianHodgeDeRham",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 154,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/AbelianHodgeDeRham.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of dual abelian schemes and crystalline de Rham comparison",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties and their duals underlie isogeny-based and pairing-based cryptosystems, where the dual abelian variety and Poincaré pairing structure are used in computations. | gpt-6-luna: Elliptic curves and Jacobians are abelian varieties used in public-key cryptography, though this result itself is not typically used there.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.abelianDualCrystal",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 62,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/ExistsCrystalPairing.lean#L39"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of dual abelian schemes for smooth proper abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties and their duals underpin isogeny-based and pairing-based cryptosystems, so the existence of dual abelian schemes over a base is of interest to researchers working with these objects. | gpt-6-luna: Elliptic-curve and isogeny-based cryptography works with abelian varieties and their duals.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.T.dualAbelianScheme_exists_biduality",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 20,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/ExistsCrystalPairing.lean#L25"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Period comparison for polarized abelian varieties over the complex numbers",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Period lattices and polarizations of complex abelian varieties underlie isogeny- and pairing-based cryptosystems built on abelian varieties, which work with the same objects this comparison describes. | gpt-6-luna: Elliptic curves and Jacobians, which are abelian varieties, are used in elliptic-curve and related cryptographic systems.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.PeriodFamily.periodComparison_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 98,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/PeriodComparison.lean#L17"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Cube theorem for line bundles on abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over finite fields underpin isogeny-based and pairing-based cryptosystems, where line bundles and their pullbacks under group-law maps appear in the theory of pairings on abelian schemes. | gpt-6-luna: Elliptic-curve cryptography works with abelian varieties, a class of objects whose line bundles are covered by the theorem.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CubeTop.cubeTheorem",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 11,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CubeTheorem.lean#L16"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Semistable reduction of polarized abelian varieties over p-adic fields",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over p-adic fields underlie isogeny- and pairing-based cryptosystems, so semistable reduction of such varieties is of background interest to cryptographers working with them. | gpt-6-luna: Abelian varieties, especially Jacobians of curves, are used in some public-key cryptographic systems.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.SS.semistableReductionSt",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 32,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/SemistableReduction₂/SemistableReductionSt.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Poincaré duality for de Rham cohomology of abelian schemes over a ring",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties and their duality underlie isogeny- and pairing-based cryptosystems, so de Rham-level duality for abelian schemes is of interest to that community even though it is not used directly. | gpt-6-luna: Elliptic-curve cryptography works with abelian varieties, though this de Rham cohomology duality is not typically used directly.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.T.poincareDeRhamDuality_abelianScheme",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 83,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/PoincareDeRhamDuality.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Weber ray class field generation for imaginary quadratic fields",
+    "named_after": "Weber",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Elliptic-curve cryptosystems over imaginary quadratic fields rely on CM theory, where ray class fields and Weber values determine curves with prescribed complex multiplication used in constructing secure curves. | gpt-6-luna: Elliptic-curve cryptography uses complex multiplication and imaginary quadratic fields in curve construction and parameter generation.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.WeberRay.weberRayField",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 8,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/WeberRayClassFields/WeberRayFieldSt.lean#L10"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Good CM curves outside primes congruent to 3 mod 4",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: CM elliptic curves with specified reduction behaviour are the family from which cryptographic curves with complex multiplication (for pairing-friendly or efficient-endomorphism constructions) are drawn. | gpt-6-luna: Elliptic-curve cryptography uses CM theory in methods for constructing curves with prescribed group orders.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Published.cmCurveGoodOutsidePrime",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 8,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CmCurveGoodOutsidePrimePremises.lean#L35"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Main theorem of complex multiplication for imaginary quadratic fields",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Elliptic curves with complex multiplication by imaginary quadratic orders are used to construct curves of prescribed group order and in pairing-based cryptography, relying on this class field theory correspondence. | gpt-6-luna: Elliptic-curve cryptography uses the complex multiplication method, applying the theorem to construct curves with prescribed orders.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Hypotheses₂.hilbertClassFieldJ",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 6,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/ExistsEqOfNatCastMulMem.lean#L66"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Main theorem of CM for elliptic curves (Shimura-Taniyama style)",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Elliptic curves with complex multiplication over imaginary quadratic fields underpin CM-method curve generation and pairing-friendly curve construction used in cryptographic protocols. | gpt-6-luna: Elliptic-curve cryptography works with elliptic curves, including curves whose endomorphism structure is studied by complex multiplication.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Hypotheses₂.ellipticMainTheoremCM",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 34,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/ExistsEqOfNatCastMulMem.lean#L56"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Conjugate filtration of de Rham cohomology of abelian schemes in characteristic p",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over finite fields in characteristic p underpin isogeny-based and pairing-based cryptosystems, so de Rham and Frobenius structure of abelian schemes is of interest there. | gpt-6-luna: Elliptic-curve and isogeny cryptography work with abelian varieties over finite fields and their Frobenius endomorphisms.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.HypothesesXH.conj",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 91,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/ConjugateFiltration.lean#L17"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of a fine moduli model for real multiplication (Deligne-Pappas model)",
+    "named_after": "Deligne, Pappas",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Real-multiplication abelian varieties and their moduli are objects of study in arithmetic geometry that underlie some isogeny-based and abelian-variety cryptographic constructions, though the result itself is not used in practice. | gpt-6-luna: Abelian varieties with real multiplication arise in some genus-2 cryptographic constructions and can provide additional structure for their arithmetic.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.delignePappasModel",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 74,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/HilbertKodairaSpencer.lean#L53"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Freeness of the first de Rham cohomology of abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties and their Hodge/de Rham cohomology underpin isogeny- and pairing-based cryptosystems, so this structural result about H^1 of abelian schemes is of interest there. | gpt-6-luna: Elliptic-curve and Jacobian-based cryptography works with abelian varieties, though it does not use this freeness result.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Proof.abelianDeRhamFree_of_hodge",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 37,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/AbelianDeRhamStructure.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Structure theorem for de Rham cohomology of abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over finite and arithmetic rings underpin isogeny- and pairing-based cryptosystems, whose security analyses rely on the Hodge and de Rham structure of these schemes. | gpt-6-luna: Elliptic curves and Jacobians, which are abelian varieties, are used in elliptic-curve and genus-based public-key cryptography.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "AbelianDeRhamStructureFromPages.Adrs.abelianDeRhamStructure_of_page",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 92,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/AbelianDeRhamStructure.lean#L23"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Serre-Tate good reduction criterion for abelian varieties",
+    "named_after": "Serre, Tate",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Good reduction of abelian varieties and Tate modules underlie the study of isogeny-based and pairing-based cryptosystems built on abelian varieties over finite and local fields. | gpt-6-luna: Abelian varieties, especially elliptic curves and Jacobians, provide groups used in public-key cryptography.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "UpperTheory.Lit.serreTateGoodReduction",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 39,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/TateUnramifiedOfTorsionUnramified.lean#L131"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Lifting abelian schemes and their morphisms across nil-immersions with divided powers",
+    "named_after": "Grothendieck, Messing",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian schemes and their deformation theory underpin isogeny-based and supersingular-curve cryptosystems, where lifting arguments over Artinian bases are used to study curves in characteristic p. | gpt-6-luna: Elliptic curves, which are abelian varieties, are used in elliptic-curve cryptography.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.T.print_abelianLifting",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 60,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/AbelianLifting.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Holomorphic family of Gauss-Manin period maps for abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian schemes and their period lattices underlie the isogeny- and abelian-variety-based cryptosystems whose security relies on the geometry of these objects. | gpt-6-luna: Elliptic curves and higher-dimensional abelian varieties are used in elliptic-curve and isogeny-based cryptography.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.GaussManinTop.main",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 104,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/GaussManinPeriods.lean#L37"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Complex multiplication main theorem (Shimura's form via Hilbert class field)",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Elliptic curves with complex multiplication, whose j-invariants generate Hilbert class fields, are used to construct curves of prescribed group order in pairing-based and elliptic-curve cryptography. | gpt-6-luna: Elliptic-curve cryptography uses CM methods to construct curves with chosen group orders, though not typically this theorem itself.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.Published.complexMultiplicationJ",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 7,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/PublishedFoundations/ComplexMultiplicationJPremises.lean#L38"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Torsion points of abelian varieties over algebraically closed fields",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Torsion point group structure of abelian varieties over finite or algebraically closed fields underlies isogeny- and pairing-based cryptosystems built on Jacobians and elliptic curves. | gpt-6-luna: Elliptic-curve cryptography studies torsion subgroups and uses torsion points in pairing-based constructions.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.T.abelianVarietyTorsionCardEqPow",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Landherr₂/DimEqZero.lean#L10"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Abelian schemes lift along square-zero thickenings of surjective ring maps",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over finite and number fields underlie isogeny- and pairing-based cryptosystems, and deformation/lifting of abelian schemes is studied as background for their moduli; this result concerns those objects only indirectly. | gpt-6-luna: Elliptic curves, which are abelian varieties, are used in elliptic-curve and isogeny-based cryptography.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.T.abelianScheme_unobstructed_squareZero_affine",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/AbelianUnobstructed.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Kernel of a relatively ample line bundle on an abelian scheme is finite flat",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties with ample line bundles and their finite kernels underpin isogeny-based and pairing-based cryptosystems, where kernels of isogenies over finite fields are central objects. | gpt-6-luna: Elliptic-curve and abelian-variety cryptography works with the group varieties and line bundles underlying this result.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.kernelFiniteFlat_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 18,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/RelativeAmpleness/RelAmpleAndKTrivIff.lean#L162"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Néron–Ogg–Shafarevich criterion for abelian varieties (equivalent conditions)",
+    "named_after": "Néron, Ogg, Shafarevich",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties and their Tate modules underpin isogeny-based and pairing-based cryptosystems, where good reduction and torsion behaviour over local fields matter for parameter choice. | gpt-6-luna: Elliptic curves and Jacobians of curves are used in cryptography, and their reduction behavior can matter in studying cryptographic constructions.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "UpperTheory.Lit.Nos.Nos.neronOggShafarevich",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 33,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/TateUnramifiedOfTorsionUnramified.lean#L108"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Ideal-lattice invariants form one Galois orbit for quadratic fields",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: CM elliptic curves with prescribed j-invariants, built from ideal classes of imaginary quadratic fields, are used to generate pairing-friendly and other curves for cryptographic protocols. | gpt-6-luna: Isogeny-based cryptography works with elliptic curves with complex multiplication and class-group actions.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CompanionTheory.CM.idealInvariantsOneOrbit",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GlobalTheta/ExistsMemIdealInvariants.lean#L14"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Raynaud extension existence, functoriality, and Grothendieck orthogonality",
+    "named_after": "Raynaud, Grothendieck",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Semi-abelian varieties and their Néron-model extensions underlie torus-based and isogeny-based cryptosystems, which work with the same degenerating abelian-variety objects over local fields. | gpt-6-luna: Elliptic-curve cryptography works with elliptic curves, which are abelian varieties, though it does not use this extension theorem.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.HypothesesXH.ray",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 64,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/HenselianLocalRingOfIsAdicComplete.lean#L260"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Sections of a principal polarisation's line bundle over an algebraically closed field",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Theta functions and principally polarised abelian varieties underlie isogeny-based and abelian-variety cryptosystems, where this section-uniqueness normalisation of the polarisation is relevant background. | gpt-6-luna: Isogeny-based cryptography studies abelian varieties, including principally polarised abelian varieties and their theta-function descriptions.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.AbLaw.principalPolarisation_unique_section",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 27,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/AbelianLaws/PrincipalPolarisationOneSection.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of a natural, filtered, tangent de Rham vector extension for every prime",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: p-divisible groups and abelian schemes over rings in which p is nilpotent are objects studied in isogeny-based and supersingular-elliptic-curve cryptography, where this de Rham/p-adic structure is of background interest. | gpt-6-luna: Elliptic curves and abelian varieties, which underlie the result’s geometric setting, are used in public-key cryptography.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.deRhamVectorExtension",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 140,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/DeRhamVectorExtension.lean#L48"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Vanishing of relatively ample line bundle cohomology on abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over fields underlie isogeny- and pairing-based cryptography, so vanishing of cohomology on abelian schemes is of interest to those who work with these objects, though not used directly. | gpt-6-luna: Elliptic-curve and Jacobian-based cryptography works with abelian varieties, though it does not generally use this cohomology-vanishing result.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.AmpleGen.ampleVanishing",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 55,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/IsL2OnDiagonalOfIsL2Metric.lean#L297"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of Siegel toroidal polarization charts over Odd-level data",
+    "named_after": "Siegel",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Siegel modular varieties and toroidal compactifications of level-n moduli of abelian varieties underlie isogeny-based and abelian-variety cryptographic constructions, so the result's objects are of interest there. | gpt-6-luna: Abelian varieties, especially their Jacobians and isogenies, are studied in isogeny-based cryptography.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.SiegJoin.siegelToroidalPolCharts",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 224,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/SiegelToroidalPolCharts.lean#L13"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Lifting abelian schemes along square-zero thickenings of noetherian rings",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over finite and number-ring bases underlie isogeny- and pairing-based cryptosystems, so lifting abelian schemes along thickenings is relevant background to their deformation theory, though cryptographers do not use this lifting statement directly. | gpt-6-luna: Elliptic-curve cryptography uses elliptic curves, which are one-dimensional abelian varieties.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.abelianSchemeLifts",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 59,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/IsNoetherianRingDualNumber.lean#L31"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Arithmetic Riemann-Roch for abelian schemes (published statement)",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties and their heights underpin isogeny- and pairing-based cryptosystems, so arithmetic Riemann-Roch statements on abelian schemes are of interest to that community though not used directly. | gpt-6-luna: Elliptic-curve cryptography works with elliptic curves, which are one-dimensional abelian varieties.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.AbelianRR.main",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 375,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/IsL2OnDiagonalOfIsL2Metric.lean#L205"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Potential good reduction for abelian varieties with complex multiplication",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Isogeny-based and CM-curve cryptosystems rely on complex multiplication abelian varieties, whose reduction behaviour over number fields this result describes. | gpt-6-luna: Cryptography uses elliptic curves and other abelian varieties as groups for cryptographic protocols, including curves constructed using complex multiplication.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "UpperTheory.Lit.cmPotentialGoodReduction",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 8,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/TateUnramifiedOfTorsionUnramified.lean#L126"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Ampleness of generic line bundles and finite flat kernels for abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over finite and local fields with symmetric line bundles underlie isogeny-based and pairing-based cryptosystems, so the ampleness and finite-kernel properties of such bundles are of interest there. | gpt-6-luna: Elliptic curves and higher-dimensional abelian varieties underpin cryptographic groups, though these scheme-theoretic results are not commonly used directly.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.Idle.p24",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 27,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/RelativeAmpleness/RelAmpleAndKTrivIff.lean#L168"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Potential good reduction criterion via inertia-image finiteness for abelian varieties",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over local fields underlie isogeny- and Jacobian-based cryptosystems, so reduction behaviour of such varieties is of interest to cryptographers studying their arithmetic. | gpt-6-luna: Elliptic-curve cryptography works with abelian varieties, whose reduction properties can matter when studying arithmetic properties of cryptographic curves.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "UpperTheory.Lit.potentialGoodReduction",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 32,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/TateUnramifiedOfTorsionUnramified.lean#L118"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Abelian Dieudonné theory over perfect fields",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Dieudonné theory classifies p-torsion and p-divisible structure of abelian varieties over finite fields, the objects underlying isogeny-based and pairing-based cryptosystems, though cryptographers rarely invoke the theory directly. | gpt-6-luna: Elliptic curves, which are abelian varieties, are used in elliptic-curve cryptography.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.Idle.q19",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 51,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/AbelianDieudonne.lean#L16"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Grothendieck orthogonality for semi-abelian and abelian schemes over DVRs",
+    "named_after": "Grothendieck",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over local fields and their torsion pairings underlie isogeny- and pairing-based cryptosystems, so this duality for torsion points over DVRs is of interest there. | gpt-6-luna: Elliptic-curve cryptography uses abelian varieties and their torsion-point pairings, though not this orthogonality result.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.HypothesesXH.orth",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 49,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/HenselianLocalRingOfIsAdicComplete.lean#L242"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Moret-Bailly model existence for polarised abelian fibres over number fields",
+    "named_after": "Moret-Bailly",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Polarised abelian varieties and their moduli over number fields underlie isogeny-based and abelian-variety cryptosystems, so this model-existence result concerns objects of interest there. | gpt-6-luna: Elliptic-curve and Jacobian-based cryptography works with abelian varieties, though not with this model-existence result.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.HypothesesXH.mb",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 101,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/IsThetaMeanSquareNorm.lean#L53"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Successive minima transference inequality for lattices and their duals",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Lattice successive minima and dual-lattice bounds underpin the worst-case hardness and transference arguments behind lattice-based post-quantum schemes such as LWE and NTRU. | gpt-6-luna: Lattice-based cryptography studies lattices and dual lattices in its hardness assumptions and constructions.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.CovTop.Idle.p21",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/BesselIntegrals/ExistsLinearIndependentNormLe.lean#L10"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Tate characteristic polynomial statement equals endomorphism characteristic polynomial statement",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties with endomorphisms and their characteristic polynomials underpin isogeny-based and pairing-based cryptosystems, which work with the same objects this result concerns. | gpt-6-luna: Elliptic-curve and genus-two cryptography uses abelian varieties, including their endomorphisms and Frobenius actions.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.ArithmeticGeometryHyps.tateCharPolySt",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 26,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/RosatiTraces/TateCharPolyStIffIsCharPoly.lean#L15"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Relative acyclicity of ample line bundles on abelian schemes",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Ample line bundles on abelian schemes underlie the geometry of abelian varieties used in isogeny- and pairing-based cryptosystems, though the cohomological vanishing itself is not directly used. | gpt-6-luna: Elliptic-curve and other abelian-variety groups are used in public-key cryptography, though this vanishing result itself is not typically used.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.PublishedTheoremHypotheses.abelianAmpleAcyclic",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 55,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/AbelianAmpleAcyclic.lean#L14"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Positivity of the trace of Rosati-composed endomorphisms",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties with polarizations and Rosati involutions underpin isogeny-based and pairing-based cryptosystems, so the trace positivity concerns objects cryptographers study, though not this result directly. | gpt-6-luna: Abelian varieties and their Jacobians are used in elliptic-curve and higher-genus cryptography, though this positivity result itself is not typically used.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.ArithmeticGeometryHyps.rosatiTracePosSt",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 32,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/RosatiTraces/RosatiTracePosStIff.lean#L16"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Ampleness of a line bundle descends from generic fibre to base",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over local fields with ample symmetric line bundles underlie isogeny-based and pairing-based cryptosystems, so ampleness descent for abelian schemes is of interest there. | gpt-6-luna: Abelian varieties, including their Jacobians, are used in cryptographic constructions, though this ampleness descent result is not typically used directly.",
+    "status": "stated only",
+    "in_the_proof": "stated as a proposition; no theorem of the proof states it",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 23,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/RelativeAmpleness/RelAmpleAndKTrivIff.lean#L156"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Endomorphism characteristic polynomial of polarized abelian varieties over algebraically closed fields",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Polarized abelian varieties and their endomorphisms underpin isogeny-based and CSIDH-style post-quantum schemes, where characteristic polynomials of endomorphisms on torsion are used to analyse security. | gpt-6-luna: Isogeny-based cryptography works with elliptic curves and higher-dimensional abelian varieties and their endomorphisms.",
+    "status": "stated only",
+    "in_the_proof": "a theorem of the proof mentions it; none states it",
+    "theorem_of_the_proof": "GlobalTheory.Published.tateCharPolySt_iff",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 25,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/Proofs/ModuliProofs/RosatiNormLEOfStarNormLE.lean#L24"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of Néron models for abelian schemes over curves",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over function fields and their arithmetic models underpin isogeny- and Jacobian-based cryptosystems, so Néron models of such varieties over curves are of interest there. | gpt-6-luna: Elliptic-curve and Jacobian-based cryptography works with abelian varieties, though Néron models themselves are not ordinarily used.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.PublishedTheoremHypotheses.neronModelExists",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 10,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/NeronModelExists.lean#L19"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Positivity of traces of Rosati-adjoint pairs on polarized abelian varieties over algebraically closed fields",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties with Rosati-adjoint endomorphisms underpin isogeny-based and pairing-based cryptosystems, so positivity of endomorphism traces over algebraically closed fields is of interest there. | gpt-6-luna: Elliptic curves, which are one-dimensional abelian varieties, underpin elliptic-curve cryptography and related cryptographic protocols.",
+    "status": "stated only",
+    "in_the_proof": "stated as a proposition; no theorem of the proof states it",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 31,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/Proofs/ModuliProofs/RosatiNormLEOfStarNormLE.lean#L32"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Singular moduli generate Hilbert class field of imaginary quadratic field",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: The CM method for generating elliptic curves of prescribed order, used in pairing-based and standard elliptic curve cryptography, depends on the Hilbert class polynomial whose roots are these singular moduli. | gpt-6-luna: Elliptic-curve cryptography uses complex multiplication to construct curves with prescribed properties, drawing on the theory of singular moduli.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.singularModuliClassField",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 6,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/SingularModuliClassField.lean#L9"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Mumford's construction of proper models over local rings with prescribed degeneration data",
+    "named_after": "Mumford",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties with CM by a number field are central to isogeny-based and CM-method cryptography, so degeneration and proper models of such varieties over local rings are of interest there. | gpt-6-luna: Isogeny-based cryptography works with abelian varieties, including their endomorphisms and arithmetic over number fields.",
+    "status": "stated only",
+    "in_the_proof": "stated as a proposition; no theorem of the proof states it",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 140,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms₂/MumfordConstruction.lean#L11"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Tate-Honda theorem on abelian varieties over finite fields",
+    "named_after": "Tate, Honda",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Abelian varieties over finite fields, and their isogeny classes and Frobenius polynomials, underpin the cryptographic use of Jacobians of curves in hyperelliptic and pairing-based systems. | gpt-6-luna: Elliptic-curve and higher-genus cryptography works with abelian varieties over finite fields, whose isogenies and Frobenius maps are studied by this theorem.",
+    "status": "stated only",
+    "in_the_proof": "stated as a proposition; no theorem of the proof states it",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 21,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/GaloisGeometry₂/TateHonda.lean#L14"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 27,
+   "special case": 29,
+   "no match found": 6,
+   "full statement": 7
+  },
+  "one_model_is_enough": {
+   "lemma only": 26,
+   "special case": 35,
+   "full statement": 7,
+   "no match found": 1
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "C1",
+   "area": "lattice-based cryptanalysis",
+   "text": "If an integer polynomial h(x) of degree less than n vanishes at x0 modulo M, with |x0| at most X and the Euclidean norm of the coefficient vector of h(xX) less than M / sqrt(n), then h(x0) = 0 over the integers.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E1",
+   "area": "isogenies",
+   "text": "Hasse's bound: the number of points of an elliptic curve over a finite field with q elements differs from q + 1 by at most 2 sqrt(q).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E2",
+   "area": "isogenies",
+   "text": "Every isogeny of elliptic curves has a dual isogeny, and the composition of an isogeny with its dual is multiplication by the degree.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "E3",
+   "area": "isogenies",
+   "text": "The ideal class group of an imaginary quadratic order acts freely and transitively on the set of ordinary elliptic curves over a finite field with CM by that order, up to isomorphism.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The action preserves the F_q-isogeny class, so it is transitive only after fixing the Frobenius trace t. Without that restriction the set of curves with End ≅ O also contains twists with trace -t (and other traces when O has extra units), and these form separate orbits. The statement also needs End_{F_q}(E) = O exactly and a nonempty set.",
+    "precise_statement": "Let E be an ordinary elliptic curve over F_q with Frobenius trace t and End_{F_q}(E) ≅ O, an order in an imaginary quadratic field. Let Ell_{q,t}(O) be the set of F_q-isomorphism classes of elliptic curves over F_q with trace t and End_{F_q} ≅ O. Then Cl(O) acts freely and transitively on Ell_{q,t}(O) via [𝔞]·E = E/E[𝔞], so Ell_{q,t}(O) is a principal homogeneous space for Cl(O)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "E5",
+   "area": "isogenies",
+   "text": "A quaternion algebra over the rationals has maximal orders, and its left ideal classes are finite in number.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "A quaternion algebra has no left ideal classes of its own. Ideal classes are defined relative to an order, and the statement never says which order, or which ideals (invertible or locally principal), are meant. Existence of maximal orders and finiteness of the class set are also two separate facts joined in one sentence.",
+    "precise_statement": "Let B be a quaternion algebra over Q. Every order of B is contained in a maximal order. For any order O of B, the set of classes of invertible (locally principal) left O-ideals under right multiplication by B^× is finite (Jordan–Zassenhaus). For maximal orders this left class number does not depend on the choice of maximal order, and it equals 1 when B is indefinite."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E6",
+   "area": "isogenies",
+   "text": "A random walk on a regular graph with a spectral gap mixes rapidly: the distance to the uniform distribution decays exponentially.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Under the usual definition, spectral gap = 1 − λ₂ of the normalized adjacency matrix, a gap does not exclude the eigenvalue −1. So a bipartite regular graph with a gap has a periodic simple random walk that never converges to uniform. The statement also leaves 'distance' and the rate unspecified.",
+    "precise_statement": "Let G be a connected d-regular graph on n vertices with normalized adjacency eigenvalues 1 = λ₁ ≥ λ₂ ≥ … ≥ λₙ, and let λ = max(|λ₂|, |λₙ|) < 1 (equivalently, a two-sided spectral gap; this can always be achieved by using the lazy walk). Then for any starting distribution p₀, the t-step distribution p_t satisfies ‖p_t − u‖₂ ≤ λᵗ and ‖p_t − u‖_TV ≤ (√n/2)·λᵗ, where u is the uniform distribution."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E7",
+   "area": "isogenies",
+   "text": "For an elliptic curve over an algebraically closed field and an integer n not divisible by the characteristic, the group of n-torsion points is isomorphic to the product of two cyclic groups of order n.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "E8",
+   "area": "isogenies",
+   "text": "The Weil pairing on the n-torsion points of an elliptic curve is bilinear, alternating and non-degenerate, with values in the n-th roots of unity.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the hypothesis that n is not divisible by the characteristic of the base field. It also leaves implicit that E[n] means the n-torsion over an algebraic closure. Without the first hypothesis, non-degeneracy fails.",
+    "precise_statement": "Let E be an elliptic curve over a field K and let n ≥ 1 be an integer not divisible by char(K). Then the Weil pairing e_n : E[n] × E[n] → μ_n, on the n-torsion over an algebraic closure of K, is bilinear, alternating (e_n(P,P) = 1) and non-degenerate. It is also Galois-equivariant."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "E9",
+   "area": "isogenies",
+   "text": "Eichler's mass formula: the sum over supersingular curves in characteristic p of 1/|Aut(E)| equals (p-1)/24.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The formula is true, but the statement does not say what is summed over. It needs isomorphism classes of supersingular elliptic curves over an algebraically closed field (equivalently \\\\bar F_p), with Aut taken over that field. If the curves were counted over a finite field such as F_{p^2}, the twists and smaller automorphism groups change the sum.",
+    "precise_statement": "Let p be a prime. Then the sum, over the \\\\bar F_p-isomorphism classes of supersingular elliptic curves E over \\\\bar F_p, of 1/|Aut_{\\\\bar F_p}(E)| equals (p-1)/24 (the Eichler–Deuring mass formula)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "F1",
+   "area": "finite fields and codes",
+   "text": "A nonzero polynomial in several variables over a field vanishes on at most a fraction degree / |S| of the points of a grid S^n (Schwartz-Zippel); a nonzero polynomial of degree d in one variable has at most d roots.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement bundles two facts: the Schwartz–Zippel bound and the univariate root bound. It also leaves S undefined (it must be a finite nonempty subset of the field) and does not say that \"degree\" means total degree.",
+    "precise_statement": "Schwartz–Zippel: let F be a field, P ∈ F[x_1,…,x_n] a nonzero polynomial of total degree d, and S ⊆ F a finite nonempty set. Then P vanishes on at most d·|S|^{n-1} points of S^n, i.e. Pr_{r∈S^n}[P(r)=0] ≤ d/|S|. (Separately: a nonzero univariate polynomial of degree d over a field has at most d roots.)"
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "F2",
+   "area": "finite fields and codes",
+   "text": "Weil's bound: a nontrivial character sum of a polynomial over a finite field with q elements is at most (degree - 1) sqrt(q); the number of points of a curve over a finite field is q + 1 up to 2 g sqrt(q).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The character-sum bound leaves out the hypothesis that makes it true. For a multiplicative character of order m, the polynomial must not be a constant times an m-th power. For an additive character, it must not be of the form g^p - g + c, which is ensured for example by gcd(deg f, q) = 1. The statement also joins two separate facts, and it does not say the curve must be smooth, projective and geometrically irreducible of genus g.",
+    "precise_statement": "Additive sums: if ψ is a nontrivial additive character of F_q and f ∈ F_q[x] has degree d with gcd(d, q) = 1, then |Σ_{x∈F_q} ψ(f(x))| ≤ (d-1)√q. Multiplicative sums: if χ is a multiplicative character of order m > 1 and f is not a constant times an m-th power and has d distinct roots in the algebraic closure, then |Σ_x χ(f(x))| ≤ (d-1)√q. Curves (a separate theorem, Hasse–Weil): a smooth projective geometrically irreducible curve of genus g over F_q satisfies |#C(F_q) - (q+1)| ≤ 2g√q."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "F3",
+   "area": "finite fields and codes",
+   "text": "The Vandermonde determinant is the product of the differences, and a polynomial of degree less than n is determined by its values at n distinct points (Lagrange interpolation).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement joins two different facts, and neither is stated precisely. The sign and ordering in the Vandermonde product (∏_{i<j}(x_j − x_i)) are not given. The interpolation claim does not say what the coefficients lie in: over a ring such as Z/4, the polynomial 2x has degree 1 and vanishes at the two distinct points 0 and 2, yet is nonzero.",
+    "precise_statement": "For elements x_1,…,x_n of a commutative ring, det[x_i^{j-1}]_{i,j=1}^n = ∏_{1≤i<j≤n}(x_j − x_i). Consequently, over a field F, for distinct x_1,…,x_n ∈ F and any y_1,…,y_n ∈ F, there is exactly one polynomial p ∈ F[x] of degree less than n with p(x_i) = y_i for all i, given by p(x) = Σ_i y_i ∏_{j≠i}(x − x_j)/(x_i − x_j)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "F4",
+   "area": "finite fields and codes",
+   "text": "Chevalley-Warning: if the number of variables exceeds the sum of degrees, the number of solutions is divisible by the characteristic p.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says what is being solved. It does not say the equations are polynomials over a finite field F_q of characteristic p, or that the count is of common zeros in F_q^n. Without a finite field the 'number of solutions' can be infinite.",
+    "precise_statement": "Let F_q be a finite field of characteristic p, and let f_1, ..., f_r in F_q[x_1, ..., x_n] be polynomials with deg f_1 + ... + deg f_r < n. Then the number of common zeros of f_1, ..., f_r in F_q^n is divisible by p."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "F5",
+   "area": "finite fields and codes",
+   "text": "The characters of a finite abelian group are orthogonal and form a group isomorphic to it; the discrete Fourier transform is invertible and satisfies Plancherel's identity.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement bundles several distinct facts: orthogonality of characters, the dual group being isomorphic to G, Fourier inversion, and Plancherel. It also leaves the Fourier transform's normalization unstated, so the exact form of the Plancherel identity (and of the inner products) cannot be checked.",
+    "precise_statement": "Let G be a finite abelian group and Ĝ the group of homomorphisms χ: G → ℂ^× under pointwise multiplication. Then Σ_{g∈G} χ(g)·conj(ψ(g)) = |G|·δ_{χ,ψ}, and Ĝ ≅ G (non-canonically). For f: G → ℂ, define f̂(χ) = Σ_{g} f(g)·conj(χ(g)); then f(g) = (1/|G|) Σ_{χ∈Ĝ} f̂(χ)χ(g), and Σ_g |f(g)|² = (1/|G|) Σ_χ |f̂(χ)|²."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "G1",
+   "area": "Gaussians",
+   "text": "The Fourier transform of a Gaussian is a Gaussian, and a Gaussian has explicit tail bounds.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is too vague to check. It does not say which Gaussian (continuous or discrete, which normalization or width) or what the Fourier transform is, and 'explicit tail bounds' names no actual bound. It also joins two separate facts in one statement.",
+    "precise_statement": "For s>0, let ρ_s(x)=exp(-π‖x‖²/s²) on ℝ^n. Its Fourier transform, with the convention f̂(y)=∫f(x)e^{-2πi⟨x,y⟩}dx, is ρ̂_s(y)=s^n ρ_{1/s}(y), again a Gaussian. Separately, if X is real-valued with density (1/s)ρ_s(x) (variance s²/(2π)), then for every t≥0, Pr[|X|>t] ≤ 2exp(-πt²/s²)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "I1",
+   "area": "ideal lattices",
+   "text": "Under the canonical embedding of a number field, the ring of integers or an ideal becomes a lattice whose covolume is the ideal norm times the square root of the absolute discriminant, up to a power of two.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The fact is true in spirit, but \"up to a power of two\" leaves the factor unspecified: it is exactly 2^{-r_2} in the real Minkowski coordinates and exactly 1 in the space H ⊂ C^n used in lattice cryptography. The statement should also say \"nonzero (fractional) ideal\", since the zero ideal is not a lattice.",
+    "precise_statement": "Let K be a number field of degree n = r_1 + 2r_2 with absolute discriminant d_K, and let I be a nonzero fractional ideal of O_K. The image of I under the canonical embedding into R^{r_1} × C^{r_2} ≅ R^n, using real and imaginary parts as coordinates, is a full-rank lattice of covolume 2^{-r_2} N(I) sqrt|d_K|. Equivalently, in the subspace H ⊂ C^n with the standard Hermitian inner product, its covolume is N(I) sqrt|d_K|; in particular, O_K itself has covolume 2^{-r_2} sqrt|d_K|, respectively sqrt|d_K|."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "I10",
+   "area": "ideal lattices",
+   "text": "The trace dual of the ring of integers is the inverse different ideal, and its index over O_K is |disc|.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says that K is a number field. It also leaves 'trace dual' and 'disc' undefined: the dual must be taken with respect to the absolute trace Tr_{K/Q}, and disc must mean the absolute discriminant d_K. For a relative extension L/K with the relative trace, the index is not |disc(L/K)|, which is an ideal rather than a number.",
+    "precise_statement": "Let K be a number field with ring of integers O_K and discriminant d_K. The trace dual O_K^∨ = {x ∈ K : Tr_{K/Q}(x O_K) ⊆ Z} equals the inverse different D_K^{-1}, and [O_K^∨ : O_K] = N(D_K) = |d_K|."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "I11",
+   "area": "ideal lattices",
+   "text": "A finitely generated torsion-free module over a Dedekind domain is projective and isomorphic to O^{n-1} ⊕ I for an ideal I (Steinitz).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The symbol n is never defined; it must be the rank of the module, i.e. its dimension over the fraction field. The decomposition also needs rank n ≥ 1 and I a nonzero ideal, because the zero module would give O^{-1}.",
+    "precise_statement": "Let O be a Dedekind domain and M a finitely generated torsion-free O-module of rank n ≥ 1, where n = dim_K(M ⊗_O K) and K is the fraction field of O. Then M is projective and M ≅ O^{n-1} ⊕ I for some nonzero ideal I of O. The ideal class of I (the Steinitz class) is uniquely determined by M."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "I12",
+   "area": "ideal lattices",
+   "text": "For elements x and y of a number field, the Euclidean norm of the canonical embedding of the product x y is at most the largest absolute value of a conjugate of x times the Euclidean norm of the embedding of y.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "I2",
+   "area": "ideal lattices",
+   "text": "Every nonzero ideal of the ring of integers of a number field contains a nonzero element whose norm is bounded by a constant times the norm of the ideal (Minkowski bound), and the class group is finite.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The constant is never specified, and the statement does not say that it depends only on the field K and not on the ideal. It also joins two facts in one statement: the Minkowski bound and its consequence, the finiteness of the class group.",
+    "precise_statement": "Let K be a number field of degree n with r_2 pairs of complex embeddings and discriminant d_K, and set M_K = (n!/n^n)(4/π)^{r_2}√|d_K|. Then every nonzero ideal I of O_K contains a nonzero element a with |N_{K/Q}(a)| ≤ M_K·N(I). Consequently every ideal class contains an integral ideal of norm at most M_K, so the class group of K is finite."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 10
+  },
+  {
+   "need": "I3",
+   "area": "ideal lattices",
+   "text": "The ring of integers of Q(ζ_n) is Z[ζ_n], generated by a primitive n-th root of unity, with an explicit discriminant formula.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The first claim, that the ring of integers of Q(ζ_n) is Z[ζ_n], is correct for every n. The phrase \"with an explicit discriminant formula\" asserts that a formula exists but does not state it, so that part of the statement cannot be checked.",
+    "precise_statement": "For n ≥ 1, let ζ_n be a primitive n-th root of unity. Then the ring of integers of Q(ζ_n) is Z[ζ_n]. For n ≥ 3, its discriminant is (−1)^{φ(n)/2} · n^{φ(n)} / ∏_{p | n} p^{φ(n)/(p−1)}, where the product runs over the primes p dividing n."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "I4",
+   "area": "ideal lattices",
+   "text": "A prime q ≡ 1 mod m splits completely in Q(ζ_m), so Φ_m splits into distinct linear factors mod q; for m=2^k, x^(m/2)+1=Φ_m.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement bundles two separate facts: complete splitting of q ≡ 1 mod m, and the identity Φ_{2^k}(x) = x^{2^{k-1}}+1. The second also leaves k ≥ 1 implicit, since for k = 0 the expression m/2 is not an integer and Φ_1 = x−1.",
+    "precise_statement": "Let m ≥ 1 and let q be a prime with q ≡ 1 (mod m). Then q is unramified and splits completely in Q(ζ_m), and Φ_m factors modulo q into φ(m) distinct linear factors (x − ω^i), where ω is a primitive m-th root of unity in F_q and gcd(i,m)=1. Separately, for m = 2^k with k ≥ 1, Φ_m(x) = x^{m/2} + 1."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "I5",
+   "area": "ideal lattices",
+   "text": "Chinese remainder theorem for ideals: for pairwise coprime ideals the quotient by their product is the product of the quotients.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not say what kind of ring is meant (commutative with identity) or that the family of ideals is finite. It also leaves 'coprime' (I_i + I_j = R) and the isomorphism itself implicit. For infinitely many ideals, the 'product' of the ideals is not defined; for example, Z is countable but the product of all Z/pZ over the primes is not.",
+    "precise_statement": "Let R be a commutative ring with 1 and let I_1, …, I_n be ideals with I_i + I_j = R for all i ≠ j. Then I_1 ∩ ⋯ ∩ I_n = I_1⋯I_n. The map x ↦ (x mod I_1, …, x mod I_n) induces a ring isomorphism R/(I_1⋯I_n) ≅ R/I_1 × ⋯ × R/I_n."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "I6",
+   "area": "ideal lattices",
+   "text": "Under the logarithmic embedding the unit group modulo roots of unity is a lattice of rank r1+r2-1 in the trace-zero hyperplane.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not name the number field K or say which unit group is meant (the units of the ring of integers O_K). It also uses r1 and r2 without defining them. With that context supplied it is Dirichlet's unit theorem and is true.",
+    "precise_statement": "Let K be a number field with r1 real embeddings and r2 pairs of complex embeddings, and let O_K^× be the unit group of its ring of integers. The map u ↦ (log|σ_1(u)|, …, log|σ_{r1}(u)|, 2log|σ_{r1+1}(u)|, …, 2log|σ_{r1+r2}(u)|) has kernel the roots of unity μ_K. Its image O_K^×/μ_K is a full-rank lattice, of rank r1+r2−1, in the hyperplane {x ∈ R^{r1+r2} : Σ x_i = 0}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "I7",
+   "area": "ideal lattices",
+   "text": "For an element of a number field, the absolute value of its norm is bounded by a power of the Euclidean norm of its canonical embedding (arithmetic mean and geometric mean inequality).",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not say which power or what normalization, so it cannot be checked. The bound is specifically |N(x)| ≤ (‖σ(x)‖₂/√n)^n with n = [K:Q], and this depends on the canonical embedding listing all n embeddings, with complex ones counted in conjugate pairs.",
+    "precise_statement": "Let K be a number field of degree n and σ: K → C^n its canonical embedding, listing all n field embeddings (complex embeddings appear in conjugate pairs). For every x ∈ K, by the AM–GM inequality applied to the |σ_i(x)|², |N_{K/Q}(x)| = ∏_i |σ_i(x)| ≤ (‖σ(x)‖₂/√n)^n ≤ ‖σ(x)‖₂^n."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "I8",
+   "area": "ideal lattices",
+   "text": "Every abelian extension of the rational numbers is contained in a cyclotomic field.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the hypothesis that the extension is finite. Kronecker–Weber applies only to finite abelian extensions of Q. An infinite abelian extension has infinite degree, so it cannot lie inside any cyclotomic field Q(ζ_n), which has finite degree.",
+    "precise_statement": "(Kronecker–Weber) Every finite abelian extension K of Q, meaning K/Q is finite and Galois with abelian Galois group, is contained in a cyclotomic field Q(ζ_n) for some positive integer n. Equivalently, the maximal abelian extension of Q is the union of all Q(ζ_n)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "I9",
+   "area": "ideal lattices",
+   "text": "In the ring of integers of a number field every nonzero ideal factors uniquely into prime ideals, and the ideal norm is multiplicative.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "L1",
+   "area": "lattices",
+   "text": "Minkowski's convex body theorem: a centrally symmetric convex body whose volume is larger than 2^n times the covolume of a lattice contains a nonzero lattice point.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says that the centre of symmetry is the origin, and it does not say that the lattice is full-rank in R^n, where n is also undefined. The theorem fails for a body symmetric about some other point: in Z^2, the rectangle [1/4,3/4]×[1/2−R,1/2+R] with R>2 has area larger than 4 but contains no lattice point.",
+    "precise_statement": "Let L ⊂ R^n be a full-rank lattice and K ⊂ R^n a convex set symmetric about the origin (K = −K). If vol(K) > 2^n det(L), then K contains a nonzero point of L. If K is also compact, vol(K) ≥ 2^n det(L) suffices."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "L10",
+   "area": "lattices",
+   "text": "For a lattice L and a convex body K, the count |K∩L| equals vol(K)/covol(L) up to an error controlled by the boundary, as K is scaled up (Gauss heuristic).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is too vague to check: \"error controlled by the boundary\" gives no error term. It also leaves out that L must be a full-rank lattice in R^n and K a full-dimensional convex body in the same R^n. The Gauss heuristic proper is a heuristic for a fixed body, whereas the provable fact here is the asymptotic count under scaling.",
+    "precise_statement": "Let L ⊂ R^n be a full-rank lattice with covolume det(L), and let K ⊂ R^n be a compact convex set with nonempty interior. Then as t → ∞, |tK ∩ L| = t^n vol(K)/det(L) + O(t^{n-1}), where the implied constant depends on K and L. The same holds for any translates of tK. The Gauss heuristic is the guess that |K ∩ L| ≈ vol(K)/det(L) for a single large, well-shaped K."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "L11",
+   "area": "lattices",
+   "text": "An LLL-reduced basis of a lattice of dimension n has a first vector of Euclidean norm at most 2^((n-1)/2) times the length of a shortest nonzero lattice vector.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "\"LLL-reduced\" depends on the Lovász parameter δ ∈ (1/4,1), and the stated bound holds only for δ ≥ 3/4. For general δ the bound is (1/(δ−1/4))^((n−1)/2), which for δ < 3/4 is larger than 2^((n−1)/2). The statement leaves this parameter unspecified.",
+    "precise_statement": "Let b_1,…,b_n be a basis of a lattice L of rank n that is LLL-reduced with parameter δ ∈ (1/4,1), i.e. size-reduced and satisfying the Lovász condition with δ. Then ||b_1|| ≤ (1/(δ−1/4))^((n−1)/2) · λ_1(L). In particular, for δ = 3/4 (the original definition), ||b_1|| ≤ 2^((n−1)/2) · λ_1(L)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "L12",
+   "area": "lattices",
+   "text": "For an n-dimensional lattice L, λ_1(L)·λ_n(L*) ≤ n (Banaszczyk's bound is O(n)).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "L13",
+   "area": "lattices",
+   "text": "For Gaussian ρ_s with s≥ smoothing, ρ(L+c) ≤ ρ(L), and ρ(L \\ sqrt(n)·B) ≤ 2^{-Ω(n)}ρ(L) for the parameter-1 Gaussian ρ(x)=exp(-π|x|²).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This combines two separate Banaszczyk facts and leaves terms undefined. The smoothing parameter's ε, the lattice, c, and B are never specified. The smoothing hypothesis is also not needed for ρ_s(L+c) ≤ ρ_s(L), which holds for every s > 0, and it mixes ρ_s with the parameter-1 ρ.",
+    "precise_statement": "Let L ⊂ R^n be a lattice, c ∈ R^n, s > 0, and ρ_s(x) = exp(-π|x|²/s²). Then ρ_s(L+c) ≤ ρ_s(L). Separately (Banaszczyk), with ρ = ρ_1 and B the closed Euclidean unit ball, ρ(L \\\\ √n·B) ≤ 2^{-n} ρ(L), and more generally ρ((L+c) \\\\ √n·B) ≤ 2^{-n} ρ(L)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "L14",
+   "area": "lattices",
+   "text": "For an integer matrix A with n columns whose rows are linearly independent modulo a prime q, the lattice of integer vectors x with A x = 0 modulo q has index q^m in Z^n, where m is the number of rows.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "L2",
+   "area": "lattices",
+   "text": "The covolume of a sublattice equals the index of the sublattice times the covolume of the lattice.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the hypothesis that the sublattice has full rank, i.e. finite index. In cryptography a sublattice is often any subgroup that is a lattice, possibly of lower rank. For example, Z×{0} in Z^2 has infinite index, while its covolume in its own span is 1, so the formula has no meaning there.",
+    "precise_statement": "If L' ⊆ L are lattices of the same rank n (equivalently, L' has finite index [L : L']), then det(L') = [L : L'] · det(L), where det denotes the covolume. This covolume is the n-dimensional volume of a fundamental parallelepiped in span(L) = span(L')."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "L3",
+   "area": "lattices",
+   "text": "Hadamard's inequality: the absolute value of the determinant of a matrix is at most the product of the Euclidean norms of its rows.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "L4",
+   "area": "lattices",
+   "text": "The determinant of the Gram matrix of a lattice basis equals the square of the covolume of the lattice.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "L5",
+   "area": "lattices",
+   "text": "A discrete subgroup of R^n is a free abelian group generated by linearly independent vectors, so its rank is at most n.",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 9
+  },
+  {
+   "need": "L6",
+   "area": "lattices",
+   "text": "The dual lattice: the covolume of the dual lattice is the inverse of the covolume of the lattice, and the dual of the dual is the lattice.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement uses \"the dual lattice\" without defining it or saying which lattices it applies to. The definition matters: for a lattice that is not full rank, {y in R^n : <x,y> in Z for all x in L} is not discrete (it contains the orthogonal complement of the span), so it is not a lattice and its covolume is undefined unless the dual is taken inside span(L). The statement also bundles two separate facts.",
+    "precise_statement": "Let L be a lattice in R^n with span V. Define its dual as L* = {y in V : <x,y> in Z for all x in L}; for full-rank L, V = R^n. Then L* is a lattice of the same rank, det(L*) = 1/det(L), and (L*)* = L. If B is a basis of a full-rank L, then B^{-T} is a basis of L*."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "L7",
+   "area": "lattices",
+   "text": "The Poisson summation formula for a lattice, and the resulting formula for sums of a Gaussian over a lattice and over its dual.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This only names two results, the Poisson summation formula and its Gaussian specialization; it gives no formula, function class, lattice hypotheses, Fourier convention or definition of the dual lattice, so it cannot be checked. It also bundles two separate facts into one statement.",
+    "precise_statement": "Let L ⊂ R^n be a full-rank lattice with dual L* = {y : ⟨x,y⟩ ∈ Z for all x ∈ L}, and let f be a Schwartz function with Fourier transform f̂(y) = ∫ f(x) e^{-2πi⟨x,y⟩} dx; then Σ_{x∈L} f(x) = (1/det L) Σ_{y∈L*} f̂(y). In particular, for ρ_s(x) = exp(-π‖x‖²/s²), s > 0 and c ∈ R^n, we have ρ_s(L + c) = (s^n/det L) Σ_{y∈L*} e^{2πi⟨y,c⟩} ρ_{1/s}(y), so ρ_s(L) = (s^n/det L) ρ_{1/s}(L*)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "L8",
+   "area": "lattices",
+   "text": "Minkowski's first theorem for the Euclidean norm: a lattice of covolume d in dimension n has a nonzero vector of Euclidean norm at most sqrt(n) times d^(1/n).",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "L9",
+   "area": "lattices",
+   "text": "Smith normal form: every integer matrix is equivalent to a diagonal matrix, and a finitely generated abelian group is a direct sum of cyclic groups.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement joins two different facts: Smith normal form for integer matrices and the structure theorem for finitely generated abelian groups. It also leaves out what makes the form 'Smith normal' — the divisibility chain d_1 | d_2 | ... and uniqueness up to sign — and the kind of equivalence meant (multiplication by unimodular matrices).",
+    "precise_statement": "For every m×n integer matrix A there exist U ∈ GL_m(Z) and V ∈ GL_n(Z) such that UAV = diag(d_1, ..., d_r, 0, ..., 0) with positive integers d_1 | d_2 | ... | d_r. These d_i are uniquely determined by A. (As a consequence, every finitely generated abelian group is isomorphic to Z^k ⊕ Z/d_1 ⊕ ... ⊕ Z/d_r with d_1 | ... | d_r.)"
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "P1",
+   "area": "primes and residues",
+   "text": "For an odd composite number n there is a witness of compositeness for the Miller-Rabin test smaller than 2 (log n)^2, assuming the Riemann hypothesis for Dirichlet L-functions.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": true,
+   "theorems": 6
+  },
+  {
+   "need": "P10",
+   "area": "primes and residues",
+   "text": "Hensel's lemma: a simple root of a polynomial modulo a prime p lifts uniquely to a root modulo every power of p.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "P2",
+   "area": "primes and residues",
+   "text": "The least quadratic non-residue modulo a prime p, and the least primitive root, are bounded by a power of log p under the generalised Riemann hypothesis.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "This puts two separate theorems into one statement. It also never says what \"bounded by a power of log p\" means: no constant or exponent is given, and p must be an odd prime, since modulo 2 there is no quadratic non-residue.",
+    "precise_statement": "Assume GRH for Dirichlet L-functions, and let p be an odd prime. Then the least quadratic non-residue modulo p is less than 2(log p)^2 (Ankeny; Bach), and separately the least primitive root modulo p is O((log p)^6) (Shoup; Wang)."
+   },
+   "assumes_riemann_hypothesis": true,
+   "theorems": 2
+  },
+  {
+   "need": "P3",
+   "area": "primes and residues",
+   "text": "The number of primes ≤x congruent to a mod q, gcd(a,q)=1, is Li(x)/φ(q) plus an error term (explicit under GRH).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "As written the claim is vacuous: any count equals Li(x)/φ(q) plus *some* error term. Nothing says how large the error is, whether that bound is uniform in q, or what is unconditional and what needs GRH.",
+    "precise_statement": "For gcd(a,q)=1, π(x;q,a) = Li(x)/φ(q) + E(x;q,a). Under GRH for Dirichlet L-functions mod q, E(x;q,a) = O(√x log x), with an absolute implied constant uniform in q ≤ x. Unconditionally (Siegel–Walfisz), for any A>0 and q ≤ (log x)^A, E(x;q,a) = O_A(x·exp(−c√(log x))) with an ineffective constant."
+   },
+   "assumes_riemann_hypothesis": true,
+   "theorems": 7
+  },
+  {
+   "need": "P4",
+   "area": "primes and residues",
+   "text": "The multiplicative group of a finite field is cyclic, and the unit group of the integers modulo a prime power has a known structure.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The second clause, \"has a known structure\", states no checkable conclusion. The statement also joins two different facts. As written, only the first clause is a theorem.",
+    "precise_statement": "For every finite field F_q, the multiplicative group F_q^* is cyclic of order q-1. For an odd prime p and k ≥ 1, (Z/p^kZ)^* is cyclic of order p^{k-1}(p-1); (Z/2Z)^* and (Z/4Z)^* are cyclic, and for k ≥ 3, (Z/2^kZ)^* ≅ C_2 × C_{2^{k-2}}, which is not cyclic."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "P5",
+   "area": "primes and residues",
+   "text": "Quadratic reciprocity for the Legendre and Jacobi symbols.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement only names a theorem and asserts nothing that can be checked. It gives no hypotheses (odd, distinct or coprime, positive moduli) and no formula, and it bundles the Legendre and Jacobi versions together, possibly along with the supplementary laws.",
+    "precise_statement": "For distinct odd primes p and q, the Legendre symbols satisfy (p/q)(q/p) = (-1)^{((p-1)/2)((q-1)/2)}, with supplementary laws (-1/p) = (-1)^{(p-1)/2} and (2/p) = (-1)^{(p^2-1)/8}. More generally, for coprime odd positive integers m and n, the Jacobi symbols satisfy (m/n)(n/m) = (-1)^{((m-1)/2)((n-1)/2)}, (-1/n) = (-1)^{(n-1)/2} and (2/n) = (-1)^{(n^2-1)/8}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "P6",
+   "area": "primes and residues",
+   "text": "Euler's theorem a^phi(n) = 1 modulo n for a coprime to n, and the Chinese remainder theorem for integers.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This bundles two different facts. Euler's theorem is stated, but the Chinese remainder theorem is only named, not stated, so that half gives no hypotheses (pairwise coprime moduli) and no conclusion (existence and uniqueness of a solution, or the ring isomorphism).",
+    "precise_statement": "(1) Euler's theorem: if n ≥ 1 and gcd(a, n) = 1, then a^φ(n) ≡ 1 (mod n), where φ is Euler's totient function. (2) Chinese remainder theorem: if n_1, ..., n_k are pairwise coprime positive integers, then for any integers a_1, ..., a_k there is an integer x with x ≡ a_i (mod n_i) for all i, unique modulo N = n_1⋯n_k. Equivalently, Z/NZ ≅ Z/n_1Z × ... × Z/n_kZ as rings."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "P7",
+   "area": "primes and residues",
+   "text": "The proportion of integers up to x all of whose prime factors are at most y (smooth numbers).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This is only a noun phrase naming a quantity, the density Ψ(x,y)/x of y-smooth integers. It asserts nothing, so there is no theorem to check.",
+    "precise_statement": "Let Ψ(x,y) be the number of positive integers n ≤ x all of whose prime factors are at most y, and let u = log x / log y. For each fixed u ≥ 1, Ψ(x, x^{1/u})/x → ρ(u) as x → ∞, where ρ is the Dickman function (ρ(u)=1 on [0,1] and uρ'(u) = −ρ(u−1) for u > 1), and ρ(u) = u^{−u(1+o(1))}. More uniformly (Canfield–Erdős–Pomerance), for every ε > 0, Ψ(x,y)/x = u^{−u(1+o(1))} as u → ∞, uniformly in the range u < (1−ε) log x / log log x."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "P8",
+   "area": "primes and residues",
+   "text": "If a rational number p/q satisfies |x - p/q| < 1/(2 q^2), then p/q is a convergent of the continued fraction of x.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "P9",
+   "area": "primes and residues",
+   "text": "The order of an element of a finite group divides the order of the group, and a finite abelian group is the direct product of its Sylow subgroups.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "Both claims are true, but the statement bundles two distinct theorems in one entry: Lagrange's corollary on element orders, and the decomposition of a finite abelian group into its Sylow (primary) subgroups.",
+    "precise_statement": "(1) If G is a finite group and g ∈ G, then the order of g divides |G|. (2) Separately: a finite abelian group G is the internal direct product of its Sylow p-subgroups, one for each prime p dividing |G|."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "Q1",
+   "area": "class groups",
+   "text": "The class group of an imaginary quadratic field is finite, and its order is given by Dirichlet's class number formula in terms of the value at 1 of the L-function of the quadratic character.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "R1",
+   "area": "lattices",
+   "text": "For ε>0 the smoothing parameter η_ε(L) is at most sqrt(ln(2n(1+1/ε))/π)·λ_n(L), and a Gaussian of width at least η_ε(L) reduces mod the lattice to near-uniform.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The bound is Micciancio–Regev Lemma 3.3 and is correct for a full-rank n-dimensional lattice. The statement also folds in a second fact, that a wide Gaussian reduces mod L to nearly uniform, and leaves it unquantified: \"near-uniform\" gives no distance and no dependence on ε.",
+    "precise_statement": "For any full-rank lattice L ⊂ R^n and any ε>0, η_ε(L) ≤ sqrt(ln(2n(1+1/ε))/π)·λ_n(L). Separately, for any s ≥ η_ε(L) and any c ∈ R^n, the statistical distance between D_{s,c} mod P(B) and the uniform distribution on the fundamental parallelepiped P(B) is at most ε/2."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R5",
+   "area": "primes and residues",
+   "text": "Any generic algorithm solving discrete log in a group of prime order p needs Ω(sqrt p) operations.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not give the success probability or the model. Shoup's bound is Ω(√(εp)) group-oracle queries for success probability ε, in the generic group model. As written it is true only if \"solving\" means succeeding with constant probability; random guessing succeeds with probability 1/p using no operations.",
+    "precise_statement": "In the generic group model, any generic algorithm that computes discrete logarithms in a cyclic group of prime order p with success probability at least ε (over the random encoding and its own coins) must make Ω(√(εp)) group-operation oracle queries. In particular, constant success probability requires Ω(√p) queries."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "S1",
+   "area": "probability",
+   "text": "Leftover hash lemma: applying a randomly chosen function from a universal family to a source with min-entropy k gives an output of m bits whose statistical distance from uniform is at most half of 2^((m - k)/2).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not say that the hash function must be chosen uniformly and independently of the source. It also does not say which distribution is close to uniform. The lemma bounds the distance of the pair (h, h(X)) from (h, U_m), which amounts to an average over h; it gives no bound for each fixed h. As written, the reading 'for the chosen h, h(X) is close to uniform' is not guaranteed.",
+    "precise_statement": "Let H be a universal family of functions from {0,1}^n to {0,1}^m. Let X be a random variable on {0,1}^n with min-entropy at least k, and let h be chosen uniformly from H independently of X. Then the statistical distance between (h, h(X)) and (h, U_m) is at most (1/2)·2^{(m-k)/2}, where U_m is uniform on {0,1}^m and independent of h."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "S2",
+   "area": "probability",
+   "text": "Hoeffding's inequality: the sum of independent bounded random variables deviates from its mean by more than t with probability at most 2 exp(-2 t^2 / sum of squared ranges).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "S3",
+   "area": "probability",
+   "text": "Birthday bound: among k values drawn independently and uniformly from a set of size N, the probability that two coincide is at most k(k - 1)/(2N).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "X1",
+   "area": "finite fields and codes",
+   "text": "For every prime p and positive integer k there is a finite field with p^k elements, and any two finite fields with the same number of elements are isomorphic.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "X10",
+   "area": "Boolean functions",
+   "text": "Parseval's identity for the Walsh-Hadamard transform: for a Boolean function f on n bits, the sum over a of the square of the sum over x of (-1)^(f(x) + a.x) equals 2^(2n).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "X11",
+   "area": "Boolean functions",
+   "text": "Piling-up lemma: for independent binary random variables with biases e_1, ..., e_k (bias meaning the probability of 0 minus one half), the bias of their sum modulo 2 is 2^(k-1) times the product of the e_i.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "X12",
+   "area": "Boolean functions",
+   "text": "For a function F from F_2^n to F_2^n and nonzero a, the number of solutions x of F(x + a) + F(x) = b is even, so the largest such number over all nonzero a and all b is at least 2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "X2",
+   "area": "isogenies",
+   "text": "The points of an elliptic curve over a field, with the point at infinity as identity and the chord-and-tangent rule as addition, form an abelian group.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "X3",
+   "area": "isogenies",
+   "text": "For an elliptic curve E and a finite subgroup G of its points there is an elliptic curve E' and a separable isogeny from E to E' with kernel G, unique up to isomorphism.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "X4",
+   "area": "isogenies",
+   "text": "Tate's isogeny theorem: two elliptic curves over a finite field F_q are isogenous over F_q if and only if they have the same number of F_q-rational points.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "X5",
+   "area": "lattices",
+   "text": "Minkowski's second theorem: for a lattice L of dimension n with successive minima lambda_1, ..., lambda_n in the Euclidean norm, the product of the lambda_i is at most 2^n covol(L) divided by the volume of the unit ball.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "X6",
+   "area": "finite fields and codes",
+   "text": "Singleton bound: a linear code of length n and dimension k over a finite field has minimum distance at most n - k + 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "X7",
+   "area": "finite fields and codes",
+   "text": "Gilbert-Varshamov bound: if the sum over i from 0 to d - 2 of binomial(n - 1, i) (q - 1)^i is less than q^(n - k), then there is a linear code of length n, dimension k and minimum distance at least d over the field with q elements.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "X8",
+   "area": "finite fields and codes",
+   "text": "MacWilliams identity: the weight enumerator of the dual of a linear code over the field with q elements is obtained from the weight enumerator of the code by the substitution x -> x + (q - 1) y, y -> x - y, divided by the size of the code.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "The variables x and y are never defined, so it is not stated which one counts nonzero coordinates. Under the convention W(x,y) = Σ x^{n-wt(c)} y^{wt(c)} the substitution is correct; under the swapped convention Σ x^{wt(c)} y^{n-wt(c)} it is wrong.",
+    "precise_statement": "Let C be a linear code of length n over F_q, and let W_C(x,y) = Σ_{c∈C} x^{n-wt(c)} y^{wt(c)} be its homogeneous Hamming weight enumerator. Then the dual code satisfies W_{C^⊥}(x,y) = (1/|C|) · W_C(x+(q-1)y, x-y)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "X9",
+   "area": "finite fields and codes",
+   "text": "Bezout's theorem: n homogeneous polynomials in n + 1 variables over an algebraically closed field with finitely many common zeros have, counted with multiplicity, a number of common zeros equal to the product of their degrees.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says the common zeros are counted as points of projective space P^n. Read literally in affine (n+1)-space, n homogeneous polynomials of positive degree always share at least a line through the origin, so 'finitely many common zeros' only makes sense projectively, and the statement leaves that setting implicit.",
+    "precise_statement": "Let k be an algebraically closed field and let f_1, ..., f_n in k[x_0, ..., x_n] be homogeneous polynomials of degrees d_1, ..., d_n. If their common zero set in projective space P^n is finite, then the number of these points, counted with intersection multiplicity, equals d_1 d_2 ... d_n."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  }
+ ]
+}

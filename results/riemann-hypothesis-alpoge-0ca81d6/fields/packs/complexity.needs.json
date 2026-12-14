@@ -1,0 +1,590 @@
+{
+ "field": "complexity",
+ "name": "Computational complexity and pseudorandomness",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in complexity.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 0
+  },
+  "named_by_one_model_of_two": 15,
+  "results": []
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "no match found": 22,
+   "lemma only": 7,
+   "special case": 1
+  },
+  "one_model_is_enough": {
+   "lemma only": 15,
+   "special case": 2,
+   "no match found": 13
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Structural complexity",
+   "text": "The Boolean satisfiability problem SAT is NP-complete under polynomial-time many-one reductions.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A2",
+   "area": "Structural complexity",
+   "text": "For time-constructible f, DTIME(f(n)) is strictly contained in DTIME(f(n) log f(n)) for multitape TMs, per Hennie–Stearns; more precisely, DTIME(o(f(n)/log f(n))) is strictly contained in DTIME(f(n)).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The first claim, DTIME(f) ⊊ DTIME(f log f), does not follow from the Hennie–Stearns hierarchy and is stronger than what that theorem gives. The theorem needs f(n) log f(n) = o(g(n)) to separate DTIME(f) from DTIME(g), so it says nothing when g is exactly f log f. The second clause is the actual theorem, so calling it a 'more precise' form of the first is wrong; the statement merges an unjustified claim with the real result.",
+    "precise_statement": "(Hennie–Stearns time hierarchy) For multitape Turing machines and time-constructible functions f, g with f(n) ≥ n and f(n) log f(n) = o(g(n)), DTIME(f(n)) ⊊ DTIME(g(n)). Equivalently, for time-constructible f, DTIME(o(f(n)/log f(n))) ⊊ DTIME(f(n))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "A3",
+   "area": "Structural complexity",
+   "text": "For any space-constructible function s(n) >= log n, NSPACE(s(n)) is contained in DSPACE(s(n)^2).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A4",
+   "area": "Structural complexity",
+   "text": "Toda's theorem: PH is contained in P^#P.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B1",
+   "area": "Circuit complexity",
+   "text": "Huang's theorem: s(f) >= sqrt(deg(f)).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what f ranges over and never defines s(f) or deg(f). The inequality holds only for Boolean functions, with s the sensitivity and deg the degree of the unique multilinear polynomial over the reals representing f. Without the quantifier and these definitions the statement cannot be checked.",
+    "precise_statement": "For every Boolean function f: {0,1}^n → {0,1}, s(f) ≥ sqrt(deg(f)). Here s(f) is the maximum over inputs x of the number of coordinates i such that flipping x_i changes f(x), and deg(f) is the degree of the unique multilinear real polynomial agreeing with f on {0,1}^n."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B2",
+   "area": "Circuit complexity",
+   "text": "For sufficiently large n, almost all Boolean functions on n variables require Boolean circuits of size at least 2^n / (2n).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B3",
+   "area": "Circuit complexity",
+   "text": "For any k-DNF formula F and a random restriction rho that leaves each variable unset independently with probability p, the probability that F|_rho cannot be computed by a decision tree of depth s is at most (5pk)^s.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not say how the variables that do get fixed are assigned. The switching lemma needs them set independently and uniformly to 0/1. A fixed or biased assignment breaks it: with every fixed variable set to 1, the 1-DNF OR_i ¬x_i becomes an OR of about pn free variables, whose decision-tree depth is large with probability near 1, far above (5p)^s.",
+    "precise_statement": "Let F be a DNF in which every term has at most k literals. Let ρ be a p-random restriction: independently for each variable, leave it unset with probability p, and otherwise set it to 0 or 1 with probability (1-p)/2 each. Then for every s ≥ 0, Pr[F|_ρ has no decision tree of depth < s] ≤ (5pk)^s, which in particular bounds the probability that F|_ρ needs depth greater than s."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B4",
+   "area": "Circuit complexity",
+   "text": "For distinct primes p and q, MOD_q requires exponential-size constant-depth circuits with AND, OR, NOT and MOD_p gates (Razborov–Smolensky).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "\"Exponential-size\" is vague and overstated. The Razborov–Smolensky bound is 2^{Ω(n^{1/(2d)})} for depth d, which shrinks as d grows. A truly exponential 2^{Ω(n)} lower bound is false, since MOD_q has depth-d AC0 circuits of size 2^{O(n^{1/(d-1)})}. The statement also leaves implicit that gates have unbounded fan-in.",
+    "precise_statement": "Let p and q be distinct primes (more generally, p prime and q not a power of p). Then for every constant d, any depth-d circuit with unbounded fan-in AND, OR, NOT and MOD_p gates computing MOD_q on n inputs has size 2^{Ω(n^{1/(2d)})}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B5",
+   "area": "Circuit complexity",
+   "text": "If NP is contained in P/poly, then the polynomial hierarchy collapses to its second level Sigma_2^P.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C1",
+   "area": "Communication complexity",
+   "text": "For any Boolean function f: X x Y -> {0,1}, the deterministic two-party communication complexity D(f) is at least log2(rank(M_f)), where M_f is the communication matrix of f over any field.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C2",
+   "area": "Communication complexity",
+   "text": "By Yao's minimax principle, R^pub_eps(f) = max over mu of D^mu_eps(f) (public-coin randomized complexity).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C3",
+   "area": "Communication complexity",
+   "text": "For public-coin protocols, R_eps(f) >= D^mu_eps(f) >= log2((1 - 2*eps)/disc_mu(f)).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D1",
+   "area": "Derandomisation and pseudorandomness",
+   "text": "If one-way functions exist, then pseudorandom generators exist.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D2",
+   "area": "Derandomisation and pseudorandomness",
+   "text": "If there exists a language in E = DTIME(2^O(n)) that requires Boolean circuits of size 2^Omega(n), then BPP = P.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D3",
+   "area": "Derandomisation and pseudorandomness",
+   "text": "Valiant–Vazirani: there is a randomized polynomial-time reduction from SAT to USAT, mapping unsatisfiable formulas to unsatisfiable ones and satisfiable ones to uniquely satisfiable with probability at least 1/poly(n).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D4",
+   "area": "Derandomisation and pseudorandomness",
+   "text": "If H is a family of pairwise independent hash functions from {0,1}^n to {0,1}^m and X is a random variable on {0,1}^n with min-entropy at least k, then for h chosen uniformly from H, the distribution (h, h(X)) is eps-close in statistical distance to the uniform distribution whenever m <= k - 2*log2(1/eps).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says that h is chosen independently of X. The lemma fails without this: if h is uniform but correlated with X, h(X) need not be close to uniform given h. The target distribution, uniform on H × {0,1}^m, is also left implicit.",
+    "precise_statement": "Let H be a pairwise independent (or merely universal) family of hash functions from {0,1}^n to {0,1}^m, and let X be a random variable on {0,1}^n with min-entropy at least k. Let h be uniform on H and independent of X. If m <= k - 2*log2(1/eps), then (h, h(X)) is eps-close in statistical distance to (h, U_m), the uniform distribution on H × {0,1}^m; in fact the distance is at most eps/2."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E1",
+   "area": "Expanders and extractors",
+   "text": "For any d-regular graph G on n vertices with second largest eigenvalue in absolute value lambda, and any vertex subsets S and T, the number of edges e(S, T) between S and T satisfies |e(S, T) - d*|S|*|T|/n| <= lambda * sqrt(|S|*|T|).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The bound holds only if e(S, T) counts ordered pairs (s, t) with s in S, t in T and st an edge, so that edges inside S∩T count twice; the statement never defines e(S, T) this way. Read literally as the number of edges with one endpoint in S and one in T, it fails: for K_n with n ≥ 4 and S = T = V, the difference is n(n-1)/2, which exceeds λ·n = n.",
+    "precise_statement": "Let G be a d-regular graph on n vertices with adjacency eigenvalues d = λ_1 ≥ λ_2 ≥ ... ≥ λ_n, and let λ = max(|λ_2|, |λ_n|). For any S, T ⊆ V, let e(S, T) be the number of ordered pairs (s, t) with s ∈ S, t ∈ T and st an edge. Then |e(S, T) − d|S||T|/n| ≤ λ·sqrt(|S||T|)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E2",
+   "area": "Expanders and extractors",
+   "text": "Cheeger–Alon–Milman: (d - lambda_2)/2 <= h(G) <= sqrt(2*d*(d - lambda_2)).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The inequality is the standard discrete Cheeger inequality, but nothing is defined. The statement never says that G is a finite connected d-regular graph, that lambda_2 is the second-largest eigenvalue of its adjacency matrix, or which expansion h(G) means. Under other readings, such as vertex expansion, a normalized Laplacian eigenvalue, or a non-regular graph, the constants are wrong or d has no meaning.",
+    "precise_statement": "Let G be a finite d-regular graph on n vertices, with adjacency eigenvalues d = lambda_1 >= lambda_2 >= ... >= lambda_n. Let h(G) = min over vertex sets S with 0 < |S| <= n/2 of |E(S, V\\\\S)|/|S| (edge expansion). Then (d - lambda_2)/2 <= h(G) <= sqrt(2 d (d - lambda_2))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E3",
+   "area": "Expanders and extractors",
+   "text": "For any d-regular graph on n vertices, the second largest eigenvalue lambda_2 satisfies lambda_2 >= 2*sqrt(d - 1) - o_n(1) as n tends to infinity.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says that d is a fixed constant independent of n, and the o_n(1) term depends on d. If d may grow with n the bound fails: the complete graph K_n is (n-1)-regular with lambda_2 = -1, far below 2*sqrt(n-2).",
+    "precise_statement": "(Alon–Boppana, Nilli's proof.) Fix an integer d >= 2. For every d-regular graph G on n vertices, the second largest adjacency eigenvalue satisfies lambda_2(G) >= 2*sqrt(d-1) - o(1), where the o(1) term depends only on d and tends to 0 as n -> infinity. More precisely, if G has diameter at least 2k+2, then lambda_2(G) >= 2*sqrt(d-1) - (2*sqrt(d-1) - 1)/(k+1)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E4",
+   "area": "Expanders and extractors",
+   "text": "The probability that a t-step walk with stationary start stays in S with |S|=mu*n is at most (mu + lambda/d)^t... precisely, at most sqrt(mu)*(mu + (1-mu)*lambda/d)^t.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says the walk is on a connected d-regular graph on n vertices, and never defines lambda (it should be the largest absolute value of a nontrivial adjacency eigenvalue). It also states two different bounds joined by an ellipsis and 'precisely', leaving unclear which bound is claimed and whether a t-step walk visits t or t+1 vertices.",
+    "precise_statement": "Let G be a d-regular graph on n vertices whose nontrivial adjacency eigenvalues all have absolute value at most lambda, and let S be a set of mu*n vertices. A random walk v_0, v_1, ..., v_t, with v_0 uniform and each step to a uniformly random neighbour, satisfies Pr[v_0, ..., v_t all lie in S] <= mu*(mu + (1-mu)*lambda/d)^t <= (mu + lambda/d)^t."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "F1",
+   "area": "Probabilistically checkable proofs",
+   "text": "NP equals PCP(O(log n), O(1)), the class of languages with probabilistically checkable proofs using O(log n) random bits and O(1) query bits.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "F2",
+   "area": "Probabilistically checkable proofs",
+   "text": "Raz's parallel repetition theorem: if val(G) <= 1 - eps with answer size s, then val(G^k) <= (1 - eps^c)^(k/log s) for a universal constant c.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement does not say what G is: a two-prover one-round game, with G^k its k-fold parallel repetition. It also drops the implicit constant in the exponent: Raz's bound is (1-ε^c)^{Ω(k/log s)}, not exactly (1-ε^c)^{k/log s}. It also needs s ≥ 2 so that log s > 0.",
+    "precise_statement": "There are universal constants c, c' > 0 such that the following holds. If G is a two-prover one-round game with answer alphabet of size s ≥ 2 and val(G) ≤ 1 - ε, where 0 < ε ≤ 1, then the k-fold parallel repetition satisfies val(G^k) ≤ (1 - ε^c)^{c' k / log s}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "G1",
+   "area": "Polynomial methods",
+   "text": "For any nonzero polynomial P(x_1, ..., x_n) of total degree d over a field F and any finite subset S of F, if x_1, ..., x_n are chosen uniformly and independently from S, then Pr[P(x_1, ..., x_n) = 0] <= d / |S|.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "G2",
+   "area": "Polynomial methods",
+   "text": "Q(f) >= deg~(f)/2, where deg~ is the approximate degree (Beals et al.).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The inequality is the right one, but the statement never defines Q(f) or the function class. The constant 1/2 is only valid when the error bound of the quantum algorithm equals the error parameter of the approximate degree, and neither is stated. If Q allows error close to 1/2 while deg~ uses error 1/3, the inequality as written can fail.",
+    "precise_statement": "For every Boolean function f:{0,1}^n→{0,1}, let Q_ε(f) be the minimum number of queries made by a quantum algorithm computing f with error at most ε on every input. Let deg~_ε(f) be the minimum degree of a real polynomial p with |p(x)−f(x)| ≤ ε for all x. Then Q_ε(f) ≥ deg~_ε(f)/2, and in particular Q_2(f) ≥ deg~(f)/2 with ε = 1/3 (Beals et al.)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "G3",
+   "area": "Polynomial methods",
+   "text": "For any symmetric Boolean function f on n variables, its approximate degree is Theta(sqrt(n * Gamma(f))), where Gamma(f) = min{|2k - n + 1| : f(k) != f(k+1)}.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The formula is wrong. Paturi's theorem gives Theta(sqrt(n(n - Gamma(f)))), not Theta(sqrt(n * Gamma(f))). Gamma(f) is close to n when the switch point is near the ends, and close to 0 when it is near the middle, so the stated formula inverts the behaviour.",
+    "precise_statement": "For every non-constant symmetric Boolean function f on n variables, with f(x) depending only on the Hamming weight |x| and written f_k for weight k, let Gamma(f) = min{|2k - n + 1| : 0 <= k <= n-1, f_k != f_{k+1}}. Then the approximate degree of f (minimum degree of a real polynomial p with |p(x) - f(x)| <= 1/3 for all x in {0,1}^n) is Theta(sqrt(n(n - Gamma(f))))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R1",
+   "area": "Switching lemma consequence",
+   "text": "Parity requires depth-d AC0 circuits of size 2^{Omega(n^{1/(d-1)})}.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R2",
+   "area": "Impagliazzo–Wigderson hardness",
+   "text": "Nisan–Wigderson generators from average-case hard functions yield derandomisation of BPP.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is too vague to check. It omits that the hard function must be computable in exponential time (E), and it does not say what hardness is needed, against which circuits, or what derandomisation results. The conclusion depends on the hardness level: exponential average-case hardness gives BPP = P, while weaker hardness gives only subexponential-time simulations.",
+    "precise_statement": "If there is a Boolean function f in E = DTIME(2^{O(n)}) and a constant ε > 0 such that every circuit of size 2^{εn} computes f correctly on at most a 1/2 + 2^{-εn} fraction of inputs of length n, then the Nisan–Wigderson generator built from f has seed length O(log m) and fools circuits of size m, so BPP = P. More generally, if f in E is (1/2 + 1/s)-hard for circuits of size s(n), then BPP ⊆ DTIME(2^{O(ℓ(n))}) for a seed length ℓ that grows as s grows."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R3",
+   "area": "Expander mixing lemma",
+   "text": "Random walks on expanders mix: the distribution's L2 distance to uniform shrinks by a factor lambda/d per step.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The symbols d and lambda are never defined, and neither is 'expander'. The bound holds only for a d-regular graph with lambda = max(|λ2|, |λn|), the largest absolute nontrivial eigenvalue; if lambda means λ2 alone, it fails for bipartite graphs. Also, 'shrinks by a factor lambda/d' should be an upper bound ('at most'), not an exact rate.",
+    "precise_statement": "Let G be a connected d-regular graph on n vertices with adjacency eigenvalues d = λ1 ≥ λ2 ≥ … ≥ λn, and let λ = max(|λ2|, |λn|). Let A be the adjacency matrix and Â = A/d the random-walk matrix. Then for every probability distribution p on V, ||Âp − u||_2 ≤ (λ/d)·||p − u||_2, where u is the uniform distribution; hence after t steps ||Â^t p − u||_2 ≤ (λ/d)^t."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R4",
+   "area": "Schwartz–Zippel / Reed-Muller",
+   "text": "Distinct degree-d polynomials agree on at most a d/|F| fraction of points, giving Reed–Muller code distance.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This is the Schwartz–Zippel bound, but the statement leaves out what it needs. It does not say the field F is finite, that the polynomials are in m variables evaluated on all of F^m, or that 'degree d' means total degree at most d. Under individual degree d the bound fails: over F_3 the polynomials xy and 0 have individual degree 1 but agree on 5/9 > 1/3 of F_3^2.",
+    "precise_statement": "Let F be a finite field and let p ≠ q be polynomials in F[x_1,…,x_m] of total degree at most d. Then Pr_{a∈F^m}[p(a)=q(a)] ≤ d/|F| (Schwartz–Zippel). Hence, for d < |F|, the Reed–Muller code of evaluations on F^m of polynomials of total degree at most d has relative distance at least 1 − d/|F|."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R5",
+   "area": "Karchmer–Wigderson games",
+   "text": "Circuit depth of f equals the communication complexity of its Karchmer–Wigderson game.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement does not fix the circuit model, and equality holds only for fan-in-2 AND/OR circuits with negations at the inputs (De Morgan basis); with unbounded fan-in or a full binary basis it fails or holds only up to constants. It also leaves the game and the kind of communication complexity undefined, and omits that f must be non-constant for the game to make sense.",
+    "precise_statement": "For every non-constant Boolean function f:{0,1}^n→{0,1}, the minimum depth of a fan-in-2 circuit over {AND, OR} with negations only at the inputs (De Morgan basis) that computes f equals the deterministic communication complexity of the Karchmer–Wigderson relation R_f. In R_f, Alice holds x∈f^{-1}(1), Bob holds y∈f^{-1}(0), and they must output an index i with x_i≠y_i. Analogously, for monotone f, monotone depth equals the complexity of the monotone game, in which they must find i with x_i=1 and y_i=0."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  }
+ ]
+}

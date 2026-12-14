@@ -1,0 +1,661 @@
+{
+ "field": "optics",
+ "name": "Optics and wave physics",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in optics.route.jsonl.",
+  "named_by_both_models": {
+   "result": 4,
+   "theory": 2
+  },
+  "named_by_one_model_of_two": 15,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "inUJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: SU(1,1) interferometers and parametric amplifiers are described by matrices preserving an indefinite Hermitian form. | gpt-6.2-sol: In flux-normalized forward and backward mode coordinates, transfer matrices for lossless layered media are J-unitary by conservation of net power flux.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 5,484 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L12"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJ",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Transfer matrices of lossless optical systems and parametric amplifiers lie in the pseudo-unitary group U(1,1). | gpt-6.2-sol: Transfer matrices for lossless layered media preserve the signed flux of forward and backward propagating modes, placing them in U(p,q) with flux-normalized amplitudes.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 3,603 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/RealPlaceAnalysis/Complexify.lean#L44"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "UJset",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Linear amplifiers and two-mode squeezing in quantum optics are described by U(1,1)/U(n,n) matrices. | gpt-6.2-sol: Transfer matrices for lossless layered optical media are J-unitary in a flux-normalized basis because they preserve net flux between forward- and backward-propagating modes.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,640 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/SharpRestriction/CuspSpanNormBounds/RelevantZeroGramTerms.lean#L70"
+   },
+   {
+    "kind": "definition that the proof introduces",
+    "title": "mob",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: The ABCD law transforms the complex Gaussian beam parameter q by the Möbius map (Aq+B)/(Cq+D). | gpt-6.2-sol: In paraxial optics, an ABCD ray-transfer matrix acts on the complex Gaussian beam parameter by this linear fractional formula.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,291 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 2,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/Definitions/Foundations/ExpUpper.lean#L17"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Existence of the real metaplectic (Weil) representation of the symplectic group",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Metaplectic operators implement linear canonical (ABCD/Collins) transformations of wave fields, so the representation underlies Fresnel and lens propagation in Fourier optics. | gpt-6-luna: Paraxial wave propagation and Gaussian optical systems are described using symplectic transformations and their metaplectic operators.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "CompanionTheory.ThKR.realMetaplecticRepresentation_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 16,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/RealMetaplecticRepresentation.lean#L351"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Metaplectic representation: existence of a double cover with Weil-type action",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Fresnel propagation and graded-index optical systems act through metaplectic unitaries realising symplectic ray transforms on wave fields. | gpt-6-luna: Metaplectic operators underlie linear canonical transforms used to describe paraxial wave propagation and optical systems.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.metaplecticRepresentation_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/MetaplecticRepresentation.lean#L94"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 20,
+   "special case": 1,
+   "no match found": 9
+  },
+  "one_model_is_enough": {
+   "special case": 10,
+   "lemma only": 19,
+   "no match found": 1
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Fourier optics",
+   "text": "For two integrable functions f and g on R^2, the 2D Fourier transform of their convolution f * g equals the pointwise product of their 2D Fourier transforms F(f) and F(g).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A2",
+   "area": "Fourier optics",
+   "text": "For any square-integrable complex optical field u in L^2(R^2), the L^2 norm of u equals the L^2 norm of its 2D Fourier transform U, up to the normalization constant of the transform.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A3",
+   "area": "Fourier optics",
+   "text": "A field in L^2(R^2) whose Fourier transform is supported in [-B_x,B_x]x[-B_y,B_y] is determined by, and reconstructed via sinc interpolation from, samples with spacings at most 1/(2B_x) and 1/(2B_y) (Nyquist-Shannon), where B is a bandwidth in cycles per unit length.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A4",
+   "area": "Fourier optics",
+   "text": "In the Fraunhofer regime (z much larger than the aperture size squared over lambda, i.e. Fresnel number much less than 1), the diffracted field is proportional to the Fourier transform of t at frequencies x'/(lambda z), y'/(lambda z), times a quadratic phase factor.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The symbol t is never defined. The statement also leaves out the illumination assumption that makes the Fourier transform of t, rather than of the field leaving the aperture, the right object: a unit-amplitude plane wave at normal incidence. It also omits the paraxial (Fresnel) approximation for the observation point (x', y') on which the result rests.",
+    "precise_statement": "Let the aperture be illuminated by a unit-amplitude plane wave at normal incidence, so the field just past the aperture is U(ξ,η) = t(ξ,η), where t is the amplitude transmittance. In the paraxial (Fresnel) approximation and the Fraunhofer regime z ≫ k(ξ²+η²)_max/2 (Fresnel number ≪ 1), the field at (x', y') in the plane at distance z is U(x',y') = [e^{ikz} e^{ik(x'²+y'²)/(2z)}/(iλz)] · T(x'/(λz), y'/(λz)), where T is the 2D Fourier transform of t. For general illumination, replace t by the full field U(ξ,η) just past the aperture."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A5",
+   "area": "Fourier optics",
+   "text": "For two complementary planar screens whose aperture transmittance functions sum to 1 everywhere, the sum of the diffracted scalar fields behind the two screens equals the unobstructed incident field.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B1",
+   "area": "Diffraction and propagation",
+   "text": "A solution of the Helmholtz equation in z>0 with a suitable radiation condition and boundary data u(x,y,0) is given by the angular spectrum: a superposition of propagating waves (kx^2+ky^2<k^2) and evanescent waves (kx^2+ky^2>k^2) decaying in +z.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B2",
+   "area": "Diffraction and propagation",
+   "text": "If u satisfies the homogeneous Helmholtz equation in a bounded domain D with smooth boundary, then the value of u at any interior point of D is given by a surface integral over the boundary of D involving u, its normal derivative, and the free-space Green's function.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement is the Helmholtz–Kirchhoff integral theorem, but it never gives the integral, so it cannot be checked. It also omits the regularity hypothesis (u ∈ C² in D, with u and its first derivatives continuous up to the boundary) and does not specify the Green's function or the wavenumber.",
+    "precise_statement": "Let D be a bounded domain with smooth boundary S and outward unit normal n, and let u ∈ C²(D) ∩ C¹(D̄) satisfy ∇²u + k²u = 0 in D. Then for every P ∈ D, u(P) = (1/4π) ∬_S [u ∂/∂n(e^{iks}/s) − (e^{iks}/s) ∂u/∂n] dS, where s is the distance from P to the integration point (equivalently, with G = e^{iks}/(4πs), u(P) = ∬_S [u ∂G/∂n − G ∂u/∂n] dS)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B3",
+   "area": "Diffraction and propagation",
+   "text": "A solution u to the exterior Helmholtz equation (nabla^2 + k^2) u = f with compactly supported source f in R^3 is unique if u satisfies the Sommerfeld radiation condition lim_{r -> infinity} r (du/dr - i k u) = 0 uniformly in all directions.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The word \"exterior\" suggests a domain outside an obstacle, where uniqueness needs a boundary condition: e^{ikr}/r and 0 are two different radiating solutions in |x|>1 with f=0. On the other hand, \"in R^3\" suggests the whole space. The statement also never says that k is a real positive wavenumber.",
+    "precise_statement": "Let k>0 and f be compactly supported in R^3. Then (nabla^2 + k^2)u = f on all of R^3 has at most one solution satisfying lim_{r->infinity} r(du/dr - iku) = 0 uniformly in direction (Rellich). In an exterior domain R^3 minus a bounded obstacle, uniqueness holds only when a boundary condition (e.g. Dirichlet or Neumann) is also prescribed on the obstacle."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B4",
+   "area": "Diffraction and propagation",
+   "text": "The free-space Fresnel propagator is unitary on L^2(R^2) for every real z, since it is the Fourier multiplier exp(-i z (kx^2+ky^2)/(2k)) of modulus 1; it forms a group.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "B5",
+   "area": "Diffraction and propagation",
+   "text": "The Hermite-Gaussian modes with a fixed beam waist parameter at a given plane z form a complete orthonormal basis of L^2(R^2). Their scale and Gouy phase change with z, but the family remains a basis.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "C1",
+   "area": "Coherence theory",
+   "text": "For a wide-sense stationary random process, the power spectral density is the Fourier transform of the autocorrelation function (Wiener-Khinchin theorem).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never defines the power spectral density and omits the regularity hypotheses the theorem needs. For a general wide-sense stationary process the autocorrelation need not have a Fourier transform as a function: it may not be integrable, and a process that is not mean-square continuous need not have a spectral representation at all. In general Khinchin's theorem gives only a spectral distribution (a measure), not a density.",
+    "precise_statement": "Let X(t) be a wide-sense stationary process that is mean-square continuous, with autocorrelation R(τ)=E[X(t+τ)X*(t)]. Then R(τ)=∫e^{iωτ}dF(ω) for a unique bounded nondecreasing spectral distribution F (Wiener–Khinchin). If R is absolutely integrable, F has a density S(ω)=(1/2π)∫R(τ)e^{-iωτ}dτ, which equals lim_{T→∞}(1/2T)E|∫_{-T}^{T}X(t)e^{-iωt}dt|^2, the power spectral density."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C2",
+   "area": "Coherence theory",
+   "text": "For a spatially incoherent source, the van Cittert-Zernike theorem gives the mutual intensity in the far field or paraxial region as proportional to the Fourier transform of the source intensity, multiplied by a quadratic phase factor depending on the two points.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the quasi-monochromatic assumption that the theorem needs; mutual intensity and the wavelength scaling are only meaningful under it. It also does not say what the Fourier transform is evaluated at (the separation of the two points scaled by λz) or what the quadratic phase factor is, so the claimed form cannot be checked.",
+    "precise_statement": "For a quasi-monochromatic, spatially incoherent planar source with intensity I(ξ), observed at distance z under the paraxial (Fresnel) approximation, the mutual intensity at points x1 and x2 is J(x1,x2) = (e^{-iψ}/(λz)^2) ∫ I(ξ) exp[-i(2π/λz) ξ·(x1−x2)] dξ, with ψ = (π/λz)(|x2|^2 − |x1|^2) (sign conventions vary). Thus J is proportional to the Fourier transform of the source intensity evaluated at (x1−x2)/(λz), multiplied by a phase factor that depends on |x1|^2 − |x2|^2."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "C3",
+   "area": "Coherence theory",
+   "text": "The mutual coherence function Gamma(r1, r2, tau) of a stationary optical field is non-negative definite, and consequently the magnitude of the complex degree of coherence |gamma(r1, r2, tau)| is bounded above by 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "C4",
+   "area": "Coherence theory",
+   "text": "A continuous, non-negative definite cross-spectral density W on a bounded domain admits a coherent-mode (Mercer) expansion W=sum lambda_n phi_n*(r1) phi_n(r2), with lambda_n>=0. Hilbert-Schmidt alone gives an L^2 convergent expansion.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Mercer's theorem needs a compact (closed and bounded) domain, or W square-integrable, and its conclusion is absolute and uniform convergence, which the statement never says. The second sentence is a separate fact and is wrong as phrased: Hilbert–Schmidt alone gives no eigen-expansion with lambda_n >= 0. You also need W Hermitian, which gives real eigenvalues, and non-negative definite, which gives lambda_n >= 0.",
+    "precise_statement": "Let W(r1,r2) be continuous, Hermitian and non-negative definite on D×D, with D closed and bounded. Then W(r1,r2) = sum_n lambda_n phi_n*(r1) phi_n(r2), where lambda_n >= 0 and phi_n are orthonormal eigenfunctions of the integral operator with kernel W, and the series converges absolutely and uniformly on D×D (Mercer). Separately, if W is only Hermitian and Hilbert–Schmidt, the same eigen-expansion holds with real lambda_n and convergence in L^2(D×D)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "C5",
+   "area": "Coherence theory",
+   "text": "For a paraxial wave field propagating in free space, the Wigner distribution function W(x, p, z) is invariant along straight-line geometric rays, satisfying W(x, p, z) = W(x - z p / k, p, 0).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D1",
+   "area": "Geometric optics",
+   "text": "For an asymptotic solution u(r) ~ A(r) exp(i k S(r)) to the Helmholtz equation (nabla^2 + k^2 n(r)^2) u = 0 in the high-frequency limit k -> infinity, the phase function S satisfies the eikonal equation |grad S|^2 = n^2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D2",
+   "area": "Geometric optics",
+   "text": "In the high-frequency asymptotic expansion of the Helmholtz equation, the leading-order amplitude A satisfies the transport equation div(A^2 grad S) = 0, which expresses conservation of energy flux along ray tubes.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D3",
+   "area": "Geometric optics",
+   "text": "A curve r(s) is a stationary point of the optical path length integral of n ds if and only if it satisfies the ray equation d/ds(n dr/ds)=grad n (Fermat's principle).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "D4",
+   "area": "Geometric optics",
+   "text": "For a smooth amplitude g of compact support in R^n and a phase f with only non-degenerate critical points, the stationary phase integral is asymptotic to a sum over critical points of order k^{-n/2}; in 2D this is O(1/k).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The integral is never written down, so the setting is not fixed. Also, f is not stated to be real-valued and smooth, and the leading term is not given, so \"asymptotic to a sum of order k^{-n/2}\" is too vague to check (the order is really an upper bound, since terms vanish where g(x0)=0).",
+    "precise_statement": "Let I(k)=∫_{R^n} g(x) e^{ik f(x)} dx, where g ∈ C_c^∞(R^n) and f ∈ C^∞(R^n) is real-valued with only non-degenerate critical points in supp g (hence finitely many, x_1,…,x_m). Then as k→∞, I(k) = Σ_j (2π/k)^{n/2} |det f''(x_j)|^{-1/2} e^{iπ sgn f''(x_j)/4} e^{ik f(x_j)} g(x_j) + O(k^{-n/2-1}). In particular I(k)=O(k^{-n/2}), which is O(1/k) for n=2, and I(k)=O(k^{-∞}) if there are no critical points in supp g."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D5",
+   "area": "Geometric optics",
+   "text": "For a paraxial ray-transfer matrix acting on (y, n·angle), det M = 1. If the angle rather than n·angle is used, det M = n1/n2.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The relation det M = n1/n2 is right in substance, but the statement never defines n1 and n2. Since swapping them inverts the result, it must say that n1 is the index of the input medium and n2 that of the output medium (and that n is the local refractive index at each reference plane).",
+    "precise_statement": "For a paraxial ray-transfer matrix M relating (y2, n2·θ2) to (y1, n1·θ1), where n1 and n2 are the refractive indices at the input and output planes, det M = 1. If the ray vector is (y, θ) instead, det M = n1/n2, which equals 1 when the input and output media are the same."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "E1",
+   "area": "Polarization and electromagnetism",
+   "text": "For a monochromatic plane electromagnetic wave in a homogeneous, isotropic, source-free medium, the electric field E, magnetic field H, and wavevector k are mutually orthogonal.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Transversality requires ε, μ ≠ 0 and, for geometric orthogonality, a real wavevector (a uniform plane wave in a lossless medium). If ε(ω)=0, as for a plasma at ω=ω_p, a longitudinal mode with E ∥ k and H=0 exists. If k is complex (lossy medium or evanescent wave), E·k = H·k = 0 holds only in the complex bilinear sense, and the physical fields need not be perpendicular to the propagation or attenuation directions.",
+    "precise_statement": "For a monochromatic plane wave E₀e^{i(k·x−ωt)} in a homogeneous, isotropic, source-free, linear medium with nonzero ε and μ, Maxwell's equations give k·E₀ = 0 and H₀ = (k×E₀)/(ωμ), so k·H₀ = 0 and E₀·H₀ = 0. When k is real (a uniform plane wave in a lossless medium), E, H and k are mutually orthogonal real vectors."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E2",
+   "area": "Polarization and electromagnetism",
+   "text": "Poynting's theorem: the divergence of S=E x H equals -dw/dt - J·E. Integrated over V, the outward flux of E x H plus the rate of change of stored energy plus the work done on charges equals zero.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The energy density w is never defined. Identifying it as stored field energy, w = ½(E·D + B·H), requires linear media with negligible dispersion and loss, which Jackson assumes. In general media, E·∂D/∂t + H·∂B/∂t need not be the time derivative of any energy density.",
+    "precise_statement": "For fields in a linear, non-dispersive, lossless medium, with S = E×H and w = ½(E·D + B·H), the local form is ∇·S + ∂w/∂t = −J·E. Integrating over a fixed volume V with boundary ∂V gives ∮_{∂V} S·n da + d/dt ∫_V w dV + ∫_V J·E dV = 0, the outward energy flux plus the rate of change of field energy plus the work done on charges."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "E3",
+   "area": "Polarization and electromagnetism",
+   "text": "A linear, non-depolarizing, lossless optical element acting on transverse monochromatic plane waves is represented by a 2x2 unitary Jones matrix.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "E4",
+   "area": "Polarization and electromagnetism",
+   "text": "For any quasi-monochromatic electromagnetic wave, the four real Stokes parameters satisfy S0^2 >= S1^2 + S2^2 + S3^2, with equality if and only if the wave is completely polarized.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "E5",
+   "area": "Polarization and electromagnetism",
+   "text": "If a linear optical susceptibility chi(omega) corresponds to a causal response function, is analytic in the upper half of the complex omega-plane, and decays sufficiently fast as |omega| -> infinity, then its real and imaginary parts are Hilbert transforms of each other.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R1",
+   "area": "Angular spectrum transfer function",
+   "text": "Free-space propagation multiplies the angular spectrum by exp(i z sqrt(k^2-kx^2-ky^2)); the Fresnel approximation expands the square root to second order.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R2",
+   "area": "Fourier transform of lens",
+   "text": "A thin lens of focal length f gives the Fourier transform of the input field in its back focal plane, with a quadratic phase factor.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement is too vague to check. It does not say where the input lies relative to the lens, so the quadratic phase factor is unspecified (it vanishes when the input is in the front focal plane). It also omits the frequency scaling f_X = u/(λf), the paraxial (Fresnel) approximation, and the neglect of the finite lens aperture.",
+    "precise_statement": "In the paraxial (Fresnel) approximation, with the lens aperture neglected, let a thin lens of focal length f be illuminated by a monochromatic plane wave of wavelength λ, with the input field U_0 placed a distance d in front of the lens. Then the back-focal-plane field is U_f(u,v) = [1/(iλf)] exp[i(k/2f)(1 − d/f)(u²+v²)] ∫∫ U_0(ξ,η) exp[−i2π(ξu+ηv)/(λf)] dξ dη. That is, it is the Fourier transform at f_X = u/(λf), f_Y = v/(λf), times a quadratic phase factor that vanishes when d = f."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R3",
+   "area": "Rayleigh-Sommerfeld diffraction",
+   "text": "The Rayleigh-Sommerfeld diffraction integral expresses the field in z>0 as a convolution of the aperture field with the kernel derived from the Green's function.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement never says what \"the kernel derived from the Green's function\" is, and it does not say which Rayleigh-Sommerfeld solution is meant. It also omits the hypotheses: a monochromatic field obeying the Helmholtz equation in z>0, the Sommerfeld outgoing radiation condition, and a known field (or normal derivative) on the whole plane z=0. As written it is too vague to check.",
+    "precise_statement": "Let U satisfy the Helmholtz equation (∇²+k²)U=0 in z>0 and the Sommerfeld radiation condition, with boundary values U(x',y',0) given on the plane z=0. Then U(x,y,z) = ∫∫ U(x',y',0) h(x−x',y−y',z) dx'dy', with kernel h(x,y,z) = −(1/2π) ∂/∂z (e^{ikr}/r) = (z/(2π r²))(1/r − ik) e^{ikr}, where r = √(x²+y²+z²). This is the first Rayleigh-Sommerfeld formula, obtained from the Dirichlet Green's function for the half-space."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R4",
+   "area": "Uncertainty and Gaussian beams",
+   "text": "The Gaussian beam is a paraxial solution whose complex beam parameter transforms by the ABCD law.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement names the 'complex beam parameter' and the 'ABCD law' without defining either. It also does not say which systems the law applies to, namely paraxial first-order (ray-matrix) optical systems, so it is too vague to check as a theorem.",
+    "precise_statement": "The fundamental Gaussian beam u ∝ (1/q(z)) exp(-ik r²/(2q(z))) solves the paraxial Helmholtz equation, with complex beam parameter q defined by 1/q = 1/R - iλ/(πw²), where R is the wavefront curvature radius and w the spot size. On passing through any paraxial optical system with ray-transfer matrix [[A,B],[C,D]], the beam stays Gaussian and its parameter transforms as q₂ = (A q₁ + B)/(C q₁ + D)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R5",
+   "area": "Optical transfer function",
+   "text": "For incoherent imaging, the OTF is the normalized Fourier transform of the intensity point-spread function, equal to the autocorrelation of the pupil function.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "As written, the OTF is not equal to the raw autocorrelation of the pupil function. It is the autocorrelation normalized by its value at zero frequency (the pupil area), with the pupil coordinates scaled by λz_i (so that it is really the amplitude transfer function that is autocorrelated). The statement also leaves out the assumption of a space-invariant (isoplanatic) system, which the definition of an OTF needs.",
+    "precise_statement": "For a space-invariant incoherent imaging system with intensity PSF |h|^2, the OTF is H(fx,fy) = F{|h|^2}(fx,fy) / F{|h|^2}(0,0). Equivalently, it is the normalized autocorrelation of the amplitude transfer function: H(fx,fy) = ∬ P(λz_i ξ, λz_i η) P*(λz_i(ξ−fx), λz_i(η−fy)) dξ dη divided by ∬ |P(λz_i ξ, λz_i η)|^2 dξ dη, where P is the pupil function and z_i is the image distance."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "field": "economics",
+ "name": "Economics and game theory",
+ "arxiv": [
+  "econ.TH",
+  "cs.GT"
+ ],
+ "scope": "Equilibrium existence, fixed points, convexity and separation, social choice, mechanism design.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 13,
+  "reword": 12,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Fixed points",
+   "need": "Brouwer fixed-point theorem: Every continuous function from a nonempty compact convex subset of Euclidean space to itself has at least one fixed point.",
+   "source": "Border, Fixed Point Theorems with Applications to Economics and Game Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Fixed points",
+   "need": "Kakutani fixed-point theorem: Every upper hemicontinuous correspondence from a nonempty compact convex subset of Euclidean space to itself with nonempty closed convex values has at least one fixed point.",
+   "source": "Border, Fixed Point Theorems with Applications to Economics and Game Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Fixed points",
+   "need": "Banach fixed-point theorem: Every contraction mapping on a nonempty complete metric space has a unique fixed point.",
+   "source": "Stokey and Lucas, Recursive Methods in Economic Dynamics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Fixed points",
+   "need": "Tarski fixed-point theorem: Every order-preserving function on a nonempty complete lattice has a nonempty complete lattice of fixed points, and in particular a least and a greatest fixed point.",
+   "source": "Topkis, Supermodularity and Complementarity",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Fixed points",
+   "need": "Berge maximum theorem: If a continuous real-valued function is maximized over a compact-valued continuous correspondence, then the maximum value function is continuous and the argmax correspondence is upper hemicontinuous and compact-valued.",
+   "source": "Berge, Topological Spaces",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Equilibrium existence",
+   "need": "Nash's theorem: Every finite normal-form game has at least one mixed-strategy Nash equilibrium.",
+   "source": "Nash, Non-Cooperative Games",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Equilibrium existence",
+   "need": "Glicksberg (with Fan): a normal-form game with nonempty compact convex strategy spaces in a locally convex Hausdorff space and continuous, quasi-concave payoffs has a pure-strategy Nash equilibrium. Glicksberg's own theorem: compact metric strategy spaces with continuous payoffs have a mixed-strategy equilibrium.",
+   "source": "Glicksberg, A Further Generalization of the Kakutani Fixed Point Theorem",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Glicksberg's theorem is the mixed-strategy result; the pure-strategy statement is Fan-Glicksberg.",
+    "before": "Glicksberg's theorem: Every normal-form game with nonempty compact convex strategy spaces in a locally convex Hausdorff space and continuous quasi-concave payoff functions has a pure-strategy Nash equilibrium."
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Equilibrium existence",
+   "need": "Arrow-Debreu: with continuous, convex, locally nonsatiated preferences, endowments in the interior of the consumption set, and closed convex production sets that allow inaction and are irreversible, a Walrasian equilibrium exists.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Strict convexity is not needed; the production assumptions are misstated.",
+    "before": "Arrow-Debreu equilibrium existence: In a private ownership economy where consumers have continuous, strictly convex, locally nonsatiated preferences and positive endowments, and production sets are closed and convex with no free lunch, a Walrasian equilibrium exists."
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Equilibrium existence",
+   "need": "Debreu-Mantel-Sonnenschein: any continuous function on the price simplex that is homogeneous of degree zero, satisfies Walras's law, and is bounded below, coincides on any compact subset of the strictly positive prices with the aggregate excess demand of some exchange economy with as many consumers as goods.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Mostly right but imprecisely stated; it is a result on excess demand, not equilibrium existence.",
+    "before": "Debreu-Mantel-Sonnenschein theorem: For any continuous function on the interior of the price simplex that is homogeneous of degree zero, satisfies Walras's law, and is bounded below, and any compact subset of the interior, there exists an exchange economy with at least as many consumers as goods whose aggregate excess demand equals that function on the compact subset."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Equilibrium existence",
+   "need": "Gale-Shapley stable matching theorem: In every two-sided one-to-one matching market with strict preferences, the set of stable matchings is nonempty.",
+   "source": "Gale and Shapley, College Admissions and the Stability of Marriage",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Convexity and separation",
+   "need": "Hyperplane separation theorem: Two disjoint nonempty convex subsets of Euclidean space can be separated by a hyperplane; if one is compact and the other is closed, they can be strictly separated.",
+   "source": "Rockafellar, Convex Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Convexity and separation",
+   "need": "Farkas' lemma: For a real matrix A and vector b, either there exists a nonnegative vector x such that Ax = b, or there exists a vector y such that y^T A >= 0 and y^T b < 0, but not both.",
+   "source": "Rockafellar, Convex Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Convexity and separation",
+   "need": "Karush-Kuhn-Tucker theorem: If a differentiable objective function and differentiable inequality constraints satisfy a constraint qualification at a local maximum, then there exist nonnegative multipliers satisfying complementary slackness and stationarity of the Lagrangian; if the objective is concave and the constraints are convex, these conditions are sufficient for a global maximum.",
+   "source": "Boyd and Vandenberghe, Convex Optimization",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Convexity and separation",
+   "need": "Envelope theorem: if the value function is differentiable at the parameter (e.g. under Milgrom-Segal conditions), its derivative equals the partial derivative of the Lagrangian with respect to the parameter, evaluated at an optimal solution and its multipliers.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Multipliers needed; the stated version is loose about regularity.",
+    "before": "Envelope theorem: For a parameterized optimization problem where the objective and constraints are continuously differentiable and the value function is differentiable at a parameter value, the derivative of the value function equals the partial derivative of the Lagrangian with respect to the parameter evaluated at the optimal solution."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Convexity and separation",
+   "need": "First Welfare Theorem: with locally nonsatiated preferences, every Walrasian equilibrium allocation is Pareto efficient. Second: with convex preferences and production sets, every Pareto efficient allocation can be supported as a price equilibrium with transfers, given an interior-type or cheaper-point condition for a Walrasian equilibrium.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The second theorem needs the cheaper-point condition for a Walrasian equilibrium.",
+    "before": "First and Second Welfare Theorems: Every Walrasian equilibrium allocation in an economy with locally nonsatiated preferences is Pareto efficient; conversely, any Pareto efficient allocation in an economy with convex preferences and convex production sets can be supported as a Walrasian equilibrium with transfers."
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Social choice",
+   "need": "Arrow's impossibility theorem: With at least three alternatives and finitely many voters, any social welfare function that satisfies unrestricted domain, weak Pareto, and independence of irrelevant alternatives must be a dictatorship.",
+   "source": "Arrow, Social Choice and Individual Values",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Social choice",
+   "need": "Gibbard-Satterthwaite theorem: With at least three alternatives and finitely many voters, any onto, strategy-proof social choice function with unrestricted domain must be dictatorial.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Social choice",
+   "need": "May's theorem: with two alternatives and any finite number of voters, majority rule (with ties allowed) is the unique social choice rule satisfying anonymity, neutrality, and positive responsiveness.",
+   "source": "May, A Set of Independent Necessary and Sufficient Conditions for Simple Majority Decision",
+   "review": {
+    "verdict": "reworded",
+    "reason": "An odd number of voters is not required; ties are allowed.",
+    "before": "May's theorem: With two alternatives and an odd number of voters, majority rule is the unique social welfare function satisfying anonymity, neutrality, and positive responsiveness."
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Social choice",
+   "need": "With single-peaked preferences and an odd number of voters, the median ideal point is the Condorcet winner; it beats every other alternative by strict majority.",
+   "source": "Black, On the Rationale of Group Decision-making",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Uniqueness holds with strict preferences, and the statement should say it wins pairwise.",
+    "before": "Median voter theorem: If voter preferences over a one-dimensional policy space are single-peaked and the number of voters is odd, then the median of the voters' ideal points is the unique Condorcet winner."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Social choice",
+   "need": "Sen's impossibility of a Paretian liberal: no social decision function satisfies unrestricted domain, weak Pareto, and minimal liberalism.",
+   "source": "Sen, The Impossibility of a Paretian Liberal",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Stated correctly in substance; needs the precise name and, strictly, acyclicity of the social relation.",
+    "before": "Sen's theorem: There is no social decision function satisfying unrestricted domain, weak Pareto, and minimal liberalism."
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Mechanism design",
+   "need": "Revelation principle: Any social choice function that can be implemented in dominant strategies or Bayesian Nash equilibrium by some mechanism can also be truthfully implemented in dominant strategies or Bayesian Nash equilibrium by a direct revelation mechanism.",
+   "source": "Myerson, Incentive Compatibility and the Bargaining Problem",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Mechanism design",
+   "need": "Revenue equivalence: with independent private values drawn from a common distribution with an interval support, risk-neutral bidders, and a zero payoff for the lowest type, any two equilibria with the same allocation rule give the same expected revenue.",
+   "source": "Myerson, Optimal Auction Design",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The condition is the same allocation rule as a function of types, not just the same winner.",
+    "before": "Revenue equivalence theorem: In any symmetric independent private values auction where bidders are risk-neutral and the lowest type's expected payoff is zero, any two mechanisms that allocate the good to the same bidder in equilibrium yield the same expected revenue to the seller."
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Mechanism design",
+   "need": "VCG: in a quasilinear environment, the efficient allocation rule with Clarke (pivot) payments, or Groves payments in general, is dominant-strategy incentive compatible.",
+   "source": "Mas-Colell, Whinston, and Green, Microeconomic Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Groves payments are the general class; the externality charge is the Clarke pivot case.",
+    "before": "Vickrey-Clarke-Groves theorem: In a quasilinear environment, any mechanism that chooses an efficient allocation and charges each agent the externality their participation imposes on other agents is dominant-strategy incentive compatible."
+   }
+  },
+  {
+   "id": "E4",
+   "area": "Mechanism design",
+   "need": "Myerson-Satterthwaite: in bilateral trade with independent private values and continuous densities on overlapping supports where gains from trade are possible but not certain, no mechanism is Bayesian incentive compatible, individually rational, ex-post efficient, and budget balanced.",
+   "source": "Myerson and Satterthwaite, Efficient Mechanisms for Bilateral Trading",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Needs conditions that gains from trade are possible but not certain.",
+    "before": "Myerson-Satterthwaite theorem: In a bilateral trade setting with independent private values and overlapping supports, no mechanism can be simultaneously Bayesian incentive compatible, individually rational, ex-post efficient, and budget balanced."
+   }
+  },
+  {
+   "id": "E5",
+   "area": "Mechanism design",
+   "need": "Holmstrom (1982): in a team moral hazard problem, no sharing rule that is budget balanced yields an efficient Nash equilibrium effort profile; the result holds without differentiability assumptions.",
+   "source": "Holmstrom, Moral Hazard in Teams",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Differentiability is not the essential condition.",
+    "before": "Holmstrom's theorem: In a moral hazard team problem with differentiable production and effort costs, there is no sharing rule that is simultaneously budget balanced and induces an efficient Nash equilibrium effort profile."
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Revelation of types",
+   "need": "Myerson's characterization: Bayesian incentive compatibility is equivalent to a monotone interim allocation with payments pinned down by the envelope formula; the optimal auction maximizes virtual surplus.",
+   "source": "Myerson (1981), Optimal Auction Design",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Existence of correlated equilibrium",
+   "need": "The set of correlated equilibria of a finite game is a nonempty polytope; it contains the Nash equilibria.",
+   "source": "Aumann (1974); Hart and Schmeidler (1989)",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Minimax theorem",
+   "need": "Von Neumann's minimax theorem: in a finite two-player zero-sum game, max-min equals min-max in mixed strategies.",
+   "source": "von Neumann (1928); Osborne and Rubinstein, A Course in Game Theory",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Supermodular games",
+   "need": "Topkis' monotonicity theorem: in a supermodular game the best responses are monotone, and pure Nash equilibria form a nonempty complete lattice.",
+   "source": "Topkis (1998), Supermodularity and Complementarity",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Existence with incomplete information",
+   "need": "Bayesian games with finitely many types and actions have Bayesian Nash equilibria. Milgrom-Weber: with absolutely continuous information, distributional strategies give equilibrium existence.",
+   "source": "Milgrom and Weber (1985), Math. Oper. Res.",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

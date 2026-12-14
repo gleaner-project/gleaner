@@ -1,0 +1,22 @@
+{
+ "what": "Check with Lean that each need answered by a full statement follows from the theorem of the proof.",
+ "needs": 26,
+ "bridge_compiles": 19,
+ "bridge_compiles_without_card": 6,
+ "bridge_compiles_using_card": 13,
+ "no_bridge": 7,
+ "judgement_of_the_formal_statement": {
+  "faithful": 18,
+  "weaker": 1
+ },
+ "faithful_and_compiles": 18,
+ "faithful_and_compiles_using_card": 12,
+ "cost_usd_writer": 1.1123,
+ "cost_usd_writer_note": "The first round of calls reported no cost and was run before the script recorded tokens; its cost is estimated as the number of first attempts times the mean cost of the later attempts, at list price.",
+ "cost_usd_writer_first_round_estimated": 1.0329,
+ "cost_usd_judge": 0.1443,
+ "writer": "openai/gpt-6.2-sol",
+ "judge": "anthropic/claude-opus-5.5",
+ "rounds_per_card": 3,
+ "cards_per_need_at_most": 2
+}

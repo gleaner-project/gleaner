@@ -1,0 +1,596 @@
+{
+ "field": "control",
+ "name": "Control theory and dynamical systems",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in control.route.jsonl.",
+  "named_by_both_models": {
+   "result": 0,
+   "theory": 1
+  },
+  "named_by_one_model_of_two": 18,
+  "results": [
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Radford's shuffle polynomial theorem for shuffle algebras",
+    "named_after": "Radford",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Shuffle algebra structure underlies Chen-Fliess series and Lie-series expansions of nonlinear control systems, where iterated integrals are organized by shuffle products. | gpt-6-luna: Shuffle algebras encode identities among iterated integrals in Chen–Fliess series for nonlinear control systems.",
+    "status": "proved in the proof",
+    "in_the_proof": "a theorem of the proof has exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Published.radfordShufflePolynomial_holds",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 13,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/RadfordShufflePolynomialHolds.lean#L675"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 17,
+   "no match found": 12,
+   "special case": 1
+  },
+  "one_model_is_enough": {
+   "lemma only": 22,
+   "special case": 3,
+   "no match found": 5
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Linear systems",
+   "text": "A continuous-time linear time-invariant system dx/dt = A x + B u with A in R^(n x n) and B in R^(n x m) is controllable if and only if the controllability matrix [B, A B, ..., A^(n-1) B] has rank n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A2",
+   "area": "Linear systems",
+   "text": "A continuous-time linear time-invariant system dx/dt = A x, y = C x with A in R^(n x n) and C in R^(p x n) is observable if and only if the observability matrix [C; C A; ...; C A^(n-1)] has rank n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "A3",
+   "area": "Linear systems",
+   "text": "A pair (A, B) with A in R^(n x n) and B in R^(n x m) is controllable if and only if the matrix [lambda I - A, B] has rank n for every complex eigenvalue lambda of A.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A4",
+   "area": "Linear systems",
+   "text": "If (A, B) is a controllable pair with A in R^(n x n) and B in R^(n x m), then for any monic polynomial p(s) of degree n with real coefficients, there exists a real state-feedback matrix K in R^(m x n) such that the characteristic polynomial of A - B K is p(s).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A5",
+   "area": "Linear systems",
+   "text": "For A in R^(n x n), B in R^(n x m), and locally integrable u, the unique solution to dx/dt = A x(t) + B u(t) with x(0) = x0 is x(t) = exp(A t) x0 + integral_0^t exp(A (t - s)) B u(s) ds.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "B1",
+   "area": "Stability and Lyapunov methods",
+   "text": "If x = 0 is an equilibrium of dx/dt = f(x) with f locally Lipschitz on a neighborhood D of 0, and there exists a continuously differentiable function V: D -> R such that V(0) = 0, V(x) > 0 for x != 0, and grad V(x) . f(x) < 0 for all x in D without {0}, then x = 0 is asymptotically stable.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B2",
+   "area": "Stability and Lyapunov methods",
+   "text": "If Omega is compact and positively invariant, V is C^1 with dV/dt <= 0 on Omega, then every solution starting in Omega approaches the largest invariant set contained in {x in Omega : grad V(x).f(x)=0} (LaSalle invariance principle).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says what f is. The underlying system, an autonomous ODE x' = f(x) with f locally Lipschitz on a domain D containing Omega, is left implicit, along with the domain of V. Autonomy matters: the principle fails in general for time-varying systems.",
+    "precise_statement": "Let f: D -> R^n be locally Lipschitz on a domain D ⊂ R^n, and let Omega ⊂ D be compact and positively invariant for x' = f(x). Let V: D -> R be C^1 with Vdot(x) = grad V(x)·f(x) <= 0 on Omega, let E = {x in Omega : Vdot(x) = 0}, and let M be the largest invariant set in E. Then every solution starting in Omega approaches M as t -> infinity."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B3",
+   "area": "Stability and Lyapunov methods",
+   "text": "If x = 0 is an equilibrium of dx/dt = f(x) with f continuously differentiable, and all eigenvalues of the Jacobian Df(0) have strictly negative real parts, then x = 0 is exponentially stable; if at least one eigenvalue has strictly positive real part, then x = 0 is unstable.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B4",
+   "area": "Stability and Lyapunov methods",
+   "text": "A real n x n matrix A is Hurwitz iff for some (equivalently every) symmetric positive definite Q there exists a unique symmetric positive definite P solving A^T P + P A = -Q.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "B5",
+   "area": "Stability and Lyapunov methods",
+   "text": "If u and beta are continuous real-valued functions on [a, b] with beta >= 0 and u(t) <= alpha + integral_a^t beta(s) u(s) ds for all t in [a, b] and some constant alpha, then u(t) <= alpha exp(integral_a^t beta(s) ds) for all t in [a, b].",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B6",
+   "area": "Stability and Lyapunov methods",
+   "text": "If a differentiable function f: [0, infinity) -> R has a finite limit as t -> infinity and its derivative f' is uniformly continuous on [0, infinity), then f'(t) -> 0 as t -> infinity.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "C1",
+   "area": "Nonlinear dynamical systems",
+   "text": "If x0 is a hyperbolic equilibrium point of a C^1 vector field f on R^n (no eigenvalue of Df(x0) has zero real part), then there exists a homeomorphism on a neighborhood of x0 that conjugates the flow of dx/dt = f(x) to the flow of its linearization dy/dt = Df(x0) y.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C2",
+   "area": "Nonlinear dynamical systems",
+   "text": "If x0 is a hyperbolic equilibrium of a C^k (k >= 1) vector field f on R^n, then the local stable and unstable sets of x0 are C^k embedded submanifolds tangent at x0 to the stable and unstable eigenspaces of Df(x0), respectively.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "C3",
+   "area": "Nonlinear dynamical systems",
+   "text": "If a forward orbit of a C^1 planar vector field lies in a compact set K containing only finitely many equilibria and its omega-limit set contains no equilibria, then the omega-limit set is a periodic orbit (Poincare-Bendixson).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C4",
+   "area": "Nonlinear dynamical systems",
+   "text": "If f: D -> R^2 is a C^1 vector field on a simply connected domain D in R^2 and the divergence div(f) is not identically zero and does not change sign on D, then dx/dt = f(x) has no closed orbits contained in D.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Requiring only that div f is not identically zero on all of D is too weak. The divergence can vanish on a whole region bounded by a closed orbit and be nonzero elsewhere in D, and Green's theorem then gives no contradiction.",
+    "precise_statement": "Let f be C^1 on a simply connected domain D in R^2. If div f does not change sign on D and does not vanish identically on any open subset of D, then dx/dt = f(x) has no closed orbit lying entirely in D. Equivalently, it suffices that div f is not identically zero on the region enclosed by any candidate closed orbit."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C5",
+   "area": "Nonlinear dynamical systems",
+   "text": "If f is C^k (k >= 1) with equilibrium 0, then there exists a C^k local center manifold tangent at 0 to the center eigenspace of Df(0); it need not be unique.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "D1",
+   "area": "Ergodic theory",
+   "text": "Let (X, B, mu) be a probability space and T: X -> X a measure-preserving transformation; then for any measurable set A with mu(A) > 0, almost every point x in A returns to A infinitely often under iteration of T.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D2",
+   "area": "Ergodic theory",
+   "text": "Let (X, B, mu) be a probability space, T: X -> X a measure-preserving transformation, and f in L^1(mu); then (1/n) sum_{k=0}^{n-1} f(T^k x) converges for mu-almost every x to a T-invariant L^1 function f*, and if T is ergodic, f* equals integral f dmu almost everywhere.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "D3",
+   "area": "Ergodic theory",
+   "text": "Let H be a Hilbert space and U: H -> H a unitary operator; then for every f in H, the averages (1/n) sum_{k=0}^{n-1} U^k f converge in the norm of H to the orthogonal projection of f onto the subspace of U-invariant vectors.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "D4",
+   "area": "Ergodic theory",
+   "text": "Every continuous map T: X -> X on a non-empty compact metrizable space X admits at least one T-invariant Borel probability measure.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D5",
+   "area": "Ergodic theory",
+   "text": "For an ergodic system and finite partition P with finite entropy H(P), -(1/n) log mu(P_n(x)) converges a.e. and in L^1 to h(T,P) (Shannon-McMillan-Breiman).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "E1",
+   "area": "Optimal and robust control",
+   "text": "If u*(t) minimizes integral_0^T L(x(t), u(t)) dt + phi(x(T)) subject to dx/dt = f(x, u) with x(0) = x0, then there exists an absolutely continuous costate p(t) such that u*(t) maximizes H(x*(t), u, p(t)) = p(t) . f(x*(t), u) - L(x*(t), u) over admissible u for almost every t in [0, T], with dp/dt = -dH/dx and p(T) = -grad phi(x*(T)).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The conclusion is the right free-endpoint Pontryagin maximum principle, and the normal form with these sign conventions is valid. But the statement never states the regularity it needs: f and L continuous with continuous partial derivatives in x, phi C^1, and measurable bounded controls taking values in a control set U. It also leaves x* and 'admissible u' undefined.",
+    "precise_statement": "Let f and L be continuous on R^n x U, with continuous partial derivatives in x, and let phi be C^1. Suppose a measurable, essentially bounded control u*: [0,T] -> U, with corresponding trajectory x* solving dx/dt = f(x,u), x(0) = x0, minimizes the cost integral_0^T L(x,u) dt + phi(x(T)) over all such controls, with T fixed and x(T) free. Then there is an absolutely continuous p with dp/dt = -H_x(x*, u*, p) and p(T) = -grad phi(x*(T)) such that, for a.e. t, u*(t) maximizes H(x*(t), u, p(t)) = p(t)·f(x*(t), u) - L(x*(t), u) over u in U."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "E2",
+   "area": "Optimal and robust control",
+   "text": "For a stabilizable and detectable linear system dx/dt = A x + B u, y = C x with R > 0, the infinite-horizon cost integral_0^infinity (x^T C^T C x + u^T R u) dt is minimized by u = -R^(-1) B^T P x, where P is the unique symmetric positive semidefinite solution to A^T P + P A - P B R^(-1) B^T P + C^T C = 0.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E3",
+   "area": "Optimal and robust control",
+   "text": "The closed loop with unity negative feedback is stable iff the Nyquist plot of G(j omega) encircles -1 exactly P times counterclockwise (and does not pass through -1).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The symbol P is never defined; it must be the number of right-half-plane poles of the open-loop transfer function G. The statement also leaves out the standing assumptions: G is a proper rational loop transfer function with no unstable pole-zero cancellations, and the Nyquist contour is indented around any poles of G on the imaginary axis.",
+    "precise_statement": "Let G(s) be a proper rational loop transfer function with P poles in the open right half-plane and no unstable pole-zero cancellations. Take the Nyquist contour indented around any poles of G on the imaginary axis, and suppose the Nyquist plot of G does not pass through -1. Then the unity negative feedback closed loop is stable iff the Nyquist plot encircles -1 exactly P times counterclockwise (in general, the number of unstable closed-loop poles is Z = N + P, where N is the number of clockwise encirclements of -1)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "E4",
+   "area": "Optimal and robust control",
+   "text": "If two input-output stable systems H1 and H2 with finite L2-gains gamma1 and gamma2 are connected in a feedback loop and gamma1 * gamma2 < 1, then the closed-loop system is input-output L2-stable.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits the well-posedness hypothesis of the small-gain theorem: the feedback interconnection must have unique solutions in the extended space for every pair of external inputs. Without that, the 'closed-loop system' is not well defined, and a finite (non-incremental) gain with loop gain below one does not by itself ensure that solutions exist or are unique.",
+    "precise_statement": "Let H1, H2: L2e -> L2e be finite-gain L2-stable, with ||(H_i e_i)_tau|| <= gamma_i ||(e_i)_tau|| + beta_i for all tau. Suppose the feedback connection e1 = u1 - H2 e2, e2 = u2 + H1 e1 is well-posed, meaning that for every pair of inputs (u1, u2) in L2e it has unique solutions (e1, e2, y1, y2) in L2e. If gamma1*gamma2 < 1, then the closed-loop map from (u1, u2) to (e1, e2) (equivalently to (y1, y2)) is finite-gain L2-stable."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R1",
+   "area": "Kalman decomposition",
+   "text": "Any LTI system can be transformed by similarity into controllable/uncontrollable and observable/unobservable parts; the transfer function depends only on the controllable and observable part.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The claim is the Kalman decomposition and is true in spirit, but it is too vague to check. It does not say the system is finite-dimensional, what form the transformed system takes (a block-triangular structure, not a decoupled sum of four parts), or that the feedthrough D also enters the transfer function.",
+    "precise_statement": "For a finite-dimensional LTI system (A,B,C,D), there is an invertible T such that (T^{-1}AT, T^{-1}B, CT) has the Kalman block form. The state splits as x = (x_co, x_cō, x_c̄o, x_c̄ō); A is block upper-triangular with the appropriate zero blocks; B = (B_co, B_cō, 0, 0) and C = (C_co, 0, C_c̄o, 0). The pair (A_co, B_co) is controllable and (C_co, A_co) is observable, and the transfer function satisfies C(sI−A)^{-1}B + D = C_co(sI−A_co)^{-1}B_co + D."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R2",
+   "area": "Lyapunov converse theorem",
+   "text": "If the origin is exponentially stable for a C^1 system, then a Lyapunov function V exists with quadratic-type bounds and negative-definite derivative.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The statement is true in spirit but too vague to check. \"Quadratic-type bounds\" and \"negative-definite derivative\" are not specified, and it does not say on what domain V exists. It also omits the hypothesis Khalil uses for time-varying systems: a bounded Jacobian, uniformly in t, on a ball around the origin.",
+    "precise_statement": "Let x = 0 be an exponentially stable equilibrium of dx/dt = f(t,x). Here f is continuously differentiable on [0,∞) × D, with D = {‖x‖ < r}, and the Jacobian ∂f/∂x is bounded on D uniformly in t; for an autonomous C^1 system this bound holds automatically on a smaller ball. Then there exist a C^1 function V(t,x) and constants c1, c2, c3, c4 > 0 such that, on some ball D0 ⊂ D, c1‖x‖² ≤ V ≤ c2‖x‖², ∂V/∂t + (∂V/∂x) f ≤ −c3‖x‖², and ‖∂V/∂x‖ ≤ c4‖x‖ (Khalil, Thm. 4.14)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R3",
+   "area": "Birkhoff recurrence",
+   "text": "Every continuous map of a compact metric space has a minimal set; unique ergodicity implies uniform convergence of ergodic averages for continuous functions.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement joins two unrelated theorems: the existence of minimal sets, and Oxtoby's uniform convergence under unique ergodicity. It also does not say what the averages converge to, which is the integral of f against the unique invariant measure.",
+    "precise_statement": "(1) Every continuous map T of a nonempty compact metric space X has a minimal set, that is, a nonempty closed T-invariant set with no proper nonempty closed invariant subset. (2) Separately, if T: X → X is continuous on a compact metric space and uniquely ergodic with invariant probability measure μ, then for every continuous f: X → ℝ, (1/n)∑_{i=0}^{n-1} f(T^i x) → ∫ f dμ uniformly in x ∈ X."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "R4",
+   "area": "Variational principle",
+   "text": "For a continuous map on a compact metric space, topological entropy equals the supremum of measure-theoretic entropies over invariant probability measures.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R5",
+   "area": "Hartman-Grobman and Poincare maps",
+   "text": "Periodic orbit stability is determined by the Floquet multipliers, the eigenvalues of the Poincare map derivative.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "\"Stability is determined by\" is too vague to check, and as a literal claim it holds only in the hyperbolic case: if some multiplier lies on the unit circle, linearization does not decide stability. It also blurs the n Floquet multipliers of the monodromy matrix, which include a trivial multiplier 1 along the flow, with the n−1 eigenvalues of the Poincaré map derivative.",
+    "precise_statement": "Let γ be a periodic orbit of a C^1 autonomous vector field on R^n, and let P be a Poincaré map on a transverse section at a point of γ. The eigenvalues of DP are the n−1 nontrivial Floquet multipliers, i.e. the monodromy-matrix eigenvalues other than the trivial multiplier 1. If all of them have modulus less than 1, γ is asymptotically (orbitally) stable; if at least one has modulus greater than 1, γ is unstable; if none exceeds 1 in modulus but some has modulus exactly 1, the linearization does not determine stability."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  }
+ ]
+}

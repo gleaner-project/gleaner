@@ -1,0 +1,23 @@
+{
+ "what": "Classes of theorems of the first release by what proving them again would take. No model is used. Made by scripts/reprove_classes.py.",
+ "standalone_proof_needs_only_base_library": {
+  "theorems": 77301,
+  "lines_median": 8,
+  "lines_mean": 13.0
+ },
+ "standalone_proof_uses_content_of_the_proof": {
+  "theorems": 33929,
+  "lines_median": 47,
+  "lines_mean": 124.8
+ },
+ "published_theorems_folder_proof_set_at_most_3000": {
+  "theorems": 4935,
+  "lines_median": 121,
+  "lines_mean": 1277.0
+ },
+ "proof_set_larger_than_3000": {
+  "theorems": 29956,
+  "lines_per_declaration_of_the_first_release": 16.35,
+  "lines_at_least": 49059
+ }
+}

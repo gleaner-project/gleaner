@@ -1,0 +1,27 @@
+{
+ "what": "The two runs of the deeper lookup in the base library. A model received the Lean statement of a card and candidates from Loogle, said whether the base library has the fact, and gave a short proof from a theorem of the base library, which Lean then compiled. A card counts as certified when such a proof compiled in either run. The merged result per card is tags/library_lookup.csv. Costs are those reported by the model calls.",
+ "first_run": {
+  "date": "2026-12-09",
+  "model": "anthropic/claude-sonnet-5.5",
+  "cards": 280,
+  "proof_compiles": 42,
+  "cost_usd": 2.23,
+  "seconds": 139
+ },
+ "second_run": {
+  "date": "2026-12-10",
+  "model": "openai/gpt-6.2-sol",
+  "cards_asked": 259,
+  "cards_with_an_answer": 257,
+  "proof_compiles": 58,
+  "cost_usd": "not reported by the calls; about 1 to 2 US dollars estimated from the tokens",
+  "cost_usd_low": 1.0,
+  "cost_usd_high": 2.0,
+  "seconds": 253
+ },
+ "cards_in_either_run": 290,
+ "certified_in_both_runs": 28,
+ "certified_in_second_run_only": 30,
+ "certified_in_first_run_only": 14,
+ "certified": 72
+}

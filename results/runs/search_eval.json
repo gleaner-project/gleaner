@@ -1,0 +1,13 @@
+{
+ "what": "Search by meaning over the descriptions of the cards. 100 short plain-language queries, each written from a theorem drawn at random; a query succeeds when the card of that theorem is ranked first, or among the first ten. Default recipe: the query is rewritten into the style of the descriptions by a small model, and the candidates are reranked.",
+ "queries": 100,
+ "default_recipe": {
+  "first": 75,
+  "top_ten": 95
+ },
+ "query_as_written": {
+  "first": 28,
+  "top_ten": 74
+ },
+ "record": "evaluation of the full run of 9 December 2026"
+}

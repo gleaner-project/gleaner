@@ -1,0 +1,373 @@
+{
+ "about": "Figures published by others that the paper uses. Each names its source; source is the key of the reference in the paper.",
+ "figures": [
+  {
+   "id": "flt.output_tokens",
+   "value": 6000000000.0,
+   "unit": "tokens",
+   "what": "Output tokens of the formalisation of Fermat's Last Theorem (about 6 billion)",
+   "source": "flt",
+   "where": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+  },
+  {
+   "id": "flt.lines",
+   "value": 13000000.0,
+   "unit": "lines",
+   "what": "Lines of Lean of the formalisation of Fermat's Last Theorem (about 13 million)",
+   "source": "flt",
+   "where": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+  },
+  {
+   "id": "flt.days",
+   "value": 11,
+   "unit": "days",
+   "what": "Days that the formalisation of Fermat's Last Theorem took",
+   "source": "flt",
+   "where": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+  },
+  {
+   "id": "navier_stokes.output_tokens",
+   "value": 130000000000.0,
+   "unit": "tokens",
+   "what": "Output tokens of the run that found the Navier-Stokes blow-up (about 130 billion)",
+   "source": "openains",
+   "where": "https://openai.com/index/navier-stokes-solution/"
+  },
+  {
+   "id": "navier_stokes.agents",
+   "value": 10000,
+   "unit": "agents",
+   "what": "Agents of that run (about ten thousand)",
+   "source": "openains",
+   "where": "https://openai.com/index/navier-stokes-solution/"
+  },
+  {
+   "id": "navier_stokes.hours",
+   "value": 88,
+   "unit": "hours",
+   "what": "Hours of that run",
+   "source": "openains",
+   "where": "https://openai.com/index/navier-stokes-solution/"
+  },
+  {
+   "id": "navier_stokes.lines",
+   "value": 230000,
+   "unit": "lines",
+   "what": "Lines of Lean of the Navier-Stokes proof (about 230,000)",
+   "source": "liu",
+   "where": "https://arxiv.org/abs/2611.29811"
+  },
+  {
+   "id": "navier_stokes_euler.lines_in_lean_pool",
+   "value": 641073,
+   "unit": "lines",
+   "what": "Lines of the Navier-Stokes proof together with the case of the Euler equations, as archived in Lean Pool",
+   "source": "leanpool",
+   "where": "https://arxiv.org/abs/2609.25199"
+  },
+  {
+   "id": "zeta.output_tokens",
+   "value": 31000000.0,
+   "unit": "tokens",
+   "what": "Output tokens of the work on the proportion of zeros of the zeta function on the critical line (about 31 million)",
+   "source": "zeta",
+   "where": "https://www.anthropic.com/research/riemann-zeta"
+  },
+  {
+   "id": "rh.tokens_of_final_files",
+   "value": 614002830,
+   "unit": "tokens",
+   "what": "Tokens needed to write out the final files of the proof of the Riemann Hypothesis once",
+   "source": "tokens",
+   "where": "https://mun-logadan.github.io/riemann-tokens/"
+  },
+  {
+   "id": "rh.timeline_days",
+   "value": 41,
+   "unit": "days",
+   "what": "Days of the timeline in the author's note (about six weeks)",
+   "source": "alpoge",
+   "where": "https://alpo.ge/"
+  },
+  {
+   "id": "agent_record.tokens_processed",
+   "value": 3200000000.0,
+   "unit": "tokens",
+   "what": "Tokens processed in a record of eight weeks of use of a coding agent",
+   "source": "hausfather",
+   "where": "Z. Hausfather, The real energy use of agentic AI, The Climate Brink, August 2026"
+  },
+  {
+   "id": "agent_record.output_share",
+   "value": 0.4,
+   "unit": "percent",
+   "what": "Share of those tokens written by the model",
+   "source": "hausfather",
+   "where": "Z. Hausfather, The real energy use of agentic AI, The Climate Brink, August 2026"
+  },
+  {
+   "id": "agent_record.kwh",
+   "value": 170,
+   "unit": "kilowatt-hours",
+   "what": "Estimated electricity of that record (range 70 to 330)",
+   "source": "hausfather",
+   "where": "Z. Hausfather, The real energy use of agentic AI, The Climate Brink, August 2026"
+  },
+  {
+   "id": "agent_record.kwh_low",
+   "value": 70,
+   "unit": "kilowatt-hours",
+   "what": "Low end of that estimate",
+   "source": "hausfather",
+   "where": "Z. Hausfather, The real energy use of agentic AI, The Climate Brink, August 2026"
+  },
+  {
+   "id": "agent_record.kwh_high",
+   "value": 330,
+   "unit": "kilowatt-hours",
+   "what": "High end of that estimate",
+   "source": "hausfather",
+   "where": "Z. Hausfather, The real energy use of agentic AI, The Climate Brink, August 2026"
+  },
+  {
+   "id": "agent_record.output_tokens",
+   "value": 12800000.0,
+   "unit": "tokens",
+   "what": "Output tokens of that record (about 12.8 million, 0.4 percent of 3.2 billion)",
+   "source": "hausfather",
+   "where": "Z. Hausfather, The real energy use of agentic AI, The Climate Brink, August 2026"
+  },
+  {
+   "id": "query.wh",
+   "value": 0.31,
+   "unit": "watt-hours",
+   "what": "Median electricity of a query with 300 output tokens to a large model",
+   "source": "oviedo",
+   "where": "https://arxiv.org/abs/2509.20241"
+  },
+  {
+   "id": "query.output_tokens",
+   "value": 300,
+   "unit": "tokens",
+   "what": "Output tokens of that query",
+   "source": "oviedo",
+   "where": "https://arxiv.org/abs/2509.20241"
+  },
+  {
+   "id": "c_compiler.agents",
+   "value": 16,
+   "unit": "agents",
+   "what": "Agents that wrote a C compiler on their own",
+   "source": "ccompiler",
+   "where": "https://www.anthropic.com/engineering/building-c-compiler"
+  },
+  {
+   "id": "c_compiler.input_tokens",
+   "value": 2000000000.0,
+   "unit": "tokens",
+   "what": "Input tokens of that work (about 2 billion)",
+   "source": "ccompiler",
+   "where": "https://www.anthropic.com/engineering/building-c-compiler"
+  },
+  {
+   "id": "c_compiler.output_tokens",
+   "value": 140000000.0,
+   "unit": "tokens",
+   "what": "Output tokens of that work (about 140 million)",
+   "source": "ccompiler",
+   "where": "https://www.anthropic.com/engineering/building-c-compiler"
+  },
+  {
+   "id": "c_compiler.cost_usd",
+   "value": 20000,
+   "unit": "US dollars",
+   "what": "Cost of that work (just under 20,000 US dollars)",
+   "source": "ccompiler",
+   "where": "https://www.anthropic.com/engineering/building-c-compiler"
+  },
+  {
+   "id": "list_price.usd_per_million_output_tokens",
+   "value": 25,
+   "unit": "US dollars",
+   "what": "List price that we take for one million output tokens",
+   "source": "ccompiler",
+   "where": "https://www.anthropic.com/engineering/building-c-compiler"
+  },
+  {
+   "id": "physics.cost_ratio_low",
+   "value": 10.6,
+   "unit": "ratio",
+   "what": "Total cost over the cost of the output tokens in a two-month physics computation by agents, low end",
+   "source": "camarda",
+   "where": "https://arxiv.org/abs/2609.37238"
+  },
+  {
+   "id": "physics.cost_ratio_high",
+   "value": 11.3,
+   "unit": "ratio",
+   "what": "The same ratio, high end",
+   "source": "camarda",
+   "where": "https://arxiv.org/abs/2609.37238"
+  },
+  {
+   "id": "us_household.kwh_per_year",
+   "value": 10500,
+   "unit": "kilowatt-hours",
+   "what": "Electricity of an average US household in one year (about 10,500)",
+   "source": "eia",
+   "where": "https://www.eia.gov/energyexplained/use-of-energy/electricity-use-in-homes.php"
+  },
+  {
+   "id": "nasa.spinoffs",
+   "value": 2000,
+   "unit": "technologies",
+   "what": "Technologies recorded in NASA Spinoff since 1976 (more than 2,000)",
+   "source": "nasa",
+   "where": "https://spinoff.nasa.gov/"
+  },
+  {
+   "id": "readable_rewrite.lines",
+   "value": 478591,
+   "unit": "lines",
+   "what": "Lines of the rewrite for human readers",
+   "source": "takamatsu2",
+   "where": "https://arxiv.org/abs/2611.38669"
+  },
+  {
+   "id": "readable_rewrite.line_share",
+   "value": 2.8,
+   "unit": "percent",
+   "what": "Its size as a share of the first release, as measured in the cited study",
+   "source": "takamatsu2",
+   "where": "https://arxiv.org/abs/2611.38669"
+  },
+  {
+   "id": "takamatsu.declarations_of_consolidated_branch",
+   "value": 871784,
+   "unit": "declarations",
+   "what": "Declarations of a branch consolidated by volunteers from the first release",
+   "source": "takamatsu2",
+   "where": "https://arxiv.org/abs/2611.38669"
+  },
+  {
+   "id": "takamatsu.with_counterpart",
+   "value": 101,
+   "unit": "declarations",
+   "what": "Of these, declarations with a counterpart in the rewrite by name or by statement",
+   "source": "takamatsu2",
+   "where": "https://arxiv.org/abs/2611.38669"
+  },
+  {
+   "id": "takamatsu.without_counterpart",
+   "value": 840398,
+   "unit": "declarations",
+   "what": "Declarations without any counterpart",
+   "source": "takamatsu2",
+   "where": "https://arxiv.org/abs/2611.38669"
+  },
+  {
+   "id": "takamatsu.without_counterpart_used_elsewhere",
+   "value": 388632,
+   "unit": "declarations",
+   "what": "Of these, declarations used from another file",
+   "source": "takamatsu2",
+   "where": "https://arxiv.org/abs/2611.38669"
+  },
+  {
+   "id": "readable_edition.theorems",
+   "value": 18222,
+   "unit": "theorems and lemmas",
+   "what": "Theorems and lemmas of the readable edition (grh-lean)",
+   "source": "grhlean",
+   "where": "https://github.com/lsernau/grh-lean"
+  },
+  {
+   "id": "mathlib.definitions",
+   "value": 140000,
+   "unit": "definitions",
+   "what": "Definitions of Mathlib (about 140,000)",
+   "source": "mathlibstats",
+   "where": "https://leanprover-community.github.io/mathlib_stats.html"
+  },
+  {
+   "id": "mathlib.theorems",
+   "value": 300000,
+   "unit": "theorems",
+   "what": "Theorems of Mathlib (about 300,000)",
+   "source": "mathlibstats",
+   "where": "https://leanprover-community.github.io/mathlib_stats.html"
+  },
+  {
+   "id": "mathlib.lines_october_2025",
+   "value": 2000000.0,
+   "unit": "lines",
+   "what": "Lines of Mathlib in October 2025 (2 million)",
+   "source": "mathlibsize",
+   "where": "https://leanprover-community.github.io/archive/stream/287929-mathlib4/topic/2.20million.html"
+  },
+  {
+   "id": "sphere_packing.lines",
+   "value": 200000,
+   "unit": "lines",
+   "what": "Lines of the formalisation of the sphere packing theorems in dimensions 8 and 24 (about 200,000)",
+   "source": "mathinc",
+   "where": "Math, Inc., Completing the formal proof of higher-dimensional sphere packing, March 2026"
+  },
+  {
+   "id": "openai_manuscripts.manuscripts",
+   "value": 722,
+   "unit": "manuscripts",
+   "what": "Mathematical manuscripts written by a model and released by OpenAI in October 2026",
+   "source": "xie",
+   "where": "https://arxiv.org/abs/2610.17090"
+  },
+  {
+   "id": "openai_manuscripts.families",
+   "value": 372,
+   "unit": "families",
+   "what": "Families of results of those manuscripts",
+   "source": "xie",
+   "where": "https://arxiv.org/abs/2610.17090"
+  },
+  {
+   "id": "openai_manuscripts.families_read",
+   "value": 38,
+   "unit": "families",
+   "what": "Families chosen for their prominence and read in the cited study",
+   "source": "xie",
+   "where": "https://arxiv.org/abs/2610.17090"
+  },
+  {
+   "id": "cfsg.lines",
+   "value": 43100000.0,
+   "unit": "lines",
+   "what": "Lines of the formalisation of the classification of finite simple groups (43.1 million)",
+   "source": "axiomcfsg",
+   "where": "https://cfsg.axiommath.ai/"
+  },
+  {
+   "id": "cfsg.days",
+   "value": 24,
+   "unit": "days",
+   "what": "Days in which it was written",
+   "source": "axiomcfsg",
+   "where": "https://cfsg.axiommath.ai/"
+  },
+  {
+   "id": "lean_pool.projects",
+   "value": 211,
+   "unit": "projects",
+   "what": "Projects in Lean Pool at the time of its report",
+   "source": "leanpool",
+   "where": "https://arxiv.org/abs/2609.25199"
+  },
+  {
+   "id": "simons_initiative.usd",
+   "value": 15000000.0,
+   "unit": "US dollars",
+   "what": "Funding and resources that the Simons Foundation, Anthropic and OpenAI committed in October 2026 to help mathematicians evaluate and use AI (15 million)",
+   "source": "simons",
+   "where": "https://www.simonsfoundation.org/2026/10/15/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/"
+  }
+ ]
+}

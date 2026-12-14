@@ -1,0 +1,643 @@
+{
+ "field": "high-dimensional-statistics",
+ "name": "High-dimensional statistics and random matrices",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in high-dimensional-statistics.route.jsonl.",
+  "named_by_both_models": {
+   "result": 1,
+   "theory": 3
+  },
+  "named_by_one_model_of_two": 10,
+  "results": [
+   {
+    "kind": "definition that the proof introduces",
+    "title": "IsHaarOn",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: Haar measure on compact matrix groups (orthogonal, unitary) is the defining distribution of the circular and Haar ensembles in random matrix theory. | gpt-6.2-sol: Random matrix theory uses Haar measure to describe uniformly distributed eigenvector bases in orthogonally or unitarily invariant ensembles.",
+    "status": "a definition",
+    "in_the_proof": "a definition of the proof that 1,272 declarations need",
+    "theorem_of_the_proof": "",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 4,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Formalism/HermitianCurvature/StatementB.lean#L91"
+   },
+   {
+    "kind": "published result that the proof relies on",
+    "title": "Weyl integration formula over a compact real form group",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-haiku-5.5: Eigenvalue densities of random matrices from Haar measure on compact groups use Weyl integration over the maximal torus. | gpt-6-luna: Random matrix theory uses the Weyl integration formula to convert invariant matrix integrals into eigenvalue integrals.",
+    "status": "derived from hypotheses, not proved outright",
+    "in_the_proof": "a theorem of the proof derives it from hypotheses; the proof does not hold a theorem with exactly this statement",
+    "theorem_of_the_proof": "GlobalTheory.Fc.S0.GeneralHypU.weylIntegrationSum",
+    "used_by_a_main_result": false,
+    "concepts_of_the_proof_in_its_statement": 14,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/WeylIntegrationSum.lean#L18"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "The Riemann Hypothesis holds for the Riemann zeta function",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Montgomery–Odlyzko statistics of zeta zeros matching GUE eigenvalue spacings link random matrix theory to the zeros RH concerns. | gpt-6.2-sol: Random matrix theory compares the local spacings of Riemann zeta zeros with eigenvalue spacings in the Gaussian unitary ensemble.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 0 steps from the main theorem",
+    "theorem_of_the_proof": "riemannHypothesis",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 0,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Main.lean"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "The Riemann Hypothesis holds, derived from a supporting result",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Random matrix theory studies the Montgomery–Odlyzko correspondence between zeta zero spacings and GUE eigenvalue statistics. | gpt-6.2-sol: Random matrix theory compares the local spacing of zeta zeros with eigenvalue statistics from the Gaussian unitary ensemble.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 1 steps from the main theorem",
+    "theorem_of_the_proof": "rhOfAll",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 0,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Supplements/Kernels/MainTheorems.lean"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 7,
+   "no match found": 22,
+   "special case": 1
+  },
+  "one_model_is_enough": {
+   "lemma only": 19,
+   "special case": 1,
+   "no match found": 10
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Concentration of Measure",
+   "text": "Hoeffding's inequality: For independent bounded random variables X_1, ..., X_n with a_i <= X_i <= b_i almost surely, the probability that sum_i (X_i - E[X_i]) >= t for t >= 0 is at most exp(-2 t^2 / sum_i (b_i - a_i)^2).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "A2",
+   "area": "Concentration of Measure",
+   "text": "Bernstein's inequality: For independent zero-mean random variables X_1, ..., X_n bounded almost surely by M with total variance v = sum_i E[X_i^2], the probability that |sum_i X_i| >= t is at most 2 exp(-(t^2 / 2) / (v + M t / 3)) for all t >= 0.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "A3",
+   "area": "Concentration of Measure",
+   "text": "McDiarmid's bounded differences inequality: If f(X_1, ..., X_n) of independent random variables satisfies |f(x) - f(x')| <= c_i whenever x and x' differ only in the i-th coordinate, then P(f(X) - E[f(X)] >= t) <= exp(-2 t^2 / sum_i c_i^2) for all t >= 0.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "A4",
+   "area": "Concentration of Measure",
+   "text": "For standard normal X in R^n and L-Lipschitz f, P(|f(X) - E f(X)| >= t) <= 2 exp(-t^2/(2L^2)) for all t >= 0.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "A5",
+   "area": "Concentration of Measure",
+   "text": "Hanson-Wright inequality: For a vector X of independent zero-mean sub-Gaussian random variables with sub-Gaussian norm at most K and an n by n matrix A, P(|X^T A X - E[X^T A X]| >= t) <= 2 exp(-c min(t^2 / (K^4 ||A||_F^2), t / (K^2 ||A||_op))) for an absolute constant c > 0.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "A6",
+   "area": "Concentration of Measure",
+   "text": "For a product measure P and measurable A, E exp(d_T(X,A)^2/4) <= 1/P(A). Consequently convex L-Lipschitz f of independent variables in [0,1] concentrate around the median at sub-Gaussian rate.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The symbol d_T is never defined, so the first inequality cannot be checked as written. The statement also packs two facts together, the convex-distance inequality and its corollary, and the corollary does not say which norm the Lipschitz condition uses or give an explicit tail bound.",
+    "precise_statement": "Let P = μ_1⊗…⊗μ_n on Ω_1×…×Ω_n and let A be measurable with P(A)>0. Define d_T(x,A) = sup_{α≥0, |α|_2=1} inf_{y∈A} Σ_i α_i 1{x_i≠y_i}; then E_P exp(d_T(X,A)^2/4) ≤ 1/P(A). As a consequence, if X_1,…,X_n are independent with values in [0,1] and f:[0,1]^n→R is convex and L-Lipschitz with respect to the Euclidean norm, with median M, then P(|f(X)−M| ≥ t) ≤ 4 exp(−t^2/(4L^2)) for all t>0."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "B1",
+   "area": "Random Matrix Theory",
+   "text": "Wigner's semicircle law: For an n by n symmetric random matrix with independent upper-triangular entries of mean zero and variance 1/n and bounded moments, the empirical spectral distribution converges weakly almost surely as n -> infinity to the semicircle distribution supported on [-2, 2] with density sqrt(4 - x^2) / (2 pi).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "\"Bounded moments\" is attached to the entries, which have variance 1/n. Taken literally it is satisfied by sparse entries for which the Lindeberg condition fails. The theorem needs the moment bound on the rescaled entries sqrt(n)·X_ij, uniformly in n, or a Lindeberg-type condition.",
+    "precise_statement": "Let W_n = X_n/sqrt(n), where X_n is real symmetric and its entries x_ij (i ≤ j) are independent with mean 0 and variance 1. Assume sup_n max_{i,j} E|x_ij|^{2+δ} < ∞ for some δ>0, or more generally Lindeberg's condition (1/n^2) Σ_{i,j} E[|x_ij|^2 1{|x_ij| > η sqrt(n)}] → 0 for every η>0. Then the empirical spectral distribution of W_n converges weakly almost surely to the semicircle law with density sqrt(4 - x^2)/(2π) on [-2, 2]."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B2",
+   "area": "Random Matrix Theory",
+   "text": "Marchenko-Pastur law: For an n by p matrix X with i.i.d. entries of mean zero and variance 1, as n, p -> infinity with p/n -> gamma in (0, infinity), the empirical spectral distribution of (1/n) X^T X converges weakly almost surely to the Marchenko-Pastur distribution with parameter gamma.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "B3",
+   "area": "Random Matrix Theory",
+   "text": "For n by p X with i.i.d. entries (mean 0, variance 1, finite fourth moment), p/n -> gamma in (0,1), the largest and smallest eigenvalues of X^T X/n converge a.s. to (1+sqrt(gamma))^2 and (1-sqrt(gamma))^2, with all entries on a common array.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B4",
+   "area": "Random Matrix Theory",
+   "text": "For spiked covariance with spike ell > 1 and p/n -> gamma, the top sample eigenvalue converges to ell(1 + gamma/(ell-1)) if ell > 1+sqrt(gamma), and to (1+sqrt(gamma))^2 otherwise.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B5",
+   "area": "Random Matrix Theory",
+   "text": "Matrix Bernstein inequality: For independent zero-mean d by d symmetric random matrices X_1, ..., X_n with ||X_i||_op <= M almost surely and sigma^2 = ||sum_i E[X_i^2]||_op, P(||sum_i X_i||_op >= t) <= 2 d exp(-(t^2 / 2) / (sigma^2 + M t / 3)) for all t >= 0.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B6",
+   "area": "Random Matrix Theory",
+   "text": "For an n by p matrix A with independent isotropic sub-Gaussian rows, with probability at least 1 - 2exp(-ct^2): sqrt(n) - C K^2 (sqrt(p)+t) <= s_min(A) <= s_max(A) <= sqrt(n) + C K^2 (sqrt(p)+t).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The constant K is never defined; it should be the maximum sub-Gaussian norm of the rows. The statement also leaves out the mean-zero assumption on the rows and does not say what c and C are, namely absolute constants.",
+    "precise_statement": "Let A be an n×p matrix whose rows A_i are independent, mean-zero, isotropic sub-Gaussian random vectors in R^p, and let K = max_i ||A_i||_{ψ2}. Then for every t ≥ 0, with probability at least 1 − 2exp(−t^2), sqrt(n) − C K^2 (sqrt(p) + t) ≤ s_min(A) ≤ s_max(A) ≤ sqrt(n) + C K^2 (sqrt(p) + t), where C is an absolute constant (Vershynin, HDP Theorem 4.6.1)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "B7",
+   "area": "Random Matrix Theory",
+   "text": "For Gaussian G, g, h and compact U, V: P(min_u max_v <Gu,v>+psi(u,v) < t) <= 2 P(min_u max_v ||u||<g,v> + ||v||<h,u> + psi(u,v) <= t).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "This is the Gaussian Min-max Theorem (Gordon, in CGMT form), but the statement leaves out the hypotheses it depends on. It does not say that G, g, h are independent with i.i.d. standard normal entries, it does not give their dimensions, and it never introduces psi or requires it to be continuous.",
+    "precise_statement": "Let G ∈ R^{m×n}, g ∈ R^m and h ∈ R^n be independent, each with i.i.d. N(0,1) entries. Let U ⊂ R^n and V ⊂ R^m be compact, and let psi: U×V → R be continuous. Then for every real t, P(min_{u∈U} max_{v∈V} <Gu,v> + psi(u,v) < t) ≤ 2 P(min_{u∈U} max_{v∈V} ||u||<g,v> + ||v||<h,u> + psi(u,v) ≤ t)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C1",
+   "area": "Dimension Reduction",
+   "text": "For N points in R^d and epsilon in (0,1), there is a linear map into R^k with k = O(log N / epsilon^2) preserving all squared pairwise distances within 1 +/- epsilon.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C2",
+   "area": "Dimension Reduction",
+   "text": "Restricted Isometry Property for sub-Gaussian matrices: An m by n matrix A with i.i.d. sub-Gaussian entries of mean zero and variance 1/m satisfies the s-sparse Restricted Isometry Property with constant delta_s in (0, 1) with high probability provided m >= C delta_s^(-2) s log(e n / s).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The constant C cannot be absolute. It must depend on the sub-Gaussian norm K of the normalized entries sqrt(m)·A_ij, and the statement never says so; 'with high probability' is also left unquantified. If C is read as absolute, the claim fails: take sqrt(m)·A_ij = ±p^(-1/2) with probability p and 0 otherwise, with p = 1/m^2. Then columns of A are zero with probability close to 1, so RIP fails even for s = 1.",
+    "precise_statement": "Let A be m×n with i.i.d. mean-zero entries of variance 1/m such that ||sqrt(m)·A_ij||_{psi_2} <= K. There are constants C, c > 0 depending only on K such that, for delta in (0,1), if m >= C delta^(-2) s log(en/s), then A satisfies the s-sparse RIP with constant delta (i.e. (1-delta)||x||_2^2 <= ||Ax||_2^2 <= (1+delta)||x||_2^2 for all s-sparse x) with probability at least 1 - 2exp(-c delta^2 m)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C3",
+   "area": "Dimension Reduction",
+   "text": "Every n-dimensional normed space has a k-dimensional subspace that is (1+epsilon)-isomorphic to Euclidean space with k >= c epsilon^2 log n.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "This is Dvoretzky's theorem with Gordon's ε² dependence, and it is true in spirit. But the range of ε and the nature of c are not stated. With ε unrestricted the bound is false: c ε² log n exceeds n for large ε, while k can be at most n.",
+    "precise_statement": "There is an absolute constant c>0 such that for every n and every 0<ε<1, every n-dimensional normed space X has a subspace E of dimension k ≥ c ε² log n with d(E, ℓ_2^k) ≤ 1+ε."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "C4",
+   "area": "Dimension Reduction",
+   "text": "If S is a subset of the unit sphere S^{n-1} with Gaussian width w(S) < sqrt(m) - 1/(4 sqrt(m)), then a random subspace of codimension m misses S with probability at least 1 - 3.5 exp(-(m/(sqrt(m)+1) - w(S))^2/18).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D1",
+   "area": "Covariance Estimation",
+   "text": "Sample covariance operator norm bound: For n i.i.d. zero-mean sub-Gaussian random vectors X_1, ..., X_n in R^p with covariance Sigma, the sample covariance Sigma_hat = (1/n) sum_i X_i X_i^T satisfies ||Sigma_hat - Sigma||_op <= C ||Sigma||_op (sqrt((p + t) / n) + (p + t) / n) with probability at least 1 - 2 exp(-t).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The bound needs the sub-Gaussian constant K, with ||<X,x>||_psi2 <= K ||<X,x>||_L2 for all x, and it holds with C K^2 in place of C. Bare sub-Gaussianity does not control the sub-Gaussian norm relative to Sigma, so no universal constant C works.",
+    "precise_statement": "Let X_1, ..., X_n be i.i.d. zero-mean random vectors in R^p with covariance Sigma such that ||<X,x>||_psi2 <= K ||<X,x>||_L2 for all x in R^p. Then for every t >= 0, with probability at least 1 - 2exp(-t), ||Sigma_hat - Sigma||_op <= C K^2 ||Sigma||_op (sqrt((p+t)/n) + (p+t)/n), where C is an absolute constant."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D2",
+   "area": "Covariance Estimation",
+   "text": "Davis-Kahan: for symmetric A and A_hat, ||sin Theta(V, V_hat)||_op <= C ||A_hat - A||_op / delta, where delta is the gap between eigenvalues of A in V and the spectrum of A_hat outside V_hat.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "V and V_hat are never defined. The statement does not say they are the eigenspaces of A and A_hat for corresponding sets of eigenvalues, or that they have equal dimension. The constant C is unspecified, and delta > 0 is not assumed. As written it does not pin down a checkable inequality.",
+    "precise_statement": "Let A and A_hat be real symmetric matrices. Let V be an orthonormal basis of the invariant subspace of A for its eigenvalues in an interval [a,b]. Let V_hat be an orthonormal basis, of the same dimension, of the invariant subspace of A_hat for its eigenvalues in [a,b]. If every other eigenvalue of A_hat lies outside (a-δ, b+δ) for some δ > 0, then ||sin Θ(V, V_hat)||_op ≤ ||A_hat − A||_op / δ. If instead δ is only the minimum distance between the two eigenvalue sets, the bound holds with C = π/2 (Bhatia–Davis–McIntosh)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "D3",
+   "area": "Covariance Estimation",
+   "text": "Weyl's inequality: For any two d by d Hermitian matrices A and B, the k-th largest eigenvalues satisfy |lambda_k(A + B) - lambda_k(A)| <= ||B||_op for all k = 1, ..., d.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D4",
+   "area": "High-Dimensional Inference",
+   "text": "Dudley's entropy integral inequality: For a zero-mean sub-Gaussian process (X_t)_{t in T} with respect to a metric d, the expected supremum E[sup_{t in T} X_t] is at most C times the integral from 0 to infinity of sqrt(log N(T, d, epsilon)) d epsilon, where N(T, d, epsilon) is the covering number.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says what \"sub-Gaussian process with respect to a metric d\" means: Dudley's bound needs sub-Gaussian increments controlled by d, not merely sub-Gaussian marginals. It also omits the increment constant K from the bound and does not say that C is an absolute constant (plus the usual separability caveat for the supremum).",
+    "precise_statement": "Let (X_t)_{t in T} be a mean-zero random process on a metric space (T,d) with sub-Gaussian increments, ||X_t - X_s||_{psi_2} <= K d(t,s) for all t,s in T (T countable or the process separable). Then E sup_{t in T} X_t <= C K ∫_0^∞ sqrt(log N(T,d,ε)) dε, where N(T,d,ε) is the ε-covering number of T and C is an absolute constant."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D5",
+   "area": "High-Dimensional Inference",
+   "text": "Sudakov's minoration inequality: For a centered Gaussian process (X_t)_{t in T} with canonical metric d(s, t) = sqrt(E[(X_s - X_t)^2]), the expected supremum E[sup_{t in T} X_t] is at least c sup_{epsilon > 0} epsilon sqrt(log N(T, d, epsilon)) for an absolute constant c > 0.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D6",
+   "area": "High-Dimensional Inference",
+   "text": "Slepian: for centered Gaussian processes with E X_t^2 = E Y_t^2 and E(X_s-X_t)^2 <= E(Y_s-Y_t)^2, we have P(sup X_t >= u) <= P(sup Y_t >= u) for all u, hence E sup X <= E sup Y.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D7",
+   "area": "High-Dimensional Inference",
+   "text": "Sudakov-Fernique inequality: If (X_t)_{t in T} and (Y_t)_{t in T} are centered Gaussian processes such that E[(X_s - X_t)^2] <= E[(Y_s - Y_t)^2] for all s, t in T, then E[sup_{t in T} X_t] <= E[sup_{t in T} Y_t].",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "D8",
+   "area": "Covariance Estimation",
+   "text": "For independent PSD d by d matrices with lambda_max(X_i) <= M, with mu_min = lambda_min(sum E X_i): P(lambda_min(sum X_i) <= (1-delta) mu_min) <= d [e^{-delta}/(1-delta)^{1-delta}]^{mu_min/M}, with analogous upper tail for mu_max.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The lower-tail bound is right, but the range of delta (0 <= delta < 1) is never stated. The 'analogous upper tail for mu_max' is too vague to check, and it bundles a second result into the statement without giving its form.",
+    "precise_statement": "Let X_1,...,X_n be independent random d×d Hermitian PSD matrices with lambda_max(X_i) <= M almost surely, and set mu_min = lambda_min(sum E X_i) and mu_max = lambda_max(sum E X_i). Then for 0 <= delta < 1, P(lambda_min(sum X_i) <= (1-delta) mu_min) <= d [e^{-delta}/(1-delta)^{1-delta}]^{mu_min/M}. For delta >= 0, P(lambda_max(sum X_i) >= (1+delta) mu_max) <= d [e^{delta}/(1+delta)^{1+delta}]^{mu_max/M}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R1",
+   "area": "Sub-Gaussian tail equivalence",
+   "text": "Equivalent characterizations of sub-Gaussian and sub-exponential variables via tails, moments and MGFs, and the sub-exponential product property.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "This names a group of results (equivalent characterizations of sub-Gaussian variables, the same for sub-exponential variables, and the product property) without stating any of them. It gives no hypotheses, constants or inequalities, so it cannot be checked, and it bundles several distinct theorems into one entry.",
+    "precise_statement": "(Vershynin, Prop. 2.5.2) For a random variable X, the following properties hold with parameters K_i differing by at most absolute constant factors: (i) P(|X|≥t) ≤ 2exp(−t²/K_1²) for all t≥0; (ii) ‖X‖_{L^p} ≤ K_2√p for all p≥1; (iii) E exp(λ²X²) ≤ exp(K_3²λ²) for |λ| ≤ 1/K_3; (iv) E exp(X²/K_4²) ≤ 2; and, if additionally EX=0, these are equivalent to (v) E exp(λX) ≤ exp(K_5²λ²) for all λ∈ℝ. The sub-exponential analogue (Prop. 2.7.1) uses tails 2exp(−t/K_1), moments K_2 p, the bound E exp(λ|X|) ≤ exp(K_3λ) for 0≤λ≤1/K_3, the bound E exp(|X|/K_4) ≤ 2, and, for mean-zero X, E exp(λX) ≤ exp(K_5²λ²) for |λ| ≤ 1/K_5. Separately (Lemma 2.7.7), if X and Y are sub-Gaussian, then XY is sub-exponential with ‖XY‖_{ψ1} ≤ ‖X‖_{ψ2}‖Y‖_{ψ2}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "R2",
+   "area": "Covering and packing numbers",
+   "text": "The epsilon-net of the unit sphere in R^n has cardinality at most (1+2/epsilon)^n, and operator norms are controlled by nets.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement is too vague to check and combines two facts. \"The epsilon-net\" does not say that one exists with that size, and not every net is that small. \"Operator norms are controlled by nets\" gives no quantitative bound and no condition on epsilon.",
+    "precise_statement": "For every epsilon > 0 there exists an epsilon-net N of the unit sphere S^{n-1} in R^n with |N| <= (1+2/epsilon)^n. Moreover, if N is an epsilon-net of S^{n-1} and M is a delta-net of S^{m-1} with epsilon, delta in [0,1/2), then for every m x n matrix A, ||A|| <= (1-epsilon-delta)^{-1} sup_{x in N, y in M} <Ax, y>; for example, with epsilon = delta = 1/4 this gives ||A|| <= 2 sup_{x in N, y in M} <Ax, y>."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "R3",
+   "area": "Gaussian complexity bounds",
+   "text": "For N Gaussian variables with variance at most sigma^2, E max <= sigma sqrt(2 log N).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement leaves out the hypothesis that the Gaussian variables are centered (mean zero). Without it the bound fails, since adding a constant to every variable shifts E max by that constant.",
+    "precise_statement": "If X_1, ..., X_N are centered Gaussian random variables, not necessarily independent, with Var(X_i) <= sigma^2 for every i, then E max_{i <= N} X_i <= sigma sqrt(2 log N)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "R4",
+   "area": "Efron-Stein inequality",
+   "text": "Var f(X) <= (1/2) sum_i E[(f(X) - f(X^{(i)}))^2], with X^{(i)} having coordinate i resampled.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "incorrect",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "This is the Efron–Stein inequality, but the statement omits the essential hypothesis that X = (X_1,...,X_n) has independent coordinates. It also does not say that f(X) must be square-integrable or what \"resampled\" means (X_i replaced by an independent copy X_i'). Without independence the inequality fails.",
+    "precise_statement": "Let X = (X_1,...,X_n) have independent components, let X' = (X_1',...,X_n') be an independent copy of X, and let X^{(i)} = (X_1,...,X_{i-1},X_i',X_{i+1},...,X_n). If f is measurable with E f(X)^2 < ∞, then Var f(X) ≤ (1/2) Σ_{i=1}^n E[(f(X) − f(X^{(i)}))^2]."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "R5",
+   "area": "Sparse regression rates",
+   "text": "Lasso with lambda ~ sigma sqrt(log p/n) under a restricted eigenvalue condition has squared error of order s log p / n.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never defines s (the support size of a sparse θ*), the noise model, or column normalization. It omits that λ must be at least a suitable constant times σ√(log p/n), it does not say which norm the error is measured in, it hides the dependence on the restricted eigenvalue constant κ, and it leaves out that the bound holds only with high probability.",
+    "precise_statement": "Let y = Xθ* + w, where θ* is supported on S with |S| = s, w has i.i.d. σ-sub-Gaussian entries, and the columns of X satisfy max_j ||X_j||_2/√n ≤ 1. Assume X satisfies the restricted eigenvalue condition (1/n)||XΔ||_2^2 ≥ κ||Δ||_2^2 for all Δ with ||Δ_{S^c}||_1 ≤ 3||Δ_S||_1. Then for λ_n = 2σ(√(2 log p/n) + δ), any Lasso solution satisfies ||θ̂ − θ*||_2^2 ≤ 9 s λ_n^2/κ^2, which is of order σ^2 s log p/(κ^2 n), with probability at least 1 − 2e^{−nδ^2/2}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  }
+ ]
+}

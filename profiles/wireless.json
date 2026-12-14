@@ -1,0 +1,328 @@
+{
+ "field": "wireless",
+ "name": "Wireless communication",
+ "arxiv": [
+  "eess.SP",
+  "cs.IT"
+ ],
+ "scope": "MIMO channels, space-time codes from division algebras, lattice codes, capacity of fading channels.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [
+   "Wireless networking"
+  ],
+  "titles": 0
+ },
+ "review": {
+  "ok": 9,
+  "reword": 16,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "MIMO channel capacity",
+   "need": "Capacity is log det(I + (P/n_T) H H^*) averaged over H: E[log det(I + (P/n_T) H H^*)], achieved by x ~ CN(0,(P/n_T)I) (Telatar). Without CSIT this input is optimal.",
+   "source": "Telatar, Capacity of multi-antenna Gaussian channels",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Mostly correct; the statement should say no transmitter CSI, and that the Gaussian input is optimal.",
+    "before": "Let H be an n_R by n_T random matrix with i.i.d. circularly symmetric complex Gaussian entries of zero mean and unit variance, and let P > 0 be the total transmit power. The ergodic capacity of the MIMO channel y = Hx + w with unit-variance complex Gaussian noise w and receiver-side channel state information is achieved by x ~ CN(0, (P/n_T) I_{n_T}) and equals E[log det(I_{n_R} + (P/n_T) H H^*)]."
+   }
+  },
+  {
+   "id": "A2",
+   "area": "MIMO channel capacity",
+   "need": "For H of full rank (or generic i.i.d. Rayleigh), lim C(SNR)/log SNR = min(n_T,n_R), the number of degrees of freedom.",
+   "source": "Tse and Viswanath, Fundamentals of Wireless Communication",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Deterministic full-rank H has rank min(n_T,n_R), so it is fine, but the statement is loose.",
+    "before": "For an n_R by n_T MIMO channel y = Hx + w with full-rank deterministic or i.i.d. Rayleigh fading matrix H known at the receiver, the capacity C(SNR) satisfies lim_{SNR -> infinity} C(SNR) / log(SNR) = min(n_T, n_R)."
+   }
+  },
+  {
+   "id": "A3",
+   "area": "MIMO channel capacity",
+   "need": "The capacity is max over Q >= 0 with tr Q <= P of log det(I + H Q H^*), achieved by water-filling over the right singular vectors, with powers (mu - 1/sigma_i^2)^+.",
+   "source": "Telatar, Capacity of multi-antenna Gaussian channels",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct, but the water-level sum condition applies only over the active modes.",
+    "before": "For a deterministic n_R by n_T MIMO channel y = Hx + w with unit-variance complex Gaussian noise and total power constraint E[||x||^2] <= P, the capacity is max_{Q >= 0, tr(Q) <= P} log det(I_{n_R} + H Q H^*), achieved by choosing the eigenvectors of Q to be the right singular vectors of H and the eigenvalues of Q to be (mu - 1/sigma_i^2)^+, where sigma_i are the singular values of H and mu is chosen so that sum_i (mu - 1/sigma_i^2)^+ = P."
+   }
+  },
+  {
+   "id": "A4",
+   "area": "MIMO channel capacity",
+   "need": "For an i.i.d. Rayleigh block-fading n_R by n_T MIMO channel with block length T >= n_T + n_R - 1, the optimal diversity gain d*(r) at multiplexing gain r in [0, min(n_T, n_R)] is the piecewise linear function connecting the points (k, (n_T - k)(n_R - k)) for integers k = 0, 1, ..., min(n_T, n_R).",
+   "source": "Zheng and Tse, Diversity and multiplexing: A fundamental tradeoff in multiple-antenna channels",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "MIMO channel capacity",
+   "need": "For H with i.i.d. entries of variance 1/n_T, the ESD of H H^* converges a.s. to Marchenko-Pastur with ratio n_R/n_T, assuming finite variance.",
+   "source": "Tulino and Verdu, Random Matrix Theory and Wireless Communications",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Entries need to be i.i.d. with finite variance; the scaling must match the stated ratio.",
+    "before": "If H is an n_R by n_T random matrix with i.i.d. complex entries of zero mean and variance 1/n_T, and n_R, n_T -> infinity with n_R / n_T -> beta > 0, then the empirical spectral distribution of H H^* converges almost surely to the Marchenko-Pastur distribution with parameter beta."
+   }
+  },
+  {
+   "id": "A6",
+   "area": "MIMO channel capacity",
+   "need": "The PEP is bounded by (prod_{i=1}^r lambda_i)^{-n_R} (SNR/(4 n_T))^{-r n_R}, with lambda_i the nonzero eigenvalues of (X1-X2)(X1-X2)^*, for Rayleigh fading.",
+   "source": "Tarokh, Seshadri, and Calderbank, Space-time codes for high data rate wireless communication",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Essentially right; the bound is the Chernoff-type bound and is not specific to high SNR.",
+    "before": "For a quasi-static i.i.d. Rayleigh fading n_R by n_T MIMO channel with maximum-likelihood detection, the pairwise error probability between two distinct codewords X_1 and X_2 at high SNR is upper bounded by (SNR / (4 n_T))^{-r n_R} (prod_{i=1}^r lambda_i)^{-n_R}, where r is the rank of X_1 - X_2 and lambda_1, ..., lambda_r are the nonzero eigenvalues of (X_1 - X_2)(X_1 - X_2)^*."
+   }
+  },
+  {
+   "id": "A7",
+   "area": "MIMO channel capacity",
+   "need": "For a 2 by n_R MIMO channel, the Alamouti space-time block code mapping two complex symbols s_1, s_2 to the 2 by 2 matrix [[s_1, -s_2^*], [s_2, s_1^*]] is proportional to a unitary matrix and achieves full diversity order 2 n_R with linear maximum-likelihood decoding.",
+   "source": "Alamouti, A simple transmit diversity technique for wireless communications",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Fading channel capacity",
+   "need": "For a flat-fading SISO channel y_i = h_i x_i + w_i with stationary ergodic fading h_i known at the receiver, unit-variance complex Gaussian noise w_i, and average power constraint P, the ergodic capacity is E[log(1 + P |h|^2)].",
+   "source": "Goldsmith and Varaiya, Capacity of fading channels with channel side information",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Fading channel capacity",
+   "need": "With CSI at both ends, C = E[log(1 + P(h)|h|^2)] with P(h) = (1/gamma_0 - 1/|h|^2)^+ and E[P(h)] = P.",
+   "source": "Goldsmith and Varaiya, Capacity of fading channels with channel side information",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct form; the log term should use gamma = |h|^2 and the cutoff gamma_0.",
+    "before": "For a flat-fading SISO channel y_i = h_i x_i + w_i with stationary ergodic fading h_i known at both transmitter and receiver, unit-variance noise, and average power constraint P, the ergodic capacity is E[log(1 + P(|h|^2) |h|^2)] where P(|h|^2) = (1/gamma_0 - 1/|h|^2)^+ and gamma_0 is chosen so that E[P(|h|^2)] = P."
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Fading channel capacity",
+   "need": "For any flat-fading SISO channel with receiver-side channel state information and unit-variance noise, the ergodic capacity E[log(1 + P |h|^2)] is at most log(1 + P E[|h|^2]), with equality if and only if |h|^2 is deterministic almost surely.",
+   "source": "Tse and Viswanath, Fundamentals of Wireless Communication",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Fading channel capacity",
+   "need": "For a slow Rayleigh fading SISO channel y = h x + w with E[|h|^2] = 1, unit-variance noise, and SNR P, the outage probability at rate R is P(log(1 + P |h|^2) < R) = 1 - exp(-(2^R - 1)/P).",
+   "source": "Tse and Viswanath, Fundamentals of Wireless Communication",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Fading channel capacity",
+   "need": "For Rayleigh fading, channel-inversion (zero-outage) capacity is zero, since E[1/|h|^2] is infinite.",
+   "source": "Caire, Taricco, and Biglieri, Optimum power control over fading channels",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Zero-outage capacity concerns channel inversion, which needs E[1/|h|^2] finite.",
+    "before": "For a SISO Rayleigh fading channel with channel state information at both transmitter and receiver and finite average power constraint P, the zero-outage capacity is zero because E[1/|h|^2] = infinity."
+   }
+  },
+  {
+   "id": "B6",
+   "area": "Fading channel capacity",
+   "need": "The degraded broadcast capacity region uses R_k <= log(1 + alpha_k P/(N_k + P sum_{j>k} alpha_j)), with superposition coding where the stronger users cancel the weaker users' signals.",
+   "source": "Cover and Thomas, Elements of Information Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The interference sum should run over j > k when users are ordered by increasing noise.",
+    "before": "For a K-user scalar Gaussian broadcast channel y_k = x + w_k with noise variances N_1 <= N_2 <= ... <= N_K and total power P, the capacity region is the set of rate tuples (R_1, ..., R_K) satisfying R_k <= log(1 + alpha_k P / (N_k + P sum_{j < k} alpha_j)) for some non-negative alpha_1, ..., alpha_K summing to 1."
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Division algebra codes",
+   "need": "For a division algebra D, an injective ring homomorphism (a regular representation) phi: D -> M_n(C) gives phi(x) invertible for nonzero x, so any finite subset has full diversity.",
+   "source": "Sethuraman, Rajan, and Shashidhar, Full-diversity, high-rate space-time block codes from division algebras",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Injectivity is needed; homomorphisms from a division ring are injective only if unital and nonzero.",
+    "before": "If D is a finite-dimensional division algebra over a number field F, and phi: D -> M_n(C) is a ring homomorphism, then for every nonzero x in D, the matrix phi(x) is invertible, so any finite subset of phi(D) forms a full-diversity space-time code."
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Division algebra codes",
+   "need": "The cyclic algebra of degree n is division if gamma^{k} is not a norm from E for any k = 1..., n-1 (sufficient; necessary and sufficient when n is prime).",
+   "source": "Oggier, Rekaya, Belfiore, and Viterbo, Perfect space-time block codes",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The criterion is only an iff for prime n, otherwise sufficient.",
+    "before": "Let E/F be a cyclic Galois extension of degree n with Galois group generated by sigma, and let gamma be an element of F^*. The cyclic algebra (E/F, sigma, gamma) is a division algebra if and only if gamma^k is not in the norm group N_{E/F}(E^*) for any k = 1, ..., n-1."
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Division algebra codes",
+   "need": "If A = (E/F, sigma, gamma) is a cyclic division algebra of degree n over a number field F, and O_E is the ring of integers of E with gamma in O_F without 0, then for any nonzero element x in the natural order O_E + e O_E + ... + e^{n-1} O_E, the reduced norm Nrd_{A/F}(x) is a nonzero element of O_F; in particular, when F = Q(i) or Q(omega), |Nrd_{A/F}(x)| >= 1.",
+   "source": "Belfiore, Rekaya, and Viterbo, The Golden Code: A 2x2 full-rate space-time code with non-vanishing determinants",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Division algebra codes",
+   "need": "Full-rate cyclic-division-algebra codes with non-vanishing determinant achieve the optimal DMT for all n_R (Elia et al.), though the DMT holds for the code's lattice-style construction.",
+   "source": "Elia, Kumar, Pawar, Sethuraman, and Lu, Explicit space-time codes achieving the diversity-multiplexing gain tradeoff",
+   "review": {
+    "verdict": "reworded",
+    "reason": "DMT optimality holds at all r in [0, n_T], not only at integers.",
+    "before": "For an n_T by n_T MIMO channel, any full-rate space-time code of block length n_T constructed from a cyclic division algebra with the non-vanishing determinant property achieves the optimal diversity-multiplexing tradeoff d*(r) = (n_T - r)(n_R - r) for all integers r."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Division algebra codes",
+   "need": "For every positive integer n, there exists a cyclic division algebra of degree n over Q(i) (and over Q(omega)), which yields a full-rate, full-diversity n by n space-time code with non-vanishing determinant.",
+   "source": "Elia, Kumar, Pawar, Sethuraman, and Lu, Explicit space-time codes achieving the diversity-multiplexing gain tradeoff",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C6",
+   "area": "Division algebra codes",
+   "need": "Every finite division ring is a field.",
+   "source": "Sethuraman, Rajan, and Shashidhar, Full-diversity, high-rate space-time block codes from division algebras",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Lattice codes",
+   "need": "A lattice sequence exists with vanishing error probability if V^{2/n} > 2 pi e sigma^2 (Poltyrev); no such sequence exists if V^{2/n} < 2 pi e sigma^2.",
+   "source": "Poltyrev, On coding without restrictions for the AWGN channel",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The threshold gives achievability above and a converse below, not an exact iff.",
+    "before": "For an n-dimensional lattice Lambda in R^n with fundamental volume V(Lambda) and additive white Gaussian noise of variance sigma^2 per dimension, there exists a sequence of lattices of increasing dimension n whose decoding error probability vanishes as n -> infinity if and only if V(Lambda)^{2/n} > 2 pi e sigma^2."
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Lattice codes",
+   "need": "For the power-constrained AWGN channel y = x + w with power constraint P and noise variance N, there exists a sequence of nested lattice codes (Lambda_c subset Lambda_s) with lattice decoding that achieves the capacity (1/2) log(1 + P/N).",
+   "source": "Erez and Zamir, Achieving 1/2 log(1 + SNR) on the AWGN channel with lattice encoding and decoding",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Lattice codes",
+   "need": "Minkowski: a convex body symmetric about the origin with vol(K) > 2^n det(Lambda) contains a nonzero lattice point.",
+   "source": "Conway and Sloane, Sphere Packings, Lattices and Groups",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct; the strict inequality is only needed for non-compact K.",
+    "before": "Every centrally symmetric convex body K in R^n with volume vol(K) > 2^n det(Lambda) contains at least one nonzero point of the lattice Lambda."
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Lattice codes",
+   "need": "Siegel mean value theorem: the average of sum over nonzero lattice points of f over unimodular lattices is the integral of f, giving lattices with density at least zeta(n)/2^{n-1}.",
+   "source": "Conway and Sloane, Sphere Packings, Lattices and Groups",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct (Minkowski-Hlawka); f should be Riemann integrable and n >= 2.",
+    "before": "For any integrable non-negative function f: R^n -> R with compact support and n >= 2, the average of sum_{x in Lambda without 0} f(x) over all unimodular lattices Lambda in R^n equals int_{R^n} f(x) dx; consequently, there exist unimodular lattices with packing density at least zeta(n) / 2^{n-1}."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Lattice codes",
+   "need": "The ML error probability is at most the union bound, the sum over nonzero x of Q(||x||/(2 sigma)).",
+   "source": "Conway and Sloane, Sphere Packings, Lattices and Groups",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct; the statement is a union bound.",
+    "before": "For a lattice Lambda in R^n used over an AWGN channel with noise variance sigma^2 per dimension, the maximum-likelihood decoding error probability is upper bounded by sum_{x in Lambda without 0} Q(||x|| / (2 sigma)), where Q is the Gaussian tail function."
+   }
+  },
+  {
+   "id": "D6",
+   "area": "Lattice codes",
+   "need": "G(Lambda) >= G(B_n) and G(B_n) -> 1/(2 pi e) as n -> infinity.",
+   "source": "Zamir, Lattice Coding for Signals and Networks",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Correct, but the stated integral needs the Voronoi region V_0, normalised by n.",
+    "before": "For any n-dimensional lattice Lambda in R^n, the normalized second moment G(Lambda) = (1 / (n V(Lambda)^{1 + 2/n})) int_{V_0} ||x||^2 dx is at least G(B_n), where B_n is the n-dimensional Euclidean ball, and lim_{n -> infinity} G(B_n) = 1 / (2 pi e)."
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Gaussian MIMO broadcast",
+   "need": "The MIMO broadcast channel capacity region is achieved by dirty-paper coding and equals the union of dual MAC regions.",
+   "source": "Weingarten-Steinberg-Shamai 2006",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "MMSE-GDFE lattice decoding",
+   "need": "Lattice decoding with MMSE-GDFE achieves the optimal DMT for any n_R.",
+   "source": "El Gamal, Caire, Damen 2004",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Sphere decoding",
+   "need": "Sphere decoding solves the ML closest-point problem with expected complexity polynomial at high SNR.",
+   "source": "Hassibi-Vikalo 2005",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Rank criterion",
+   "need": "Full diversity n_T n_R requires every nonzero difference X1-X2 to have full rank n_T.",
+   "source": "Tarokh-Seshadri-Calderbank 1998",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Wiener-Khinchin capacity",
+   "need": "Capacity of a Gaussian channel with colored noise or ISI is given by water-filling over the spectrum.",
+   "source": "Cover-Thomas, Elements of Information Theory",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

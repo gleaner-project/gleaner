@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Integer linear programming",
+   "need": "If a linear program max c^T x subject to A x <= b has a finite optimal value, then its dual min b^T y subject to A^T y = c, y >= 0 also has a finite optimal value and the two optimal values are equal.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "A2",
+   "area": "Integer linear programming",
+   "need": "For any real matrix A and vector b, either there exists x >= 0 such that A x = b, or there exists y such that A^T y >= 0 and b^T y < 0, but not both.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "A3",
+   "area": "Integer linear programming",
+   "need": "For any rational matrix A and rational vector b, the convex hull of the integer points in the polyhedron {x : A x <= b} is a rational polyhedron.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "A4",
+   "area": "Integer linear programming",
+   "need": "For any rational polyhedron P, there exists a finite integer k such that the k-th Chvatal-Gomory closure of P equals the convex hull of the integer points in P.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "A5",
+   "area": "Integer linear programming",
+   "need": "Every pointed rational polyhedral cone has a unique minimal finite generating set of integer vectors such that every integer vector in the cone is a non-negative integer linear combination of elements of that set.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "A6",
+   "area": "Integer linear programming",
+   "need": "If a point x in R^n lies in the convex hull of a set S, then x can be expressed as a convex combination of at most n + 1 points of S.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "A7",
+   "area": "Integer linear programming",
+   "need": "A subset of R^n is the intersection of finitely many closed half-spaces if and only if it is the Minkowski sum of the convex hull of finitely many points and the conical hull of finitely many vectors.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "B1",
+   "area": "Total unimodularity",
+   "need": "An integer matrix A is totally unimodular if and only if for every integer vector b, the polyhedron {x >= 0 : A x <= b} has only integer vertices.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "B2",
+   "area": "Total unimodularity",
+   "need": "A matrix A with entries in {-1, 0, 1} is totally unimodular if and only if every subset R of its rows can be partitioned into two sets R1 and R2 such that the sum of rows in R1 minus the sum of rows in R2 has all entries in {-1, 0, 1}.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "B3",
+   "area": "Total unimodularity",
+   "need": "The vertex-edge incidence matrix of an undirected graph is totally unimodular if and only if the graph is bipartite.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "B4",
+   "area": "Total unimodularity",
+   "need": "The vertex-arc incidence matrix of any directed graph is totally unimodular.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "B5",
+   "area": "Total unimodularity",
+   "need": "The convex hull of the n by n permutation matrices is the set of all n by n doubly stochastic matrices.",
+   "source": "Schrijver, Combinatorial Optimization"
+  },
+  {
+   "id": "B6",
+   "area": "Total unimodularity",
+   "need": "Every totally unimodular matrix can be constructed from network matrices and two specific 5 by 5 totally unimodular matrices by taking transposes, negating rows or columns, and applying 1-sum, 2-sum, and 3-sum operations.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "C1",
+   "area": "Geometry of numbers",
+   "need": "Any centrally symmetric convex body in R^n of volume greater than 2^n det(L) contains a nonzero point of the full-rank lattice L.",
+   "source": "Cassels, An Introduction to the Geometry of Numbers"
+  },
+  {
+   "id": "C2",
+   "area": "Geometry of numbers",
+   "need": "For any centrally symmetric convex body K in R^n and any full-rank lattice L, the product of the n successive minima of K with respect to L is at most 2^n det(L) / vol(K).",
+   "source": "Cassels, An Introduction to the Geometry of Numbers"
+  },
+  {
+   "id": "C3",
+   "area": "Geometry of numbers",
+   "need": "In any n-dimensional lattice L, there exists a nonzero vector of Euclidean norm at most sqrt(n) * det(L)^(1/n).",
+   "source": "Cassels, An Introduction to the Geometry of Numbers"
+  },
+  {
+   "id": "C4",
+   "area": "Geometry of numbers",
+   "need": "For any LLL-reduced basis (b_1, ..., b_n) of a lattice L with parameter delta = 3/4, the first basis vector satisfies ||b_1|| <= 2^((n-1)/2) lambda_1(L), where lambda_1(L) is the length of a shortest nonzero vector in L.",
+   "source": "Lenstra, Lenstra, and Lovasz, Factoring polynomials with rational coefficients"
+  },
+  {
+   "id": "C5",
+   "area": "Geometry of numbers",
+   "need": "For every dimension n, there exists a constant w(n) depending only on n such that any convex body in R^n containing no integer points has lattice width at most w(n) along some nonzero integer direction.",
+   "source": "Barvinok, A Course in Convexity"
+  },
+  {
+   "id": "C6",
+   "area": "Geometry of numbers",
+   "need": "Every full-row-rank integer matrix A can be uniquely written as A = [H 0] U where U is a unimodular integer matrix and H is a lower-triangular non-negative integer matrix whose diagonal entries are strictly positive and strictly greater than all entries to their left in the same row.",
+   "source": "Schrijver, Theory of Linear and Integer Programming"
+  },
+  {
+   "id": "D1",
+   "area": "Combinatorial optimisation",
+   "need": "In any directed network with non-negative arc capacities, the maximum value of an s-t flow equals the minimum capacity of an s-t cut.",
+   "source": "Schrijver, Combinatorial Optimization"
+  },
+  {
+   "id": "D2",
+   "area": "Combinatorial optimisation",
+   "need": "In any bipartite graph, the maximum size of a matching equals the minimum size of a vertex cover.",
+   "source": "Schrijver, Combinatorial Optimization"
+  },
+  {
+   "id": "D3",
+   "area": "Combinatorial optimisation",
+   "need": "A bipartite graph with bipartition (X, Y) has a matching that covers X if and only if for every subset S of X, the neighborhood of S has size at least |S|.",
+   "source": "Schrijver, Combinatorial Optimization"
+  },
+  {
+   "id": "D4",
+   "area": "Combinatorial optimisation",
+   "need": "For any two matroids M1 and M2 on the same ground set E with rank functions r1 and r2, the maximum size of a common independent set equals the minimum of r1(U) + r2(E minus U) over all subsets U of E.",
+   "source": "Schrijver, Combinatorial Optimization"
+  },
+  {
+   "id": "D5",
+   "area": "Combinatorial optimisation",
+   "need": "The convex hull of the incidence vectors of all matchings in a graph G = (V, E) is the set of non-negative vectors x in R^E such that the sum of x_e over edges incident to any vertex v is at most 1, and for every odd-sized subset S of V, the sum of x_e over edges with both endpoints in S is at most (|S| - 1)/2.",
+   "source": "Schrijver, Combinatorial Optimization"
+  },
+  {
+   "id": "D6",
+   "area": "Combinatorial optimisation",
+   "need": "In any finite partially ordered set, the maximum size of an antichain equals the minimum number of chains needed to partition the set.",
+   "source": "Schrijver, Combinatorial Optimization"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

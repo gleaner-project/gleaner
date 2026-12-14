@@ -1,0 +1,31 @@
+{
+ "written_by": "Claude, a language model, from the Lean statements in src/Challenge.lean and src/Main.lean of the commit",
+ "checked_by_a_person": false,
+ "source": [
+  "src/Challenge.lean",
+  "src/Main.lean"
+ ],
+ "main_results": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "note": "These theorems pass the Lean checker. This catalogue does not judge the standing of the proof among mathematicians. Consequences of these results for applied fields (for example bounds that the literature states \"under GRH\") are not proved in the artifact unless a record says so."
+}

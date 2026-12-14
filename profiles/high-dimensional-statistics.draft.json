@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Concentration of Measure",
+   "need": "Hoeffding's inequality: For independent bounded random variables X_1, ..., X_n with a_i <= X_i <= b_i almost surely, the probability that sum_i (X_i - E[X_i]) >= t for t >= 0 is at most exp(-2 t^2 / sum_i (b_i - a_i)^2).",
+   "source": "Boucheron-Lugosi-Massart, Concentration Inequalities"
+  },
+  {
+   "id": "A2",
+   "area": "Concentration of Measure",
+   "need": "Bernstein's inequality: For independent zero-mean random variables X_1, ..., X_n bounded almost surely by M with total variance v = sum_i E[X_i^2], the probability that |sum_i X_i| >= t is at most 2 exp(-(t^2 / 2) / (v + M t / 3)) for all t >= 0.",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "A3",
+   "area": "Concentration of Measure",
+   "need": "McDiarmid's bounded differences inequality: If f(X_1, ..., X_n) of independent random variables satisfies |f(x) - f(x')| <= c_i whenever x and x' differ only in the i-th coordinate, then P(f(X) - E[f(X)] >= t) <= exp(-2 t^2 / sum_i c_i^2) for all t >= 0.",
+   "source": "Boucheron-Lugosi-Massart, Concentration Inequalities"
+  },
+  {
+   "id": "A4",
+   "area": "Concentration of Measure",
+   "need": "Gaussian concentration inequality: If X is a standard normal random vector in R^n and f: R^n -> R is L-Lipschitz with respect to the Euclidean norm, then P(|f(X) - E[f(X)]| >= t) <= 2 exp(-t^2 / (2 L^2)) for all t >= 0.",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "A5",
+   "area": "Concentration of Measure",
+   "need": "Hanson-Wright inequality: For a vector X of independent zero-mean sub-Gaussian random variables with sub-Gaussian norm at most K and an n by n matrix A, P(|X^T A X - E[X^T A X]| >= t) <= 2 exp(-c min(t^2 / (K^4 ||A||_F^2), t / (K^2 ||A||_op))) for an absolute constant c > 0.",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "A6",
+   "area": "Concentration of Measure",
+   "need": "Talagrand's convex distance inequality: For a product probability measure on a product space and a measurable set A, the expected exponential of the squared Talagrand convex distance from X to A is at most 1 / P(A), yielding sub-Gaussian concentration for convex Lipschitz functions of independent bounded random variables.",
+   "source": "Talagrand, Concentration of measure and isoperimetric inequalities in product spaces"
+  },
+  {
+   "id": "B1",
+   "area": "Random Matrix Theory",
+   "need": "Wigner's semicircle law: For an n by n symmetric random matrix with independent upper-triangular entries of mean zero and variance 1/n and bounded moments, the empirical spectral distribution converges weakly almost surely as n -> infinity to the semicircle distribution supported on [-2, 2] with density sqrt(4 - x^2) / (2 pi).",
+   "source": "Bai-Silverstein, Spectral Analysis of Large Dimensional Random Matrices"
+  },
+  {
+   "id": "B2",
+   "area": "Random Matrix Theory",
+   "need": "Marchenko-Pastur law: For an n by p matrix X with i.i.d. entries of mean zero and variance 1, as n, p -> infinity with p/n -> gamma in (0, infinity), the empirical spectral distribution of (1/n) X^T X converges weakly almost surely to the Marchenko-Pastur distribution with parameter gamma.",
+   "source": "Bai-Silverstein, Spectral Analysis of Large Dimensional Random Matrices"
+  },
+  {
+   "id": "B3",
+   "area": "Random Matrix Theory",
+   "need": "Bai-Yin law: For an n by p matrix X with i.i.d. entries of mean zero, variance 1, and finite fourth moment, as n, p -> infinity with p/n -> gamma in (0, 1], the largest and smallest eigenvalues of (1/n) X^T X converge almost surely to (1 + sqrt(gamma))^2 and (1 - sqrt(gamma))^2, respectively.",
+   "source": "Bai-Silverstein, Spectral Analysis of Large Dimensional Random Matrices"
+  },
+  {
+   "id": "B4",
+   "area": "Random Matrix Theory",
+   "need": "Baik-Ben Arous-Peche phase transition: For a spiked covariance matrix with a single spike of size lambda > 1 and i.i.d. entries, as n, p -> infinity with p/n -> gamma, the largest sample eigenvalue converges to (1 + sqrt(gamma))^2 if lambda <= 1 + sqrt(gamma), and to lambda + gamma lambda / (lambda - 1) if lambda > 1 + sqrt(gamma).",
+   "source": "Baik-Ben Arous-Peche, Phase transition of the largest eigenvalue for nonnull complex sample covariance matrices"
+  },
+  {
+   "id": "B5",
+   "area": "Random Matrix Theory",
+   "need": "Matrix Bernstein inequality: For independent zero-mean d by d symmetric random matrices X_1, ..., X_n with ||X_i||_op <= M almost surely and sigma^2 = ||sum_i E[X_i^2]||_op, P(||sum_i X_i||_op >= t) <= 2 d exp(-(t^2 / 2) / (sigma^2 + M t / 3)) for all t >= 0.",
+   "source": "Tropp, An Introduction to Matrix Concentration Inequalities"
+  },
+  {
+   "id": "B6",
+   "area": "Random Matrix Theory",
+   "need": "Non-asymptotic singular value bounds: An n by p matrix A with independent isotropic sub-Gaussian rows of sub-Gaussian norm at most K satisfies sqrt(n) - C K^2 (sqrt(p) + t) <= s_min(A) <= s_max(A) <= sqrt(n) + C K^2 (sqrt(p) + t) with probability at least 1 - 2 exp(-t^2) for an absolute constant C > 0.",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "B7",
+   "area": "Random Matrix Theory",
+   "need": "Gordon's min-max theorem: For a standard Gaussian matrix G and independent standard Gaussian vectors g, h of matching dimensions, the minimax of <G u, v> + psi(u, v) over compact sets U, V is stochastically dominated by the minimax of <g, u> ||v||_2 + <h, v> ||u||_2 + psi(u, v).",
+   "source": "Gordon, On Milman's inequality and random subspaces which escape through a mesh in R^n"
+  },
+  {
+   "id": "C1",
+   "area": "Dimension Reduction",
+   "need": "Johnson-Lindenstrauss lemma: For any set of N points in R^d and any epsilon in (0, 1), there exists a linear map f: R^d -> R^k with k = O(log(N) / epsilon^2) such that (1 - epsilon) ||x - y||_2^2 <= ||f(x) - f(y)||_2^2 <= (1 + epsilon) ||x - y||_2^2 for all x, y in the set.",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "C2",
+   "area": "Dimension Reduction",
+   "need": "Restricted Isometry Property for sub-Gaussian matrices: An m by n matrix A with i.i.d. sub-Gaussian entries of mean zero and variance 1/m satisfies the s-sparse Restricted Isometry Property with constant delta_s in (0, 1) with high probability provided m >= C delta_s^(-2) s log(e n / s).",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "C3",
+   "area": "Dimension Reduction",
+   "need": "Dvoretzky's theorem: Every n-dimensional normed space contains a k-dimensional subspace with k = Omega(epsilon^2 log n) that is (1 + epsilon)-isomorphic to the k-dimensional Euclidean space.",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "C4",
+   "area": "Dimension Reduction",
+   "need": "Gordon's escape through a mesh theorem: If a closed subset S of the unit sphere in R^n has Gaussian width w(S) < sqrt(m - 1), then a random (n - m)-dimensional subspace misses S with probability at least 1 - 3.5 exp(-(sqrt(m - 1) - w(S))^2 / 18).",
+   "source": "Gordon, On Milman's inequality and random subspaces which escape through a mesh in R^n"
+  },
+  {
+   "id": "D1",
+   "area": "Covariance Estimation",
+   "need": "Sample covariance operator norm bound: For n i.i.d. zero-mean sub-Gaussian random vectors X_1, ..., X_n in R^p with covariance Sigma, the sample covariance Sigma_hat = (1/n) sum_i X_i X_i^T satisfies ||Sigma_hat - Sigma||_op <= C ||Sigma||_op (sqrt((p + t) / n) + (p + t) / n) with probability at least 1 - 2 exp(-t).",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "D2",
+   "area": "Covariance Estimation",
+   "need": "Davis-Kahan sin(theta) theorem: For symmetric matrices A and A_hat with eigenspaces V and V_hat corresponding to eigenvalues separated by a spectral gap delta > 0 from the rest of the spectrum of A, the operator norm of sin(Theta(V, V_hat)) is at most ||A_hat - A||_op / delta.",
+   "source": "Wainwright, High-Dimensional Statistics"
+  },
+  {
+   "id": "D3",
+   "area": "Covariance Estimation",
+   "need": "Weyl's inequality: For any two d by d Hermitian matrices A and B, the k-th largest eigenvalues satisfy |lambda_k(A + B) - lambda_k(A)| <= ||B||_op for all k = 1, ..., d.",
+   "source": "Horn-Johnson, Matrix Analysis"
+  },
+  {
+   "id": "D4",
+   "area": "High-Dimensional Inference",
+   "need": "Dudley's entropy integral inequality: For a zero-mean sub-Gaussian process (X_t)_{t in T} with respect to a metric d, the expected supremum E[sup_{t in T} X_t] is at most C times the integral from 0 to infinity of sqrt(log N(T, d, epsilon)) d epsilon, where N(T, d, epsilon) is the covering number.",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "D5",
+   "area": "High-Dimensional Inference",
+   "need": "Sudakov's minoration inequality: For a centered Gaussian process (X_t)_{t in T} with canonical metric d(s, t) = sqrt(E[(X_s - X_t)^2]), the expected supremum E[sup_{t in T} X_t] is at least c sup_{epsilon > 0} epsilon sqrt(log N(T, d, epsilon)) for an absolute constant c > 0.",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "D6",
+   "area": "High-Dimensional Inference",
+   "need": "Slepian's lemma: If (X_t)_{t in T} and (Y_t)_{t in T} are centered Gaussian processes such that E[X_t^2] = E[Y_t^2] for all t and E[(X_s - X_t)^2] <= E[(Y_s - Y_t)^2] for all s, t, then E[sup_{t in T} X_t] <= E[sup_{t in T} Y_t].",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "D7",
+   "area": "High-Dimensional Inference",
+   "need": "Sudakov-Fernique inequality: If (X_t)_{t in T} and (Y_t)_{t in T} are centered Gaussian processes such that E[(X_s - X_t)^2] <= E[(Y_s - Y_t)^2] for all s, t in T, then E[sup_{t in T} X_t] <= E[sup_{t in T} Y_t].",
+   "source": "Vershynin, High-Dimensional Probability"
+  },
+  {
+   "id": "D8",
+   "area": "Covariance Estimation",
+   "need": "Matrix Chernoff inequality: For independent positive semidefinite d by d random matrices X_1, ..., X_n with ||X_i||_op <= M almost surely and mu_min <= lambda_min(sum_i E[X_i]) <= lambda_max(sum_i E[X_i]) <= mu_max, the extreme eigenvalues of sum_i X_i satisfy multiplicative Chernoff bounds with a prefactor of d.",
+   "source": "Tropp, An Introduction to Matrix Concentration Inequalities"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

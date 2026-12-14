@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Stabiliser formalism",
+   "need": "Knill-Laflamme conditions: A quantum code with orthogonal projection P onto the codespace can correct a set of errors {E_a} if and only if for all a and b, P E_a^* E_b P = c_{ab} P for some Hermitian matrix of scalars c_{ab}.",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information"
+  },
+  {
+   "id": "A2",
+   "area": "Stabiliser formalism",
+   "need": "Discretization of quantum errors: If a quantum error-correcting code can correct a set of errors {E_a}, then it can also correct any error that lies in the complex linear span of {E_a}.",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information"
+  },
+  {
+   "id": "A3",
+   "area": "Stabiliser formalism",
+   "need": "Stabiliser codespace dimension: Every abelian subgroup S of the n-qubit Pauli group that does not contain -I has order 2^(n-k) for some integer k with 0 <= k <= n, and its joint +1 eigenspace has dimension 2^k.",
+   "source": "Gottesman, Stabilizer Codes and Quantum Error Correction"
+  },
+  {
+   "id": "A4",
+   "area": "Stabiliser formalism",
+   "need": "Stabiliser error-correction condition: A stabiliser code with stabiliser group S and normalizer N(S) in the n-qubit Pauli group corrects a set of Pauli errors {E_a} if and only if for all a and b, E_a^* E_b is either in S or outside N(S).",
+   "source": "Gottesman, Stabilizer Codes and Quantum Error Correction"
+  },
+  {
+   "id": "A5",
+   "area": "Stabiliser formalism",
+   "need": "Distance of a stabiliser code: For a stabiliser code with k > 0 logical qubits, stabiliser S, and normalizer N(S), the minimum distance d is the minimum weight of a Pauli operator in N(S) minus S.",
+   "source": "Gottesman, Stabilizer Codes and Quantum Error Correction"
+  },
+  {
+   "id": "A6",
+   "area": "Stabiliser formalism",
+   "need": "Clifford group generation: The Clifford group on n qubits, defined as the normalizer of the n-qubit Pauli group in the unitary group U(2^n), is generated up to global phases by the Hadamard, phase, and CNOT gates.",
+   "source": "Gottesman, Stabilizer Codes and Quantum Error Correction"
+  },
+  {
+   "id": "A7",
+   "area": "Stabiliser formalism",
+   "need": "Eastin-Knill theorem: No quantum error-correcting code that can detect all single-qubit errors can admit a universal set of transversal logical gates.",
+   "source": "Eastin and Knill, Restrictions on Transversal Encoded Quantum Gate Sets"
+  },
+  {
+   "id": "B1",
+   "area": "Symplectic geometry",
+   "need": "Pauli-to-symplectic isomorphism: The n-qubit Pauli group modulo its center {+1, -1, +i, -i} is isomorphic as an abelian group to F_2^(2n), and two Pauli operators commute if and only if their images in F_2^(2n) are orthogonal under the standard symplectic inner product.",
+   "source": "Calderbank et al., Quantum Error Correction via Codes over GF(4)"
+  },
+  {
+   "id": "B2",
+   "area": "Symplectic geometry",
+   "need": "Symplectic representation of stabiliser codes: An [[n, k, d]] stabiliser code corresponds to an (n-k)-dimensional totally isotropic subspace C of F_2^(2n) with respect to the symplectic inner product, where the normalizer corresponds to the symplectic dual C^perp and d is the minimum symplectic weight of a vector in C^perp minus C.",
+   "source": "Calderbank et al., Quantum Error Correction via Codes over GF(4)"
+  },
+  {
+   "id": "B3",
+   "area": "Symplectic geometry",
+   "need": "Symplectic basis extension: Any totally isotropic subspace of a finite-dimensional symplectic vector space over a finite field can be extended to a maximal totally isotropic (Lagrangian) subspace of half the ambient dimension.",
+   "source": "Artin, Geometric Algebra"
+  },
+  {
+   "id": "B4",
+   "area": "Symplectic geometry",
+   "need": "Symplectic group action: The Clifford group on n qubits modulo the Pauli group and global phases is isomorphic to the symplectic group Sp(2n, F_2), which acts transitively on the nonzero vectors of F_2^(2n).",
+   "source": "Calderbank et al., Quantum Error Correction via Codes over GF(4)"
+  },
+  {
+   "id": "B5",
+   "area": "Symplectic geometry",
+   "need": "Qudit Pauli-symplectic correspondence: For any prime p, the n-qudit generalized Pauli group over F_p modulo its center is isomorphic to F_p^(2n), with commutation of operators determined by the standard symplectic form over F_p.",
+   "source": "Ketkar et al., Nonbinary Stabilizer Codes over Finite Fields"
+  },
+  {
+   "id": "B6",
+   "area": "Symplectic geometry",
+   "need": "Quantum MacWilliams identity: For a stabiliser code of length n and dimension K = 2^k, the weight enumerator A(z) of the stabiliser and the weight enumerator B(z) of its normalizer satisfy B(z) = (K / 2^n) (1 + 3z)^n A((1 - z) / (1 + 3z)).",
+   "source": "Shor and Laflamme, Quantum Analog of the MacWilliams Identities"
+  },
+  {
+   "id": "C1",
+   "area": "CSS codes",
+   "need": "CSS code construction: Given two classical linear codes C_1 and C_2 over F_2 of length n with C_2 contained in C_1, there exists an [[n, k_1 - k_2, d]] stabiliser code where k_i = dim(C_i) and d >= min(d(C_1 minus C_2), d(C_2^perp minus C_1^perp)).",
+   "source": "Calderbank and Shor, Good Quantum Error-Correcting Codes Exist"
+  },
+  {
+   "id": "C2",
+   "area": "CSS codes",
+   "need": "Dual-containing CSS codes: If C is a classical [n, k, d] linear code over F_2 that contains its dual C^perp, then C and C^perp define an [[n, 2k - n, d']] CSS code with minimum distance d' >= d.",
+   "source": "Nielsen and Chuang, Quantum Computation and Quantum Information"
+  },
+  {
+   "id": "C3",
+   "area": "CSS codes",
+   "need": "GF(4) additive code equivalence: A binary stabiliser code of length n is equivalent to an additive code over F_4 of length n that is self-orthogonal with respect to the trace-alternating inner product tr(x y^2 + x^2 y).",
+   "source": "Calderbank et al., Quantum Error Correction via Codes over GF(4)"
+  },
+  {
+   "id": "C4",
+   "area": "CSS codes",
+   "need": "CSS transversal CNOT: For any CSS code, applying bitwise CNOT gates between corresponding physical qubits of two codeblocks implements a transversal logical CNOT gate between the encoded logical qubits.",
+   "source": "Gottesman, Stabilizer Codes and Quantum Error Correction"
+  },
+  {
+   "id": "C5",
+   "area": "CSS codes",
+   "need": "Homological CSS correspondence: A CSS code of length n corresponds to a 3-term chain complex C_2 -> C_1 -> C_0 over F_2 with boundary maps satisfying d_1 d_2 = 0, where qubits correspond to C_1, stabilisers to C_2 and C_0, and logical operators to the homology group ker(d_1) / im(d_2).",
+   "source": "Bravyi and Kitaev, Quantum Codes on a Lattice with Boundary"
+  },
+  {
+   "id": "C6",
+   "area": "CSS codes",
+   "need": "Triorthogonality for transversal T gates: A CSS code admits a transversal T (pi/8) gate if its X-stabilisers and logical X operators satisfy triorthogonality, meaning their pairwise and triplewise support intersections have even weight.",
+   "source": "Bravyi and Haah, Magic-State Distillation with Low Overhead"
+  },
+  {
+   "id": "D1",
+   "area": "Quantum code bounds",
+   "need": "Quantum Singleton bound: Any [[n, k, d]] quantum error-correcting code satisfies n - k >= 2(d - 1).",
+   "source": "Knill and Laflamme, Theory of Quantum Error-Correcting Codes"
+  },
+  {
+   "id": "D2",
+   "area": "Quantum code bounds",
+   "need": "Quantum Hamming bound: Any non-degenerate [[n, k, d]] quantum code over a q-dimensional qudit alphabet with t = floor((d - 1) / 2) satisfies q^k sum_{j=0}^t binom(n, j) (q^2 - 1)^j <= q^n.",
+   "source": "Gottesman, Stabilizer Codes and Quantum Error Correction"
+  },
+  {
+   "id": "D3",
+   "area": "Quantum code bounds",
+   "need": "Quantum Gilbert-Varshamov bound: For any integers n, k, d satisfying sum_{j=0}^{d-1} binom(n, j) 3^j < 2^(n-k), there exists an [[n, k, d]] stabiliser code.",
+   "source": "Calderbank et al., Quantum Error Correction via Codes over GF(4)"
+  },
+  {
+   "id": "D4",
+   "area": "Quantum code bounds",
+   "need": "Asymptotic quantum Gilbert-Varshamov bound: For any relative distance delta in (0, 3/4), there exists an infinite family of [[n, k, d]] stabiliser codes with rate R = k/n and d/n >= delta satisfying R >= 1 - H_2(delta) - delta log_2(3), where H_2 is the binary entropy function.",
+   "source": "Calderbank et al., Quantum Error Correction via Codes over GF(4)"
+  },
+  {
+   "id": "D5",
+   "area": "Quantum code bounds",
+   "need": "Quantum Plotkin bound: Any [[n, k, d]] binary quantum code with d > 3n/4 satisfies 2^k <= d / (d - 3n/4).",
+   "source": "Ashikhmin and Litsyn, Upper Bounds on the Size of Quantum Codes"
+  },
+  {
+   "id": "D6",
+   "area": "Quantum code bounds",
+   "need": "Shadow enumerator non-negativity: For any quantum error-correcting code of length n, the shadow enumerator S(z) derived from its weight enumerator A(z) has non-negative coefficients.",
+   "source": "Rains, Quantum Shadow Enumerators"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

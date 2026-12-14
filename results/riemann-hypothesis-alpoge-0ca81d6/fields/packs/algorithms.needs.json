@@ -1,0 +1,611 @@
+{
+ "field": "algorithms",
+ "name": "Algorithms and data structures",
+ "main_results_of_the_artifact": [
+  {
+   "name": "riemannHypothesis",
+   "says": "The Riemann hypothesis, in the formulation of the base library (Mathlib's `RiemannHypothesis`): every zero of the Riemann zeta function other than the trivial zeros has real part 1/2."
+  },
+  {
+   "name": "riemannZeta_eq_zero_re",
+   "says": "The same fact written out: if zeta(s) = 0, s is not one of -2, -4, -6, ... and s is not 1, then the real part of s is 1/2."
+  },
+  {
+   "name": "LFunction_ne_zero_of_half_lt_re",
+   "says": "For every Dirichlet character chi modulo N, the Dirichlet L-function L(chi, s) has no zero with real part greater than 1/2 (for the trivial character the point s = 1 is excluded)."
+  },
+  {
+   "name": "LFunction_eq_zero_re",
+   "says": "The generalised Riemann hypothesis for Dirichlet L-functions: for every Dirichlet character chi, every zero of L(chi, s) with real part strictly between 0 and 1 has real part 1/2."
+  },
+  {
+   "name": "LFunction_eq_zero_re_of_isPrimitive",
+   "says": "The same statement for primitive Dirichlet characters."
+  }
+ ],
+ "on_the_route_of_the_proof": {
+  "what": "Units of the route of the proof (published results it relies on, theorems of its main line, definitions it introduces) that the field uses (result) or whose objects the field works with (theory). Named by two models from a title and a description that a model wrote; whether the formal statement matches the published result is for a reader of the literature to judge. All links, also those that one model named, are in algorithms.route.jsonl.",
+  "named_by_both_models": {
+   "result": 1,
+   "theory": 1
+  },
+  "named_by_one_model_of_two": 14,
+  "results": [
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "Dirichlet L-functions have no zeros with real part above one half",
+    "named_after": "",
+    "use": "result",
+    "how": "claude-opus-5.5: The deterministic Miller primality test runs in polynomial time assuming GRH for Dirichlet L-functions, which gives small witnesses. | gpt-6.2-sol: The Dirichlet generalized Riemann hypothesis gives the small-witness bound that makes Miller’s deterministic primality test run in polynomial time.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 2 steps from the main theorem",
+    "theorem_of_the_proof": "allChi",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 1,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Supplements/Kernels/MainTheorems.lean"
+   },
+   {
+    "kind": "theorem on the main line of the proof",
+    "title": "Literature statements imply the every-character Dirichlet L-function nonvanishing statement, given VWin",
+    "named_after": "",
+    "use": "theory",
+    "how": "claude-opus-5.5: Miller's deterministic primality test and deterministic square-root and nonresidue-finding algorithms run in polynomial time assuming GRH for Dirichlet L-functions. | gpt-6.2-sol: Analysis of Miller’s deterministic primality test uses Dirichlet L-function zero bounds to guarantee a small witness for compositeness.",
+    "status": "a theorem of the proof",
+    "in_the_proof": "a theorem of the proof, 5 steps from the main theorem",
+    "theorem_of_the_proof": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+    "used_by_a_main_result": true,
+    "concepts_of_the_proof_in_its_statement": 5,
+    "link": "https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean"
+   }
+  ]
+ },
+ "needs_by_best_answer": {
+  "both_models_or_read_against_the_statement": {
+   "lemma only": 12,
+   "special case": 6,
+   "no match found": 11,
+   "full statement": 1
+  },
+  "one_model_is_enough": {
+   "lemma only": 15,
+   "special case": 8,
+   "no match found": 6,
+   "full statement": 1
+  }
+ },
+ "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
+ "needs": [
+  {
+   "need": "A1",
+   "area": "Analysis of algorithms",
+   "text": "Master theorem: For constants a >= 1, b > 1, and a function f(n), if T(n) = a T(n/b) + f(n) for n > 1, then T(n) = Theta(n^(log_b(a))) if f(n) = O(n^(log_b(a) - epsilon)) for some epsilon > 0; T(n) = Theta(n^(log_b(a)) log n) if f(n) = Theta(n^(log_b(a))); and T(n) = Theta(f(n)) if f(n) = Omega(n^(log_b(a) + epsilon)) for some epsilon > 0 and a f(n/b) <= c f(n) for some c < 1 and sufficiently large n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement omits hypotheses that CLRS states explicitly. It does not require f(n) to be asymptotically positive, and it gives no base case (T(n) = Theta(1), positive, for small n). Without these, for example f ≡ 0, a = b = 2, T(1) = 0 gives T ≡ 0, which is not Theta(n). It also leaves the meaning of n/b on integers unstated (floor or ceiling).",
+    "precise_statement": "Let a >= 1 and b > 1 be constants, f(n) an asymptotically positive function, and T(n) defined on the nonnegative integers by T(n) = a T(n/b) + f(n), where n/b may be read as floor or ceiling, and T(n) = Theta(1) for sufficiently small n. Then: (1) if f(n) = O(n^(log_b a - epsilon)) for some epsilon > 0, T(n) = Theta(n^(log_b a)); (2) if f(n) = Theta(n^(log_b a)), T(n) = Theta(n^(log_b a) lg n); (3) if f(n) = Omega(n^(log_b a + epsilon)) for some epsilon > 0 and a f(n/b) <= c f(n) for some constant c < 1 and all sufficiently large n, T(n) = Theta(f(n))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A2",
+   "area": "Analysis of algorithms",
+   "text": "Stirling's approximation: For all positive integers n, n! = sqrt(2 pi n) (n/e)^n (1 + Theta(1/n)), and in particular log(n!) = n log n - n log e + Theta(log n).",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "A3",
+   "area": "Analysis of algorithms",
+   "text": "For every positive integer n, ln(n+1) <= H_n <= ln(n)+1, and H_n = ln n + gamma + O(1/n). Strict ln(n) < H_n holds for n>=2.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A4",
+   "area": "Analysis of algorithms",
+   "text": "Decision tree height bound: For any positive integer n, any binary tree with at least n! leaves has height at least ceil(log_2(n!)) >= n log_2(n) - n log_2(e).",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "A5",
+   "area": "Analysis of algorithms",
+   "text": "Potential method inequality: For any sequence of states D_0, D_1, ..., D_m, real numbers c_1, ..., c_m, and potential function Phi mapping states to real numbers such that Phi(D_i) >= Phi(D_0) for all i, the sum sum_{i=1}^m c_i is at most sum_{i=1}^m (c_i + Phi(D_i) - Phi(D_{i-1})).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": null,
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "B1",
+   "area": "Hashing and data structures",
+   "text": "With m balls in n bins, expected number of colliding pairs is m(m-1)/(2n); and Pr[at least one collision] >= 1 - exp(-m(m-1)/(2n)) for m <= n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Both formulas are true only when each ball is placed independently and uniformly at random. The statement never says how the balls are placed. 'Expected number' implies some random model, but that model is not specified. Under a non-uniform distribution the expected number of colliding pairs is larger than m(m-1)/(2n). (The restriction m <= n is not needed, since for m > n a collision is certain.)",
+    "precise_statement": "If m balls are thrown independently and uniformly at random into n bins, the expected number of pairs of balls landing in the same bin is C(m,2)/n = m(m-1)/(2n). Moreover, Pr[no collision] = ∏_{i=1}^{m-1}(1 - i/n) <= exp(-m(m-1)/(2n)), so Pr[at least one collision] >= 1 - exp(-m(m-1)/(2n))."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B2",
+   "area": "Hashing and data structures",
+   "text": "Universal hashing bound: If H is a family of hash functions from U to {0, 1, ..., m-1} such that Pr[h(x) = h(y)] <= 1/m for all distinct x, y in U, then for any subset S of U of size n and any x in U, the expected number of elements y in S - {x} with h(x) = h(y) is at most n/m.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "B3",
+   "area": "Hashing and data structures",
+   "text": "Coupon collector's expectation: If balls are thrown independently and uniformly at random into n bins, the expected number of balls needed until every bin contains at least one ball is n H_n = n ln(n) + O(n).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "B4",
+   "area": "Hashing and data structures",
+   "text": "An AVL tree with n nodes has height h < 1.4405 log_2(n+2) - 0.3277.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "B5",
+   "area": "Hashing and data structures",
+   "text": "Kraft's inequality: For any prefix-free binary code with codeword lengths l_1, l_2, ..., l_n, the inequality sum_{i=1}^n 2^(-l_i) <= 1 holds; conversely, for any sequence of positive integers l_1, ..., l_n satisfying this inequality, there exists a prefix-free binary code with those codeword lengths.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "C1",
+   "area": "Randomised algorithms",
+   "text": "Markov's inequality: For any non-negative random variable X with finite expectation E[X] and any a > 0, Pr[X >= a] <= E[X] / a.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C2",
+   "area": "Randomised algorithms",
+   "text": "Chebyshev's inequality: For any random variable X with finite expectation mu and finite variance sigma^2, and any k > 0, Pr[|X - mu| >= k] <= sigma^2 / k^2.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "C3",
+   "area": "Randomised algorithms",
+   "text": "Multiplicative Chernoff bound: Let X = sum_{i=1}^n X_i be the sum of independent Bernoulli random variables with E[X] = mu. For any delta > 0, Pr[X >= (1 + delta) mu] <= (e^delta / (1 + delta)^(1 + delta))^mu, and for any 0 < delta < 1, Pr[X <= (1 - delta) mu] <= exp(-mu delta^2 / 2).",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C4",
+   "area": "Randomised algorithms",
+   "text": "Yao's minimax principle: For any finite set of inputs X, finite set of deterministic algorithms A, and bounded cost function c(a, x), the minimum over all probability distributions p on A of max_{x in X} E_{a~p}[c(a, x)] equals the maximum over all probability distributions q on X of min_{a in A} E_{x~q}[c(a, x)].",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "C5",
+   "area": "Randomised algorithms",
+   "text": "Symmetric Lovasz Local Lemma: Let A_1, ..., A_n be events in a probability space such that Pr[A_i] <= p for all i, and each event A_i is mutually independent of all but at most d other events. If e p (d + 1) <= 1, where e is the base of the natural logarithm, then Pr[none of A_1, ..., A_n occur] > 0.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D1",
+   "area": "Fast arithmetic",
+   "text": "Discrete Fourier transform convolution theorem: For any two vectors a, b in C^n, the discrete Fourier transform of their cyclic convolution a * b equals the componentwise product of their discrete Fourier transforms: DFT(a * b)_k = DFT(a)_k * DFT(b)_k for all k = 0, ..., n-1.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 1
+  },
+  {
+   "need": "D2",
+   "area": "Fast arithmetic",
+   "text": "Chinese Remainder Theorem: If m_1, m_2, ..., m_k are pairwise coprime positive integers and M = m_1 m_2 ... m_k, then for any integers a_1, ..., a_k, there exists a unique integer x modulo M such that x = a_i (mod m_i) for all i = 1, ..., k.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 8
+  },
+  {
+   "need": "D3",
+   "area": "Fast arithmetic",
+   "text": "Fermat's Little Theorem: If p is a prime number and a is an integer not divisible by p, then a^(p-1) = 1 (mod p).",
+   "answer": "full statement",
+   "answer_if_one_model_is_enough": "full statement",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 5
+  },
+  {
+   "need": "D4",
+   "area": "Fast arithmetic",
+   "text": "If a > b > 0 and Euclid's algorithm takes k >= 1 steps, then a >= F_{k+2} and b >= F_{k+1}; hence k = O(log b), with k <= log_phi(b) + 1 roughly, which is below 5 log_10(b) + 1.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Lamé's bound a >= F_{k+2}, b >= F_{k+1} is right, but the word \"roughly\" makes the conclusion uncheckable. The bound is in fact exact: b >= F_{k+1} >= phi^{k-1}, so k <= log_phi(b) + 1. Also, \"below\" fails at b = 1, where k = 1 = 5 log_10(1) + 1; it should be \"at most\".",
+    "precise_statement": "Let F_1 = F_2 = 1. If a > b > 0 and Euclid's algorithm performs k >= 1 division steps on (a, b), then a >= F_{k+2} and b >= F_{k+1}. Since F_{k+1} >= phi^{k-1}, it follows that k <= log_phi(b) + 1 <= 5 log_10(b) + 1."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "D5",
+   "area": "Fast arithmetic",
+   "text": "Karatsuba multiplication identity: For any A = A_1 B + A_0 and C = C_1 B + C_0 in a commutative ring, the product A C equals A_1 C_1 B^2 + ((A_1 + A_0)(C_1 + C_0) - A_1 C_1 - A_0 C_0) B + A_0 C_0.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E1",
+   "area": "Graph algorithms",
+   "text": "Max-flow min-cut theorem: In any directed flow network with non-negative edge capacities, a source s, and a sink t, the maximum value of an s-t flow equals the minimum capacity of an s-t cut.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E2",
+   "area": "Graph algorithms",
+   "text": "Euler's formula for planar graphs: For any connected planar graph with V vertices, E edges, and F faces in a planar embedding, V - E + F = 2; consequently, any simple planar graph with V >= 3 vertices has at most 3V - 6 edges.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "one model",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E3",
+   "area": "Graph algorithms",
+   "text": "Hall's Marriage Theorem: A finite bipartite graph G = (A union B, E) has a matching that covers every vertex in A if and only if for every subset S of A, the neighborhood N(S) in B has size at least |S|.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  },
+  {
+   "need": "E4",
+   "area": "Graph algorithms",
+   "text": "Cut property of minimum spanning trees: In any connected undirected graph with edge weights, if S is a proper non-empty subset of the vertices V and e is an edge of minimum weight crossing the cut (S, V - S), then e belongs to some minimum spanning tree of the graph.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 3
+  },
+  {
+   "need": "E5",
+   "area": "Graph algorithms",
+   "text": "Handshaking lemma: In any finite undirected graph G = (V, E), the sum of the degrees of all vertices equals twice the number of edges: sum_{v in V} deg(v) = 2|E|.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "none",
+    "verdicts": {
+     "claude-opus-5.5": "correct",
+     "gpt-6.2-sol": "correct"
+    },
+    "problem": "",
+    "precise_statement": ""
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 4
+  },
+  {
+   "need": "R1",
+   "area": "Linearity of expectation",
+   "text": "E[sum X_i] = sum E[X_i] for any random variables, with no independence required; used with indicator variables.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "Linearity of expectation needs the sum to be finite and each E[X_i] to exist and be finite. The statement says \"for any random variables\", and Mitzenmacher & Upfal (Thm 2.1) do state these hypotheses. For a countably infinite sum the identity can fail: take U uniform on (0,1) and Y_n = n·1{U<1/n} − (n+1)·1{U<1/(n+1)}; each E[Y_n]=0, but the sum Y_1+Y_2+... equals 1 almost surely, so E[ΣY_n]=1. With a finite sum and infinite expectations, e.g. X_1=Y and X_2=−Y with E[Y]=∞, the right side is the undefined form ∞−∞.",
+    "precise_statement": "For any finite collection of random variables X_1,…,X_n, each with finite expectation, E[X_1+…+X_n] = E[X_1]+…+E[X_n], whether or not the X_i are independent. In particular this holds for indicator variables. For countably many variables it holds if the X_i are nonnegative, or if Σ E[|X_i|] < ∞."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 7
+  },
+  {
+   "need": "R2",
+   "area": "Union bound",
+   "text": "Pr[union of A_i] <= sum Pr[A_i] for any events.",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The statement never says what the index i ranges over. The union bound needs a finite or countable collection of events. For an uncountable family it fails: with X uniform on [0,1] and events A_x = {X = x}, the union has probability 1 while every term is 0.",
+    "precise_statement": "For any finite or countably infinite sequence of events A_1, A_2, ... in a probability space, Pr[∪_i A_i] ≤ Σ_i Pr[A_i]."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R3",
+   "area": "Amortized analysis doubling",
+   "text": "Dynamic array doubling gives amortized O(1) per append: n appends cost at most 3n.",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "incorrect"
+    },
+    "problem": "The bound depends on two things the statement leaves out. First, the cost model: each elementary insertion or copy must cost 1. Second, the starting state: an empty table with initial capacity 1. Starting from a full table holding m elements, a single append already costs m+1 > 3.",
+    "precise_statement": "Start from an empty dynamic array of capacity 1 that doubles its capacity when full. Charge 1 per element written, including each element copied during a resize. Then any sequence of n appends costs at most 3n in total, so the amortized cost per append is O(1)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 2
+  },
+  {
+   "need": "R4",
+   "area": "Sorting lower bound",
+   "text": "Any comparison sort requires Omega(n log n) comparisons in the worst case and on average.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The worst-case claim is CLRS Theorem 8.1, but 'on average' names no input distribution. The average-case bound holds only for a uniformly random permutation of n distinct keys: if inputs are almost always already sorted, insertion sort uses about n-1 comparisons on average.",
+    "precise_statement": "Any comparison sort makes Omega(n log n) comparisons in the worst case on inputs of n distinct keys. When the input is a uniformly random permutation of n distinct keys (all n! orders equally likely), the expected number of comparisons is also Omega(n log n), since the decision tree has n! leaves and its average leaf depth is at least log2(n!)."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 6
+  },
+  {
+   "need": "R5",
+   "area": "Primality testing",
+   "text": "Miller-Rabin: for odd composite n, at most 1/4 of bases a are witnesses-free (strong liars), so error <= 4^{-k}.",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "no match found",
+   "check_of_the_sentence": {
+    "flagged_by": "both models",
+    "verdicts": {
+     "claude-opus-5.5": "imprecise",
+     "gpt-6.2-sol": "imprecise"
+    },
+    "problem": "The bound itself (Rabin–Monier) is right, but k is never defined. The statement also omits that the k bases are chosen independently and uniformly from {1,…,n−1}, which the conclusion 'error ≤ 4^{-k}' depends on.",
+    "precise_statement": "If n is an odd composite integer, then at most (n−1)/4 of the bases a ∈ {1,…,n−1} are strong liars for n (for n > 9, at most φ(n)/4 are). Hence, if the Miller–Rabin test is run with k bases chosen independently and uniformly at random from {1,…,n−1}, the probability that it declares n prime is at most 4^{-k}."
+   },
+   "assumes_riemann_hypothesis": false,
+   "theorems": 0
+  }
+ ]
+}

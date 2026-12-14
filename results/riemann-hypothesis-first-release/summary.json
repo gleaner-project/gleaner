@@ -1,0 +1,88 @@
+{
+ "entries": 1062453,
+ "theorems": 825378,
+ "definitions": 237075,
+ "definitions_that_are_instances": 2398,
+ "names_declared_more_than_once": 0,
+ "edges": 15301601,
+ "theorems_standalone": 111239,
+ "theorem_statement_carry": {
+  "<=0": 0.1348,
+  "<=1": 0.2543,
+  "<=2": 0.332,
+  "<=3": 0.3876,
+  "<=5": 0.4646,
+  "<=10": 0.5643,
+  "<=20": 0.6588,
+  "<=30": 0.7102
+ },
+ "theorem_proof_carry": {
+  "<=0": 0.0937,
+  "<=1": 0.1838,
+  "<=3": 0.2953,
+  "<=5": 0.3639,
+  "<=10": 0.4586,
+  "<=20": 0.5489,
+  "<=50": 0.6626,
+  "<=100": 0.7291,
+  "<=500": 0.8251,
+  "<=3000": 0.9637
+ },
+ "standalone_theorem_proof_carry": {
+  "<=0": 0.6949,
+  "<=1": 0.826,
+  "<=3": 0.9078,
+  "<=5": 0.9358,
+  "<=10": 0.9642,
+  "<=100": 0.9976
+ },
+ "definitions_bringing_nothing": 38398,
+ "definition_statement_carry": {
+  "<=0": 0.1636,
+  "<=3": 0.3538,
+  "<=10": 0.5037
+ },
+ "statement_sets_not_enumerated": 6718,
+ "proof_sets_not_enumerated": 32390,
+ "theorems_needing_only_base_definitions": 124227,
+ "theorem_proof_uses": {
+  "<=0": 0.3456,
+  "<=3": 0.8065,
+  "<=10": 0.9643
+ },
+ "concepts": 128956,
+ "concepts_built_from_base_library": 33636,
+ "concepts_with_100_or_more_dependents": 5672,
+ "entries_covered_by_most_needed_concepts": {
+  "100": 188336,
+  "1000": 339379,
+  "5000": 440403,
+  "20000": 512544
+ },
+ "standalone_theorem_splits": {
+  "empty | at most 9 lines": 43313,
+  "empty | 10 to 29 lines": 26681,
+  "1 to 10 | 30 lines or more": 6399,
+  "empty | 30 lines or more": 7307,
+  "1 to 10 | 10 to 29 lines": 10399,
+  "1 to 10 | at most 9 lines": 13161,
+  "larger | 10 to 29 lines": 1168,
+  "larger | 30 lines or more": 1351,
+  "larger | at most 9 lines": 1460
+ },
+ "groups": 269917,
+ "entries_in_groups": 590270,
+ "groups_with_2_or_more": 90544,
+ "groups_with_5_or_more": 19691,
+ "entries_in_groups_with_5_or_more": 235207,
+ "largest_group": 2306,
+ "used_by_main": 805136,
+ "theorems_not_used_by_main": 173388,
+ "standalone_theorems_not_used_by_main": 17750,
+ "seconds": 105,
+ "theorem_proof_carry_lines": {
+  "p50": 69,
+  "p75": 629,
+  "p90": 4067
+ }
+}

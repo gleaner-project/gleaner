@@ -1,0 +1,303 @@
+{
+ "field": "imaging",
+ "name": "Image processing and tomography",
+ "arxiv": [
+  "eess.IV"
+ ],
+ "scope": "Image reconstruction, the Radon transform, inverse problems, regularisation, sampling on grids.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ },
+ "review": {
+  "ok": 20,
+  "reword": 5,
+  "drop": 0,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Radon transform and tomography",
+   "need": "Fourier slice theorem: for any integrable function f on R^2, the one-dimensional Fourier transform of its Radon transform R f(theta, s) with respect to s equals the two-dimensional Fourier transform of f evaluated along the ray omega theta.",
+   "source": "Natterer, The Mathematics of Computerized Tomography",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Radon transform and tomography",
+   "need": "For Schwartz f on R^2, f = (1/(4 pi)) R^*( (Rf * F^{-1}|omega|) ) in the convention with e^{-i s omega} (constant depends on Fourier convention; in R^n it is 1/2 (2pi)^{1-n}).",
+   "source": "Natterer, The Mathematics of Computerized Tomography",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Constant 1/(4 pi^2) is wrong for the usual convention; it is 1/(4 pi).",
+    "before": "Filtered backprojection inversion: for any Schwartz function f on R^2, f(x) equals (1/(4 pi^2)) times the backprojection R^* applied to the convolution of R f(theta, .) with the inverse Fourier transform of |omega|."
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Radon transform and tomography",
+   "need": "Adjointness of the backprojection operator: for Schwartz functions f on R^n and g on S^{n-1} x R, the L^2 inner product of R f and g equals the L^2 inner product of f and the dual Radon transform R^* g.",
+   "source": "Helgason, The Radon Transform",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Radon transform and tomography",
+   "need": "Helgason-Ludwig range theorem: a Schwartz function g(theta, s) on S^{n-1} x R is the Radon transform of a Schwartz function on R^n if and only if g(-theta, -s) = g(theta, s) and for each integer k >= 0, the integral of s^k g(theta, s) ds is a homogeneous polynomial of degree k in theta.",
+   "source": "Helgason, The Radon Transform",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Radon transform and tomography",
+   "need": "If f is compactly supported and its Radon transform vanishes for all lines with directions in an open set, f need not vanish; uniqueness holds only under extra assumptions (e.g. f analytic or known support/ROI conditions); the limited-angle problem is severely ill-posed and non-unique in general.",
+   "source": "Natterer, The Mathematics of Computerized Tomography",
+   "review": {
+    "verdict": "reworded",
+    "reason": "False: limited-angle data does not determine f; the Fourier slice gives a wedge only.",
+    "before": "Limited-angle uniqueness: if f is a compactly supported integrable function on R^n whose Radon transform vanishes on an open set of directions in S^{n-1}, then f is zero almost everywhere."
+   }
+  },
+  {
+   "id": "A6",
+   "area": "Radon transform and tomography",
+   "need": "Sobolev continuity of the Radon transform: for any real s and any compactly supported smooth function f on the unit ball of R^n, the H^{s + (n-1)/2}(S^{n-1} x R) norm of R f is bounded above and below by positive constants times the H^s(R^n) norm of f.",
+   "source": "Natterer, The Mathematics of Computerized Tomography",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Sampling and signal representation",
+   "need": "Whittaker-Shannon-Kotelnikov sampling theorem: if f in L^2(R^n) has Fourier transform supported in [-pi/h, pi/h]^n, then f is continuous and equals the L^2-convergent series sum over k in Z^n of f(hk) times the product over j of sinc((x_j - h k_j)/h).",
+   "source": "Mallat, A Wavelet Tour of Signal Processing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Sampling and signal representation",
+   "need": "Poisson summation formula: for any Schwartz function f on R^n and any x in R^n, the sum over k in Z^n of f(x + k) equals the sum over m in Z^n of f_hat(m) exp(2 pi i m . x).",
+   "source": "Grafakos, Classical Fourier Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Sampling and signal representation",
+   "need": "Paley-Wiener theorem: an entire function F on C is the Fourier transform of an L^2(R) function supported in [-B, B] if and only if F restricted to R is in L^2(R) and |F(z)| <= C exp(B |z|) for all z in C.",
+   "source": "Rudin, Real and Complex Analysis",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B4",
+   "area": "Sampling and signal representation",
+   "need": "Frame reconstruction: if {e_k} is a frame in a Hilbert space H with frame bounds 0 < A <= B < infinity, then the frame operator S f = sum_k <f, e_k> e_k is boundedly invertible and every f in H equals sum_k <f, S^{-1} e_k> e_k.",
+   "source": "Christensen, An Introduction to Frames and Riesz Bases",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Sampling and signal representation",
+   "need": "Aliasing identity: for f in L^1(R) cap C(R) with f_hat in L^1(R) and h > 0, the discrete-time Fourier transform sum_{k in Z} f(hk) exp(-2 pi i h k xi) equals (1/h) sum_{m in Z} f_hat(xi + m/h) for almost every xi.",
+   "source": "Mallat, A Wavelet Tour of Signal Processing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Inverse problems and regularisation",
+   "need": "Picard's theorem: for a compact linear operator K between Hilbert spaces with singular system (sigma_n, u_n, v_n), an element y lies in the range of K if and only if y is orthogonal to ker(K^*) and sum_n |<y, v_n>|^2 / sigma_n^2 < infinity.",
+   "source": "Engl, Hanke, and Neubauer, Regularization of Inverse Problems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Inverse problems and regularisation",
+   "need": "Ill-posedness of compact operators: if K is a compact linear operator between infinite-dimensional Hilbert spaces whose range is not finite-dimensional, then its Moore-Penrose generalized inverse K^+ is unbounded.",
+   "source": "Engl, Hanke, and Neubauer, Regularization of Inverse Problems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Inverse problems and regularisation",
+   "need": "Tikhonov regularisation convergence: for a bounded linear operator K between Hilbert spaces and noisy data y^delta with ||y^delta - K x^+|| <= delta, the minimizer x_alpha^delta = (K^* K + alpha I)^{-1} K^* y^delta converges to K^+ y as delta -> 0 provided alpha(delta) -> 0 and delta^2 / alpha(delta) -> 0.",
+   "source": "Engl, Hanke, and Neubauer, Regularization of Inverse Problems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Inverse problems and regularisation",
+   "need": "For bounded K with y in D(K^+), y^delta with ||y^delta - y|| <= delta < ||y^delta||, tau>1, choose alpha with ||K x_alpha^delta - y^delta|| = tau delta; then x_alpha^delta -> K^+ y as delta -> 0 (K with dense range or tau delta in suitable range).",
+   "source": "Engl, Hanke, and Neubauer, Regularization of Inverse Problems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Condition on delta and existence of alpha need care; stated condition is imprecise.",
+    "before": "Morozov's discrepancy principle: for a bounded linear operator K between Hilbert spaces and noisy data y^delta with ||y^delta - y|| <= delta < ||y^delta|| / tau for tau > 1, choosing alpha > 0 such that ||K x_alpha^delta - y^delta|| = tau delta yields x_alpha^delta -> K^+ y as delta -> 0."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Inverse problems and regularisation",
+   "need": "For bounded K with ||K|| < 1 (or step size in (0, 2/||K||^2)), and y in D(K^+), Landweber iterates from x_0=0 converge to K^+ y.",
+   "source": "Engl, Hanke, and Neubauer, Regularization of Inverse Problems",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Condition ||K||<=1 is borderline; standard requires ||K||^2<2 (strict step restriction).",
+    "before": "Landweber iteration convergence: for a bounded linear operator K between Hilbert spaces with ||K|| <= 1 and y in the domain of K^+, the iteration x_{k+1} = x_k + K^*(y - K x_k) starting from x_0 = 0 converges to K^+ y as k -> infinity."
+   }
+  },
+  {
+   "id": "C6",
+   "area": "Inverse problems and regularisation",
+   "need": "Holder convergence rates under source conditions: if x^+ = K^+ y lies in the range of (K^* K)^mu for some 0 < mu <= 1, then Tikhonov regularisation with alpha ~ delta^{2/(2 mu + 1)} satisfies ||x_alpha^delta - x^+|| <= C delta^{2 mu / (2 mu + 1)}.",
+   "source": "Engl, Hanke, and Neubauer, Regularization of Inverse Problems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Variational methods and PDEs",
+   "need": "Existence and uniqueness for Rudin-Osher-Fatemi denoising: for any f in L^2(Omega) on a bounded Lipschitz domain Omega, the functional J(u) = (1/2) ||u - f||_{L^2}^2 + lambda TV(u) with lambda > 0 has a unique minimizer in BV(Omega) cap L^2(Omega).",
+   "source": "Aubert and Kornprobst, Mathematical Problems in Image Processing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Variational methods and PDEs",
+   "need": "Coarea formula for BV functions: for any u in BV(Omega) on an open set Omega, the total variation TV(u) equals the integral over t in R of the perimeter of the superlevel set {u > t} in Omega.",
+   "source": "Ambrosio, Fusco, and Pallara, Functions of Bounded Variation and Free Discontinuity Problems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Variational methods and PDEs",
+   "need": "Compactness in BV: every bounded sequence in BV(Omega) on a bounded Lipschitz domain Omega has a subsequence that converges strongly in L^1(Omega) and weakly-* in BV(Omega).",
+   "source": "Ambrosio, Fusco, and Pallara, Functions of Bounded Variation and Free Discontinuity Problems",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Variational methods and PDEs",
+   "need": "The dual of ROF is min over p with ||p||_inf <= 1 (|p(x)|<=1 a.e.), p in H_0(div), of ||div p + f/lambda||_2^2 up to scaling; u = f + lambda div p at the optimum.",
+   "source": "Chambolle, An algorithm for total variation minimization and applications",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Sign/scale: optimum is u = f + lambda div p, dual form with f/lambda is fine only with the correct sign.",
+    "before": "Fenchel-Rockafellar duality for TV denoising: the dual problem of minimizing (1/2) ||u - f||_{L^2}^2 + lambda TV(u) over u in BV(Omega) cap L^2(Omega) is minimizing ||div p + f / lambda||_{L^2}^2 over vector fields p in H_0(div; Omega) with ||p||_{L^infinity} <= 1."
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Variational methods and PDEs",
+   "need": "Maximum principle for Gaussian smoothing: if u solves the heat equation u_t = Delta u on R^n x (0, infinity) with bounded continuous initial data u_0, then inf u_0 <= u(x, t) <= sup u_0 for all x in R^n and t > 0.",
+   "source": "Evans, Partial Differential Equations",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E1",
+   "area": "Compressed sensing and sparsity",
+   "need": "Exact recovery under the Restricted Isometry Property: if a matrix A satisfies the Restricted Isometry Property of order 2s with constant delta_{2s} < sqrt(2) - 1, then every s-sparse vector x is the unique minimizer of ||z||_1 subject to A z = A x.",
+   "source": "Candes, The restricted isometry property and its implications for compressed sensing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E2",
+   "area": "Compressed sensing and sparsity",
+   "need": "Stable recovery under noisy measurements: if A satisfies the Restricted Isometry Property of order 2s with delta_{2s} < sqrt(2) - 1 and y = A x + e with ||e||_2 <= epsilon, then any minimizer x_hat of ||z||_1 subject to ||A z - y||_2 <= epsilon satisfies ||x_hat - x||_2 <= C_0 ||x - x_s||_1 / sqrt(s) + C_1 epsilon, where x_s is the best s-sparse approximation of x.",
+   "source": "Foucart and Rauhut, A Mathematical Introduction to Compressive Sensing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "E3",
+   "area": "Compressed sensing and sparsity",
+   "need": "Null space property characterization: every s-sparse vector x is uniquely recovered as the minimizer of ||z||_1 subject to A z = A x if and only if for every nonzero h in ker(A) and every index set S of size at most s, ||h_S||_1 < ||h_{S^c}||_1.",
+   "source": "Foucart and Rauhut, A Mathematical Introduction to Compressive Sensing",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Discrete Radon inversion",
+   "need": "Nyquist-type sampling bound: for a function essentially band-limited to radius B, the Radon transform needs about pi B/ ... angular samples ~ B*R to reconstruct; undersampling in angle causes aliasing artifacts.",
+   "source": "Natterer, The Mathematics of Computerized Tomography",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Convolution theorem",
+   "need": "Fourier transform turns convolution into multiplication, enabling FFT-based filtering and deconvolution.",
+   "source": "Gonzalez & Woods, Digital Image Processing",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Singular values of Radon",
+   "need": "The singular values of the Radon transform decay like n^{-(d-1)/2}, so inversion loses (d-1)/2 derivatives (mild ill-posedness).",
+   "source": "Natterer, The Mathematics of Computerized Tomography",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Proximal splitting convergence",
+   "need": "Chambolle-Pock primal-dual and ISTA/FISTA converge for convex composite problems, FISTA with O(1/k^2) rate.",
+   "source": "Beck & Teboulle 2009; Chambolle & Pock 2011",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Nyquist Shannon aliasing",
+   "need": "Sampling a band-limited function below Nyquist rate folds spectra and loses information.",
+   "source": "Mallat, A Wavelet Tour of Signal Processing",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}

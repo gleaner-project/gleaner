@@ -1,0 +1,158 @@
+{
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Eigenvalues of graphs",
+   "need": "For a connected graph G with adjacency matrix A, the largest eigenvalue lambda_1 of A is simple, has a strictly positive eigenvector, and satisfies d_min <= lambda_1 <= d_max, with equality if and only if G is regular.",
+   "source": "Brouwer and Haemers, Spectra of Graphs"
+  },
+  {
+   "id": "A2",
+   "area": "Eigenvalues of graphs",
+   "need": "A graph G is bipartite if and only if the spectrum of its adjacency matrix is symmetric about 0, meaning that for every eigenvalue lambda, -lambda is also an eigenvalue with the same multiplicity.",
+   "source": "Brouwer and Haemers, Spectra of Graphs"
+  },
+  {
+   "id": "A3",
+   "area": "Eigenvalues of graphs",
+   "need": "For a graph G with combinatorial Laplacian L = D - A, the multiplicity of 0 as an eigenvalue of L equals the number of connected components of G.",
+   "source": "Chung, Spectral Graph Theory"
+  },
+  {
+   "id": "A4",
+   "area": "Eigenvalues of graphs",
+   "need": "For a connected graph G on n vertices with Laplacian eigenvalues 0 = mu_1 < mu_2 <= ... <= mu_n, the number of spanning trees of G equals (1/n) * (mu_2 * mu_3 * ... * mu_n).",
+   "source": "Brouwer and Haemers, Spectra of Graphs"
+  },
+  {
+   "id": "A5",
+   "area": "Eigenvalues of graphs",
+   "need": "For any graph G with Laplacian L and any nonzero vector x in R^n, x^T L x = sum_{(u,v) in E} (x_u - x_v)^2, and the second smallest eigenvalue mu_2 equals the minimum of (x^T L x) / (x^T x) over all nonzero vectors x orthogonal to the all-ones vector.",
+   "source": "Spielman, Spectral Graph Theory"
+  },
+  {
+   "id": "A6",
+   "area": "Eigenvalues of graphs",
+   "need": "If H is an induced subgraph of a graph G on n vertices obtained by deleting one vertex, and the adjacency eigenvalues of G and H are lambda_1 >= ... >= lambda_n and nu_1 >= ... >= nu_{n-1} respectively, then lambda_1 >= nu_1 >= lambda_2 >= ... >= nu_{n-1} >= lambda_n.",
+   "source": "Brouwer and Haemers, Spectra of Graphs"
+  },
+  {
+   "id": "A7",
+   "area": "Eigenvalues of graphs",
+   "need": "For a d-regular graph G on n vertices with smallest adjacency eigenvalue lambda_n < 0, the independence number alpha(G) satisfies alpha(G) <= n * (-lambda_n) / (d - lambda_n).",
+   "source": "Brouwer and Haemers, Spectra of Graphs"
+  },
+  {
+   "id": "B1",
+   "area": "Random walks and mixing",
+   "need": "For a connected, non-bipartite finite graph G, the simple random walk with transition matrix P = D^{-1} A has a unique stationary distribution pi given by pi(v) = deg(v) / (2 * |E|), and the distribution at time t converges to pi as t tends to infinity.",
+   "source": "Levin, Peres, Wilmer, Markov Chains and Mixing Times"
+  },
+  {
+   "id": "B2",
+   "area": "Random walks and mixing",
+   "need": "For a lazy simple random walk on a connected d-regular graph G on n vertices with transition matrix eigenvalues 1 = lambda_1 > lambda_2 >= ... >= lambda_n >= 0, the total variation distance to the uniform distribution pi after t steps satisfies ||P^t(u, .) - pi||_TV <= (1/2) * sqrt(n) * (lambda_2)^t.",
+   "source": "Levin, Peres, Wilmer, Markov Chains and Mixing Times"
+  },
+  {
+   "id": "B3",
+   "area": "Random walks and mixing",
+   "need": "For any two vertices u and v in a connected graph G with m edges, the commute time C(u, v) of a simple random walk equals 2 * m * R_eff(u, v), where R_eff(u, v) is the effective resistance between u and v when each edge has unit resistance.",
+   "source": "Chandra et al., The Electrical Resistance of a Graph Captures its Commute and Cover Times"
+  },
+  {
+   "id": "B4",
+   "area": "Random walks and mixing",
+   "need": "For any connected graph G with n vertices and m edges, the cover time of a simple random walk starting from any vertex is at most 2 * m * (n - 1).",
+   "source": "Aleliunas et al., Random Walks, Universal Traversal Sequences, and the Complexity of Maze Problems"
+  },
+  {
+   "id": "B5",
+   "area": "Random walks and mixing",
+   "need": "For a connected graph G on n vertices, if t_hit is the maximum hitting time between any two vertices, then the cover time t_cov satisfies t_cov <= t_hit * H_{n-1}, where H_{n-1} is the (n-1)-th harmonic number.",
+   "source": "Levin, Peres, Wilmer, Markov Chains and Mixing Times"
+  },
+  {
+   "id": "B6",
+   "area": "Random walks and mixing",
+   "need": "A Markov chain on a finite state space with transition matrix P and distribution pi satisfies pi(x) P(x, y) = pi(y) P(y, x) for all x, y if and only if D_pi^{1/2} P D_pi^{-1/2} is a symmetric matrix, which implies all eigenvalues of P are real.",
+   "source": "Levin, Peres, Wilmer, Markov Chains and Mixing Times"
+  },
+  {
+   "id": "C1",
+   "area": "Expanders",
+   "need": "For any connected graph G with second smallest normalized Laplacian eigenvalue nu_2 and Cheeger constant (conductance) h(G), we have nu_2 / 2 <= h(G) <= sqrt(2 * nu_2).",
+   "source": "Chung, Spectral Graph Theory"
+  },
+  {
+   "id": "C2",
+   "area": "Expanders",
+   "need": "For a d-regular graph G on n vertices whose adjacency matrix has eigenvalues d = lambda_1 >= lambda_2 >= ... >= lambda_n and lambda = max(|lambda_2|, |lambda_n|), the number of edges e(S, T) between any two vertex subsets S and T satisfies |e(S, T) - d * |S| * |T| / n| <= lambda * sqrt(|S| * |T|).",
+   "source": "Hoory, Linial, Wigderson, Expander Graphs and Their Applications"
+  },
+  {
+   "id": "C3",
+   "area": "Expanders",
+   "need": "For any d-regular graph G on n vertices with second largest adjacency eigenvalue lambda_2, lambda_2 >= 2 * sqrt(d - 1) - o_n(1) as n tends to infinity.",
+   "source": "Hoory, Linial, Wigderson, Expander Graphs and Their Applications"
+  },
+  {
+   "id": "C4",
+   "area": "Expanders",
+   "need": "For any prime p congruent to 1 mod 4 and infinitely many primes q, there exist (p+1)-regular graphs on n vertices whose nontrivial adjacency eigenvalues all satisfy |lambda| <= 2 * sqrt(p).",
+   "source": "Lubotzky, Phillips, Sarnak, Ramanujan Graphs"
+  },
+  {
+   "id": "C5",
+   "area": "Expanders",
+   "need": "For any fixed d >= 3 and epsilon > 0, a uniformly random d-regular graph on n vertices has all nontrivial adjacency eigenvalues bounded in absolute value by 2 * sqrt(d - 1) + epsilon with probability tending to 1 as n tends to infinity.",
+   "source": "Friedman, A Proof of Alon's Second Eigenvalue Conjecture"
+  },
+  {
+   "id": "C6",
+   "area": "Expanders",
+   "need": "For a d-regular graph G on n vertices with second largest adjacency eigenvalue lambda_2, any vertex subset S of size alpha * n has neighborhood N(S) of size at least (d^2 / (lambda_2^2 + (d^2 - lambda_2^2) * alpha)) * |S|.",
+   "source": "Hoory, Linial, Wigderson, Expander Graphs and Their Applications"
+  },
+  {
+   "id": "D1",
+   "area": "Flows and cuts",
+   "need": "In any directed or undirected capacitated network with source s and sink t, the maximum value of an s-t flow equals the minimum capacity of an s-t cut.",
+   "source": "Ford and Fulkerson, Maximal Flow through a Network"
+  },
+  {
+   "id": "D2",
+   "area": "Flows and cuts",
+   "need": "In any finite graph G and any two non-adjacent vertices s and t, the minimum number of vertices whose removal disconnects s from t equals the maximum number of pairwise internally vertex-disjoint s-t paths.",
+   "source": "Diestel, Graph Theory"
+  },
+  {
+   "id": "D3",
+   "area": "Flows and cuts",
+   "need": "For any undirected graph G with non-negative edge capacities, there exists a weighted tree T on the same vertex set such that for every pair of vertices u and v, the minimum u-v cut capacity in G equals the minimum edge weight on the unique u-v path in T.",
+   "source": "Gomory and Hu, Multi-terminal Network Flows"
+  },
+  {
+   "id": "D4",
+   "area": "Flows and cuts",
+   "need": "For any undirected graph G on n vertices with edge capacities, the ratio of the sparsest cut to the maximum concurrent multicommodity flow with all-pairs unit demands is at most O(log n).",
+   "source": "Leighton and Rao, Multicommodity Max-Flow Min-Cut Theorems"
+  },
+  {
+   "id": "D5",
+   "area": "Flows and cuts",
+   "need": "A multigraph G contains k edge-disjoint spanning trees if and only if for every partition P of the vertex set V(G) into r parts, the number of edges crossing P is at least k * (r - 1).",
+   "source": "Diestel, Graph Theory"
+  },
+  {
+   "id": "D6",
+   "area": "Flows and cuts",
+   "need": "In a connected graph G with positive edge resistances r_e, among all unit flows from source s to sink t, the unique electrical flow induced by harmonic potentials minimizes the total energy sum_e r_e * f(e)^2.",
+   "source": "Doyle and Snell, Random Walks and Electric Networks"
+  }
+ ],
+ "seeds": {
+  "categories": [],
+  "titles": 0
+ }
+}

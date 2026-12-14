@@ -1,0 +1,306 @@
+{
+ "field": "crystallography",
+ "name": "Crystallography and solid-state physics",
+ "arxiv": [
+  "cond-mat.mtrl-sci"
+ ],
+ "scope": "Lattices and space groups, reciprocal lattices, diffraction and Fourier analysis on lattices, band theory.",
+ "version": "0.1",
+ "written_by": "drafted by google/gemini-4-hydrogen, reviewed by anthropic/claude-sonnet-5.5",
+ "seeds": {
+  "categories": [
+   "Crystallography"
+  ],
+  "titles": 9
+ },
+ "review": {
+  "ok": 14,
+  "reword": 10,
+  "drop": 1,
+  "added": 5,
+  "not reviewed": 0
+ },
+ "needs": [
+  {
+   "id": "A1",
+   "area": "Lattices and space groups",
+   "need": "Crystallographic restriction theorem: If an orthogonal transformation of R^2 or R^3 preserves a lattice of full rank, then any finite-order rotation in its point group has order 1, 2, 3, 4, or 6.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A2",
+   "area": "Lattices and space groups",
+   "need": "Bieberbach's first theorem: Every crystallographic group in R^n (a discrete cocompact subgroup of the Euclidean group E(n)) contains a normal subgroup of finite index that is a free abelian group of rank n consisting of pure translations.",
+   "source": "Bieberbach, Uber die Bewegungsgruppen der Euklidischen Raume",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A3",
+   "area": "Lattices and space groups",
+   "need": "Two crystallographic groups in R^n are isomorphic as abstract groups iff they are conjugate in the affine group Aff(n) (by an affine bijection).",
+   "source": "Bieberbach, Uber die Bewegungsgruppen der Euklidischen Raume",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The statement is correct; it only needs to say the conjugating map is an affine bijection.",
+    "before": "Bieberbach's second theorem: Two crystallographic groups in R^n are isomorphic as abstract groups if and only if they are conjugate in the affine group Aff(n)."
+   }
+  },
+  {
+   "id": "A4",
+   "area": "Lattices and space groups",
+   "need": "For each n there are finitely many crystallographic groups up to isomorphism (affine equivalence); there are 17 in R^2 and 219 in R^3 up to affine equivalence (230 if orientation-preserving equivalence is used).",
+   "source": "Hahn, International Tables for Crystallography",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Counts swapped: 219 is affine classes, 230 is orientation-preserving affine classes.",
+    "before": "Bieberbach's third theorem: For every positive integer n, there are only finitely many isomorphism classes of crystallographic groups (space groups) in R^n; in particular, there are 17 in R^2 and 230 in R^3 (or 219 up to orientation-preserving affine equivalence)."
+   }
+  },
+  {
+   "id": "A5",
+   "area": "Lattices and space groups",
+   "need": "In R^3 there are exactly 14 Bravais lattice types (Bravais flock classes), grouped into 7 crystal systems (lattice systems).",
+   "source": "Ashcroft and Mermin, Solid State Physics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "The definition via GL action is garbled; 14 types come from Bravais classes.",
+    "before": "Classification of Bravais lattices: In R^3, there are exactly 14 Bravais lattice types (equivalence classes of lattices under the action of the general linear group and their point groups), grouped into 7 crystal systems."
+   }
+  },
+  {
+   "id": "A6",
+   "area": "Lattices and space groups",
+   "need": "Law of rational indices: Every plane in R^3 that contains three non-collinear points of a given lattice has an equation h*x + k*y + l*z = c in lattice basis coordinates where the Miller indices h, k, l can be chosen to be coprime integers.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "A7",
+   "area": "Lattices and space groups",
+   "need": "Wigner-Seitz cell tiling: For any lattice L in R^n, the Wigner-Seitz cell (the set of points closer to the origin than to any other lattice point) is a convex polytope whose translates by L tile R^n with disjoint interiors.",
+   "source": "Conway and Sloane, Sphere Packings, Lattices and Groups",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B1",
+   "area": "Reciprocal lattices",
+   "need": "Duality of reciprocal lattices: If L is a lattice in R^n with basis a_1, ..., a_n, then the reciprocal lattice L* = {k in R^n : k . r in 2*pi*Z for all r in L} is a lattice of full rank with dual basis b_1, ..., b_n satisfying a_i . b_j = 2*pi*delta_{ij}, and (L*)* = L.",
+   "source": "Ashcroft and Mermin, Solid State Physics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B2",
+   "area": "Reciprocal lattices",
+   "need": "Volume of the reciprocal unit cell: For any lattice L in R^n with primitive cell volume V, the primitive cell of the reciprocal lattice L* (in the 2*pi convention) has volume (2*pi)^n / V.",
+   "source": "Ashcroft and Mermin, Solid State Physics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "B3",
+   "area": "Reciprocal lattices",
+   "need": "For coprime (h,k,l), the spacing between adjacent planes of the family is d = 2*pi/|G_hkl|.",
+   "source": "Kittel, Introduction to Solid State Physics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Coprimality is needed for adjacent plane spacing.",
+    "before": "Interplanar spacing formula: For a lattice L in R^3, the perpendicular distance d_{hkl} between adjacent lattice planes with Miller indices (h, k, l) is given by d_{hkl} = 2*pi / |G_{hkl}|, where G_{hkl} = h*b_1 + k*b_2 + l*b_3 is the corresponding reciprocal lattice vector."
+   }
+  },
+  {
+   "id": "B5",
+   "area": "Reciprocal lattices",
+   "need": "Elastic scattering with incident k_0 occurs iff some reciprocal lattice vector G satisfies |k_0+G|=|k_0|, i.e. the sphere through the origin centered at -k_0 passes through G; G=0 is the trivial case.",
+   "source": "Kittel, Introduction to Solid State Physics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Sphere centered at -k_0 passes through the origin; the statement is imprecise.",
+    "before": "Ewald sphere construction: Elastic scattering of a wave with incident wavevector k_0 by a lattice L occurs if and only if the sphere of radius |k_0| centered at -k_0 in reciprocal space intersects a non-zero point of the reciprocal lattice L*."
+   }
+  },
+  {
+   "id": "B6",
+   "area": "Reciprocal lattices",
+   "need": "The first Brillouin zone is the Wigner-Seitz cell of L*, with volume (2*pi)^n/V, and tiles reciprocal space under L* translations; each n-th zone also has this volume.",
+   "source": "Ashcroft and Mermin, Solid State Physics",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Translates of the first zone are by L*, not L; the statement is nearly right.",
+    "before": "Brillouin zone tiling: The first Brillouin zone of a lattice L (the Wigner-Seitz cell of the reciprocal lattice L*) has the same volume as the reciprocal primitive cell and its translates by L* tile reciprocal space; moreover, every n-th Brillouin zone has the same volume as the first Brillouin zone."
+   }
+  },
+  {
+   "id": "C1",
+   "area": "Diffraction and Fourier analysis",
+   "need": "Bragg's law: For a family of parallel lattice planes with interplanar spacing d and a monochromatic wave of wavelength lambda incident at grazing angle theta, constructive interference occurs if and only if 2 * d * sin(theta) = n * lambda for some positive integer n.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C2",
+   "area": "Diffraction and Fourier analysis",
+   "need": "Friedel's law: If the scattering density rho(r) of a crystal is real-valued, then the structure factor F(G) = integral over the unit cell of rho(r) * exp(-i * G . r) dr satisfies F(-G) = conjugate(F(G)), and hence the diffraction intensities satisfy |F(-G)|^2 = |F(G)|^2.",
+   "source": "list",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C3",
+   "area": "Diffraction and Fourier analysis",
+   "need": "Poisson summation formula on lattices: For any Schwartz function f on R^n and any lattice L in R^n with primitive cell volume V, the sum of f over L equals (1/V) times the sum of the Fourier transform of f over the reciprocal lattice L*.",
+   "source": "Stein and Weiss, Introduction to Fourier Analysis on Euclidean Spaces",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C4",
+   "area": "Diffraction and Fourier analysis",
+   "need": "A function in L^2(R^n/L) has Fourier series sum over G in L* of c_G exp(iG.r), with (1/V)∫|f|^2 over the cell = sum |c_G|^2, so the cell norm squared is V·sum|c_G|^2.",
+   "source": "Reed and Simon, Methods of Modern Mathematical Physics, Vol. IV",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Original is fine but 'norm' vs squared norm is ambiguous; fix to squared norm.",
+    "before": "Fourier series of lattice-periodic functions: Every square-integrable function on R^n that is periodic with respect to a lattice L can be expanded in L^2(R^n / L) as a Fourier series sum over G in L* of c_G * exp(i * G . r), with Parseval's identity equating the L^2 norm over a unit cell to V times the sum of |c_G|^2."
+   }
+  },
+  {
+   "id": "C5",
+   "area": "Diffraction and Fourier analysis",
+   "need": "Convolution theorem for structure factors: The Fourier transform of the convolution of a lattice Dirac comb sum_{R in L} delta(r - R) with a unit-cell basis density rho_0(r) is the product of the reciprocal lattice Dirac comb ((2*pi)^n / V) * sum_{G in L*} delta(k - G) and the structure factor F(k).",
+   "source": "Giacovazzo, Fundamentals of Crystallography",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "C6",
+   "area": "Diffraction and Fourier analysis",
+   "need": "A screw axis or glide plane forces F(G) = 0 only for G in a restricted subset: for a screw axis, reflections along the axis (00l); for a glide plane, reflections in the plane (hk0 type).",
+   "source": "Hahn, International Tables for Crystallography",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Absences occur only on special subsets, not generally.",
+    "before": "Systematic absences from non-symmorphic symmetries: If a space group contains a screw axis or glide plane, then the structure factor F(G) vanishes identically for specific subsets of reciprocal lattice vectors G determined by the fractional translation vector of the symmetry operation."
+   }
+  },
+  {
+   "id": "D1",
+   "area": "Band theory",
+   "need": "Generalized eigenfunctions (polynomially bounded) of the periodic Schrodinger operator are superpositions of Bloch waves; Bloch solutions exp(ik.r)u(r) with u L-periodic exist for each k, and k can be restricted to the Brillouin zone.",
+   "source": "Reed and Simon, Methods of Modern Mathematical Physics, Vol. IV",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Not every bounded eigenstate is a single Bloch wave; the statement is imprecise.",
+    "before": "Bloch's theorem: For a Schrodinger operator H = -Delta + V(r) on R^n where V is periodic with respect to a lattice L, every bounded eigenstate psi(r) can be written as psi_{n,k}(r) = exp(i * k . r) * u_{n,k}(r), where k lies in the first Brillouin zone and u_{n,k}(r) is L-periodic."
+   }
+  },
+  {
+   "id": "D2",
+   "area": "Band theory",
+   "need": "Direct integral decomposition: The periodic Schrodinger operator H = -Delta + V(r) on L^2(R^n) is unitarily equivalent via the Floquet-Bloch transform to the direct integral over the first Brillouin zone B* of the fiber operators H(k) = (-i*grad + k)^2 + V(r) acting on L^2(R^n / L).",
+   "source": "Reed and Simon, Methods of Modern Mathematical Physics, Vol. IV",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D3",
+   "area": "Band theory",
+   "need": "Band spectrum structure: For each k in the first Brillouin zone B*, the fiber operator H(k) has compact resolvent and therefore a purely discrete spectrum E_1(k) <= E_2(k) <= ... tending to infinity, and the spectrum of H on L^2(R^n) is the union over all n >= 1 of the compact intervals E_n(B*).",
+   "source": "Reed and Simon, Methods of Modern Mathematical Physics, Vol. IV",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D4",
+   "area": "Band theory",
+   "need": "Time-reversal symmetry of energy bands: If the periodic potential V(r) is real-valued and there is no magnetic field, then the energy bands satisfy E_n(-k) = E_n(k) for all k in the first Brillouin zone.",
+   "source": "Ashcroft and Mermin, Solid State Physics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D5",
+   "area": "Band theory",
+   "need": "Group velocity identity: Where an energy band E_n(k) is smooth, its gradient with respect to crystal momentum k equals the expectation value of the velocity operator: grad_k E_n(k) = <u_{n,k} | (-i*grad + k) | u_{n,k}> (in units where hbar = m = 1).",
+   "source": "Ashcroft and Mermin, Solid State Physics",
+   "review": {
+    "verdict": "ok"
+   }
+  },
+  {
+   "id": "D6",
+   "area": "Band theory",
+   "need": "For an isolated band with a smooth, periodic-in-k choice of Bloch functions, the Wannier functions w(r-R) = (V/(2π)^n)∫_{B*} e^{-ik.R} ψ_k(r) dk are orthonormal and span the band subspace, with ψ_k normalized per unit cell.",
+   "source": "Vanderbilt, Berry Phases in Electronic Structure Theory",
+   "review": {
+    "verdict": "reworded",
+    "reason": "Normalization of the Bloch functions must be specified.",
+    "before": "Wannier function orthogonality: For an isolated energy band E_n(k) with Bloch functions psi_{n,k}(r) chosen smooth and periodic in k, the Wannier functions w_n(r - R) = (V / (2*pi)^d) * integral over B* of exp(-i*k.R) * psi_{n,k}(r) dk form an orthonormal basis for the band subspace."
+   }
+  },
+  {
+   "id": "R1",
+   "area": "Space group classification",
+   "need": "Space groups are classified via the point group and cohomology H^2 of the point group with lattice coefficients (extensions of the point group by the translation lattice).",
+   "source": "Hahn, International Tables for Crystallography Vol. A; Zassenhaus",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R2",
+   "area": "Representation of space groups",
+   "need": "Irreducible representations of a space group are classified by the little group of k and its small representations; Bloch states at k transform under them.",
+   "source": "Bradley and Cracknell, Mathematical Theory of Symmetry in Solids",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R3",
+   "area": "Structure factor definition",
+   "need": "Diffraction intensity in the kinematic approximation is proportional to |F(G)|^2, with F(G) = sum_j f_j exp(-iG.r_j) over the basis atoms.",
+   "source": "Ashcroft and Mermin, Solid State Physics",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R4",
+   "area": "Periodic operators spectrum",
+   "need": "The spectrum of a periodic Schrodinger operator is purely absolutely continuous (Thomas, Kuchment).",
+   "source": "Reed and Simon, Vol. IV; Kuchment, Floquet Theory",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  },
+  {
+   "id": "R5",
+   "area": "Topological band invariants",
+   "need": "The Chern number of an isolated band's Bloch bundle over the Brillouin torus is an integer obstructing exponentially localized Wannier functions.",
+   "source": "Thouless et al. 1982; Panati 2007",
+   "review": {
+    "verdict": "added by the reviewer"
+   }
+  }
+ ]
+}
