@@ -278,7 +278,7 @@ def main():
     st = sub.add_parser('statement'); st.add_argument('key')
     sub.add_parser('fields')
     f = sub.add_parser('field'); f.add_argument('field'); f.add_argument('--need')
-    t = sub.add_parser('fact'); t.add_argument('key', nargs='?')
+    t = sub.add_parser('fact'); t.add_argument('key', nargs='*')
     g = sub.add_parser('tags'); g.add_argument('kind', nargs='?', default='object', choices=['object', 'area']); g.add_argument('-k', type=int, default=50)
     pb = sub.add_parser('published'); pb.add_argument('query', nargs='?'); pb.add_argument('-k', type=int, default=10)
     ml = sub.add_parser('mainline'); ml.add_argument('--level', type=int)
@@ -301,7 +301,7 @@ def main():
     elif args.command == 'mainline':
         out = cat.main_line(args.level)
     else:
-        out = cat.fact(args.key)
+        out = cat.fact(' '.join(args.key))
     print(json.dumps(out, indent=1, ensure_ascii=False))
 
 
