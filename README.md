@@ -1,5 +1,7 @@
 # Gleaner: a searchable catalogue of what a large AI-written proof leaves behind
 
+![Three steps with Gleaner: search in plain words, find Hadamard's inequality, and take it out as a Lean file of 25 lines that compiles.](docs/figures/search_and_take.png)
+
 Gleaner is an open-source tool and release procedure that turns a large artifact written by an artificial intelligence (AI) system, such as a machine-checked proof of tens of millions of lines, into a searchable catalogue. For every theorem that can be stated with the public library alone, the catalogue records what the theorem says in plain words, where it is, what else must come along to use it elsewhere, whether the public library already has it, and which applied fields rely on the fact. Gleaner asks the authors of the artifact to write nothing more: the answers come from the checker and the dependency record that the artifact already carries, and from language models where language is needed.
 
 The first case is the Lean 4 proof of the Riemann Hypothesis released on 20 November 2026 by Levent Alpöge together with Claude. Its first release has 175,187 files and 1,062,453 definitions and theorems, and the files hold no comment of any kind. The catalogue of this case holds a card for each of 81,025 theorems.
