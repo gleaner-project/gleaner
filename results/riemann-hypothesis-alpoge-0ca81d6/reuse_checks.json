@@ -26,8 +26,27 @@
    {
     "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPowEqOfIntegers.lean",
     "line": 1317,
-    "error": "a rewrite step of the proof fails after the theorem is taken out; cause not investigated"
+    "error": "a rewrite step of the proof fails after the theorem is taken out: the file that the script wrote left the Lean option maxSynthPendingDepth at its default of 1, while the base library and the proof are built with 3; with the option set to 3 the file compiles"
    }
   ]
+ },
+ "take_out_second_sample_again": {
+  "date": "2026-12-16",
+  "what": "the sample of take_out once more, after the head of the file that scripts/gleaner_take.py writes was changed to set maxSynthPendingDepth 3. The script was changed because of this sample, so this is not an estimate",
+  "theorems_taken_one_by_one": 300,
+  "of_these_compile": 300,
+  "files_taken_whole": 200,
+  "theorems_in_these_files": 561,
+  "files_that_compile": 200
+ },
+ "take_out_third_sample": {
+  "date": "2026-12-16",
+  "what": "scripts/gleaner_take.py with that head on a third sample, disjoint from the first two: 300 theorems (seed 20261216) taken one by one, and 200 files (seed 20261217) each taken with all its theorems that have proof_standalone true. A take counts as compiling when the file the script writes has no error, uses no sorry and holds every theorem asked for",
+  "theorems_taken_one_by_one": 300,
+  "of_these_compile": 300,
+  "files_taken_whole": 200,
+  "theorems_in_these_files": 586,
+  "files_that_compile": 200,
+  "failures": []
  }
 }

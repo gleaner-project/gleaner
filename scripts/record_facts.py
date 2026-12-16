@@ -104,6 +104,13 @@ def add_all(root, cards, facts, add, share, quoted):
             'whole on the fresh sample.', p, 'scripts/gleaner_take.py')
         add('take_out.successes_on_fresh_sample', k + t['files_that_compile'], 'attempts', 'Of these, attempts whose result compiles.', p,
             'scripts/gleaner_take.py')
+        if 'take_out_third_sample' in r:
+            t3 = r['take_out_third_sample']
+            lo3, hi3 = wilson(t3['of_these_compile'], t3['theorems_taken_one_by_one'])
+            add('take_out_third_sample.interval_low', lo3, 'percent', 'Lower end of the 95% Wilson interval for the share of theorems that compile '
+                f'after the script takes them out, on the third sample, from {t3["of_these_compile"]} of {t3["theorems_taken_one_by_one"]}.', p, ME)
+            add('take_out_third_sample.theorems_in_files', t3['theorems_in_these_files'], 'theorems',
+                'Theorems in the files of the third sample whose theorems were taken out together.', p, 'scripts/gleaner_take.py')
 
     # Deeper lookup in the base library
     p = RUNS + '/library_lookup_runs.json'

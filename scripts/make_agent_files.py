@@ -208,6 +208,14 @@ def build_facts(root, cards, tables):
         share('take_out_file_share', rc['take_out']['files_that_compile'], rc['take_out']['files_taken_whole'],
               'Sampled source files whose theorems with proof_standalone true scripts/gleaner_take.py writes out together as one file that compiles.',
               rsrc, 'scripts/gleaner_take.py')
+        if 'take_out_third_sample' in rc:
+            t3 = rc['take_out_third_sample']
+            share('take_out_third_sample_theorem_share', t3['of_these_compile'], t3['theorems_taken_one_by_one'],
+                  'The same on a third sample, after the file that the script writes was changed to set the option maxSynthPendingDepth to 3.',
+                  rsrc, 'scripts/gleaner_take.py')
+            share('take_out_third_sample_file_share', t3['files_that_compile'], t3['files_taken_whole'],
+                  'Sampled source files of the third sample whose theorems with proof_standalone true the script writes out together as one file that compiles.',
+                  rsrc, 'scripts/gleaner_take.py')
     gpath = os.path.join(root, CARDS_DIR, 'tags', 'library_gaps.csv')
     if os.path.exists(gpath):
         with open(gpath, newline='') as fh:

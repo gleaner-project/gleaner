@@ -44,7 +44,7 @@ Every number below is in [`results/facts.json`](results/facts.json) with its def
 | Question of a reader | Answer on the case |
 |---|---|
 | What is in the proof? | 1,062,453 declarations: 825,378 theorems and 237,075 definitions, with 15,301,601 dependencies between them. 111,239 theorems (13.5%) can be stated with Mathlib alone |
-| Which theorems can I use alone? | 81,025 theorems of the consolidated version compile against Mathlib alone, one card each. For 58,143 of them the proof needs only Mathlib as well, and Lean reports no axiom for them beyond its three standard ones. Of 300 taken out at random, 299 compile in a file of their own |
+| Which theorems can I use alone? | 81,025 theorems of the consolidated version compile against Mathlib alone, one card each. For 58,143 of them the proof needs only Mathlib as well, and Lean reports no axiom for them beyond its three standard ones. Of 300 taken out at random, all 300 compile in a file of their own |
 | Does Mathlib already have it? | Library search or one step of automation obtains 7,621 statements (9.4%) from Mathlib. A deeper lookup on 290 cards certified 72 by a proof that compiles |
 | What does it say? | A description in plain words on every card. A model of another vendor judges 89.3% of them faithful to the statement |
 | Does my field use it? | 930 facts that 30 applied fields rely on, each with an answer: 26 full statements, 19 of them checked in Lean by a bridge, 108 special cases, 411 lemmas only, 385 no match found. Cryptography has 7 full statements, among them Hadamard's inequality, Minkowski's first theorem and the Kronecker-Weber theorem |
@@ -118,7 +118,7 @@ Of 69 facts that cryptography relies on, 7 have a full statement in the proof, f
 
 ### Can I use a theorem of the proof in my own Lean project?
 
-For the 58,143 cards whose proof needs only Mathlib, `scripts/gleaner_take.py` writes the theorem with its own proof into a file that imports Mathlib alone and compiles it. On a fresh sample, 299 of 300 theorems taken out one by one compile, and 200 of 200 files taken out whole compile. The first release and the consolidated version of the proof carry no licence, so whether the text may go into a public project is for the authors of the proof to decide; the catalogue itself holds no source text.
+For the 58,143 cards whose proof needs only Mathlib, `scripts/gleaner_take.py` writes the theorem with its own proof into a file that imports Mathlib alone and compiles it. On a fresh sample, 300 of 300 theorems taken out one by one compile, and 200 of 200 files taken out whole compile. The paper reports 299 of 300 for the script of version 1.0.0: the file it wrote left the Lean option `maxSynthPendingDepth` at its default, and the script now sets it to 3, the value that Mathlib and the proof are built with. The first release and the consolidated version of the proof carry no licence, so whether the text may go into a public project is for the authors of the proof to decide; the catalogue itself holds no source text.
 
 ### Which facts does the proof need that the checks did not find in Mathlib?
 

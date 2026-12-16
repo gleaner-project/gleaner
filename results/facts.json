@@ -355,6 +355,26 @@
    "script": "scripts/gleaner_take.py"
   },
   {
+   "id": "take_out_third_sample_theorem_share",
+   "value": 100.0,
+   "unit": "percent",
+   "definition": "The same on a third sample, after the file that the script writes was changed to set the option maxSynthPendingDepth to 3.",
+   "numerator": 300,
+   "denominator": 300,
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/reuse_checks.json",
+   "script": "scripts/gleaner_take.py"
+  },
+  {
+   "id": "take_out_third_sample_file_share",
+   "value": 100.0,
+   "unit": "percent",
+   "definition": "Sampled source files of the third sample whose theorems with proof_standalone true the script writes out together as one file that compiles.",
+   "numerator": 200,
+   "denominator": 200,
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/reuse_checks.json",
+   "script": "scripts/gleaner_take.py"
+  },
+  {
    "id": "not_found_in_base_library_listed",
    "value": 68004,
    "unit": "theorems",
@@ -1620,6 +1640,22 @@
    "value": 499,
    "unit": "attempts",
    "definition": "Of these, attempts whose result compiles.",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/reuse_checks.json",
+   "script": "scripts/gleaner_take.py"
+  },
+  {
+   "id": "take_out_third_sample.interval_low",
+   "value": 98.7,
+   "unit": "percent",
+   "definition": "Lower end of the 95% Wilson interval for the share of theorems that compile after the script takes them out, on the third sample, from 300 of 300.",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/reuse_checks.json",
+   "script": "scripts/record_facts.py"
+  },
+  {
+   "id": "take_out_third_sample.theorems_in_files",
+   "value": 586,
+   "unit": "theorems",
+   "definition": "Theorems in the files of the third sample whose theorems were taken out together.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/reuse_checks.json",
    "script": "scripts/gleaner_take.py"
   },
@@ -5363,7 +5399,7 @@
   },
   {
    "id": "facts.count",
-   "value": 683,
+   "value": 687,
    "unit": "facts",
    "definition": "Facts in this file, this one included.",
    "source": "results/facts.json",

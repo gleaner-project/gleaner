@@ -266,7 +266,7 @@ python scripts/gleaner_take.py {raw.rstrip('/')} <file> <line> --mathlib ../math
 
 The script writes `Taken.lean`: the theorem with its own proof, importing Mathlib alone, and says whether it compiles.
 Given the address of the source as above, the script fetches the one file it needs, so step 2 needs only the base
-library; a folder with your own copy of the proof works too. On a sample of 300 such theorems, 299 of the files it
+library; a folder with your own copy of the proof works too. On a sample of 300 such theorems, all the files it
 wrote compile. To only read a statement: `python scripts/gleaner_query.py statement <theorem>`. The proof was published without a licence, so
 what you may do with the text you take out is for its authors to say.
 

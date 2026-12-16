@@ -84,7 +84,9 @@ def take(root, file, lines):
                 if re.match(r"^[A-Za-z_][\w.'!?]*$", n):
                     names.append(n)
     declared = [('ctx', f'namespace {n} end {n}') for n in dict.fromkeys(names)]
-    head = 'import Mathlib\nset_option autoImplicit false\nset_option relaxedAutoImplicit false\n'
+    # the base library and the proof are both built with maxSynthPendingDepth 3 (their lakefiles); a file that
+    # leaves it at the default of Lean can fail in a proof that was written under it
+    head = 'import Mathlib\nset_option autoImplicit false\nset_option maxSynthPendingDepth 3\n'
     return [('head', head)] + declared + blocks, sorted(wanted - found)
 
 
