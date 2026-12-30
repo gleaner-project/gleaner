@@ -39,18 +39,18 @@ The first command finds Hadamard's inequality, which the proof states under the 
 
 ## What the catalogue of the case holds
 
-Every number below is in [`results/facts.json`](results/facts.json) with its definition, its source file and the script that computed it.
+Every number below is in [`results/facts.json`](results/facts.json) with its definition, its source file and the script that computed it. The first version of the paper describes version 1.0.0 of the data; [CHANGELOG.md](CHANGELOG.md) says what has changed since.
 
 | Question of a reader | Answer on the case |
 |---|---|
 | What is in the proof? | 1,062,453 declarations: 825,378 theorems and 237,075 definitions, with 15,301,601 dependencies between them. 111,239 theorems (13.5%) can be stated with Mathlib alone |
 | Which theorems can I use alone? | 81,025 theorems of the consolidated version compile against Mathlib alone, one card each. For 58,143 of them the proof needs only Mathlib as well, and Lean reports no axiom for them beyond its three standard ones. Of 300 taken out at random, all 300 compile in a file of their own |
 | Does Mathlib already have it? | Library search or one step of automation obtains 7,621 statements (9.4%) from Mathlib. A deeper lookup on 290 cards certified 72 by a proof that compiles |
-| What does it say? | A description in plain words on every card. A model of another vendor judges 89.3% of them faithful to the statement |
-| Does my field use it? | 930 facts that 30 applied fields rely on, each with an answer: 26 full statements, 19 of them checked in Lean by a bridge, 108 special cases, 411 lemmas only, 385 no match found. Cryptography has 7 full statements, among them Hadamard's inequality, Minkowski's first theorem and the Kronecker-Weber theorem |
+| What does it say? | A description in plain words on every card. On a random sample of 500, a model of another vendor judges 99.4% faithful to the statement, with the conditions that the Lean file declares before it |
+| Does my field use it? | 930 facts that 30 applied fields rely on, each with an answer: 23 full statements in 12 fields, 17 of them checked in Lean by a bridge, 90 special cases, 431 lemmas only, 386 no match found. Cryptography has 6 full statements, among them Hadamard's inequality, Minkowski's first theorem and the Kronecker-Weber theorem |
 | How does the proof reach its conclusion? | The main line holds 634,620 theorems in 52 levels; the first six levels hold 13 theorems. The proof names 460 published results, and its five main results use 252 of them |
-| How do I find a theorem? | With short queries written from 100 random statements, search by meaning ranks the target first for 75% and among the first ten for 95% |
-| What does it cost? | Building the whole catalogue cost about 68 US dollars. The first step needs no language model and runs in 105 seconds on a laptop |
+| How do I find a theorem? | With short queries written from 100 random statements, search by meaning ranks the target first for 78% and among the first ten for 95% |
+| What does it cost? | Building the whole catalogue costs about 200 US dollars. The first step needs no language model and runs in 105 seconds on a laptop |
 
 The theorems that can be taken out alone are mostly textbook facts, which now exist in a checked formal version. The new mathematics of the proof lies near the main theorem and carries many concepts of the proof; for it the catalogue is a way in, through the main line, the descriptions of the concepts and the list of published results. The catalogue records whether the checks found a fact in Mathlib; it does not judge whether a result is new.
 
@@ -62,8 +62,8 @@ Each step answers a question of a reader and writes the answer on the card of th
 |---|---|---|---|
 | 1. List | What is in the artifact, and what must come along with an item? | computation on the dependencies; no language model | `gleaner_core.py`, `carry_cost_from_graph.py`, `compile_check_statements.py` |
 | 2. Check | Can the item really be used alone, and does the base library already have it? | the checker: compile against the base library alone, put the proof back, library search, one step of automation; a deeper lookup by a model counts only when the checker compiles its proof | `compile_check_statements.py`, `proof_check.py`, `overlap_check.py`, `lookup_library.py`, `gleaner_take.py` |
-| 3. Describe | What does the item say? | a language model writes, a model of another vendor checks | `describe.py`, `describe_main_line.py` |
-| 4. Tag | Does my field use it? | from the field: lists of the facts each field relies on, matched by two small models, checked by stronger models; from the artifact: the published results, the main line and the concepts, linked to fields by two models | `field_profile.py`, `field_bridge.py`, `check_needs.py`, `referee.py`, `route_fields.py` |
+| 3. Describe | What does the item say? | a language model writes, a model of another vendor checks | `describe_with_conditions.py`, `describe.py`, `describe_main_line.py` |
+| 4. Tag | Does my field use it? | from the field: lists of the facts each field relies on, matched by two small models, every match that counts judged by stronger models against the Lean statement; from the artifact: the published results, the main line and the concepts, linked to fields by two models | `field_profile.py`, `field_bridge.py`, `check_needs.py`, `referee.py`, `route_fields.py` |
 | 5. Index | How do I find it? | cards, a page and a pack for each field, search by words and by meaning, entry files for AI agents | `make_cards.py`, `make_field_pages.py`, `make_field_packs.py`, `gleaner_query.py`, `make_agent_files.py` |
 
 The first step alone needs only two tables, the declarations and the dependencies, and yields a report that can be released with the artifact. The later steps add fields to the same cards. [docs/spec.md](docs/spec.md) gives the rules of every step, the fields it writes and the requests it sends to models; the paper gives the reasons for the design.
@@ -88,11 +88,11 @@ Looking a result up and proving it again cost different amounts, and the differe
 
 | Task on the case | Cost per theorem in US dollars |
 |---|---|
-| Look up one result in the catalogue (an AI agent with the query tool) | 0.0007 to 0.0016 |
+| Look up one result in the catalogue (an AI agent with the query tool) | 0.0007 to 0.0025 |
 | Prove again a theorem whose proof needs only Mathlib (75 of 100 proved) | 0.035 on average |
 | Prove again a theorem whose proof uses content of the proof (39 of 100 proved) | 0.066 on average, 0.17 for each theorem proved |
 | Prove again a large theorem of the main line | at least about 88, extrapolated |
-| Build the whole catalogue, once, for all readers | about 68 in total |
+| Build the whole catalogue, once, for all readers | about 200 in total |
 
 ## Questions and answers
 
@@ -110,11 +110,11 @@ Describe it in plain words. `python scripts/gleaner_query.py search "<words>"` n
 
 ### Does the catalogue help an AI agent?
 
-On the 20 lookup questions of our test that the source of the proof can answer, Claude Haiku 5.5 and GPT-6 Luna answer 15 and 14 with the entry file and the query tool, and 8 and 4 when they get the source with a search tool instead. With the source they also answer wrongly 5 and 9 times, against 0 and 2 with the catalogue. With the paper alone they answer none. A lookup with the catalogue costs between 0.0007 and 0.0016 US dollars. The questions, every run and the script are in [`results/agent_test/`](results/agent_test/summary.json) and [`scripts/agent_reading_test.py`](scripts/agent_reading_test.py).
+It makes the search shorter. We drew 100 theorems of the proof at random, described each in a sentence, and asked Claude Haiku 5.5 and GPT-6 Luna for a theorem that states the fact. With the entry file and the query tool they name one for 77 and 81 of the 100, after about two tool calls per question. With the Lean source and a search tool instead, they name one for 78 and 32, after about seven and eight. So Claude Haiku 5.5 finds as much either way and takes a third of the steps with the catalogue, and GPT-6 Luna takes a fifth of the steps and finds far more. An answer that names another theorem than the one drawn counts when two stronger models, which do not see how it was found, judge that it states the fact. A lookup with the catalogue costs between 0.0007 and 0.0025 US dollars. The questions, every run and every judgement are in [`results/agent_lookup_test/`](results/agent_lookup_test/summary.json), and the script is [`scripts/agent_lookup_test.py`](scripts/agent_lookup_test.py). [`results/agent_test/`](results/agent_test/summary.json) holds the smaller test of the first version of the paper, which also asks for numbers of the paper.
 
 ### Does the Lean proof of the Riemann Hypothesis contain anything for cryptography?
 
-Of 69 facts that cryptography relies on, 7 have a full statement in the proof, five from the part of the list on lattices and two from algebraic number theory: Hadamard's inequality, Minkowski's first theorem for the Euclidean norm, the covolume of a sublattice, the Gram determinant of a lattice basis, the rank of a discrete subgroup of real space, a bound on the norm of an element of a number field, and the Kronecker-Weber theorem. A further 29 have a special case. Three facts that the literature states under the generalised Riemann hypothesis are marked on the page: the proof holds the hypothesis and not these consequences. [The page of cryptography](results/riemann-hypothesis-alpoge-0ca81d6/fields/cryptography.md) gives every fact with its answer.
+Of 69 facts that cryptography relies on, 6 have a full statement in the proof, five from the part of the list on lattices and one from algebraic number theory: Hadamard's inequality, Minkowski's first theorem for the Euclidean norm, the covolume of a sublattice, the Gram determinant of a lattice basis, the rank of a discrete subgroup of real space, and the Kronecker-Weber theorem. A further 30 have a special case. Three facts that the literature states under the generalised Riemann hypothesis are marked on the page: the proof holds the hypothesis and not these consequences. [The page of cryptography](results/riemann-hypothesis-alpoge-0ca81d6/fields/cryptography.md) gives every fact with its answer.
 
 ### Can I use a theorem of the proof in my own Lean project?
 
@@ -122,11 +122,11 @@ For the 58,143 cards whose proof needs only Mathlib, `scripts/gleaner_take.py` w
 
 ### Which facts does the proof need that the checks did not find in Mathlib?
 
-The checks did not find 68,004 of the theorems in Mathlib; 833 of them are used by 10 or more declarations of the proof and 13 by 100 or more. Near the top are topological properties of the adele ring of a number field: that it is Hausdorff, used by 181 declarations, second countable (174) and locally compact (91). [The list](results/riemann-hypothesis-alpoge-0ca81d6/library_gaps.md) is ordered by use. "Not found" is the result of the checks; it is a list of candidates for Mathlib, to be searched before porting.
+The checks did not find 67,976 of the theorems in Mathlib; 833 of them are used by 10 or more declarations of the proof and 13 by 100 or more. Near the top are topological properties of the adele ring of a number field: that it is Hausdorff, used by 181 declarations, second countable (174) and locally compact (91). [The list](results/riemann-hypothesis-alpoge-0ca81d6/library_gaps.md) is ordered by use. "Not found" is the result of the checks; it is a list of candidates for Mathlib, to be searched before porting.
 
 ### Are the full statements checked?
 
-For each of the 26 needs answered by a full statement, a model wrote the need as a Lean statement and a proof that may use the theorem of the proof, which the script passes as a fixed hypothesis; Lean compiled it against Mathlib alone. For 19 needs the bridge compiles: 13 use the theorem of the proof, among them the Kronecker-Weber theorem, and 6 follow from Mathlib alone. A second model judged 18 of the 19 Lean statements faithful to the sentence of the need. [`results/runs/bridge_full_statements.jsonl`](results/runs/bridge_full_statements.jsonl) holds every Lean statement and proof; whether a statement says what the field means is for people of the field to confirm.
+For each of the 23 needs answered by a full statement, a model wrote the need as a Lean statement and a proof that may use the theorem of the proof, which the script passes as a fixed hypothesis; Lean compiled it against Mathlib alone. For 17 needs the bridge compiles: 12 use the theorem of the proof, among them the Kronecker-Weber theorem, and 5 follow from Mathlib alone. A second model judged all 17 Lean statements faithful to the sentence of the need. [`results/runs/bridge_full_statements.jsonl`](results/runs/bridge_full_statements.jsonl) holds every Lean statement and proof; whether a statement says what the field means is for people of the field to confirm.
 
 ### Is the proof correct?
 
@@ -138,11 +138,11 @@ The catalogue does not judge novelty. It records whether the checks found the fa
 
 ### What did the proof cost to produce, and what did the catalogue cost?
 
-From public figures we estimate that producing the proof took up to about 1,700 megawatt-hours of electricity, the yearly electricity of about 160 US households; the paper gives the method and every input, and `results/runs/energy_estimate.json` holds the inputs. Building the catalogue cost about 68 US dollars in model calls and cloud computation, once, for all readers.
+From public figures we estimate that producing the proof took up to about 1,700 megawatt-hours of electricity, the yearly electricity of about 160 US households; the paper gives the method and every input, and `results/runs/energy_estimate.json` holds the inputs. Building the catalogue costs about 200 US dollars in model calls and cloud computation, once, for all readers.
 
 ### What does it cost to run Gleaner on another artifact?
 
-The first step needs no language model, no graphics processor and no account; on the case it ran in 105 seconds on a laptop for a million declarations. All steps together cost about 68 US dollars on the case. [results/runs/costs.json](results/runs/costs.json) gives the cost of each step with its unit and its price per unit, from which the cost on another artifact can be estimated.
+The first step needs no language model, no graphics processor and no account; on the case it ran in 105 seconds on a laptop for a million declarations. All steps together cost about 200 US dollars on the case, of which 120 are for the descriptions. [results/runs/costs.json](results/runs/costs.json) gives the cost of each step with its unit and its price per unit, from which the cost on another artifact can be estimated.
 
 ### Does Gleaner work on things other than proofs?
 

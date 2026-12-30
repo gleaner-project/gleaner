@@ -62,14 +62,11 @@
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
    "no match found": 14,
-   "lemma only": 10,
-   "full statement": 1,
-   "special case": 4
+   "lemma only": 15
   },
   "one_model_is_enough": {
-   "lemma only": 17,
-   "special case": 7,
-   "full statement": 1,
+   "lemma only": 19,
+   "special case": 6,
    "no match found": 4
   }
  },
@@ -115,8 +112,8 @@
    "need": "A3",
    "area": "Stabiliser formalism",
    "text": "Stabiliser codespace dimension: Every abelian subgroup S of the n-qubit Pauli group that does not contain -I has order 2^(n-k) for some integer k with 0 <= k <= n, and its joint +1 eigenspace has dimension 2^k.",
-   "answer": "full statement",
-   "answer_if_one_model_is_enough": "full statement",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": null,
    "assumes_riemann_hypothesis": false,
    "theorems": 5
@@ -197,7 +194,7 @@
    "need": "B1",
    "area": "Symplectic geometry",
    "text": "The n-qubit Pauli group modulo its center {±1, ±i} is isomorphic to F_2^(2n), and two Paulis commute iff their symplectic inner product is 0.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "none",
@@ -215,7 +212,7 @@
    "need": "B2",
    "area": "Symplectic geometry",
    "text": "Symplectic representation of stabiliser codes: An [[n, k, d]] stabiliser code corresponds to an (n-k)-dimensional totally isotropic subspace C of F_2^(2n) with respect to the symplectic inner product, where the normalizer corresponds to the symplectic dual C^perp and d is the minimum symplectic weight of a vector in C^perp minus C.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "one model",
@@ -233,8 +230,8 @@
    "need": "B3",
    "area": "Symplectic geometry",
    "text": "Symplectic basis extension: Any totally isotropic subspace of a finite-dimensional symplectic vector space over a finite field can be extended to a maximal totally isotropic (Lagrangian) subspace of half the ambient dimension.",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": {
     "flagged_by": "none",
     "verdicts": {
@@ -269,7 +266,7 @@
    "need": "B5",
    "area": "Symplectic geometry",
    "text": "For odd prime p, the n-qudit Weyl-Heisenberg group modulo its center is isomorphic to F_p^(2n) with commutation given by the symplectic form (up to phases ω^form).",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": null,
    "assumes_riemann_hypothesis": false,

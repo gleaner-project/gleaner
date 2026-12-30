@@ -2,7 +2,7 @@
 
 **In short:** Of the 30 facts on this list, the proof holds a full statement for 0 and a special case for 1. For 7 it holds only general lemmas, and for 22 no match was found. On its route, the proof relies on 1 published results that the field uses itself and 3 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
 | a full statement | 0 | 0 |
 | a special case | 1 | 1 |
@@ -70,7 +70,7 @@ One of the two models named 10 more; they are in `packs/high-dimensional-statist
 
 | Need | Theorem | Relation | Judged by | Base library | Proof needs only the base library |
 |---|---|---|---|---|---|
-| R2 | [`exists_net_card_le_of_subset_closedBall`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/HaarBallGrowthUnitaryJ.lean#L32) | special case | a stronger model, against the Lean statement | not found in the base library by the checks | no |
+| R2 | [`exists_net_card_le_of_subset_closedBall`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/HaarBallGrowthUnitaryJ.lean#L32) | special case | stronger models, against the Lean statement and its conditions | not found in the base library by the checks | no |
 
 ## Every fact on the list
 
@@ -236,7 +236,7 @@ Answer: a special case.
 
 Note on the sentence above: two stronger models that checked it find it imprecise as written. The statement is too vague to check and combines two facts. "The epsilon-net" does not say that one exists with that size, and not every net is that small. "Operator norms are controlled by nets" gives no quantitative bound and no condition on epsilon. A precise statement, proposed by a model: For every epsilon > 0 there exists an epsilon-net N of the unit sphere S^{n-1} in R^n with |N| <= (1+2/epsilon)^n. Moreover, if N is an epsilon-net of S^{n-1} and M is a delta-net of S^{m-1} with epsilon, delta in [0,1/2), then for every m x n matrix A, ||A|| <= (1-epsilon-delta)^{-1} sup_{x in N, y in M} <Ax, y>; for example, with epsilon = delta = 1/4 this gives ||A|| <= 2 sup_{x in N, y in M} <Ax, y>. Not yet confirmed by a person of the field.
 
-- [`exists_net_card_le_of_subset_closedBall`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/HaarBallGrowthUnitaryJ.lean#L32) (a special case; a stronger model, against the Lean statement; not found in the base library by the checks): Let E be a finite-dimensional real normed space, let S be a subset of E lying in the closed ball of radius R about the origin, and let δ > 0 and R ≥ 0. Then there is a finite subset T of S with at most (1 + 2R/δ) raised to the power dim E elements, such that every point of S lies within distance δ of some point of T.
+- [`exists_net_card_le_of_subset_closedBall`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/HaarBallGrowthUnitaryJ.lean#L32) (a special case; stronger models, against the Lean statement and its conditions; not found in the base library by the checks): Let E be a finite-dimensional real normed vector space, let R ≥ 0 and δ > 0 be real numbers, and let S be a subset of the closed ball of radius R centered at the origin. Then there is a finite subset T of S with at most (1 + 2R/δ)^(dim E) elements such that every point of S is within distance δ of some point of T.
 - Lemmas that a proof could use (4): [`card_le_of_separated`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/VolumeOfBallBound.lean#L75), [`card_le_of_separated_of_norm_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/PPacking.lean#L19), [`exists_finset_clm_bound`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CuspRapidDecaySiegelGLOfFinite.lean#L322), [`pack`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/FundamentalDomains/PackingSeparation.lean#L21). Descriptions are in the pack.
 
 ### Gaussian complexity bounds

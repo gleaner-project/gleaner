@@ -48,14 +48,14 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "lemma only": 14,
+   "lemma only": 15,
    "no match found": 13,
-   "special case": 2
+   "special case": 1
   },
   "one_model_is_enough": {
-   "lemma only": 21,
+   "lemma only": 22,
    "no match found": 3,
-   "special case": 5
+   "special case": 4
   }
  },
  "how_to_read_the_counts": "The first count takes the weaker answer of the two judging models, and the reading where a theorem was read against its Lean statement; quote this one. The second counts a need as soon as one model saw the relation.",
@@ -298,8 +298,8 @@
    "need": "C4",
    "area": "Exponential sums",
    "text": "van der Corput inequality: for 1<=H<=N, |sum z_n|^2 <= ((N+H)/H) sum |z_n|^2 + (2(N+H)/H^2) sum_{h=1}^{H-1} (H-h) Re sum_{n=1}^{N-h} z_{n+h} conj(z_n).",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": null,
    "assumes_riemann_hypothesis": false,
    "theorems": 9

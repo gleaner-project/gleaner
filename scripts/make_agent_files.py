@@ -45,7 +45,7 @@ SCHEMA = [
     ('library_area', 'list of strings', 'Areas of the base library those constants come from, two folders deep.'),
     ('suggested_home', 'string', 'Module of the base library that defines most of those constants.'),
     ('library_search', 'string', 'Link to a Loogle query for base-library declarations that mention all the object tags.'),
-    ('gloss', 'string', 'Description: the statement in plain language, written by a model from the statement.'),
+    ('gloss', 'string', 'Description: the statement in plain language, written by a model from the statement and the conditions that its file declares before it.'),
     ('section_hypotheses', 'list of strings', 'Names of the hypotheses that the theorem takes from an `include` of its section. The lines '
                                               'of the statement do not show them; the description states them.'),
     ('gloss_model', 'string', 'Model that wrote the description.'),
@@ -228,14 +228,14 @@ def build_facts(root, cards, tables):
         add('not_found_in_base_library_used_by_100_or_more', sum(u >= 100 for u in used), 'theorems',
             'Of these, theorems that 100 or more declarations of the first release use.', gsrc, 'scripts/make_library_gaps.py')
     gchecked = [c for c in cards if c.get('gloss_check')]
-    add('cards_with_description_check', len(gchecked), 'cards', 'Cards whose description was checked by a model of another vendor.', csrc, 'scripts/describe.py')
+    add('cards_with_description_check', len(gchecked), 'cards', 'Cards whose description was checked by a model of another vendor.', csrc, 'scripts/describe_with_conditions.py')
     if gchecked:
         share('cards.description_faithful_and_self_contained_share',
               sum(1 for c in gchecked if c['gloss_check'].get('faithful') and c['gloss_check'].get('self_contained')), len(gchecked),
               'Checked card descriptions that the checking model found both faithful to the statement and readable without the proof.',
-              csrc, 'scripts/describe.py')
+              csrc, 'scripts/describe_with_conditions.py')
         share('cards.description_faithful_share', sum(1 for c in gchecked if c['gloss_check'].get('faithful')), len(gchecked),
-              'Checked card descriptions that the checking model found faithful to the statement.', csrc, 'scripts/describe.py')
+              'Checked card descriptions that the checking model found faithful to the statement.', csrc, 'scripts/describe_with_conditions.py')
     add('cards_with_library_match', sum(1 for c in cards if c.get('library_match')), 'cards', 'Cards for which a deeper lookup found a base-library '
         'declaration from which a short proof of the statement compiles (run on the cards that answer a field need in full or as a special case).',
         csrc, 'scripts/lookup_library.py')
@@ -352,8 +352,8 @@ def build_facts(root, cards, tables):
         sm_path, 'scripts/search_cards.py')
     add('word_search.index_seconds', sm['word_search']['index_seconds'], 'seconds', 'Time to build the word-search index over the cards.',
         sm_path, 'scripts/search_cards.py')
-    add('descriptions.cost_usd', sm['descriptions']['cost_usd'], 'US dollars', 'Cost of writing the descriptions of the 81,300 cards with a small hosted model.',
-        sm_path, 'scripts/describe.py')
+    add('descriptions.cost_usd', sm['descriptions']['cost_usd'], 'US dollars', 'Cost of writing the descriptions of the cards, at list price.',
+        sm_path, 'scripts/describe_with_conditions.py')
     o = sm['overlap_sample']
     share('overlap.library_search_sample_share', o['closed_by_library_search'], o['statements'], 'Share of a random sample of 500 standalone '
           'statements that library search proved from the base library.', sm_path, 'scripts/overlap_check.py')
@@ -400,6 +400,16 @@ def build_facts(root, cards, tables):
         add('referee.pairs', len(ref), 'pairs', 'Pairs of a need and a theorem that a stronger model judged again against the Lean statement: '
             'pairs that only one of the two small models had accepted, and pairs whose need was restated.',
             CARDS_DIR + '/tags/referee_answers.jsonl', 'scripts/referee.py')
+    kpath = os.path.join(root, CARDS_DIR, 'tags', 'referee_counted_answers.jsonl')
+    if os.path.exists(kpath):
+        given = {}
+        for r in map(json.loads, open(kpath, encoding='utf-8')):
+            given.setdefault((r['field'], r['need'], r['card']), {})[r['model']] = r
+        ksrc, kscr = CARDS_DIR + '/tags/referee_counted_answers.jsonl', 'scripts/referee.py'
+        add('referee_counted.pairs', len(given), 'pairs', 'Pairs of a need and a theorem that counted as a full statement or a special case and that '
+            'stronger models of different vendors judged against the Lean statement with the conditions its file declares before it.', ksrc, kscr)
+        add('referee_counted.judged_by_a_third_model', sum(len(v) == 3 for v in given.values()), 'pairs', 'Of these, pairs on which the first two '
+            'models differed, so that a third model judged them.', ksrc, kscr)
     vpath = os.path.join(root, CARDS_DIR, 'fields', 'reviews.csv')
     if os.path.exists(vpath):
         rv = list(csv.DictReader(open(vpath, encoding='utf-8')))

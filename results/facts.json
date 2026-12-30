@@ -376,7 +376,7 @@
   },
   {
    "id": "not_found_in_base_library_listed",
-   "value": 68004,
+   "value": 67976,
    "unit": "theorems",
    "definition": "Cards that the overlap check did not find in the base library and no deeper lookup certified, matched to a theorem of the first release, cards with the same statement counted once. A list of candidates, not of certain gaps.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/library_gaps.csv",
@@ -404,27 +404,27 @@
    "unit": "cards",
    "definition": "Cards whose description was checked by a model of another vendor.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/cards.jsonl.gz",
-   "script": "scripts/describe.py"
+   "script": "scripts/describe_with_conditions.py"
   },
   {
    "id": "cards.description_faithful_and_self_contained_share",
-   "value": 60.0,
+   "value": 99.1,
    "unit": "percent",
    "definition": "Checked card descriptions that the checking model found both faithful to the statement and readable without the proof.",
-   "numerator": 48607,
+   "numerator": 80299,
    "denominator": 81025,
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/cards.jsonl.gz",
-   "script": "scripts/describe.py"
+   "script": "scripts/describe_with_conditions.py"
   },
   {
    "id": "cards.description_faithful_share",
-   "value": 89.3,
+   "value": 99.4,
    "unit": "percent",
    "definition": "Checked card descriptions that the checking model found faithful to the statement.",
-   "numerator": 72330,
+   "numerator": 80573,
    "denominator": 81025,
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/cards.jsonl.gz",
-   "script": "scripts/describe.py"
+   "script": "scripts/describe_with_conditions.py"
   },
   {
    "id": "cards_with_library_match",
@@ -507,20 +507,20 @@
   },
   {
    "id": "field_needs_matched_share",
-   "value": 58.6,
+   "value": 58.5,
    "unit": "percent",
    "definition": "Needs for which both judging models accept a theorem of the catalogue as the full statement, a special case, or a lemma used to prove or apply the fact.",
-   "numerator": 545,
+   "numerator": 544,
    "denominator": 930,
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md",
    "script": "scripts/field_bridge.py"
   },
   {
    "id": "field_needs_statement_level_share",
-   "value": 14.4,
+   "value": 12.2,
    "unit": "percent",
    "definition": "Needs for which both judging models accept a theorem as the full statement of the fact or a special case of it.",
-   "numerator": 134,
+   "numerator": 113,
    "denominator": 930,
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md",
    "script": "scripts/field_bridge.py"
@@ -548,7 +548,7 @@
   },
   {
    "id": "field.computer-algebra.statement_level",
-   "value": 20,
+   "value": 16,
    "unit": "needs",
    "definition": "Needs of \"Computer algebra and computational number theory\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
@@ -576,7 +576,7 @@
   },
   {
    "id": "field.quantum-chemistry.statement_level",
-   "value": 8,
+   "value": 5,
    "unit": "needs",
    "definition": "Needs of \"Quantum chemistry and molecular symmetry\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
@@ -590,23 +590,9 @@
   },
   {
    "id": "field.signal-processing.statement_level",
-   "value": 6,
+   "value": 5,
    "unit": "needs",
    "definition": "Needs of \"Signal processing and time-frequency analysis\" answered by a full statement or a special case (both judging models agree).",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.formal-verification.needs",
-   "value": 30,
-   "unit": "needs",
-   "definition": "Needs in the field profile \"Formal verification and computer arithmetic\".",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.formal-verification.statement_level",
-   "value": 8,
-   "unit": "needs",
-   "definition": "Needs of \"Formal verification and computer arithmetic\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
@@ -618,23 +604,23 @@
   },
   {
    "id": "field.algorithms.statement_level",
-   "value": 7,
+   "value": 6,
    "unit": "needs",
    "definition": "Needs of \"Algorithms and data structures\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
-   "id": "field.quantum-error-correction.needs",
-   "value": 29,
+   "id": "field.formal-verification.needs",
+   "value": 30,
    "unit": "needs",
-   "definition": "Needs in the field profile \"Quantum error correction\".",
+   "definition": "Needs in the field profile \"Formal verification and computer arithmetic\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
-   "id": "field.quantum-error-correction.statement_level",
-   "value": 5,
+   "id": "field.formal-verification.statement_level",
+   "value": 6,
    "unit": "needs",
-   "definition": "Needs of \"Quantum error correction\" answered by a full statement or a special case (both judging models agree).",
+   "definition": "Needs of \"Formal verification and computer arithmetic\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
@@ -649,20 +635,6 @@
    "value": 4,
    "unit": "needs",
    "definition": "Needs of \"Zero-knowledge proofs and blockchain protocols\" answered by a full statement or a special case (both judging models agree).",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.high-energy-theory.needs",
-   "value": 29,
-   "unit": "needs",
-   "definition": "Needs in the field profile \"High-energy theory\".",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.high-energy-theory.statement_level",
-   "value": 3,
-   "unit": "needs",
-   "definition": "Needs of \"High-energy theory\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
@@ -722,20 +694,6 @@
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
-   "id": "field.numerical-analysis.needs",
-   "value": 30,
-   "unit": "needs",
-   "definition": "Needs in the field profile \"Numerical analysis and scientific computing\".",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.numerical-analysis.statement_level",
-   "value": 4,
-   "unit": "needs",
-   "definition": "Needs of \"Numerical analysis and scientific computing\" answered by a full statement or a special case (both judging models agree).",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
    "id": "field.crystallography.needs",
    "value": 29,
    "unit": "needs",
@@ -750,17 +708,31 @@
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
-   "id": "field.economics.needs",
-   "value": 30,
+   "id": "field.high-energy-theory.needs",
+   "value": 29,
    "unit": "needs",
-   "definition": "Needs in the field profile \"Economics and game theory\".",
+   "definition": "Needs in the field profile \"High-energy theory\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
-   "id": "field.economics.statement_level",
+   "id": "field.high-energy-theory.statement_level",
    "value": 3,
    "unit": "needs",
-   "definition": "Needs of \"Economics and game theory\" answered by a full statement or a special case (both judging models agree).",
+   "definition": "Needs of \"High-energy theory\" answered by a full statement or a special case (both judging models agree).",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
+   "id": "field.numerical-analysis.needs",
+   "value": 30,
+   "unit": "needs",
+   "definition": "Needs in the field profile \"Numerical analysis and scientific computing\".",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
+   "id": "field.numerical-analysis.statement_level",
+   "value": 3,
+   "unit": "needs",
+   "definition": "Needs of \"Numerical analysis and scientific computing\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
@@ -775,20 +747,6 @@
    "value": 2,
    "unit": "needs",
    "definition": "Needs of \"Optimization\" answered by a full statement or a special case (both judging models agree).",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.quasi-monte-carlo.needs",
-   "value": 29,
-   "unit": "needs",
-   "definition": "Needs in the field profile \"Quasi-Monte Carlo methods and pseudorandom numbers\".",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.quasi-monte-carlo.statement_level",
-   "value": 2,
-   "unit": "needs",
-   "definition": "Needs of \"Quasi-Monte Carlo methods and pseudorandom numbers\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
@@ -820,6 +778,20 @@
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
+   "id": "field.economics.needs",
+   "value": 30,
+   "unit": "needs",
+   "definition": "Needs in the field profile \"Economics and game theory\".",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
+   "id": "field.economics.statement_level",
+   "value": 1,
+   "unit": "needs",
+   "definition": "Needs of \"Economics and game theory\" answered by a full statement or a special case (both judging models agree).",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
    "id": "field.high-dimensional-statistics.needs",
    "value": 30,
    "unit": "needs",
@@ -831,20 +803,6 @@
    "value": 1,
    "unit": "needs",
    "definition": "Needs of \"High-dimensional statistics and random matrices\" answered by a full statement or a special case (both judging models agree).",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.machine-learning.needs",
-   "value": 30,
-   "unit": "needs",
-   "definition": "Needs in the field profile \"Machine learning theory\".",
-   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
-  },
-  {
-   "id": "field.machine-learning.statement_level",
-   "value": 1,
-   "unit": "needs",
-   "definition": "Needs of \"Machine learning theory\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
@@ -876,6 +834,20 @@
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
+   "id": "field.quasi-monte-carlo.needs",
+   "value": 29,
+   "unit": "needs",
+   "definition": "Needs in the field profile \"Quasi-Monte Carlo methods and pseudorandom numbers\".",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
+   "id": "field.quasi-monte-carlo.statement_level",
+   "value": 1,
+   "unit": "needs",
+   "definition": "Needs of \"Quasi-Monte Carlo methods and pseudorandom numbers\" answered by a full statement or a special case (both judging models agree).",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
    "id": "field.wireless.needs",
    "value": 30,
    "unit": "needs",
@@ -904,6 +876,20 @@
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
+   "id": "field.machine-learning.needs",
+   "value": 30,
+   "unit": "needs",
+   "definition": "Needs in the field profile \"Machine learning theory\".",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
+   "id": "field.machine-learning.statement_level",
+   "value": 0,
+   "unit": "needs",
+   "definition": "Needs of \"Machine learning theory\" answered by a full statement or a special case (both judging models agree).",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
    "id": "field.networks.needs",
    "value": 30,
    "unit": "needs",
@@ -915,6 +901,20 @@
    "value": 0,
    "unit": "needs",
    "definition": "Needs of \"Network science and spectral graph theory\" answered by a full statement or a special case (both judging models agree).",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
+   "id": "field.quantum-error-correction.needs",
+   "value": 29,
+   "unit": "needs",
+   "definition": "Needs in the field profile \"Quantum error correction\".",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
+  },
+  {
+   "id": "field.quantum-error-correction.statement_level",
+   "value": 0,
+   "unit": "needs",
+   "definition": "Needs of \"Quantum error correction\" answered by a full statement or a special case (both judging models agree).",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/README.md"
   },
   {
@@ -1061,10 +1061,10 @@
   },
   {
    "id": "field_needs.best_answer_direct_share",
-   "value": 2.8,
+   "value": 2.5,
    "unit": "percent",
    "definition": "Needs whose best answer is a theorem that both judging models accept as the full statement of the fact. Cards that take a hypothesis of the proof from a section do not count, and answers read against the Lean statement (reviewed_answers.csv) replace those of the models.",
-   "numerator": 26,
+   "numerator": 23,
    "denominator": 930,
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/field_needs.csv",
    "script": "scripts/make_open_tables.py"
@@ -1081,10 +1081,10 @@
   },
   {
    "id": "field_needs.best_answer_special_case_share",
-   "value": 11.6,
+   "value": 9.7,
    "unit": "percent",
    "definition": "Needs whose best answer is a theorem that both judging models accept as a special case of the fact, and none as the full statement. Cards that take a hypothesis of the proof from a section do not count, and answers read against the Lean statement (reviewed_answers.csv) replace those of the models.",
-   "numerator": 108,
+   "numerator": 90,
    "denominator": 930,
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/field_needs.csv",
    "script": "scripts/make_open_tables.py"
@@ -1101,10 +1101,10 @@
   },
   {
    "id": "field_needs.best_answer_tool_share",
-   "value": 44.2,
+   "value": 46.3,
    "unit": "percent",
    "definition": "Needs whose best answer is a lemma used to prove or apply the fact, and no statement of it. Cards that take a hypothesis of the proof from a section do not count, and answers read against the Lean statement (reviewed_answers.csv) replace those of the models.",
-   "numerator": 411,
+   "numerator": 431,
    "denominator": 930,
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/field_needs.csv",
    "script": "scripts/make_open_tables.py"
@@ -1121,10 +1121,10 @@
   },
   {
    "id": "field_needs.best_answer_none_share",
-   "value": 41.4,
+   "value": 41.5,
    "unit": "percent",
    "definition": "Needs whose best answer is no match that both judging models accept. Cards that take a hypothesis of the proof from a section do not count, and answers read against the Lean statement (reviewed_answers.csv) replace those of the models.",
-   "numerator": 385,
+   "numerator": 386,
    "denominator": 930,
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/field_needs.csv",
    "script": "scripts/make_open_tables.py"
@@ -1263,7 +1263,7 @@
   },
   {
    "id": "search.target_first_share",
-   "value": 75,
+   "value": 78,
    "unit": "percent",
    "definition": "Plain-language queries for which the default search recipe ranks the target first.",
    "source": "results/runs/search_eval.json",
@@ -1279,7 +1279,7 @@
   },
   {
    "id": "search.query_as_written_first_share",
-   "value": 28,
+   "value": 29,
    "unit": "percent",
    "definition": "The same with the query used as written: target first.",
    "source": "results/runs/search_eval.json",
@@ -1287,7 +1287,7 @@
   },
   {
    "id": "search.query_as_written_top_ten_share",
-   "value": 74,
+   "value": 71,
    "unit": "percent",
    "definition": "The same with the query used as written: target within the first ten.",
    "source": "results/runs/search_eval.json",
@@ -1311,11 +1311,11 @@
   },
   {
    "id": "descriptions.cost_usd",
-   "value": 7.36,
+   "value": 120.2,
    "unit": "US dollars",
-   "definition": "Cost of writing the descriptions of the 81,300 cards with a small hosted model.",
+   "definition": "Cost of writing the descriptions of the cards, at list price.",
    "source": "results/runs/sample_measurements.json",
-   "script": "scripts/describe.py"
+   "script": "scripts/describe_with_conditions.py"
   },
   {
    "id": "overlap.library_search_sample_share",
@@ -1413,6 +1413,22 @@
    "unit": "pairs",
    "definition": "Pairs of a need and a theorem that a stronger model judged again against the Lean statement: pairs that only one of the two small models had accepted, and pairs whose need was restated.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/referee_answers.jsonl",
+   "script": "scripts/referee.py"
+  },
+  {
+   "id": "referee_counted.pairs",
+   "value": 318,
+   "unit": "pairs",
+   "definition": "Pairs of a need and a theorem that counted as a full statement or a special case and that stronger models of different vendors judged against the Lean statement with the conditions its file declares before it.",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/referee_counted_answers.jsonl",
+   "script": "scripts/referee.py"
+  },
+  {
+   "id": "referee_counted.judged_by_a_third_model",
+   "value": 31,
+   "unit": "pairs",
+   "definition": "Of these, pairs on which the first two models differed, so that a third model judged them.",
+   "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/referee_counted_answers.jsonl",
    "script": "scripts/referee.py"
   },
   {
@@ -1761,7 +1777,7 @@
   },
   {
    "id": "library_gaps.cards_matched_to_first_release",
-   "value": 69524,
+   "value": 69495,
    "unit": "cards",
    "definition": "Of the rest, cards matched by name to a theorem of the first release, whose use counts the list needs.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/library_gaps.csv",
@@ -1769,7 +1785,7 @@
   },
   {
    "id": "library_gaps.cards_not_matched",
-   "value": 3815,
+   "value": 3844,
    "unit": "cards",
    "definition": "Cards of the rest that could not be matched by name to a theorem of the first release, and so have no use count.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/tags/library_gaps.csv",
@@ -1809,7 +1825,7 @@
   },
   {
    "id": "field.algorithms.special_case",
-   "value": 6,
+   "value": 5,
    "unit": "needs",
    "definition": "Needs of the field algorithms whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/algorithms.needs.json",
@@ -1817,7 +1833,7 @@
   },
   {
    "id": "field.algorithms.lemma_only",
-   "value": 12,
+   "value": 13,
    "unit": "needs",
    "definition": "Needs of the field algorithms whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/algorithms.needs.json",
@@ -1905,7 +1921,7 @@
   },
   {
    "id": "field.computer-algebra.special_case",
-   "value": 16,
+   "value": 12,
    "unit": "needs",
    "definition": "Needs of the field computer-algebra whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/computer-algebra.needs.json",
@@ -1913,7 +1929,7 @@
   },
   {
    "id": "field.computer-algebra.lemma_only",
-   "value": 7,
+   "value": 11,
    "unit": "needs",
    "definition": "Needs of the field computer-algebra whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/computer-algebra.needs.json",
@@ -1961,7 +1977,7 @@
   },
   {
    "id": "field.cryptography.full_statement",
-   "value": 7,
+   "value": 6,
    "unit": "needs",
    "definition": "Needs of the field cryptography whose best answer is \"full statement\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/cryptography.needs.json",
@@ -1969,7 +1985,7 @@
   },
   {
    "id": "field.cryptography.special_case",
-   "value": 29,
+   "value": 30,
    "unit": "needs",
    "definition": "Needs of the field cryptography whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/cryptography.needs.json",
@@ -2033,7 +2049,7 @@
   },
   {
    "id": "field.economics.special_case",
-   "value": 3,
+   "value": 1,
    "unit": "needs",
    "definition": "Needs of the field economics whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/economics.needs.json",
@@ -2041,7 +2057,7 @@
   },
   {
    "id": "field.economics.lemma_only",
-   "value": 14,
+   "value": 15,
    "unit": "needs",
    "definition": "Needs of the field economics whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/economics.needs.json",
@@ -2049,7 +2065,7 @@
   },
   {
    "id": "field.economics.nothing",
-   "value": 13,
+   "value": 14,
    "unit": "needs",
    "definition": "Needs of the field economics whose best answer is \"no match found\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/economics.needs.json",
@@ -2065,7 +2081,7 @@
   },
   {
    "id": "field.formal-verification.special_case",
-   "value": 7,
+   "value": 5,
    "unit": "needs",
    "definition": "Needs of the field formal-verification whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/formal-verification.needs.json",
@@ -2073,7 +2089,7 @@
   },
   {
    "id": "field.formal-verification.lemma_only",
-   "value": 5,
+   "value": 7,
    "unit": "needs",
    "definition": "Needs of the field formal-verification whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/formal-verification.needs.json",
@@ -2153,7 +2169,7 @@
   },
   {
    "id": "field.high-energy-theory.full_statement",
-   "value": 1,
+   "value": 0,
    "unit": "needs",
    "definition": "Needs of the field high-energy-theory whose best answer is \"full statement\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/high-energy-theory.needs.json",
@@ -2161,7 +2177,7 @@
   },
   {
    "id": "field.high-energy-theory.special_case",
-   "value": 2,
+   "value": 3,
    "unit": "needs",
    "definition": "Needs of the field high-energy-theory whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/high-energy-theory.needs.json",
@@ -2289,7 +2305,7 @@
   },
   {
    "id": "field.machine-learning.special_case",
-   "value": 1,
+   "value": 0,
    "unit": "needs",
    "definition": "Needs of the field machine-learning whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/machine-learning.needs.json",
@@ -2297,7 +2313,7 @@
   },
   {
    "id": "field.machine-learning.lemma_only",
-   "value": 13,
+   "value": 14,
    "unit": "needs",
    "definition": "Needs of the field machine-learning whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/machine-learning.needs.json",
@@ -2353,7 +2369,7 @@
   },
   {
    "id": "field.numerical-analysis.special_case",
-   "value": 4,
+   "value": 3,
    "unit": "needs",
    "definition": "Needs of the field numerical-analysis whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/numerical-analysis.needs.json",
@@ -2361,7 +2377,7 @@
   },
   {
    "id": "field.numerical-analysis.lemma_only",
-   "value": 17,
+   "value": 18,
    "unit": "needs",
    "definition": "Needs of the field numerical-analysis whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/numerical-analysis.needs.json",
@@ -2449,7 +2465,7 @@
   },
   {
    "id": "field.quantum-chemistry.special_case",
-   "value": 6,
+   "value": 3,
    "unit": "needs",
    "definition": "Needs of the field quantum-chemistry whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/quantum-chemistry.needs.json",
@@ -2457,7 +2473,7 @@
   },
   {
    "id": "field.quantum-chemistry.lemma_only",
-   "value": 12,
+   "value": 15,
    "unit": "needs",
    "definition": "Needs of the field quantum-chemistry whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/quantum-chemistry.needs.json",
@@ -2505,7 +2521,7 @@
   },
   {
    "id": "field.quantum-error-correction.full_statement",
-   "value": 1,
+   "value": 0,
    "unit": "needs",
    "definition": "Needs of the field quantum-error-correction whose best answer is \"full statement\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/quantum-error-correction.needs.json",
@@ -2513,7 +2529,7 @@
   },
   {
    "id": "field.quantum-error-correction.special_case",
-   "value": 4,
+   "value": 0,
    "unit": "needs",
    "definition": "Needs of the field quantum-error-correction whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/quantum-error-correction.needs.json",
@@ -2521,7 +2537,7 @@
   },
   {
    "id": "field.quantum-error-correction.lemma_only",
-   "value": 10,
+   "value": 15,
    "unit": "needs",
    "definition": "Needs of the field quantum-error-correction whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/quantum-error-correction.needs.json",
@@ -2577,7 +2593,7 @@
   },
   {
    "id": "field.quasi-monte-carlo.special_case",
-   "value": 2,
+   "value": 1,
    "unit": "needs",
    "definition": "Needs of the field quasi-monte-carlo whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/quasi-monte-carlo.needs.json",
@@ -2585,7 +2601,7 @@
   },
   {
    "id": "field.quasi-monte-carlo.lemma_only",
-   "value": 14,
+   "value": 15,
    "unit": "needs",
    "definition": "Needs of the field quasi-monte-carlo whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/quasi-monte-carlo.needs.json",
@@ -2609,7 +2625,7 @@
   },
   {
    "id": "field.signal-processing.special_case",
-   "value": 4,
+   "value": 3,
    "unit": "needs",
    "definition": "Needs of the field signal-processing whose best answer is \"special case\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/signal-processing.needs.json",
@@ -2617,7 +2633,7 @@
   },
   {
    "id": "field.signal-processing.lemma_only",
-   "value": 15,
+   "value": 16,
    "unit": "needs",
    "definition": "Needs of the field signal-processing whose best answer is \"lemma only\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/signal-processing.needs.json",
@@ -2761,7 +2777,7 @@
   },
   {
    "id": "fields_with_a_full_statement",
-   "value": 14,
+   "value": 12,
    "unit": "fields",
    "definition": "Fields with at least one need whose best answer is a full statement.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/algorithms.needs.json",
@@ -2769,7 +2785,7 @@
   },
   {
    "id": "fields_without_full_or_special",
-   "value": 4,
+   "value": 6,
    "unit": "fields",
    "definition": "Fields with no need answered by a full statement or a special case.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/algorithms.needs.json",
@@ -2777,7 +2793,7 @@
   },
   {
    "id": "field_needs.one_model_enough.full_statement",
-   "value": 26,
+   "value": 23,
    "unit": "needs",
    "definition": "Needs whose best answer is \"full statement\" when acceptance by one of the two small models suffices and the pairs judged again are left out.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/algorithms.needs.json",
@@ -2785,7 +2801,7 @@
   },
   {
    "id": "field_needs.one_model_enough.special_case",
-   "value": 229,
+   "value": 222,
    "unit": "needs",
    "definition": "Needs whose best answer is \"special case\" when acceptance by one of the two small models suffices and the pairs judged again are left out.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/algorithms.needs.json",
@@ -2793,7 +2809,7 @@
   },
   {
    "id": "field_needs.one_model_enough.lemma_only",
-   "value": 525,
+   "value": 535,
    "unit": "needs",
    "definition": "Needs whose best answer is \"lemma only\" when acceptance by one of the two small models suffices and the pairs judged again are left out.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs/algorithms.needs.json",
@@ -2833,7 +2849,7 @@
   },
   {
    "id": "full_statement_needs.lookup.pointer",
-   "value": 3,
+   "value": 5,
    "unit": "needs",
    "definition": "Needs with a full statement whose best deeper lookup result is \"pointer\".",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs",
@@ -2849,7 +2865,7 @@
   },
   {
    "id": "full_statement_needs.lookup.nothing",
-   "value": 16,
+   "value": 11,
    "unit": "needs",
    "definition": "Needs with a full statement for which neither run of the deeper lookup found anything.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/packs",
@@ -3480,7 +3496,7 @@
   },
   {
    "id": "corrections.records",
-   "value": 27,
+   "value": 33,
    "unit": "records",
    "definition": "Records in the file of corrections.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/corrections.csv"
@@ -3671,7 +3687,7 @@
   },
   {
    "id": "agent_test.claude-haiku-5.5.repo.lookup.correct",
-   "value": 8,
+   "value": 9,
    "unit": "questions",
    "definition": "Questions of kind lookup that claude-haiku-5.5 answered correctly, given repo, out of 20.",
    "source": "results/agent_test/summary.json",
@@ -3687,7 +3703,7 @@
   },
   {
    "id": "agent_test.claude-haiku-5.5.repo.lookup.wrong",
-   "value": 5,
+   "value": 4,
    "unit": "questions",
    "definition": "Questions of kind lookup that claude-haiku-5.5 answered wrongly, given repo, out of 20.",
    "source": "results/agent_test/summary.json",
@@ -3839,7 +3855,7 @@
   },
   {
    "id": "agent_test.gpt-6-luna.repo.lookup.correct",
-   "value": 4,
+   "value": 6,
    "unit": "questions",
    "definition": "Questions of kind lookup that gpt-6-luna answered correctly, given repo, out of 20.",
    "source": "results/agent_test/summary.json",
@@ -3855,7 +3871,7 @@
   },
   {
    "id": "agent_test.gpt-6-luna.repo.lookup.wrong",
-   "value": 9,
+   "value": 7,
    "unit": "questions",
    "definition": "Questions of kind lookup that gpt-6-luna answered wrongly, given repo, out of 20.",
    "source": "results/agent_test/summary.json",
@@ -3959,7 +3975,7 @@
   },
   {
    "id": "agent_test.claude-haiku-5.5.repo.lookup_answerable_from_source.correct",
-   "value": 8,
+   "value": 9,
    "unit": "questions",
    "definition": "Questions of kind lookup_answerable_from_source that claude-haiku-5.5 answered correctly, given repo, out of 20.",
    "source": "results/agent_test/summary.json",
@@ -3975,7 +3991,7 @@
   },
   {
    "id": "agent_test.claude-haiku-5.5.repo.lookup_answerable_from_source.wrong",
-   "value": 5,
+   "value": 4,
    "unit": "questions",
    "definition": "Questions of kind lookup_answerable_from_source that claude-haiku-5.5 answered wrongly, given repo, out of 20.",
    "source": "results/agent_test/summary.json",
@@ -4055,7 +4071,7 @@
   },
   {
    "id": "agent_test.gpt-6-luna.repo.lookup_answerable_from_source.correct",
-   "value": 4,
+   "value": 6,
    "unit": "questions",
    "definition": "Questions of kind lookup_answerable_from_source that gpt-6-luna answered correctly, given repo, out of 20.",
    "source": "results/agent_test/summary.json",
@@ -4071,7 +4087,7 @@
   },
   {
    "id": "agent_test.gpt-6-luna.repo.lookup_answerable_from_source.wrong",
-   "value": 9,
+   "value": 7,
    "unit": "questions",
    "definition": "Questions of kind lookup_answerable_from_source that gpt-6-luna answered wrongly, given repo, out of 20.",
    "source": "results/agent_test/summary.json",
@@ -4100,6 +4116,230 @@
    "definition": "Questions of kind lookup_answerable_from_source that gpt-6-luna answered wrongly, given tools, out of 20.",
    "source": "results/agent_test/summary.json",
    "script": "scripts/agent_reading_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.catalogue.correct",
+   "value": 77,
+   "unit": "questions",
+   "definition": "Of 100 theorems drawn at random and described in a sentence, those for which claude-haiku-5.5, given the catalogue with its query tools, names a theorem that states the fact.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.catalogue.correct_interval_low",
+   "value": 67.8,
+   "unit": "percent",
+   "definition": "Lower end of the 95% interval of that share.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.catalogue.correct_interval_high",
+   "value": 84.2,
+   "unit": "percent",
+   "definition": "Upper end of that interval.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.catalogue.not_found",
+   "value": 13,
+   "unit": "questions",
+   "definition": "Questions for which claude-haiku-5.5, given the catalogue with its query tools, answers that it found none.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.catalogue.wrong",
+   "value": 10,
+   "unit": "questions",
+   "definition": "Questions for which claude-haiku-5.5, given the catalogue with its query tools, names another theorem or gives no answer within its turns.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.catalogue.tool_calls_per_question",
+   "value": 2.3,
+   "unit": "calls",
+   "definition": "Searches and reads per question of claude-haiku-5.5, given the catalogue with its query tools.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.catalogue.cost_per_question_usd",
+   "value": 0.00245,
+   "unit": "US dollars",
+   "definition": "Cost per question of claude-haiku-5.5, given the catalogue with its query tools.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.source.correct",
+   "value": 78,
+   "unit": "questions",
+   "definition": "Of 100 theorems drawn at random and described in a sentence, those for which claude-haiku-5.5, given the Lean source with a search tool, names a theorem that states the fact.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.source.correct_interval_low",
+   "value": 68.9,
+   "unit": "percent",
+   "definition": "Lower end of the 95% interval of that share.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.source.correct_interval_high",
+   "value": 85.0,
+   "unit": "percent",
+   "definition": "Upper end of that interval.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.source.not_found",
+   "value": 15,
+   "unit": "questions",
+   "definition": "Questions for which claude-haiku-5.5, given the Lean source with a search tool, answers that it found none.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.source.wrong",
+   "value": 7,
+   "unit": "questions",
+   "definition": "Questions for which claude-haiku-5.5, given the Lean source with a search tool, names another theorem or gives no answer within its turns.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.source.tool_calls_per_question",
+   "value": 7.42,
+   "unit": "calls",
+   "definition": "Searches and reads per question of claude-haiku-5.5, given the Lean source with a search tool.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.claude-haiku-5.5.source.cost_per_question_usd",
+   "value": 0.00348,
+   "unit": "US dollars",
+   "definition": "Cost per question of claude-haiku-5.5, given the Lean source with a search tool.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.catalogue.correct",
+   "value": 81,
+   "unit": "questions",
+   "definition": "Of 100 theorems drawn at random and described in a sentence, those for which gpt-6-luna, given the catalogue with its query tools, names a theorem that states the fact.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.catalogue.correct_interval_low",
+   "value": 72.2,
+   "unit": "percent",
+   "definition": "Lower end of the 95% interval of that share.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.catalogue.correct_interval_high",
+   "value": 87.5,
+   "unit": "percent",
+   "definition": "Upper end of that interval.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.catalogue.not_found",
+   "value": 12,
+   "unit": "questions",
+   "definition": "Questions for which gpt-6-luna, given the catalogue with its query tools, answers that it found none.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.catalogue.wrong",
+   "value": 7,
+   "unit": "questions",
+   "definition": "Questions for which gpt-6-luna, given the catalogue with its query tools, names another theorem or gives no answer within its turns.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.catalogue.tool_calls_per_question",
+   "value": 1.69,
+   "unit": "calls",
+   "definition": "Searches and reads per question of gpt-6-luna, given the catalogue with its query tools.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.catalogue.cost_per_question_usd",
+   "value": 0.00067,
+   "unit": "US dollars",
+   "definition": "Cost per question of gpt-6-luna, given the catalogue with its query tools.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.source.correct",
+   "value": 32,
+   "unit": "questions",
+   "definition": "Of 100 theorems drawn at random and described in a sentence, those for which gpt-6-luna, given the Lean source with a search tool, names a theorem that states the fact.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.source.correct_interval_low",
+   "value": 23.7,
+   "unit": "percent",
+   "definition": "Lower end of the 95% interval of that share.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.source.correct_interval_high",
+   "value": 41.7,
+   "unit": "percent",
+   "definition": "Upper end of that interval.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.source.not_found",
+   "value": 45,
+   "unit": "questions",
+   "definition": "Questions for which gpt-6-luna, given the Lean source with a search tool, answers that it found none.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.source.wrong",
+   "value": 23,
+   "unit": "questions",
+   "definition": "Questions for which gpt-6-luna, given the Lean source with a search tool, names another theorem or gives no answer within its turns.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.source.tool_calls_per_question",
+   "value": 8.49,
+   "unit": "calls",
+   "definition": "Searches and reads per question of gpt-6-luna, given the Lean source with a search tool.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
+  },
+  {
+   "id": "agent_lookup.gpt-6-luna.source.cost_per_question_usd",
+   "value": 0.00122,
+   "unit": "US dollars",
+   "definition": "Cost per question of gpt-6-luna, given the Lean source with a search tool.",
+   "source": "results/agent_lookup_test/summary.json",
+   "script": "scripts/agent_lookup_test.py"
   },
   {
    "id": "reprove.base_only.theorems",
@@ -4380,9 +4620,9 @@
   },
   {
    "id": "people_200.lookup_usd",
-   "value": 0.32,
+   "value": 0.48,
    "unit": "US dollars",
-   "definition": "200 people each spending 0.0016 US dollars.",
+   "definition": "200 people each spending 0.0024 US dollars.",
    "source": "results/runs/reprove_measured.json",
    "script": "scripts/record_facts.py"
   },
@@ -4483,14 +4723,14 @@
   },
   {
    "id": "cost.describe_theorems",
-   "value": 7.4,
+   "value": 120.2,
    "unit": "US dollars",
-   "definition": "Cost of the step \"Describe: standalone theorems\".",
+   "definition": "Cost of the step \"Describe: standalone theorems, with the conditions written earlier in the file (GPT-6.2 Sol)\".",
    "source": "results/runs/costs.json"
   },
   {
    "id": "cost.describe_theorems.per_unit",
-   "value": 0.09,
+   "value": 1.48,
    "unit": "US dollars",
    "definition": "Cost per 1,000 theorems of that step.",
    "source": "results/runs/costs.json"
@@ -4511,14 +4751,14 @@
   },
   {
    "id": "cost.describe_check",
-   "value": 6.5,
+   "value": 21.4,
    "unit": "US dollars",
-   "definition": "Cost of the step \"Describe: check of the descriptions\".",
+   "definition": "Cost of the step \"Describe: check of the descriptions (Claude Haiku 5.5 for the cards, GPT-6 Luna for the concepts)\".",
    "source": "results/runs/costs.json"
   },
   {
    "id": "cost.describe_check.price_per_unit_cards",
-   "value": 0.05,
+   "value": 0.23,
    "unit": "US dollars",
    "definition": "Cost per 1,000 descriptions of that step, cards.",
    "source": "results/runs/costs.json"
@@ -4587,6 +4827,20 @@
    "source": "results/runs/costs.json"
   },
   {
+   "id": "cost.tag_referee_counted",
+   "value": 3.7,
+   "unit": "US dollars",
+   "definition": "Cost of the step \"Tag: judging every full statement and special case (Claude Opus 5.5 and GPT-6.2 Sol, and Gemini 4 Carbon where they differ)\".",
+   "source": "results/runs/costs.json"
+  },
+  {
+   "id": "cost.tag_referee_counted.per_unit",
+   "value": 0.012,
+   "unit": "US dollars",
+   "definition": "Cost per one pair of that step.",
+   "source": "results/runs/costs.json"
+  },
+  {
    "id": "cost.tag_route",
    "value": 2.1,
    "unit": "US dollars",
@@ -4616,7 +4870,7 @@
   },
   {
    "id": "cost.total",
-   "value": 68.3,
+   "value": 199.7,
    "unit": "US dollars",
    "definition": "Cost of building the whole catalogue: the sum of the steps.",
    "source": "results/runs/costs.json",
@@ -4624,15 +4878,15 @@
   },
   {
    "id": "cost.stronger_models",
-   "value": 21.9,
+   "value": 25.6,
    "unit": "US dollars",
-   "definition": "Cost of the steps with the stronger models: checking the sentences, judging pairs in doubt again and the route of the proof.",
+   "definition": "Cost of the steps with the stronger models: checking the sentences, judging pairs again and the route of the proof.",
    "source": "results/runs/costs.json",
    "script": "scripts/record_facts.py"
   },
   {
    "id": "people_200.each_builds_the_catalogue_usd",
-   "value": 13600,
+   "value": 40000,
    "unit": "US dollars",
    "definition": "200 people who each build the catalogue.",
    "source": "results/runs/costs.json",
@@ -4864,7 +5118,7 @@
   },
   {
    "id": "energy.gleaner_descriptions_kwh",
-   "value": 8.9,
+   "value": 6.6,
    "unit": "kilowatt-hours",
    "definition": "Electricity of writing the descriptions of Gleaner, counting text generation alone.",
    "source": "results/runs/energy_estimate.json",
@@ -4872,7 +5126,7 @@
   },
   {
    "id": "energy.gleaner_descriptions_kwh_per_query",
-   "value": 25.2,
+   "value": 25.1,
    "unit": "kilowatt-hours",
    "definition": "The same at 0.31 watt-hours per query.",
    "source": "results/runs/energy_estimate.json",
@@ -4880,7 +5134,7 @@
   },
   {
    "id": "energy.gleaner_output_tokens_per_query",
-   "value": 106,
+   "value": 79,
    "unit": "tokens",
    "definition": "Output tokens per description of Gleaner.",
    "source": "results/runs/energy_estimate.json",
@@ -4888,7 +5142,7 @@
   },
   {
    "id": "energy.gleaner_description_output_tokens_million",
-   "value": 8.6,
+   "value": 6.4,
    "unit": "million tokens",
    "definition": "Output tokens of the descriptions of Gleaner.",
    "source": "results/runs/energy_estimate.json"
@@ -4987,6 +5241,60 @@
    "script": "scripts/record_facts.py"
   },
   {
+   "id": "descriptions.sample_faithful_share",
+   "value": 99.4,
+   "unit": "percent",
+   "definition": "Descriptions of a random sample of the cards that are faithful to the statement. Judged by anthropic/claude-opus-5.5 against the statement with its conditions.",
+   "numerator": 497,
+   "denominator": 500,
+   "source": "results/runs/description_sample_check.json",
+   "script": "scripts/describe_with_conditions.py"
+  },
+  {
+   "id": "descriptions.cards_with_conditions_written_earlier",
+   "value": 28288,
+   "unit": "cards",
+   "definition": "Cards whose theorem uses variables or assumptions that its file declares before it.",
+   "source": "results/runs/description_sample_check.json",
+   "script": "scripts/describe_with_conditions.py"
+  },
+  {
+   "id": "descriptions.with_conditions.faithful_before_share",
+   "value": 61.7,
+   "unit": "percent",
+   "definition": "Random sample of cards whose theorem uses conditions written earlier: descriptions of version 1.0.0, written without the conditions, that are faithful. Judged by anthropic/claude-opus-5.5 against the statement with its conditions.",
+   "numerator": 185,
+   "denominator": 300,
+   "source": "results/runs/description_sample_check.json"
+  },
+  {
+   "id": "descriptions.with_conditions.faithful_after_share",
+   "value": 99.3,
+   "unit": "percent",
+   "definition": "The same cards: descriptions written with the conditions by a stronger model that are faithful. Judged by anthropic/claude-opus-5.5 against the statement with its conditions.",
+   "numerator": 298,
+   "denominator": 300,
+   "source": "results/runs/description_sample_check.json"
+  },
+  {
+   "id": "descriptions.other.faithful_before_share",
+   "value": 91.0,
+   "unit": "percent",
+   "definition": "Random sample of the other cards: descriptions of version 1.0.0, written without the conditions, that are faithful. Judged by anthropic/claude-opus-5.5 against the statement with its conditions.",
+   "numerator": 273,
+   "denominator": 300,
+   "source": "results/runs/description_sample_check.json"
+  },
+  {
+   "id": "descriptions.other.faithful_after_share",
+   "value": 99.7,
+   "unit": "percent",
+   "definition": "The same cards: descriptions written with the conditions by a stronger model that are faithful. Judged by anthropic/claude-opus-5.5 against the statement with its conditions.",
+   "numerator": 299,
+   "denominator": 300,
+   "source": "results/runs/description_sample_check.json"
+  },
+  {
    "id": "source_check.matched_statements",
    "value": 15279,
    "unit": "statements",
@@ -5005,15 +5313,15 @@
   },
   {
    "id": "bridge.needs",
-   "value": 26,
+   "value": 23,
    "unit": "needs",
-   "definition": "Needs whose best answer is a full statement, for which a Lean bridge was attempted.",
+   "definition": "Needs whose best answer is a full statement; for each a Lean bridge was attempted.",
    "source": "results/runs/bridge_full_statements.json",
    "script": "scripts/bridge_full_statements.py"
   },
   {
    "id": "bridge.bridge_compiles",
-   "value": 19,
+   "value": 17,
    "unit": "needs",
    "definition": "Of these, needs for which a bridge compiles: a Lean statement of the need, proved from the theorem of the card (given as a hypothesis) and the base library.",
    "source": "results/runs/bridge_full_statements.json",
@@ -5021,7 +5329,7 @@
   },
   {
    "id": "bridge.bridge_compiles_using_card",
-   "value": 13,
+   "value": 12,
    "unit": "needs",
    "definition": "Of these, needs whose bridge uses the theorem of the proof.",
    "source": "results/runs/bridge_full_statements.json",
@@ -5029,7 +5337,7 @@
   },
   {
    "id": "bridge.bridge_compiles_without_card",
-   "value": 6,
+   "value": 5,
    "unit": "needs",
    "definition": "Of these, needs whose bridge does not use the theorem of the proof: the base library alone proves the Lean statement.",
    "source": "results/runs/bridge_full_statements.json",
@@ -5037,7 +5345,7 @@
   },
   {
    "id": "bridge.no_bridge",
-   "value": 7,
+   "value": 6,
    "unit": "needs",
    "definition": "Needs for which no bridge compiled within three attempts per card and two cards per need.",
    "source": "results/runs/bridge_full_statements.json",
@@ -5045,7 +5353,7 @@
   },
   {
    "id": "bridge.faithful_and_compiles",
-   "value": 18,
+   "value": 17,
    "unit": "needs",
    "definition": "Needs whose bridge compiles and whose Lean statement a second model judged faithful to the sentence of the need.",
    "source": "results/runs/bridge_full_statements.json",
@@ -5061,7 +5369,7 @@
   },
   {
    "id": "bridge.judged_weaker",
-   "value": 1,
+   "value": 0,
    "unit": "needs",
    "definition": "Needs whose bridge compiles and whose Lean statement the second model judged weaker than the sentence.",
    "source": "results/runs/bridge_full_statements.json",
@@ -5399,7 +5707,7 @@
   },
   {
    "id": "facts.count",
-   "value": 687,
+   "value": 725,
    "unit": "facts",
    "definition": "Facts in this file, this one included.",
    "source": "results/facts.json",

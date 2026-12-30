@@ -35,13 +35,13 @@
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
    "no match found": 17,
-   "lemma only": 5,
-   "special case": 7,
+   "lemma only": 7,
+   "special case": 5,
    "full statement": 1
   },
   "one_model_is_enough": {
-   "lemma only": 14,
-   "special case": 9,
+   "lemma only": 15,
+   "special case": 8,
    "full statement": 1,
    "no match found": 6
   }
@@ -178,8 +178,8 @@
    "need": "B3",
    "area": "Modular Arithmetic",
    "text": "Euler's theorem: If n is a positive integer and a is an integer coprime to n, then a^phi(n) = 1 (mod n), where phi(n) is Euler's totient function.",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": {
     "flagged_by": "none",
     "verdicts": {
@@ -376,7 +376,7 @@
    "need": "D3",
    "area": "Decision Procedures for Arithmetic",
    "text": "For a matrix A in R^(m x n) and a vector b in R^m, the system A*x <= b has a solution x in R^n if and only if for every vector y in R^m with y >= 0 and y^T * A = 0, we have y^T * b >= 0.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "none",

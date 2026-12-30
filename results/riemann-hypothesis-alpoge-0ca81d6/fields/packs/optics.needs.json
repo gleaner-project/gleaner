@@ -246,7 +246,7 @@
      "gpt-6.2-sol": "incorrect"
     },
     "problem": "The statement is the Helmholtz–Kirchhoff integral theorem, but it never gives the integral, so it cannot be checked. It also omits the regularity hypothesis (u ∈ C² in D, with u and its first derivatives continuous up to the boundary) and does not specify the Green's function or the wavenumber.",
-    "precise_statement": "Let D be a bounded domain with smooth boundary S and outward unit normal n, and let u ∈ C²(D) ∩ C¹(D̄) satisfy ∇²u + k²u = 0 in D. Then for every P ∈ D, u(P) = (1/4π) ∬_S [u ∂/∂n(e^{iks}/s) − (e^{iks}/s) ∂u/∂n] dS, where s is the distance from P to the integration point (equivalently, with G = e^{iks}/(4πs), u(P) = ∬_S [u ∂G/∂n − G ∂u/∂n] dS)."
+    "precise_statement": "Let D be a bounded domain with smooth boundary S and outward unit normal n, and let u ∈ C²(D) ∩ C¹(D̄) satisfy ∇²u + k²u = 0 in D. Then for every P ∈ D, u(P) = (1/4π) ∬_S [(e^{iks}/s) ∂u/∂n − u ∂/∂n(e^{iks}/s)] dS, where s is the distance from P to the integration point (equivalently, with G = e^{iks}/(4πs), u(P) = ∬_S [G ∂u/∂n − u ∂G/∂n] dS)."
    },
    "assumes_riemann_hypothesis": false,
    "theorems": 4

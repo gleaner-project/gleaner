@@ -1,5 +1,5 @@
 {
- "about": "Cost of each step of Gleaner on the case study, in US dollars, as in the cost table of the paper. Model calls are counted at the cost that each answer reported (OpenRouter); computation on Modal at running time times list price. These costs are those reported at the time of the calls and have not been reconciled with the bills. The cost of the second deeper lookup is estimated from its tokens (library_lookup_runs.json). The time of people is not included. Test runs, failed calls, evaluations and repeated runs are not part of the cost of building the catalogue. Components: full_run_cost.json for compilation, the concept descriptions and the description checks; the cost fields of the answer files under riemann-hypothesis-alpoge-0ca81d6/tags and riemann-hypothesis-first-release/published for the steps with models.",
+ "about": "Cost of each step of Gleaner on the case study, in US dollars, as in the cost table of the paper. Model calls are counted at the cost that each answer reported (OpenRouter), or at the list price of their tokens where an answer reported none (GPT-6.2 Sol); computation on Modal at running time times list price. These costs are those reported at the time of the calls and have not been reconciled with the bills. The cost of the second deeper lookup is estimated from its tokens (library_lookup_runs.json). The time of people is not included. Test runs, failed calls, evaluations and repeated runs are not part of the cost of building the catalogue. Components: full_run_cost.json for compilation, the concept descriptions and the description checks; the cost fields of the answer files under riemann-hypothesis-alpoge-0ca81d6/tags and riemann-hypothesis-first-release/published for the steps with models.",
  "rows": [
   {
    "id": "list",
@@ -44,11 +44,11 @@
   },
   {
    "id": "describe_theorems",
-   "step": "Describe: standalone theorems",
+   "step": "Describe: standalone theorems, with the conditions written earlier in the file (GPT-6.2 Sol)",
    "unit": "1,000 theorems",
-   "price_per_unit": 0.09,
-   "amount": 81300,
-   "subtotal": 7.4
+   "price_per_unit": 1.48,
+   "amount": 81025,
+   "subtotal": 120.2
   },
   {
    "id": "describe_concepts",
@@ -60,12 +60,12 @@
   },
   {
    "id": "describe_check",
-   "step": "Describe: check of the descriptions",
+   "step": "Describe: check of the descriptions (Claude Haiku 5.5 for the cards, GPT-6 Luna for the concepts)",
    "unit": "1,000 descriptions",
-   "price_per_unit_cards": 0.05,
+   "price_per_unit_cards": 0.23,
    "price_per_unit_concepts": 0.13,
    "amount": "81,025 cards and 20,000 concepts",
-   "subtotal": 6.5
+   "subtotal": 21.4
   },
   {
    "id": "tag_needs",
@@ -100,6 +100,14 @@
    "subtotal": 2.3
   },
   {
+   "id": "tag_referee_counted",
+   "step": "Tag: judging every full statement and special case (Claude Opus 5.5 and GPT-6.2 Sol, and Gemini 4 Carbon where they differ)",
+   "unit": "one pair",
+   "price_per_unit": 0.012,
+   "amount": 318,
+   "subtotal": 3.7
+  },
+  {
    "id": "tag_route",
    "step": "Tag: starting from the route of the proof",
    "unit": "one item, two models",
@@ -118,6 +126,7 @@
  ],
  "evaluations_not_counted": {
   "agent_test": 0.516,
-  "re_proving_200_theorems": 10.13
+  "re_proving_200_theorems": 10.13,
+  "agent_lookup_test": 2.06
  }
 }

@@ -1,20 +1,20 @@
 # What the proof holds for quantum error correction
 
-**In short:** Of the 29 facts on this list, the proof holds a full statement for 1 and a special case for 4. For 10 it holds only general lemmas, and for 14 no match was found. On its route, the proof relies on 1 published results that the field uses itself and 1 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
+**In short:** The proof holds no theorem that states a fact of this list in full or as a special case, when both judging models have to agree. For 15 of the 29 facts it holds general lemmas that a proof of the fact could use, and for 14 no match was found. Candidates that only one of the two models accepted are left off this page, because a single model is wrong too often; they are in the pack, marked. On its route, the proof relies on 1 published results that the field uses itself and 1 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
-| a full statement | 1 | 1 |
-| a special case | 4 | 7 |
-| only a lemma that a proof of it could use | 10 | 17 |
+| a full statement | 0 | 0 |
+| a special case | 0 | 6 |
+| only a lemma that a proof of it could use | 15 | 19 |
 | no match found | 14 | 4 |
 
 Quote the first column. The second shows how much more the screening touched.
 
 | Area | Facts | Full statement | Special case | Lemma only | No match found |
 |---|---|---|---|---|---|
-| Stabiliser formalism | 7 | 1 | 0 | 1 | 5 |
-| Symplectic geometry | 6 | 0 | 4 | 1 | 1 |
+| Stabiliser formalism | 7 | 0 | 0 | 2 | 5 |
+| Symplectic geometry | 6 | 0 | 0 | 5 | 1 |
 | Css codes | 6 | 0 | 0 | 4 | 2 |
 | Quantum code bounds | 5 | 0 | 0 | 2 | 3 |
 | Linear programming bound | 1 | 0 | 0 | 0 | 1 |
@@ -65,14 +65,7 @@ One of the two models named 22 more; they are in `packs/quantum-error-correction
 
 ## Facts with a full statement or a special case
 
-| Need | Theorem | Relation | Judged by | Base library | Proof needs only the base library |
-|---|---|---|---|---|---|
-| A3 | [`heisenberg_weightSpace_finrank`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/UniformizationProofs/LineBundleSectionsTorusTorsionWeightSpacesStatement.lean#L119) | full statement | a stronger model, against the Lean statement | not found in the base library by the checks | no |
-| B1 | [`exists_compatible_symplectic`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L330) | special case | read against the Lean statement | not found in the base library by the checks | no |
-| B2 | [`mem_of_orth`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LagrangianInvariantFormsProportionalFinitePlace.lean#L43) | special case | both models | not found in the base library by the checks | no |
-| B3 | [`exists_lagrangian_containing_isotropic_rat`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsRationalSymplecticBasisAdaptedCoisotropicStatement.lean#L231) | special case | both models | not found in the base library by the checks | yes |
-| B3 | [`lagrangian_completion_sup_smul_eq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsLagrangianLiftLieSquareZeroHarrisTaylor.lean#L1131) | special case | both models | not found in the base library by the checks | no |
-| B5 | [`ker_and_surj`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L272) | special case | read against the Lean statement | not found in the base library by the checks | yes |
+None.
 
 ## Every fact on the list
 
@@ -90,10 +83,9 @@ Answer: only a lemma that a proof of it could use.
 
 **A3:** Stabiliser codespace dimension: Every abelian subgroup S of the n-qubit Pauli group that does not contain -I has order 2^(n-k) for some integer k with 0 <= k <= n, and its joint +1 eigenspace has dimension 2^k.
 
-Answer: a full statement.
+Answer: only a lemma that a proof of it could use.
 
-- [`heisenberg_weightSpace_finrank`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/UniformizationProofs/LineBundleSectionsTorusTorsionWeightSpacesStatement.lean#L119) (a full statement; a stronger model, against the Lean statement; not found in the base library by the checks): Let F be an algebraically closed field and A a finite abelian group whose order is nonzero in F, and let E be a finite-dimensional F-vector space with dim E squared equal to |A|. Suppose Φ assigns to each element of A an invertible linear map on E, with Φ(ab) proportional to Φ(a)Φ(b), a commutation relation given by a pairing e(a,b) in F^× with Φ(a)Φ(b) = e(a,b)Φ(b)Φ(a), and with e nondegenerate. Given a subgroup T of A and a projective representation lam of T on E agreeing with Φ up to scalars, and given the weight spaces Wt(χ) of lam for the characters χ of T, then the weight spaces span E, and each weight space has dimension dim E
-- Lemmas that a proof could use (1): [`iSup_jointEigenspace_eq_top`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/MultiplicitySpaceSpanFullSphericalHeckeEigenpart.lean#L60). Descriptions are in the pack.
+- Lemmas that a proof could use (2): [`heisenberg_weightSpace_finrank`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/UniformizationProofs/LineBundleSectionsTorusTorsionWeightSpacesStatement.lean#L119), [`iSup_jointEigenspace_eq_top`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/MultiplicitySpaceSpanFullSphericalHeckeEigenpart.lean#L60). Descriptions are in the pack.
 
 **A4:** A stabiliser code corrects a set of Pauli errors {E_a} iff for all a,b, E_a^* E_b is in S or outside N(S) (outside means not in N(S)). This is standard; the more precise form: E_a^*E_b not in N(S)\S.
 
@@ -119,25 +111,21 @@ Note on the sentence above: two stronger models that checked it find it imprecis
 
 **B1:** The n-qubit Pauli group modulo its center {±1, ±i} is isomorphic to F_2^(2n), and two Paulis commute iff their symplectic inner product is 0.
 
-Answer: a special case.
+Answer: only a lemma that a proof of it could use.
 
-- [`exists_compatible_symplectic`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L330) (a special case; read against the Lean statement; not found in the base library by the checks): Let F be a field, and let (ζₙ) be a compatible family of roots of unity in F, with ζₙ a primitive n-th root of unity for each n ≥ 1 and ζₙₘᵐ = ζₙ. Given a family of abelian groups G(n) with nondegenerate, bi-multiplicative pairings e_n and compatible projections, each G(n) ≅ (ℤ/n)^{2g} and the pairings are compatible with the projections, then there exist homomorphisms ev_n from (ℤ^g × ℤ^g) onto G(n) whose kernels are exactly the multiples of n, that commute with the projections, and that carry the standard symplectic form to the pairing ζₙ raised to the power of the symplectic pairing.
 - Lemmas that a proof could use (3): [`exists_level`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L200), [`exists_pairs`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L127), [`nonempty_equiv_of_basis`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DegenerationProofs/AbelianPartValuesTorsionPairingSeparationIntegra.lean#L35). Descriptions are in the pack.
 
 **B2:** Symplectic representation of stabiliser codes: An [[n, k, d]] stabiliser code corresponds to an (n-k)-dimensional totally isotropic subspace C of F_2^(2n) with respect to the symplectic inner product, where the normalizer corresponds to the symplectic dual C^perp and d is the minimum symplectic weight of a vector in C^perp minus C.
 
-Answer: a special case.
+Answer: only a lemma that a proof of it could use.
 
-- [`mem_of_orth`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LagrangianInvariantFormsProportionalFinitePlace.lean#L43) (a special case; judged by both models; not found in the base library by the checks): Let k be a field and κ a finite index set. Let Λ be a subspace of pairs of vectors (x, y) in k^κ × k^κ that is isotropic with respect to the form (x, y)·(x', y') ↦ x·y' − x'·y, and whose dimension equals the cardinality of κ. Then any pair w that is orthogonal to Λ under this form belongs to Λ.
-- Lemmas that a proof could use (3): [`finrank_add_finrank_orthogonal`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/SiegelThetaTransformation/MaximalIsotropicDoubledGraphOrIsotropic.lean#L34), [`finrank_le_of_isotropic`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeisenbergInvariantFormVanishesLagrangianTest.lean#L24), [`mem_of_annihilates`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPolarizationCrystalFormPerfectSelfAnnihila.lean#L91). Descriptions are in the pack.
+- Lemmas that a proof could use (4): [`finrank_add_finrank_orthogonal`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/SiegelThetaTransformation/MaximalIsotropicDoubledGraphOrIsotropic.lean#L34), [`finrank_le_of_isotropic`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeisenbergInvariantFormVanishesLagrangianTest.lean#L24), [`mem_of_annihilates`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsPolarizationCrystalFormPerfectSelfAnnihila.lean#L91), [`mem_of_orth`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LagrangianInvariantFormsProportionalFinitePlace.lean#L43). Descriptions are in the pack.
 
 **B3:** Symplectic basis extension: Any totally isotropic subspace of a finite-dimensional symplectic vector space over a finite field can be extended to a maximal totally isotropic (Lagrangian) subspace of half the ambient dimension.
 
-Answer: a special case.
+Answer: only a lemma that a proof of it could use.
 
-- [`exists_lagrangian_containing_isotropic_rat`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsRationalSymplecticBasisAdaptedCoisotropicStatement.lean#L231) (a special case; judged by both models; not found in the base library by the checks): Let g and r be natural numbers with r = 2g, and let M be an r-by-r rational matrix that is skew-symmetric and nonsingular. For any subspace I of the rational vector space of dimension r that is isotropic for the form given by M, there exists a subspace L containing I that is also isotropic and has dimension g.
-- [`lagrangian_completion_sup_smul_eq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsLagrangianLiftLieSquareZeroHarrisTaylor.lean#L1131) (a special case; judged by both models; not found in the base library by the checks): Let C be a commutative ring, I an ideal of C, H a finitely generated projective C-module, O a ring acting on H through a ring homomorphism into the endomorphisms of H, and bar an involution on O. Let phi be an alternating bilinear form on H that is compatible with the O-action via bar, let e be an idempotent endomorphism of H commuting with the O-action and satisfying a skew-adjointness relation with respect to phi, and let phi be bijective. Given a submodule F containing I times H and satisfying suitable closure conditions relative to I and e, and given submodules G and M of H with trivial intersection, sum equal to the image of e, and an O-stable G, with G plus (I times H intersected with the image of e) equal to F intersected with the image of e, then there exists a submodule E
-- Lemmas that a proof could use (1): [`enlarge_step`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Formalism/PeriodIntegrals/OrbitalBoundsConclusion/WittExtensionTheorem.lean#L239). Descriptions are in the pack.
+- Lemmas that a proof could use (2): [`enlarge_step`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Formalism/PeriodIntegrals/OrbitalBoundsConclusion/WittExtensionTheorem.lean#L239), [`exists_lagrangian_containing_isotropic_rat`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsRationalSymplecticBasisAdaptedCoisotropicStatement.lean#L231). Descriptions are in the pack.
 
 **B4:** Symplectic group action: The Clifford group on n qubits modulo the Pauli group and global phases is isomorphic to the symplectic group Sp(2n, F_2), which acts transitively on the nonzero vectors of F_2^(2n).
 
@@ -147,10 +135,9 @@ Answer: only a lemma that a proof of it could use.
 
 **B5:** For odd prime p, the n-qudit Weyl-Heisenberg group modulo its center is isomorphic to F_p^(2n) with commutation given by the symplectic form (up to phases ω^form).
 
-Answer: a special case.
+Answer: only a lemma that a proof of it could use.
 
-- [`ker_and_surj`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L272) (a special case; read against the Lean statement; not found in the base library by the checks): Let F be a field, ζ a primitive n-th root of unity in F with n > 0, and G an additive abelian group equipped with a pairing e: G × G → F^× that is multiplicative in the first argument and satisfies e(ev a, ev b) = ζ^(a₁·b₂ − a₂·b₁) for a homomorphism ev from pairs of integer g-vectors to G. The statement asserts that two pairs a, b have the same image under ev exactly when a − b is an integer multiple n·e' of some integer-vector pair, and that ev is surjective onto G.
-- Lemmas that a proof could use (2): [`exists_compatible_symplectic`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L330), [`exists_level`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L200). Descriptions are in the pack.
+- Lemmas that a proof could use (3): [`exists_compatible_symplectic`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L330), [`exists_level`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L200), [`ker_and_surj`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TensorDegDataUnitaryTypeStatement.lean#L272). Descriptions are in the pack.
 
 **B6:** B(z) = (K/2^n)(1+3z)^n A((1-z)/(1+3z)) where K=2^k, with A the weight enumerator of the stabiliser and B of the normalizer; equivalently the normalizer enumerator is (2^n/... ) rescaled by |S|=2^(n-k).
 

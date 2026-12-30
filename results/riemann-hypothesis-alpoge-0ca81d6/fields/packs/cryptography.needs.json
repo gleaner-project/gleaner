@@ -881,14 +881,14 @@
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
    "lemma only": 27,
-   "special case": 29,
+   "special case": 30,
    "no match found": 6,
-   "full statement": 7
+   "full statement": 6
   },
   "one_model_is_enough": {
    "lemma only": 26,
-   "special case": 35,
-   "full statement": 7,
+   "special case": 36,
+   "full statement": 6,
    "no match found": 1
   }
  },
@@ -1330,8 +1330,8 @@
    "need": "I7",
    "area": "ideal lattices",
    "text": "For an element of a number field, the absolute value of its norm is bounded by a power of the Euclidean norm of its canonical embedding (arithmetic mean and geometric mean inequality).",
-   "answer": "full statement",
-   "answer_if_one_model_is_enough": "full statement",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "both models",
     "verdicts": {

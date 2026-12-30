@@ -1231,14 +1231,14 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "special case": 16,
-   "lemma only": 7,
+   "lemma only": 11,
+   "special case": 12,
    "full statement": 4,
    "no match found": 3
   },
   "one_model_is_enough": {
-   "special case": 19,
-   "lemma only": 4,
+   "special case": 17,
+   "lemma only": 6,
    "full statement": 4,
    "no match found": 3
   }
@@ -1249,7 +1249,7 @@
    "need": "A1",
    "area": "Polynomial factorisation",
    "text": "If R is a unique factorisation domain, then the polynomial ring R[x] is also a unique factorisation domain, and a primitive polynomial in R[x] is irreducible over R if and only if it is irreducible over the field of fractions of R.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "none",
@@ -1357,8 +1357,8 @@
    "need": "B1",
    "area": "Groebner bases",
    "text": "Every ideal in a polynomial ring K[x_1, ..., x_n] over a field K is finitely generated.",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": {
     "flagged_by": "none",
     "verdicts": {
@@ -1465,7 +1465,7 @@
    "need": "C1",
    "area": "Primality and factorisation",
    "text": "Every integer greater than 1 can be written uniquely as a product of prime numbers, up to the order of the factors.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "none",
@@ -1573,8 +1573,8 @@
    "need": "C7",
    "area": "Primality and factorisation",
    "text": "The number pi(x) of primes less than or equal to x is asymptotic to x / ln(x) as x approaches infinity.",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": {
     "flagged_by": "none",
     "verdicts": {

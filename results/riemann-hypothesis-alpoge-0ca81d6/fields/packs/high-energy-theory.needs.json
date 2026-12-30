@@ -516,15 +516,13 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "full statement": 1,
+   "special case": 3,
    "lemma only": 15,
-   "no match found": 11,
-   "special case": 2
+   "no match found": 11
   },
   "one_model_is_enough": {
-   "full statement": 1,
+   "special case": 7,
    "lemma only": 21,
-   "special case": 6,
    "no match found": 1
   }
  },
@@ -534,8 +532,8 @@
    "need": "A1",
    "area": "Modular forms",
    "text": "Kronecker's first limit formula: for E(z,s)=sum' y^s/|mz+n|^{2s}, E(z,s)=pi/(s-1)+2pi(gamma-log2-log(sqrt(y)|eta(z)|^2))+O(s-1).",
-   "answer": "full statement",
-   "answer_if_one_model_is_enough": "full statement",
+   "answer": "special case",
+   "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "one model",
     "verdicts": {

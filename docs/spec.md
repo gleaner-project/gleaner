@@ -8,7 +8,7 @@ A catalogue is made in five steps. Each step answers a question of a reader and 
 |---|---|---|---|
 | 1. List | What is in the artifact, and what must come along with an item? | the version record, one row per declaration with its statement set and proof set, groups, concepts, the main line and the named statements | `gleaner_core.py`, `carry_cost_from_graph.py`, `enumerate_declarations.py`, `published_statements.py` |
 | 2. Check | Can the item be used alone, and is it in the base library? | whether a statement compiles against the base library alone, whether its proof does too, the axioms, hypotheses written elsewhere, the overlap with the base library and the deeper lookup | `compile_check_statements.py`, `run_on_modal.py`, `proof_check.py`, `audit_section_hypotheses.py`, `overlap_check.py`, `lookup_library.py`, `lookup_compile.py`, `gleaner_take.py` |
-| 3. Describe | What does the item say? | a description in plain language and its check by a second model | `describe.py`, `describe_statements.py`, `describe_main_line.py` |
+| 3. Describe | What does the item say? | a description in plain language and its check by a second model | `describe_with_conditions.py`, `describe.py`, `describe_statements.py`, `describe_main_line.py` |
 | 4. Tag | Does my field use it? | object tags and library area; the answers for the needs of each applied field; the links from the route of the proof to fields | `make_cards.py`, `field_profile.py`, `check_needs.py`, `field_bridge.py`, `referee.py`, `route_fields.py` |
 | 5. Index | How do I find it? | the card file, search by words and by meaning, the page and the pack of each field, the entry files for AI agents and the facts file, the coverage report | `make_cards.py`, `search_cards.py`, `search_index_on_modal.py`, `make_field_pages.py`, `make_field_packs.py`, `make_agent_files.py`, `gleaner_query.py`, `gleaner_mcp.py` |
 
@@ -168,23 +168,29 @@ Every unit that has a card gets a description: one request per unit. The request
 
 | Unit | User message | System text |
 |---|---|---|
-| Standalone theorem | The statement | Text 1 |
+| Standalone theorem | The conditions that the file declares before the theorem and that its statement uses (`variable` lines and included hypotheses), then the statement | Text 1 |
 | Any other declaration: a definition, or a theorem that is not standalone | The declaration, followed by `CONTEXT`: the text of every member of its statement set, members with the smaller statement set first, each cut at 1,500 characters. A structure is given with its fields. When the statement set is not listed (more than 30 members), there is no `CONTEXT` | Text 2 |
 | Group | `ANCHORS`: the description of each anchor. Then the number of members, the names of up to 20 members, and the statements of up to 8 of them, each cut at 500 characters | Text 3 |
+
+**Conditions written earlier:** Lean lets a file declare variables and assumptions once, and every later theorem that mentions them takes them along. The lines of the theorem do not show them, so a model that sees only those lines leaves out conditions such as "p is prime". On the case study 28,288 of the 81,025 standalone theorems use such conditions. `describe_with_conditions.py` collects them by a scan of the source text, puts them before the statement, and writes, checks and stores the descriptions of the cards.
 
 Descriptions are written in dependency order, so that the description of an anchor exists before a group needs it. A user message is cut at 14,000 characters.
 
 Text 1:
 
 ```
-The user message is the statement of a Lean 4 theorem that uses only the Mathlib library. Write
-a plain-language description of what the theorem states, as a mathematician would state it in a
-paper: one or two English sentences giving the hypotheses and the conclusion. Use ordinary
-mathematical words and, where natural, simple inline formulas; do not use Lean identifiers, do
-not mention Lean, the theorem's name, type classes or coercions. If the meaning of an object is
-not clear, describe it by its type. Do not add facts that the statement does not contain. Keep
-it to at most two sentences and about 60 words, in plain text without dollar signs. Answer with
-the description only.
+The user message is the statement of a Lean 4 theorem that uses only the Mathlib library. Lines
+before the statement declare variables and assumptions that the file introduces earlier; they are
+part of the theorem. Write a plain-language description of what the theorem states, as a
+mathematician would state it in a paper: one or two English sentences giving the hypotheses and
+the conclusion. Include every assumption on the objects that changes the mathematics (for example
+that p is prime, that a space is finite-dimensional or complete, that a norm is ultrametric, that
+a ring is a domain); leave out assumptions that only make sense in Lean, such as decidable
+equality. Say what kind of object each letter is. Use ordinary mathematical words and, where
+natural, simple inline formulas; do not use Lean identifiers, do not mention Lean, the theorem's
+name, type classes or coercions. If the meaning of an object is not clear, describe it by its
+type. Do not add facts that the statement does not contain. Keep it to at most two sentences and
+about 70 words, in plain text without dollar signs. Answer with the description only.
 ```
 
 Text 2:
@@ -221,7 +227,7 @@ words, in plain text without dollar signs. Answer with the description only.
 
 **Check:** A description may carry a check. A second model, from another model family, receives the unit with the full text of its anchors (for a group: the text of the anchors and the member statements) and the description, and answers with the fields below. The answer is stored as `gloss_check` together with the name of the checking model. A description that fails the check stays in the catalogue; the check is a field.
 
-For a declaration:
+For a standalone theorem the check also receives the conditions; its request is given word for word in `scripts/describe_with_conditions.py`. For any other declaration:
 
 ```
 You check a plain-language description of a declaration from a Lean 4 library built on Mathlib.
@@ -348,7 +354,7 @@ A need is written as one sentence so that a catalogue can be searched for it, an
 - Two models from different families judge every candidate against the need as written in the profile: `direct`, `special_case`, `tool`, `background` or `unrelated`.
 - Every pair of need and candidate in which at least one model answers `direct`, `special_case` or `tool` is recorded as a use tag (`tags/use_tags.csv`, the field `use` of the card) with the field, the need, the answer of each model and a reason, and a level: 1 when both models give one of these answers, 2 when one does.
 - A theorem counts for a need when both models accept it, and then with the weaker of the two answers; or when a stronger model judged the pair again against the Lean statement (below); or when a person of the field reviewed it. An answer in `reviewed_answers.csv` replaces the judgement of the models for that pair, and the answer it replaces is kept.
-- The answer for a need is the best answer over the theorems that count: `full statement` (from `direct`), `special case`, `lemma only` (from `tool`), or `no match found`. A theorem that the models judged a full statement is read against its Lean statement before the answer is published.
+- The answer for a need is the best answer over the theorems that count: `full statement` (from `direct`), `special case`, `lemma only` (from `tool`), or `no match found`. Every full statement and special case is judged by stronger models against its Lean statement before the answer is published.
 
 Reported for a profile: the number of needs; the number of needs by their answer; and, as a second reading, the same counts when the acceptance of one model is enough.
 
@@ -380,6 +386,8 @@ unrelated: otherwise.
 ### Judging pairs in doubt again
 
 Two kinds of pair are judged again by a stronger model that sees the Lean statement (`referee.py`): a theorem that only one of the two small models connected to the need as a full statement or a special case; and a theorem counted as a full statement or a special case of a need whose sentence the check found imprecise or incorrect, which is compared with the precise statement. The answers are written into `reviewed_answers.csv`, the judgements they replace into `tags/referee_replaced.csv`, and every answer with its reason into `tags/referee_answers.jsonl`. The request is given word for word in `scripts/referee.py`.
+
+Every pair that then counts as a full statement or a special case is judged by two stronger models of different vendors, which see the Lean statement and the conditions that its file declares before it (`referee.py ask-counted`). Where they differ on whether the pair counts, or on whether it is a full statement, a model of a third vendor judges it, and the middle one of the three answers counts; where they agree, the weaker answer counts. A pair for which Lean compiled a proof of the need from the theorem, with a formal statement judged faithful, is a full statement. Every answer with its reason is in `tags/referee_counted_answers.jsonl`.
 
 ### Starting from the route of the proof
 
@@ -447,23 +455,27 @@ One record per step, or per part of a step when the parts use different tools. T
 
 ## Models
 
-The scripts call language models through OpenRouter, a service with an OpenAI-compatible interface, with the key in the environment variable `OPENROUTER_API_KEY`; the identifiers below are those of OpenRouter, and the reasoning settings are set in the scripts. On the case study all calls were made between 20 November and 11 December 2026.
+The scripts call language models through OpenRouter, a service with an OpenAI-compatible interface, with the key in the environment variable `OPENROUTER_API_KEY`; the identifiers below are those of OpenRouter, and the reasoning settings are set in the scripts. On the case study the calls were made between 20 November and 11 December 2026, and those of version 1.1.0 (the descriptions of the cards and the judgement of the pairs that count) on 29 December 2026.
 
 | Step | Model | Script |
 |---|---|---|
-| Describe: writing the descriptions | `anthropic/claude-haiku-5.5` | `describe.py`, `describe_statements.py`, `describe_main_line.py` |
-| Describe: checking the descriptions | `openai/gpt-6-luna` | `describe.py` |
+| Describe: writing the descriptions of the standalone theorems | `openai/gpt-6.2-sol` | `describe_with_conditions.py` |
+| Describe: checking them | `anthropic/claude-haiku-5.5`; `anthropic/claude-opus-5.5` on random samples | `describe_with_conditions.py` |
+| Describe: writing the descriptions of the concepts, the main line and the named statements | `anthropic/claude-haiku-5.5` | `describe.py`, `describe_statements.py`, `describe_main_line.py` |
+| Describe: checking the descriptions of the concepts | `openai/gpt-6-luna` | `describe.py` |
 | Tag: drafting the needs of a field | `google/gemini-4-hydrogen`; the draft of cryptography was written by Claude Fable 5.2 outside the script | `field_profile.py` |
 | Tag: reviewing the draft | `anthropic/claude-sonnet-5.5` | `field_profile.py` |
 | Tag: restating a need and judging candidates | `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna` | `field_bridge.py` |
 | Tag: checking the sentence of a need | `anthropic/claude-opus-5.5`, `openai/gpt-6.2-sol` | `check_needs.py` |
 | Tag: judging a pair in doubt again | `anthropic/claude-opus-5.5` | `referee.py` |
+| Tag: judging every full statement and special case | `anthropic/claude-opus-5.5` and `openai/gpt-6.2-sol`; `google/gemini-4-carbon` where they differ | `referee.py` |
 | Tag: route of the proof, published results | `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna` | `route_fields.py` |
 | Tag: route of the proof, main line and definitions | `anthropic/claude-opus-5.5`, `openai/gpt-6.2-sol` | `route_fields.py` |
 | Check: deeper lookup in the base library | `anthropic/claude-sonnet-5.5`, then `openai/gpt-6.2-sol` | `lookup_library.py` |
 | Index: search by meaning, run on Modal | `Qwen/Qwen3-Embedding-8B`, `Qwen/Qwen3-Reranker-8B` | `search_index_on_modal.py` |
 | Evaluation: proving theorems again | `anthropic/claude-haiku-5.5` in attempts 1 and 2, `anthropic/claude-sonnet-5.5` in attempts 3 and 4 | record of the run: `results/runs/reprove_measured.json` |
-| Evaluation: AI agents | `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna` | `agent_reading_test.py` |
+| Evaluation: AI agents | `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna` | `agent_lookup_test.py`, `agent_reading_test.py` |
+| Evaluation: judging the theorems that agents name | `anthropic/claude-opus-5.5` and `openai/gpt-6.2-sol` | `agent_lookup_test.py` |
 | Evaluation: bridge check of the full statements | `openai/gpt-6.2-sol` writes, `anthropic/claude-opus-5.5` judges | `bridge_full_statements.py` |
 
 ## Evaluation
@@ -482,7 +494,9 @@ The scripts call language models through OpenRouter, a service with an OpenAI-co
 
 ### AI agents
 
-An agent test has questions with known answers: questions about numbers of the paper or the catalogue, and lookup questions that ask for a specific theorem (`agent_reading_test.py`, `results/agent_test/questions.json`). Each model answers each question under several conditions: with the paper alone; with the entry file of the catalogue and the query tool; and, as a baseline, with the source of the artifact and tools that search it with regular expressions and read lines, without the catalogue. Reported: correct and wrong answers per model and condition, on the questions that each condition can answer, and the cost per question. Every run is recorded in `results/agent_test/runs.jsonl`.
+The lookup test (`agent_lookup_test.py`, `results/agent_lookup_test/`) asks an agent for a theorem that states a given fact. The facts are theorems drawn at random from the cards, each described in one or two sentences by a model that saw the statement with its name hidden; none of them is a need of a field, so no page of the catalogue answers a question directly. Each model answers each question under two conditions, with at most 20 turns: with the entry file of the catalogue and the query tool, and with the source of the artifact and tools that search it with regular expressions and read lines. An answer is right when it names the theorem that was drawn, or another theorem that two stronger models of different vendors judge to state the fact; these judges read the statement with its conditions and do not see the condition of the test. Reported per model and condition: right answers with a 95% interval, answers "not found", wrong answers, tool calls and cost per question.
+
+The reading test (`agent_reading_test.py`, `results/agent_test/`) has questions about numbers of the paper or the catalogue and a few lookup questions, and adds the condition with the paper alone.
 
 ### Proving a theorem again
 

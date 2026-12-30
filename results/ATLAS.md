@@ -56,38 +56,38 @@ Cards by top-level area of the base library; a card counts once in each area its
 
 ## Applied fields
 
-30 field profiles with 930 needs (mathematical facts a field relies on). Best answer per need, both judging models agreeing, after the audit of section hypotheses and the reviewed answers: full statement 26, special case 108, a lemma used to prove or apply the fact 411, no match found 385. `riemann-hypothesis-alpoge-0ca81d6/tags/field_needs.csv` has one row per need.
+30 field profiles with 930 needs (mathematical facts a field relies on). Best answer per need, both judging models agreeing, after the audit of section hypotheses and the reviewed answers: full statement 23, special case 90, a lemma used to prove or apply the fact 431, no match found 386. `riemann-hypothesis-alpoge-0ca81d6/tags/field_needs.csv` has one row per need.
 
 | Field | Needs | Full statement | Special case | Lemma | No match found |
 |---|---|---|---|---|---|
-| Cryptography, including post-quantum cryptography | 69 | 7 | 29 | 27 | 6 |
-| Computer algebra and computational number theory | 30 | 4 | 16 | 7 | 3 |
+| Cryptography, including post-quantum cryptography | 69 | 6 | 30 | 27 | 6 |
+| Computer algebra and computational number theory | 30 | 4 | 12 | 11 | 3 |
 | Quantum mechanics and mathematical physics | 30 | 2 | 7 | 11 | 10 |
-| Quantum chemistry and molecular symmetry | 30 | 2 | 6 | 12 | 10 |
-| Signal processing and time-frequency analysis | 30 | 2 | 4 | 15 | 9 |
-| Formal verification and computer arithmetic | 30 | 1 | 7 | 5 | 17 |
-| Algorithms and data structures | 30 | 1 | 6 | 12 | 11 |
-| Quantum error correction | 29 | 1 | 4 | 10 | 14 |
+| Quantum chemistry and molecular symmetry | 30 | 2 | 3 | 15 | 10 |
+| Signal processing and time-frequency analysis | 30 | 2 | 3 | 16 | 9 |
+| Algorithms and data structures | 30 | 1 | 5 | 13 | 11 |
+| Formal verification and computer arithmetic | 30 | 1 | 5 | 7 | 17 |
 | Zero-knowledge proofs and blockchain protocols | 28 | 1 | 3 | 15 | 9 |
-| High-energy theory | 29 | 1 | 2 | 15 | 11 |
 | Operations research and integer programming | 30 | 1 | 2 | 12 | 15 |
 | Image processing and tomography | 30 | 1 | 1 | 14 | 14 |
 | Coding theory | 29 | 1 | 0 | 14 | 14 |
 | Information theory | 30 | 1 | 0 | 11 | 18 |
-| Numerical analysis and scientific computing | 30 | 0 | 4 | 17 | 9 |
 | Crystallography and solid-state physics | 29 | 0 | 3 | 20 | 6 |
-| Economics and game theory | 30 | 0 | 3 | 14 | 13 |
+| High-energy theory | 29 | 0 | 3 | 15 | 11 |
+| Numerical analysis and scientific computing | 30 | 0 | 3 | 18 | 9 |
 | Optimization | 30 | 0 | 2 | 18 | 10 |
-| Quasi-Monte Carlo methods and pseudorandom numbers | 29 | 0 | 2 | 14 | 13 |
 | Computational complexity and pseudorandomness | 30 | 0 | 1 | 7 | 22 |
 | Control theory and dynamical systems | 30 | 0 | 1 | 17 | 12 |
+| Economics and game theory | 30 | 0 | 1 | 15 | 14 |
 | High-dimensional statistics and random matrices | 30 | 0 | 1 | 7 | 22 |
-| Machine learning theory | 30 | 0 | 1 | 13 | 16 |
 | Optics and wave physics | 30 | 0 | 1 | 20 | 9 |
 | Quantum computing and quantum algorithms | 29 | 0 | 1 | 11 | 17 |
+| Quasi-Monte Carlo methods and pseudorandom numbers | 29 | 0 | 1 | 15 | 13 |
 | Wireless communication | 30 | 0 | 1 | 16 | 13 |
 | Computational geometry, computer graphics and robotics | 29 | 0 | 0 | 13 | 16 |
+| Machine learning theory | 30 | 0 | 0 | 14 | 16 |
 | Network science and spectral graph theory | 30 | 0 | 0 | 13 | 17 |
+| Quantum error correction | 29 | 0 | 0 | 15 | 14 |
 | Statistical mechanics | 30 | 0 | 0 | 11 | 19 |
 | Statistics | 30 | 0 | 0 | 20 | 10 |
 

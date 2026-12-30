@@ -74,9 +74,9 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "special case": 4,
+   "special case": 3,
    "no match found": 9,
-   "lemma only": 15,
+   "lemma only": 16,
    "full statement": 2
   },
   "one_model_is_enough": {
@@ -314,7 +314,7 @@
    "need": "D4",
    "area": "Filtering and spectral estimation",
    "text": "The minimum mean-square linear estimator is the orthogonal projection onto span{Y_k}, characterized by the orthogonality condition; it is unique as a random variable, though the coefficients are unique only if the Y_k are linearly independent.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": null,
    "assumes_riemann_hypothesis": false,

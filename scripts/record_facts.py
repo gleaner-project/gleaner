@@ -324,6 +324,23 @@ def add_all(root, cards, facts, add, share, quoted):
             add(fid + '.wrong', r['wrong'], 'questions', f'Questions of kind {r["questions"]} that {m} answered wrongly, given '
                 f'{r["condition"]}, out of {r["runs"]}.', p, 'scripts/agent_reading_test.py')
 
+    p = 'results/agent_lookup_test/summary.json'
+    if has(p):
+        me = 'scripts/agent_lookup_test.py'
+        what = {'catalogue': 'the catalogue with its query tools', 'source': 'the Lean source with a search tool'}
+        for r in J(p)['rows']:
+            m, w, n = r['model'].split('/')[-1], what[r['condition']], r['questions']
+            fid = f'agent_lookup.{m}.{r["condition"]}'
+            add(fid + '.correct', r['correct'], 'questions', f'Of {n} theorems drawn at random and described in a sentence, those for which {m}, '
+                f'given {w}, names a theorem that states the fact.', p, me)
+            add(fid + '.correct_interval_low', r['correct_interval_95'][0], 'percent', 'Lower end of the 95% interval of that share.', p, me)
+            add(fid + '.correct_interval_high', r['correct_interval_95'][1], 'percent', 'Upper end of that interval.', p, me)
+            add(fid + '.not_found', r['answered_not_found'], 'questions', f'Questions for which {m}, given {w}, answers that it found none.', p, me)
+            add(fid + '.wrong', r['wrong'], 'questions', f'Questions for which {m}, given {w}, names another theorem or gives no answer within '
+                'its turns.', p, me)
+            add(fid + '.tool_calls_per_question', r['tool_calls_per_question'], 'calls', f'Searches and reads per question of {m}, given {w}.', p, me)
+            add(fid + '.cost_per_question_usd', r['cost_usd_per_question'], 'US dollars', f'Cost per question of {m}, given {w}.', p, me)
+
     # Proving again: classes, measured costs, extrapolation, 200 people
     p, q = FIRST_DIR + '/reprove_classes.json', RUNS + '/reprove_measured.json'
     if has(p) and has(q):
@@ -369,10 +386,8 @@ def add_all(root, cards, facts, add, share, quoted):
         add('reprove.large.at_least_usd', round(large), 'US dollars', 'Extrapolated lower bound of the cost of one such theorem: the lower bound '
             'of lines times the cost per line.', p, ME)
         lookup = None
-        if has('results/agent_test/summary.json'):
-            costs = [r['cost_usd'] / r['runs'] for r in J('results/agent_test/summary.json')['rows']
-                     if r['condition'] == 'tools' and r['questions'] == 'lookup']
-            lookup = round(max(costs), 4)
+        if has('results/agent_lookup_test/summary.json'):
+            lookup = round(max(r['cost_usd_per_question'] for r in J('results/agent_lookup_test/summary.json')['rows'] if r['condition'] == 'catalogue'), 4)
         people = 200
         rows = [('lookup', lookup), ('reprove_base_only', mz['A']['mean']), ('reprove_uses_content', mz['B']['mean']),
                 ('reprove_published_folder', round(pub['lines_mean'] * per_line, 1)), ('reprove_large_at_least', round(large))]
@@ -394,9 +409,9 @@ def add_all(root, cards, facts, add, share, quoted):
                     add('cost.' + r['id'] + '.' + key, r[key], 'US dollars', f'Cost per {r["unit"]} of that step, {key.split("_")[-1]}.', p)
             total += r['subtotal']
         add('cost.total', round(total, 1), 'US dollars', 'Cost of building the whole catalogue: the sum of the steps.', p, ME)
-        strong = sum(r['subtotal'] for r in c['rows'] if r['id'] in ('tag_check_needs', 'tag_referee', 'tag_route'))
+        strong = sum(r['subtotal'] for r in c['rows'] if r['id'] in ('tag_check_needs', 'tag_referee', 'tag_referee_counted', 'tag_route'))
         add('cost.stronger_models', round(strong, 1), 'US dollars', 'Cost of the steps with the stronger models: checking the sentences, '
-            'judging pairs in doubt again and the route of the proof.', p, ME)
+            'judging pairs again and the route of the proof.', p, ME)
         add(f'people_200.each_builds_the_catalogue_usd', round(200 * round(total)), 'US dollars', '200 people who each build the catalogue.', p, ME)
 
     # Electricity
@@ -472,6 +487,21 @@ def add_all(root, cards, facts, add, share, quoted):
         add('rewrite_test.passes_after_rewriting', d['concept']['new_passes_both'] + d['card']['new_passes_both'], 'descriptions',
             'Of the 200, descriptions that pass after one rewrite.', p, ME)
 
+    p = RUNS + '/description_sample_check.json'
+    if has(p):
+        d = J(p)
+        judged = f"Judged by {d['judge']} against the statement with its conditions."
+        share('descriptions.sample_faithful_share', d['all_cards']['faithful'], d['all_cards']['n'],
+              'Descriptions of a random sample of the cards that are faithful to the statement. ' + judged, p, 'scripts/describe_with_conditions.py')
+        k, o = d['cards_that_use_conditions_written_earlier'], d['other_cards']
+        add('descriptions.cards_with_conditions_written_earlier', k['cards'], 'cards', 'Cards whose theorem uses variables or assumptions that '
+            'its file declares before it.', p, 'scripts/describe_with_conditions.py')
+        for key, x, what in (('with_conditions', k, 'cards whose theorem uses conditions written earlier'), ('other', o, 'the other cards')):
+            share(f'descriptions.{key}.faithful_before_share', x['faithful_before'], x['n'], f'Random sample of {what}: descriptions of version 1.0.0, '
+                  'written without the conditions, that are faithful. ' + judged, p)
+            share(f'descriptions.{key}.faithful_after_share', x['faithful_after'], x['n'], 'The same cards: descriptions written with the '
+                  'conditions by a stronger model that are faithful. ' + judged, p)
+
     p = RUNS + '/source_check_vs_graph.json'
     if has(p):
         d = J(p)
@@ -484,7 +514,7 @@ def add_all(root, cards, facts, add, share, quoted):
     p = RUNS + '/bridge_full_statements.json'
     if has(p):
         d = J(p)
-        for k, desc in (('needs', 'Needs whose best answer is a full statement, for which a Lean bridge was attempted.'),
+        for k, desc in (('needs', 'Needs whose best answer is a full statement; for each a Lean bridge was attempted.'),
                         ('bridge_compiles', 'Of these, needs for which a bridge compiles: a Lean statement of the need, proved from the '
                                             'theorem of the card (given as a hypothesis) and the base library.'),
                         ('bridge_compiles_using_card', 'Of these, needs whose bridge uses the theorem of the proof.'),

@@ -1,12 +1,12 @@
 # What the proof holds for machine learning theory
 
-**In short:** Of the 30 facts on this list, the proof holds a full statement for 0 and a special case for 1. For 13 it holds only general lemmas, and for 16 no match was found. On its route, the proof relies on 2 published results that the field uses itself and 0 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
+**In short:** The proof holds no theorem that states a fact of this list in full or as a special case, when both judging models have to agree. For 14 of the 30 facts it holds general lemmas that a proof of the fact could use, and for 16 no match was found. Candidates that only one of the two models accepted are left off this page, because a single model is wrong too often; they are in the pack, marked. On its route, the proof relies on 2 published results that the field uses itself and 0 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
 | a full statement | 0 | 0 |
-| a special case | 1 | 5 |
-| only a lemma that a proof of it could use | 13 | 20 |
+| a special case | 0 | 4 |
+| only a lemma that a proof of it could use | 14 | 21 |
 | no match found | 16 | 5 |
 
 Quote the first column. The second shows how much more the screening touched.
@@ -14,7 +14,7 @@ Quote the first column. The second shows how much more the screening touched.
 | Area | Facts | Full statement | Special case | Lemma only | No match found |
 |---|---|---|---|---|---|
 | Generalisation bounds | 7 | 0 | 0 | 4 | 3 |
-| Kernels and rkhs | 6 | 0 | 1 | 5 | 0 |
+| Kernels and rkhs | 6 | 0 | 0 | 6 | 0 |
 | Approximation by networks | 6 | 0 | 0 | 1 | 5 |
 | Convergence of gradient methods | 6 | 0 | 0 | 1 | 5 |
 | Double descent and interpolation | 1 | 0 | 0 | 1 | 0 |
@@ -62,9 +62,7 @@ One of the two models named 5 more; they are in `packs/machine-learning.route.js
 
 ## Facts with a full statement or a special case
 
-| Need | Theorem | Relation | Judged by | Base library | Proof needs only the base library |
-|---|---|---|---|---|---|
-| B6 | [`fourier_nonneg`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/UnitaryRepFormalDegreeBound.lean#L320) | special case | both models | not found in the base library by the checks | no |
+None.
 
 ## Every fact on the list
 
@@ -148,10 +146,9 @@ Answer: only a lemma that a proof of it could use.
 
 **B6:** Bochner's theorem: a continuous shift-invariant kernel k(x, y) = psi(x - y) on R^d is positive definite if and only if psi is the Fourier transform of a finite non-negative Borel measure on R^d.
 
-Answer: a special case.
+Answer: only a lemma that a proof of it could use.
 
-- [`fourier_nonneg`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/UnitaryRepFormalDegreeBound.lean#L320) (a special case; judged by both models; not found in the base library by the checks): Let φ be a continuous complex-valued function on the real line that decays exponentially, satisfying |φ(s)| ≤ A e^(−e|s|) for some constants A and e > 0, and assume φ is positive definite in the sense that the double sum of conj(z_i) z_j φ(t_j − t_i) is nonnegative for all finite families of real points and complex coefficients. Then for every real ξ, the Fourier integral of φ at frequency ξ, namely the integral over s of e^(−iξs) φ(s), is a nonnegative real number.
-- Lemmas that a proof could use (2): [`density_of_integrable_charFun`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/AdelicAnalysis/QuadraticLevelSetDensity.lean#L291), [`exists_measure_of_positive`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/EigenvalueSeparation/AlmostEverywhereEigen/OrthogonalKeepingHolds.lean#L1102). Descriptions are in the pack.
+- Lemmas that a proof could use (3): [`density_of_integrable_charFun`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/AdelicAnalysis/QuadraticLevelSetDensity.lean#L291), [`exists_measure_of_positive`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/EigenvalueSeparation/AlmostEverywhereEigen/OrthogonalKeepingHolds.lean#L1102), [`fourier_nonneg`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/UnitaryRepFormalDegreeBound.lean#L320). Descriptions are in the pack.
 
 ### Approximation by networks
 

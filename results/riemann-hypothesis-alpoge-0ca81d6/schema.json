@@ -84,7 +84,7 @@
   {
    "name": "gloss",
    "type": "string",
-   "definition": "Description: the statement in plain language, written by a model from the statement.",
+   "definition": "Description: the statement in plain language, written by a model from the statement and the conditions that its file declares before it.",
    "cards_with_field": 81025
   },
   {

@@ -2,7 +2,7 @@
 
 **In short:** Of the 30 facts on this list, the proof holds a full statement for 1 and a special case for 0. For 11 it holds only general lemmas, and for 18 no match was found. Of the published results the proof relies on, both models name none that the field uses. The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
 | a full statement | 1 | 1 |
 | a special case | 0 | 1 |
@@ -64,9 +64,8 @@ One of the two models named 6 more; they are in `packs/information-theory.route.
 
 | Need | Theorem | Relation | Judged by | Base library | Proof needs only the base library |
 |---|---|---|---|---|---|
-| E4 | [`card_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/JacquetShalikaRigidity.lean#L1039) | full statement | read against the Lean statement | not found in the base library by the checks | yes |
-| E4 | [`chiPAux_card_adt_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/GeometryOfNumbers/SphericalMonomials/ChiPSt.lean#L68) | full statement | read against the Lean statement | not found in the base library by the checks | yes |
-| E4 | [`natCard_degree_eq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MonomialCountAndBinomialEstimates.lean#L27) | special case | read against the Lean statement | in the base library: follows in a few lines from `Sym.card_sym_eq_multichoose` (a proof compiled) | no |
+| E4 | [`card_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/JacquetShalikaRigidity.lean#L1039) | full statement | stronger models, against the Lean statement and its conditions | not found in the base library by the checks | yes |
+| E4 | [`chiPAux_card_adt_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/GeometryOfNumbers/SphericalMonomials/ChiPSt.lean#L68) | special case | stronger models, against the Lean statement and its conditions | not found in the base library by the checks | yes |
 
 ## Every fact on the list
 
@@ -212,10 +211,9 @@ Note on the sentence above: two stronger models that checked it find it imprecis
 
 Answer: a full statement.
 
-- [`card_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/JacquetShalikaRigidity.lean#L1039) (a full statement; read against the Lean statement; not found in the base library by the checks): For natural numbers m and p, the number of ordered m-tuples of natural numbers whose entries sum to p is at most (p + 1) raised to the power m.
-- [`chiPAux_card_adt_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/GeometryOfNumbers/SphericalMonomials/ChiPSt.lean#L68) (a full statement; read against the Lean statement; not found in the base library by the checks): For natural numbers k and m, the set of (k+1)-tuples of natural numbers whose entries sum to m has at most (m+1)^k elements.
-- [`natCard_degree_eq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MonomialCountAndBinomialEstimates.lean#L27) (a special case; read against the Lean statement; in the base library: follows in a few lines from `Sym.card_sym_eq_multichoose` (a proof compiled)): For a finite set σ and a natural number a, the number of finitely supported functions from σ to the natural numbers whose total sum (degree) equals a is the binomial coefficient of a + |σ| − 1 choose a.
-- Lemmas that a proof could use (1): [`ncard_degree_eq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MonomialCountAndBinomialEstimates.lean#L21). Descriptions are in the pack.
+- [`card_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/JacquetShalikaRigidity.lean#L1039) (a full statement; stronger models, against the Lean statement and its conditions; not found in the base library by the checks): For natural numbers m and p, the number of ordered m-tuples of nonnegative integers whose entries sum to p is at most (p + 1)^m.
+- [`chiPAux_card_adt_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/GeometryOfNumbers/SphericalMonomials/ChiPSt.lean#L68) (a special case; stronger models, against the Lean statement and its conditions; not found in the base library by the checks): For any natural numbers k and m, the number of ordered (k + 1)-tuples of nonnegative integers whose entries sum to m is at most (m + 1)^k.
+- Lemmas that a proof could use (2): [`natCard_degree_eq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MonomialCountAndBinomialEstimates.lean#L27), [`ncard_degree_eq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/CoherentCohomologyProofs/MonomialCountAndBinomialEstimates.lean#L21). Descriptions are in the pack.
 
 **E5:** For independent and identically distributed sequences of length n drawn from a distribution Q on a finite alphabet, the probability Q^n(T(P)) of the type class T(P) of empirical distribution P satisfies (n + 1)^(-|X|) exp(-n D(P || Q)) <= Q^n(T(P)) <= exp(-n D(P || Q)).
 

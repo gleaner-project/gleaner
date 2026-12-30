@@ -32,7 +32,7 @@ Search says so when nothing matches well. `statement` fetches the Lean statement
 | "Not found in the base library" | the Lean compiler, by search | a lower bound: the fact can be in Mathlib in another form |
 | The description of a theorem | a small model, checked by a second | 89% judged faithful; read the Lean statement before you rely on it |
 | The sentence of a fact your field relies on | drafted by a model | written to search with; two stronger models found 4 in 10 imprecise or incorrect as written, and where they did the page gives a precise statement that a model proposed |
-| "Full statement", "special case", "lemma only" | two small models; pairs in doubt judged again by a stronger model against the Lean statement | a screening; confirmed by people of the field where a page says so |
+| "Full statement", "special case", "lemma only" | two small models; then every full statement and special case by stronger models of different vendors against the Lean statement and its conditions | a screening; confirmed by people of the field where a page says so |
 | Links to the route of the proof | two models, from titles and descriptions that a model wrote | pointers for where to read; whether a formal statement matches the published result is for a reader of the literature to judge |
 
 A formal theorem is exactly what its Lean statement says. A sentence in plain language about it, whether a description or a fact from a field, can say more or less than that statement. When it matters, the Lean statement decides.

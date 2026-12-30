@@ -38,7 +38,7 @@ def main():
     for r in csv.DictReader(open(os.path.join(CARDS_DIR, 'tags', 'use_tags.csv'))):
         if r['reviewed_answer']:
             reviewed[(r['card_id'], r['field'], r['need'])] = r['reviewed_answer']
-    who = {(r['card_id'], r['field'], r['need']): r['reviewer'] for r in csv.DictReader(open(os.path.join(CARDS_DIR, 'reviewed_answers.csv')))}
+    who = {(r['card_id'], r['field'], r['need']): r for r in csv.DictReader(open(os.path.join(CARDS_DIR, 'reviewed_answers.csv')))}
     checks = {}
     cdir = os.path.join(CARDS_DIR, 'fields', 'checks')
     for name in (os.listdir(cdir) if os.path.isdir(cdir) else []):
@@ -91,8 +91,9 @@ def main():
             rev = reviewed.get((c['id'], field, u['need']), '')
             # as on the field pages: the weaker answer of the two models, unless the theorem was read
             if rev:
-                reader = who.get((c['id'], field, u['need']), '')
-                best, by = rev, ('a stronger model, against the Lean statement' if '/' in reader.split(',')[0] else 'read against the Lean statement')
+                reader = who[(c['id'], field, u['need'])]['reviewer']
+                best, by = rev, ('stronger models, against the Lean statement and its conditions' if ' and ' in reader.split(',')[0]
+                                 else 'a stronger model, against the Lean statement' if '/' in reader.split(',')[0] else 'read against the Lean statement')
             elif u['level'] == 1:
                 best, by = max(answers.values(), key=lambda a: ORDER.get(a, 9)), 'both models'
             else:
@@ -105,7 +106,7 @@ def main():
                 'answer_for_the_need': WORDS.get(need['best_answer'], need['best_answer']),
                 'theorem': c['name'], 'card': c['id'],
                 'relation': WORDS.get(best, best), 'relation_judged_by': by,
-                'relation_of_each_model': {m: WORDS.get(a, a) for m, a in answers.items()}, 'reason': u.get('reason', ''),
+                'relation_of_each_model': {m: WORDS.get(a, a) for m, a in answers.items()}, 'reason': (who[(c['id'], field, u['need'])]['note'] if rev else '') or u.get('reason', ''),
                 'description': c.get('gloss', ''),
                 'description_faithful': check.get('faithful'), 'description_readable_without_the_proof': check.get('self_contained'),
                 'link': c['link'], 'raw_file': raw + c['file'], 'line': c['line_start'],
@@ -244,8 +245,8 @@ Each line of `<field>.jsonl` is one pair of a need and a theorem. A need with no
 | `need_assumes_riemann_hypothesis` | the text of the need assumes the Riemann hypothesis or its generalisation; see the section above | a pattern on the text |
 | `answer_for_the_need` | best answer over all theorems: full statement, special case, lemma only, no match found | two models; a full statement was read against the Lean statement |
 | `need_precise_statement`, and `check_of_the_sentence` in `<field>.needs.json` | two stronger models checked whether the sentence of the need is a correct and complete theorem as written; where both found a problem, the precise statement that one of them proposed. A sentence written to search with can leave out a hypothesis; a theorem was compared with the precise statement where there is one | Claude Opus 5.5 and GPT-6.2 Sol |
-| `relation`, `relation_judged_by`, `relation_of_each_model`, `reason` | how this theorem relates to the need, and who said so. With `both models` it is the weaker of the two answers; with `one model of two` only one model saw a relation, and the record is kept so that nothing the screening touched is withheld | two small models; `a stronger model, against the Lean statement` where a stronger model judged the pair again with the Lean statement in front of it (every pair that only one small model accepted, and every pair of a need whose sentence was restated); `read against the Lean statement` for an earlier reading |
-| `description`, `description_faithful`, `description_readable_without_the_proof` | what the theorem says in plain language, and the check of that description | a model (Claude Haiku 5.5); a model of another vendor (GPT-6 Luna) |
+| `relation`, `relation_judged_by`, `relation_of_each_model`, `reason` | how this theorem relates to the need, and who said so. With `both models` it is the weaker of the two answers; with `one model of two` only one model saw a relation, and the record is kept so that nothing the screening touched is withheld | two small models; `stronger models, against the Lean statement and its conditions` for every full statement and special case: two stronger models of different vendors judged the pair with the Lean statement and the conditions that its file declares earlier in front of them, and a third where they differed; `a stronger model, against the Lean statement` where one stronger model turned down a pair that only one small model had accepted, or whose need was restated; `read against the Lean statement` for a review of a sample or an earlier reading. `reason` is the reason of the judgement that counts |
+| `description`, `description_faithful`, `description_readable_without_the_proof` | what the theorem says in plain language, and the check of that description | a model (GPT-6.2 Sol), which saw the statement with the conditions that the file declares before it; a model of another vendor (Claude Haiku 5.5) |
 | `link`, `raw_file`, `line` | the source line on GitHub, and the address of the raw Lean file: read the statement there before relying on the description | computed |
 | `base_library_lookup` | for theorems that answer a need in full or as a special case: the declaration of Mathlib that a stronger model named for the fact, how the model says the two relate (`same`, `library_is_more_general`, `library_is_a_special_case`), whether a short proof of the theorem from that declaration compiled (then the relation is certified), and whether the declaration exists in Mathlib on the day of the check | GPT-6.2 Sol; the Lean compiler; a search of current Mathlib |
 | `in_base_library`, `base_library_match`, `base_library_search` | whether library search or one step of automation proves the statement from Mathlib (`not found by checks` is not `absent`), a certified match if a deeper lookup found one, and a ready search of Mathlib by the objects of the statement | the Lean compiler |

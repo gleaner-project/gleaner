@@ -9,10 +9,11 @@
   "note": "the card file of the 81,300 statements that compile against the base library alone, before 275 cards with a hypothesis of their section were removed"
  },
  "descriptions": {
-  "cards": 81300,
-  "cost_usd": 7.36,
-  "model": "anthropic/claude-haiku-5.5",
-  "script": "scripts/describe.py"
+  "cards": 81025,
+  "cost_usd": 120.2,
+  "model": "openai/gpt-6.2-sol",
+  "script": "scripts/describe_with_conditions.py",
+  "note": "at the list price of the tokens"
  },
  "overlap_sample": {
   "version": "consolidated",

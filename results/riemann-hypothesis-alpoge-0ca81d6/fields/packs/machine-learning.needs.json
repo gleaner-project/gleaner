@@ -61,13 +61,12 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "lemma only": 13,
-   "no match found": 16,
-   "special case": 1
+   "lemma only": 14,
+   "no match found": 16
   },
   "one_model_is_enough": {
-   "lemma only": 20,
-   "special case": 5,
+   "lemma only": 21,
+   "special case": 4,
    "no match found": 5
   }
  },
@@ -293,8 +292,8 @@
    "need": "B6",
    "area": "Kernels and RKHS",
    "text": "Bochner's theorem: a continuous shift-invariant kernel k(x, y) = psi(x - y) on R^d is positive definite if and only if psi is the Fourier transform of a finite non-negative Borel measure on R^d.",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": {
     "flagged_by": "none",
     "verdicts": {

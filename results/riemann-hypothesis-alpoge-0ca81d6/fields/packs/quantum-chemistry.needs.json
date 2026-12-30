@@ -74,15 +74,15 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "special case": 6,
+   "special case": 3,
    "full statement": 2,
-   "lemma only": 12,
+   "lemma only": 15,
    "no match found": 10
   },
   "one_model_is_enough": {
-   "special case": 12,
+   "special case": 11,
    "full statement": 2,
-   "lemma only": 15,
+   "lemma only": 16,
    "no match found": 1
   }
  },
@@ -254,7 +254,7 @@
    "need": "B4",
    "area": "Character tables and products",
    "text": "For a unitary representation U of a finite group G on a Hilbert space and an irreducible character chi_i of dimension l_i, the operator P_i = (l_i / |G|) sum_{g in G} conj(chi_i(g)) U(g) is an orthogonal projection onto the subspace transforming according to the i-th irreducible representation.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "none",
@@ -506,7 +506,7 @@
    "need": "E2",
    "area": "Many-electron wavefunctions",
    "text": "Given a finite set of linearly independent vectors {v_i} with positive-definite overlap matrix S_{ij} = <v_i | v_j>, the transformed vectors w_j = sum_i (S^{-1/2})_{ij} v_i are orthonormal and minimize sum_i ||w_i - v_i||^2 among all orthonormal bases spanning the same subspace.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": null,
    "assumes_riemann_hypothesis": false,
@@ -606,8 +606,8 @@
    "need": "R5",
    "area": "Roothaan secular equation",
    "text": "Within a finite basis, the variational problem becomes the generalized eigenproblem HC = SCE, with S the overlap matrix.",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": {
     "flagged_by": "one model",
     "verdicts": {

@@ -1,12 +1,12 @@
 # What the proof holds for quasi-Monte Carlo methods and pseudorandom numbers
 
-**In short:** Of the 29 facts on this list, the proof holds a full statement for 0 and a special case for 2. For 14 it holds only general lemmas, and for 13 no match was found. On its route, the proof relies on 1 published results that the field uses itself and 0 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
+**In short:** Of the 29 facts on this list, the proof holds a full statement for 0 and a special case for 1. For 15 it holds only general lemmas, and for 13 no match was found. On its route, the proof relies on 1 published results that the field uses itself and 0 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
 | a full statement | 0 | 0 |
-| a special case | 2 | 5 |
-| only a lemma that a proof of it could use | 14 | 21 |
+| a special case | 1 | 4 |
+| only a lemma that a proof of it could use | 15 | 22 |
 | no match found | 13 | 3 |
 
 Quote the first column. The second shows how much more the screening touched.
@@ -15,7 +15,7 @@ Quote the first column. The second shows how much more the screening touched.
 |---|---|---|---|---|---|
 | Uniform distribution of sequences | 5 | 0 | 0 | 1 | 4 |
 | Discrepancy theory | 5 | 0 | 0 | 1 | 4 |
-| Exponential sums | 5 | 0 | 1 | 3 | 1 |
+| Exponential sums | 5 | 0 | 0 | 4 | 1 |
 | Lattice rules | 5 | 0 | 0 | 4 | 1 |
 | Pseudorandom number generators | 4 | 0 | 0 | 3 | 1 |
 | Koksma–hlawka inequality | 1 | 0 | 0 | 0 | 1 |
@@ -64,10 +64,7 @@ One of the two models named 3 more; they are in `packs/quasi-monte-carlo.route.j
 
 | Need | Theorem | Relation | Judged by | Base library | Proof needs only the base library |
 |---|---|---|---|---|---|
-| C4 | [`normSq_geomSum_le_fejer`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ChebyshevPsiProgressionRelativeError.lean#L832) | special case | both models | not found in the base library by the checks | yes |
-| R4 | [`exists_gauss`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/QuadraticCharacters/GaussRoot.lean#L16) | special case | a stronger model, against the Lean statement | not found in the base library by the checks | yes |
-| R4 | [`gauss_normSq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/EventuallyLocalDensityStandardLatticeBound.lean#L110) | special case | a stronger model, against the Lean statement | not found in the base library by the checks | no |
-| R4 | [`sq_sum_addChar_quadraticMap`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/FromBlocksMapIntCastMemSymplecticGroup.lean#L207) | special case | a stronger model, against the Lean statement | not found in the base library by the checks | no |
+| R4 | [`gauss_normSq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/EventuallyLocalDensityStandardLatticeBound.lean#L110) | special case | stronger models, against the Lean statement and its conditions | not found in the base library by the checks | no |
 
 ## Every fact on the list
 
@@ -143,9 +140,8 @@ Answer: only a lemma that a proof of it could use.
 
 **C4:** van der Corput inequality: for 1<=H<=N, |sum z_n|^2 <= ((N+H)/H) sum |z_n|^2 + (2(N+H)/H^2) sum_{h=1}^{H-1} (H-h) Re sum_{n=1}^{N-h} z_{n+h} conj(z_n).
 
-Answer: a special case.
+Answer: only a lemma that a proof of it could use.
 
-- [`normSq_geomSum_le_fejer`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ChebyshevPsiProgressionRelativeError.lean#L832) (a special case; judged by both models; not found in the base library by the checks): For a complex number w with modulus at most 1 and a natural number J, the squared modulus of the sum of w^j over j from 0 to J is at most (J+1) plus twice the sum over j from 1 to J of (J+1−j) times the real part of w^j.
 - Lemmas that a proof could use (4): [`normSq_sum_conj_mul_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsHormanderPeakCutoffSingularWeights.lean#L822), [`norm_pair_sq_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/ArakelovVolumes/UpperBounds/InterpStatementPfG.lean#L91), [`norm_sum_mul_sq_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Formalism/LocalToGlobal/SiegelLatticeTheory/CasimirReductionTheory/OneParameterDerivatives/TauReduction/BlockGramReduction/FreeQuotientRank.lean#L43), [`re_dot_le`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/SiegelThetaTransformation/GaussianKernelIntegrableOnThinSlab.lean#L480). Descriptions are in the pack.
 
 **C5:** Pólya–Vinogradov: |sum_{n=M+1}^{M+N} chi(n)| << sqrt(q) log q for non-principal chi mod q, with an absolute implied constant (e.g. <= sqrt(q) log q holds only for primitive chi up to a constant).
@@ -252,10 +248,8 @@ Answer: a special case.
 
 Note on the sentence above: two stronger models that checked it find it incorrect as written. The statement leaves out the nondegeneracy hypotheses: the additive character must be nontrivial, q must be odd so that the quadratic character exists, and the Kloosterman parameters a, b must be nonzero. Without them both claims fail. It also bundles two separate theorems into one statement. A precise statement, proposed by a model: Let F_q be a finite field with q odd, η its quadratic character and χ a nontrivial additive character; then the Gauss sum G(η, χ) = Σ_{c∈F_q^*} η(c)χ(c) has |G(η, χ)| = √q. Separately, for any q, any nontrivial additive character χ and any a, b ∈ F_q^*, the Kloosterman sum K(χ; a, b) = Σ_{c∈F_q^*} χ(ac + bc^{-1}) satisfies |K(χ; a, b)| ≤ 2√q (Weil bound). Not yet confirmed by a person of the field.
 
-- [`exists_gauss`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/QuadraticCharacters/GaussRoot.lean#L16) (a special case; a stronger model, against the Lean statement; not found in the base library by the checks): Let K be a field of characteristic zero, and let d be a prime with d ≡ 3 (mod 4). Let ζ be a primitive d-th root of unity in K. Then there is an element G of K with G² = −d such that, for every ring homomorphism σ from K to K and every integer a coprime to d with σ(ζ) = ζ^a, σ(G) equals the Legendre symbol of a modulo d times G.
-- [`gauss_normSq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/EventuallyLocalDensityStandardLatticeBound.lean#L110) (a special case; a stronger model, against the Lean statement; not found in the base library by the checks): Let k be a finite field of characteristic not 2, let ψ be a primitive additive character of k with values in the complex numbers, and let S be a symmetric invertible matrix over k indexed by a finite set ι, with t a nonzero element of k. Then the squared absolute value of the sum, over all vectors x in k^ι, of ψ(t·xᵀSx) equals |k| raised to the power |ι|.
-- [`sq_sum_addChar_quadraticMap`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/FromBlocksMapIntCastMemSymplecticGroup.lean#L207) (a special case; a stronger model, against the Lean statement; not found in the base library by the checks): Let A and M be finite abelian groups, with A of odd order, let q be an integer-valued quadratic form on A taking values in M, and let ψ be a complex-valued additive character of M such that the only element x of A whose polar form pairs trivially with every y under ψ is zero. Then the square of the character sum of ψ(q(x)) over all x in A equals χ₄(|A|) times |A|, where χ₄ is the nontrivial quadratic character modulo 4 and |A| is the order of A.
-- Lemmas that a proof could use (5): [`eisChi_gs`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/IdeleGenerators/HolomorphicIrreducibility/EisChi.lean#L79), [`gauss_inv_ne`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TPropEGW.lean#L208), [`gauss_mul_gauss_inv`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/IdeleGenerators/HolomorphicIrreducibility/ConstSmall.lean#L148), [`gauss_mul_gauss_inv`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TPropEGW.lean#L193) and 1 more. Descriptions are in the pack.
+- [`gauss_normSq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/EventuallyLocalDensityStandardLatticeBound.lean#L110) (a special case; stronger models, against the Lean statement and its conditions; not found in the base library by the checks): Let k be a finite field of characteristic different from 2, ι a finite index set, ψ a primitive complex-valued additive character of k, S an invertible symmetric matrix over k indexed by ι, and t a nonzero element of k. Then the squared absolute value of the sum of ψ(t xᵀSx) over all vectors x indexed by ι with entries in k is |k| raised to the power |ι|.
+- Lemmas that a proof could use (6): [`eisChi_gs`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/IdeleGenerators/HolomorphicIrreducibility/EisChi.lean#L79), [`gauss_inv_ne`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TPropEGW.lean#L208), [`gauss_mul_gauss_inv`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/IdeleGenerators/HolomorphicIrreducibility/ConstSmall.lean#L148), [`gauss_mul_gauss_inv`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TPropEGW.lean#L193) and 2 more. Descriptions are in the pack.
 
 ### Inversive generators
 

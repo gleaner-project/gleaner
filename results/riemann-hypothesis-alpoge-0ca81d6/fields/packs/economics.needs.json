@@ -34,13 +34,13 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "special case": 3,
-   "lemma only": 14,
-   "no match found": 13
+   "no match found": 14,
+   "lemma only": 15,
+   "special case": 1
   },
   "one_model_is_enough": {
-   "special case": 4,
-   "lemma only": 20,
+   "lemma only": 21,
+   "special case": 3,
    "no match found": 6
   }
  },
@@ -50,8 +50,8 @@
    "need": "A1",
    "area": "Fixed points",
    "text": "Brouwer fixed-point theorem: Every continuous function from a nonempty compact convex subset of Euclidean space to itself has at least one fixed point.",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "no match found",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": {
     "flagged_by": "none",
     "verdicts": {
@@ -230,7 +230,7 @@
    "need": "C1",
    "area": "Convexity and separation",
    "text": "Hyperplane separation theorem: Two disjoint nonempty convex subsets of Euclidean space can be separated by a hyperplane; if one is compact and the other is closed, they can be strictly separated.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "none",

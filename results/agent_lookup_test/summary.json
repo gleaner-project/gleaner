@@ -1,0 +1,79 @@
+{
+ "what": "Test whether an AI agent finds a theorem of the proof faster and more often with the catalogue than from the source.",
+ "judges": [
+  "anthropic/claude-opus-5.5",
+  "openai/gpt-6.2-sol"
+ ],
+ "turns_at_most": 20,
+ "rows": [
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "condition": "catalogue",
+   "questions": 100,
+   "correct": 77,
+   "names_the_target": 59,
+   "names_another_theorem_that_states_the_fact": 18,
+   "answered_not_found": 13,
+   "wrong": 10,
+   "correct_interval_95": [
+    67.8,
+    84.2
+   ],
+   "tool_calls_per_question": 2.3,
+   "input_tokens_per_question": 21406,
+   "cost_usd_per_question": 0.00245
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "condition": "source",
+   "questions": 100,
+   "correct": 78,
+   "names_the_target": 42,
+   "names_another_theorem_that_states_the_fact": 36,
+   "answered_not_found": 15,
+   "wrong": 7,
+   "correct_interval_95": [
+    68.9,
+    85.0
+   ],
+   "tool_calls_per_question": 7.42,
+   "input_tokens_per_question": 27551,
+   "cost_usd_per_question": 0.00348
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "condition": "catalogue",
+   "questions": 100,
+   "correct": 81,
+   "names_the_target": 59,
+   "names_another_theorem_that_states_the_fact": 22,
+   "answered_not_found": 12,
+   "wrong": 7,
+   "correct_interval_95": [
+    72.2,
+    87.5
+   ],
+   "tool_calls_per_question": 1.69,
+   "input_tokens_per_question": 13216,
+   "cost_usd_per_question": 0.00067
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "condition": "source",
+   "questions": 100,
+   "correct": 32,
+   "names_the_target": 14,
+   "names_another_theorem_that_states_the_fact": 18,
+   "answered_not_found": 45,
+   "wrong": 23,
+   "correct_interval_95": [
+    23.7,
+    41.7
+   ],
+   "tool_calls_per_question": 8.49,
+   "input_tokens_per_question": 27489,
+   "cost_usd_per_question": 0.00122
+  }
+ ],
+ "cost_usd_judges": 1.28
+}

@@ -1,0 +1,42 @@
+{
+ "what": "How often a description of a card is faithful to its statement, on random samples. The judge saw the Lean statement and the conditions that the file declares before it.",
+ "date": "2026-12-29",
+ "judge": "anthropic/claude-opus-5.5",
+ "all_cards": {
+  "n": 500,
+  "faithful": 497,
+  "readable_without_the_proof": 499,
+  "both": 496
+ },
+ "cards_that_use_conditions_written_earlier": {
+  "cards": 28288,
+  "n": 300,
+  "faithful_before": 185,
+  "faithful_after": 298
+ },
+ "other_cards": {
+  "cards": 52737,
+  "n": 300,
+  "faithful_before": 273,
+  "faithful_after": 299
+ },
+ "before": "descriptions written by anthropic/claude-haiku-5.5 from the lines of the theorem",
+ "after": "descriptions written by openai/gpt-6.2-sol from the lines of the theorem and the conditions written earlier in the file",
+ "judge_compared_with_the_authors": {
+  "n": 100,
+  "not_faithful_by_the_authors": 16,
+  "of_these_found_by_the_judge": 11,
+  "not_faithful_by_the_judge_only": 1,
+  "note": "100 earlier descriptions that the authors had reviewed with AI assistance. The judge is more lenient than the authors, so the shares above can be slightly high."
+ },
+ "models_compared": {
+  "cards": 60,
+  "counted": "descriptions that both anthropic/claude-opus-5.5 and openai/gpt-6.2-sol judge faithful; all writers but the first saw the conditions",
+  "earlier description, without the conditions": 29,
+  "anthropic/claude-haiku-5.5": 46,
+  "openai/gpt-6-luna": 50,
+  "openai/gpt-6.1-terra": 58,
+  "openai/gpt-6.2-sol": 60,
+  "openai/gpt-6.3-astra": "59 of 59 judged"
+ }
+}

@@ -61,14 +61,14 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "lemma only": 12,
-   "special case": 6,
+   "lemma only": 13,
+   "special case": 5,
    "no match found": 11,
    "full statement": 1
   },
   "one_model_is_enough": {
-   "lemma only": 15,
-   "special case": 8,
+   "lemma only": 16,
+   "special case": 7,
    "no match found": 6,
    "full statement": 1
   }
@@ -503,8 +503,8 @@
    "need": "E5",
    "area": "Graph algorithms",
    "text": "Handshaking lemma: In any finite undirected graph G = (V, E), the sum of the degrees of all vertices equals twice the number of edges: sum_{v in V} deg(v) = 2|E|.",
-   "answer": "special case",
-   "answer_if_one_model_is_enough": "special case",
+   "answer": "lemma only",
+   "answer_if_one_model_is_enough": "lemma only",
    "check_of_the_sentence": {
     "flagged_by": "none",
     "verdicts": {

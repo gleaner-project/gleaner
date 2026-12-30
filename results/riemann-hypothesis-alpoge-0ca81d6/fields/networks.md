@@ -2,7 +2,7 @@
 
 **In short:** The proof holds no theorem that states a fact of this list in full or as a special case, when both judging models have to agree. For 13 of the 30 facts it holds general lemmas that a proof of the fact could use, and for 17 no match was found. Candidates that only one of the two models accepted are left off this page, because a single model is wrong too often; they are in the pack, marked. Of the published results the proof relies on, both models name none that the field uses. The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
 | a full statement | 0 | 0 |
 | a special case | 0 | 3 |

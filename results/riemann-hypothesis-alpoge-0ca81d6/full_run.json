@@ -33,16 +33,16 @@
  },
  "cards_description_check": {
   "checked": 81025,
-  "faithful": 72330,
-  "self-contained": 52902,
-  "both": 48607
+  "faithful": 80573,
+  "self-contained": 80670,
+  "both": 80299
  },
  "cards_with_use_tag_description_check": {
   "with a use tag": 2155,
   "checked": 2155,
-  "faithful": 1920,
-  "self-contained": 1437,
-  "both": 1322
+  "faithful": 2143,
+  "self-contained": 2153,
+  "both": 2143
  },
  "concept_cards": {
   "concepts": 20000,
@@ -68,7 +68,23 @@
    "both": 4579
   }
  },
- "description_check_model": [
-  "openai/gpt-6-luna"
- ]
+ "description_models": {
+  "cards": {
+   "written_by": [
+    "openai/gpt-6.2-sol"
+   ],
+   "checked_by": [
+    "anthropic/claude-haiku-5.5",
+    "anthropic/claude-sonnet-5.5"
+   ]
+  },
+  "concepts": {
+   "written_by": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "checked_by": [
+    "openai/gpt-6-luna"
+   ]
+  }
+ }
 }

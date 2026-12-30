@@ -2,7 +2,7 @@
 
 **In short:** Of the 30 facts on this list, the proof holds a full statement for 0 and a special case for 1. For 20 it holds only general lemmas, and for 9 no match was found. On its route, the proof relies on 4 published results that the field uses itself and 2 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
 | a full statement | 0 | 0 |
 | a special case | 1 | 10 |
@@ -72,8 +72,8 @@ One of the two models named 15 more; they are in `packs/optics.route.jsonl`.
 
 | Need | Theorem | Relation | Judged by | Base library | Proof needs only the base library |
 |---|---|---|---|---|---|
-| A2 | [`eLpNorm_fourier_schwartz`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/GroundTheory/AutomorphicForms/PartialDifferential/EllipticOperators.lean#L254) | special case | both models | not found in the base library by the checks | yes |
-| A2 | [`plancherel`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/IntegralNormSqLp.lean#L51) | special case | both models | not found in the base library by the checks | no |
+| A2 | [`eLpNorm_fourier_schwartz`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/GroundTheory/AutomorphicForms/PartialDifferential/EllipticOperators.lean#L254) | special case | stronger models, against the Lean statement and its conditions | not found in the base library by the checks | yes |
+| A2 | [`plancherel`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/IntegralNormSqLp.lean#L51) | special case | stronger models, against the Lean statement and its conditions | not found in the base library by the checks | no |
 
 ## Every fact on the list
 
@@ -89,8 +89,8 @@ Answer: only a lemma that a proof of it could use.
 
 Answer: a special case.
 
-- [`eLpNorm_fourier_schwartz`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/GroundTheory/AutomorphicForms/PartialDifferential/EllipticOperators.lean#L254) (a special case; judged by both models; not found in the base library by the checks): For a Schwartz function f from a finite-dimensional real inner product space E to the complex numbers, the L² norm of its Fourier transform equals the L² norm of f itself. In other words, the Fourier transform preserves the L² norm, with respect to Lebesgue measure.
-- [`plancherel`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/IntegralNormSqLp.lean#L51) (a special case; judged by both models; not found in the base library by the checks): Let f be a complex-valued function on the real line that is integrable and square-integrable. Then the squared modulus of its Fourier transform is integrable, and the integral of that squared modulus equals the integral of the squared modulus of f.
+- [`eLpNorm_fourier_schwartz`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/GroundTheory/AutomorphicForms/PartialDifferential/EllipticOperators.lean#L254) (a special case; stronger models, against the Lean statement and its conditions; not found in the base library by the checks): Let E be a finite-dimensional real inner product space equipped with its Borel σ-algebra and volume measure. For every complex-valued Schwartz function f on E, the Fourier transform of f has the same L² norm as f.
+- [`plancherel`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/IntegralNormSqLp.lean#L51) (a special case; stronger models, against the Lean statement and its conditions; not found in the base library by the checks): Let f be a complex-valued function on the real line that is both integrable and square-integrable with respect to Lebesgue measure. Then the squared modulus of its Fourier transform is integrable, and its integral equals the integral of |f|².
 - Lemmas that a proof could use (2): [`fourier_ae_eq`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/IntegralNormSqLp.lean#L20), [`integral_inner_of_isometric`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/CompanionTheory/AutomorphicTheory/PieriRules/ThetaBesselIsometries/IsometricBesselSideBoundStatement.lean#L39). Descriptions are in the pack.
 
 **A3:** A field in L^2(R^2) whose Fourier transform is supported in [-B_x,B_x]x[-B_y,B_y] is determined by, and reconstructed via sinc interpolation from, samples with spacings at most 1/(2B_x) and 1/(2B_y) (Nyquist-Shannon), where B is a bandwidth in cycles per unit length.
@@ -123,7 +123,7 @@ Answer: only a lemma that a proof of it could use.
 
 Answer: only a lemma that a proof of it could use.
 
-Note on the sentence above: two stronger models that checked it find it imprecise as written. The statement is the Helmholtz–Kirchhoff integral theorem, but it never gives the integral, so it cannot be checked. It also omits the regularity hypothesis (u ∈ C² in D, with u and its first derivatives continuous up to the boundary) and does not specify the Green's function or the wavenumber. A precise statement, proposed by a model: Let D be a bounded domain with smooth boundary S and outward unit normal n, and let u ∈ C²(D) ∩ C¹(D̄) satisfy ∇²u + k²u = 0 in D. Then for every P ∈ D, u(P) = (1/4π) ∬_S [u ∂/∂n(e^{iks}/s) − (e^{iks}/s) ∂u/∂n] dS, where s is the distance from P to the integration point (equivalently, with G = e^{iks}/(4πs), u(P) = ∬_S [u ∂G/∂n − G ∂u/∂n] dS). Not yet confirmed by a person of the field.
+Note on the sentence above: two stronger models that checked it find it imprecise as written. The statement is the Helmholtz–Kirchhoff integral theorem, but it never gives the integral, so it cannot be checked. It also omits the regularity hypothesis (u ∈ C² in D, with u and its first derivatives continuous up to the boundary) and does not specify the Green's function or the wavenumber. A precise statement, proposed by a model: Let D be a bounded domain with smooth boundary S and outward unit normal n, and let u ∈ C²(D) ∩ C¹(D̄) satisfy ∇²u + k²u = 0 in D. Then for every P ∈ D, u(P) = (1/4π) ∬_S [(e^{iks}/s) ∂u/∂n − u ∂/∂n(e^{iks}/s)] dS, where s is the distance from P to the integration point (equivalently, with G = e^{iks}/(4πs), u(P) = ∬_S [G ∂u/∂n − u ∂G/∂n] dS). Not yet confirmed by a person of the field.
 
 - Lemmas that a proof could use (2): [`green_at`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/AnalyticForms/PlurisubharmonicFunctions/LeviOneEqLaplacianThm.lean#L272), [`integral_partial_mul`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ArchimedeanSchwartz/ArchimedeanDerivatives/IntegralHWMul.lean#L143). Descriptions are in the pack.
 

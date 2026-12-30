@@ -1,0 +1,1310 @@
+[
+ {
+  "id": "q001",
+  "type": "find_theorem",
+  "fact": "An almost everywhere strongly measurable complex-valued function whose squared modulus has finite Lebesgue integral belongs to the space L^2.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: An almost everywhere strongly measurable complex-valued function whose squared modulus has finite Lebesgue integral belongs to the space L^2.",
+  "card": "rh-alpoge-0ca81d6:Development/WeilBound/ThetaLifts/FrameEstimates/CoefEq.lean:19",
+  "gold": [
+   [
+    "memLp_two_of_lintegral",
+    "Development/WeilBound/ThetaLifts/FrameEstimates/CoefEq.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q002",
+  "type": "find_theorem",
+  "fact": "In a ring, if C and A have anticommutator δ and C anticommutes with B, then the commutator of AB with C equals minus δ times B.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: In a ring, if C and A have anticommutator δ and C anticommutes with B, then the commutator of AB with C equals minus δ times B.",
+  "card": "rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/CARKinv.lean:21",
+  "gold": [
+   [
+    "carKinv_triple₂",
+    "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/CARKinv.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q003",
+  "type": "find_theorem",
+  "fact": "If a predicate holds exactly for the elements of a finite set, then the finitely supported sum of a real function over the elements satisfying the predicate equals the sum over that finite set.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If a predicate holds exactly for the elements of a finite set, then the finitely supported sum of a real function over the elements satisfying the predicate equals the sum over that finite set.",
+  "card": "rh-alpoge-0ca81d6:Formalism/ThetaLogCoordinates/ResidueClassEstimates/FinalT.lean:212",
+  "gold": [
+   [
+    "finsum_prop_eq_sum",
+    "Formalism/ThetaLogCoordinates/ResidueClassEstimates/FinalT.lean"
+   ],
+   [
+    "finsum_prop_eq_sum",
+    "Formalism/ThetaLogCoordinates/ResidueClassEstimates/FinalT.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q004",
+  "type": "find_theorem",
+  "fact": "For a ring homomorphism between commutative rings and an endomorphism of a finite free module of tuples, the image of the trace of the endomorphism equals the trace of the transposed matrix of the endomorphism with the homomorphism applied entrywise.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a ring homomorphism between commutative rings and an endomorphism of a finite free module of tuples, the image of the trace of the endomorphism equals the trace of the transposed matrix of the endomorphism with the homomorphism applied entrywise.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/GenericLieMultiplicitiesUniformisedGroup.lean:67",
+  "gold": [
+   [
+    "trace_map_eq",
+    "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/GenericLieMultiplicitiesUniformisedGroup.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q005",
+  "type": "find_theorem",
+  "fact": "If a square rational matrix has strictly positive quadratic form on every nonzero rational vector, then its symmetrization, viewed as a real matrix, has quadratic form bounded below by a positive constant times the squared norm on all real vectors.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If a square rational matrix has strictly positive quadratic form on every nonzero rational vector, then its symmetrization, viewed as a real matrix, has quadratic form bounded below by a positive constant times the squared norm on all real vectors.",
+  "card": "rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/ThetaSummable.lean:131",
+  "gold": [
+   [
+    "thetaSummable_coercive",
+    "Formalism/HermitianLattices/HermitianLatticesProofs/ThetaSummable.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q006",
+  "type": "find_theorem",
+  "fact": "An injective ring homomorphism from a Dedekind domain into an integral domain is flat.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: An injective ring homomorphism from a Dedekind domain into an integral domain is flat.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/ExistsModelBaseChangeOverring.lean:63",
+  "gold": [
+   [
+    "flat_of_dedekind_of_injective",
+    "Development/AbelianVarietyTheory/Proofs/ModuliProofs/ExistsModelBaseChangeOverring.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q007",
+  "type": "find_theorem",
+  "fact": "If X is an invertible complex matrix and the Hermitian form of the inverse of X' evaluated on My is at most B times the Hermitian form of the inverse of X evaluated on y for all y in a dense set, then the squared operator norm of X' inverse times M times X is at most B.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If X is an invertible complex matrix and the Hermitian form of the inverse of X' evaluated on My is at most B times the Hermitian form of the inverse of X evaluated on y for all y in a dense set, then the squared operator norm of X' inverse times M times X is at most B.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArchimedeanSumSizeBoundLargeDataFromFactors.lean:312",
+  "gold": [
+   [
+    "opNorm_sq_le",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArchimedeanSumSizeBoundLargeDataFromFactors.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q008",
+  "type": "find_theorem",
+  "fact": "Two morphisms from the spectrum of a ring S into a scheme, both landing in the same affine open subset, are equal if they agree after composing with the map of spectra induced by an injective ring homomorphism out of S.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Two morphisms from the spectrum of a ring S into a scheme, both landing in the same affine open subset, are equal if they agree after composing with the map of spectra induced by an injective ring homomorphism out of S.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/ArithVarietyHodgePrimeCount.lean:670",
+  "gold": [
+   [
+    "ext_of_affine",
+    "Development/AutomorphicSpectrum/Proofs/GeometryProofs/ArithVarietyHodgePrimeCount.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q009",
+  "type": "find_theorem",
+  "fact": "If two square matrices over a valued field have all entries of valuation at most one and their entrywise differences have valuation less than one, then the difference of their determinants has valuation less than one.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If two square matrices over a valued field have all entries of valuation at most one and their entrywise differences have valuation less than one, then the difference of their determinants has valuation less than one.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsMaximalCompactReductionStandardFrameStatement.lean:269",
+  "gold": [
+   [
+    "det_sub_lt",
+    "Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsMaximalCompactReductionStandardFrameStatement.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q010",
+  "type": "find_theorem",
+  "fact": "For an algebra homomorphism f from A to S over R and an R-module M, the map induced by f on the tensor product with M sends the scalar multiple of a tensor by an element z of A to the scalar multiple of the image by f(z).",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For an algebra homomorphism f from A to S over R and an R-module M, the map induced by f on the tensor product with M sends the scalar multiple of a tensor by an element z of A to the scalar multiple of the image by f(z).",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/EventuallyExistsPatchedModuleQuotientMaps.lean:211",
+  "gold": [
+   [
+    "UpperTheory.V.Pa.Core.spCong_smul",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/EventuallyExistsPatchedModuleQuotientMaps.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q011",
+  "type": "find_theorem",
+  "fact": "For a short exact sequence of representations of a finite group that remains short exact after tensoring on the left with the trivial representation, the connecting homomorphisms in Tate cohomology of the two sequences correspond under the maps induced by the left unitor isomorphisms.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a short exact sequence of representations of a finite group that remains short exact after tensoring on the left with the trivial representation, the connecting homomorphisms in Tate cohomology of the two sequences correspond under the maps induced by the left unitor isomorphisms.",
+  "card": "rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/ClassFormations/HighFormations.lean:182",
+  "gold": [
+   [
+    "δ_leftUnitor_apply",
+    "GroundTheory/ProfiniteCohomology/ClassFormations/HighFormations.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q012",
+  "type": "find_theorem",
+  "fact": "If each of finitely many real-valued functions on complex n-space agrees near a point with the real part of a function analytic at that point, then so does their sum.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If each of finitely many real-valued functions on complex n-space agrees near a point with the real part of a function analytic at that point, then so does their sum.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/IntersectionDegreeLowerStatement.lean:688",
+  "gold": [
+   [
+    "exists_analytic_sum",
+    "Development/AutomorphicSpectrum/Proofs/GeometryProofs/IntersectionDegreeLowerStatement.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q013",
+  "type": "find_theorem",
+  "fact": "If a complex square matrix is skew-Hermitian, then its matrix exponential is unitary, that is, its conjugate transpose is a two-sided inverse.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If a complex square matrix is skew-Hermitian, then its matrix exponential is unitary, that is, its conjugate transpose is a two-sided inverse.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/MatrixEntryNormSumUpperRightBlockElementPLe.lean:595",
+  "gold": [
+   [
+    "exp_skew",
+    "Development/AbelianVarietyTheory/Proofs/FoundationProofs/MatrixEntryNormSumUpperRightBlockElementPLe.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q014",
+  "type": "find_theorem",
+  "fact": "For an n by n unitary complex matrix, the square of the sum of the absolute values of the entries in any column is at most n.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For an n by n unitary complex matrix, the square of the sum of the absolute values of the entries in any column is at most n.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/MatrixEntryNormSumUpperRightBlockElementPLe.lean:491",
+  "gold": [
+   [
+    "sq_col_le",
+    "Development/AbelianVarietyTheory/Proofs/FoundationProofs/MatrixEntryNormSumUpperRightBlockElementPLe.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q015",
+  "type": "find_theorem",
+  "fact": "For natural numbers k, r, f, j with r at least one and a real number v at least one, the product of v to the power k(r-j)f with the f-th power of (2v)^(-rk) times 2^(r(k+1)+r(r-1)) is at most 2^(r^2 f).",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For natural numbers k, r, f, j with r at least one and a real number v at least one, the product of v to the power k(r-j)f with the f-th power of (2v)^(-rk) times 2^(r(k+1)+r(r-1)) is at most 2^(r^2 f).",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/AmplitudeBoundAtTermsOfLocalData.lean:78",
+  "gold": [
+   [
+    "v_part",
+    "Development/AbelianVarietyTheory/Proofs/FlagMeasures/AmplitudeBoundAtTermsOfLocalData.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q016",
+  "type": "find_theorem",
+  "fact": "For a substitutable family of multivariate power series over a commutative ring, substituting into a constant multiple of a power series gives the same constant multiple of the substituted series.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a substitutable family of multivariate power series over a commutative ring, substituting into a constant multiple of a power series gives the same constant multiple of the substituted series.",
+  "card": "rh-alpoge-0ca81d6:Formalism/LocalToGlobal/PairingIndexBounds/PendingAdmissibility/LocalFDerivAdmissibility/AdmTwoPendantIff.lean:57",
+  "gold": [
+   [
+    "subst_C_mul'",
+    "Formalism/LocalToGlobal/PairingIndexBounds/PendingAdmissibility/LocalFDerivAdmissibility/AdmTwoPendantIff.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q017",
+  "type": "find_theorem",
+  "fact": "For a subgroup of the integral special linear group of degree two, the relation that one matrix equals plus or minus a subgroup element times another is transitive.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a subgroup of the integral special linear group of degree two, the relation that one matrix equals plus or minus a subgroup element times another is transitive.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIndexOfGammaLe.lean:198",
+  "gold": [
+   [
+    "exists_mem_mul_or_neg_mul_trans",
+    "Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIndexOfGammaLe.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q018",
+  "type": "find_theorem",
+  "fact": "Given matrices J and J' with J J' equal to the identity intertwining two square matrices M and M' and matching two additive subgroups of vectors after scaling, the existence of a matrix B whose scaled images of vectors with entries in a subgroup S generate the first lattice compatibly with M transfers to the existence of such a matrix for the second lattice and M'.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Given matrices J and J' with J J' equal to the identity intertwining two square matrices M and M' and matching two additive subgroups of vectors after scaling, the existence of a matrix B whose scaled images of vectors with entries in a subgroup S generate the first lattice compatibly with M transfers to the existence of such a matrix for the second lattice and M'.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsometryMatchingLatticesMatchesSphericalOps.lean:127",
+  "gold": [
+   [
+    "div_conj",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsometryMatchingLatticesMatchesSphericalOps.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q019",
+  "type": "find_theorem",
+  "fact": "For an equivariant map between sets with a group action, the reciprocal of the stabilizer cardinality of a point equals the reciprocal of the stabilizer cardinality of a translate of its image times the number of orbit points lying in the fibre over that translate, provided that number is finite.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For an equivariant map between sets with a group action, the reciprocal of the stabilizer cardinality of a point equals the reciprocal of the stabilizer cardinality of a translate of its image times the number of orbit points lying in the fibre over that translate, provided that number is finite.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/OrbSumFibreEquiv.lean:134",
+  "gold": [
+   [
+    "inv_card_stab",
+    "Development/AbelianVarietyTheory/Proofs/FlagMeasures/OrbSumFibreEquiv.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q020",
+  "type": "find_theorem",
+  "fact": "For an invertible integer square matrix, the complex matrix obtained by casting the entries of its inverse multiplied by the complex matrix obtained by casting its own entries is the identity.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For an invertible integer square matrix, the complex matrix obtained by casting the entries of its inverse multiplied by the complex matrix obtained by casting its own entries is the identity.",
+  "card": "rh-alpoge-0ca81d6:ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SymplecticGenerators/SymplecticCharacters/OfRealVecHalfVec.lean:133",
+  "gold": [
+   [
+    "mapC_inv_mul",
+    "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/SymplecticGenerators/SymplecticCharacters/OfRealVecHalfVec.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q021",
+  "type": "find_theorem",
+  "fact": "If e is a group isomorphism from G to H and elements a and b of the complex group algebras of H and G satisfy that the coefficient of a at e(g) equals the coefficient of b at g for all g, then transporting b along e gives a.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If e is a group isomorphism from G to H and elements a and b of the complex group algebras of H and G satisfy that the coefficient of a at e(g) equals the coefficient of b at g for all g, then transporting b along e gives a.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTransportedStateHeckeGaloisStageStatement.lean:56",
+  "gold": [
+   [
+    "domCongr_eq",
+    "Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsTransportedStateHeckeGaloisStageStatement.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q022",
+  "type": "find_theorem",
+  "fact": "In an integral scheme of topological Krull dimension one, every point other than the generic point is a closed point.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: In an integral scheme of topological Krull dimension one, every point other than the generic point is a closed point.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/SmallSectionHeightLowerBound.lean:61",
+  "gold": [
+   [
+    "isClosed_of_ne",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/SmallSectionHeightLowerBound.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q023",
+  "type": "find_theorem",
+  "fact": "Let O be a domain with fraction field K and N an O-submodule of a K-vector space; then any vector in the K-span of N has a multiple by a nonzero element of O that lies in N.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Let O be a domain with fraction field K and N an O-submodule of a K-vector space; then any vector in the K-span of N has a multiple by a nonzero element of O that lies in N.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/GalLocTripleWithLocalization.lean:234",
+  "gold": [
+   [
+    "exists_smul_mem_of_mem_span",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/GalLocTripleWithLocalization.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q024",
+  "type": "find_theorem",
+  "fact": "For a positive real number q, an integer v and a natural number N, raising q to the power minus v and then to the real power N over two equals the square root of q raised to the integer power minus v times N.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a positive real number q, an integer v and a natural number N, raising q to the power minus v and then to the real power N over two equals the square root of q raised to the integer power minus v times N.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/TwistParahoricChainLastStepsAgreeColumns.lean:520",
+  "gold": [
+   [
+    "sqrt_pow",
+    "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/TwistParahoricChainLastStepsAgreeColumns.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q025",
+  "type": "find_theorem",
+  "fact": "For an antitone sequence g of natural numbers and i less than m, the sum over j from i to m-1 of g(j) minus g(j+1), with the last subtracted term taken to be zero, equals g(i).",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For an antitone sequence g of natural numbers and i less than m, the sum over j from i to m-1 of g(j) minus g(j+1), with the last subtracted term taken to be zero, equals g(i).",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Definitions/Divisors/NonemptyValExtOfOverLa.lean:146",
+  "gold": [
+   [
+    "sum_gap_tail",
+    "Development/AbelianVarietyTheory/Definitions/Divisors/NonemptyValExtOfOverLa.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q026",
+  "type": "find_theorem",
+  "fact": "For a sesquilinear form on a vector space over a star field K that is also a module over R compatibly, scaling the first argument by an element of R multiplies the form by the conjugate of the image of that element in K.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a sesquilinear form on a vector space over a star field K that is also a module over R compatibly, scaling the first argument by an element of R multiplies the form by the conjugate of the image of that element in K.",
+  "card": "rh-alpoge-0ca81d6:Formalism/HermitianLattices/HermitianLatticesProofs/LocDual.lean:31",
+  "gold": [
+   [
+    "locDual_h_smul_left",
+    "Formalism/HermitianLattices/HermitianLatticesProofs/LocDual.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q027",
+  "type": "find_theorem",
+  "fact": "For a tuple of nonzero complex numbers and integer exponent tuples differing by swapping two adjacent indices, the product of the character powers times powers of Q with the swapped exponents, multiplied by a correcting power of Q, equals the corresponding product with the characters swapped instead.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a tuple of nonzero complex numbers and integer exponent tuples differing by swapping two adjacent indices, the product of the character powers times powers of Q with the swapped exponents, multiplied by a correcting power of Q, equals the corresponding product with the characters swapped instead.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/UnitarySwapReduction.lean:236",
+  "gold": [
+   [
+    "prod_compare",
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/UnitarySwapReduction.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q028",
+  "type": "find_theorem",
+  "fact": "For a positive real number u, the function sending a complex number s to u raised to the power s is analytic at every point of the complex plane.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a positive real number u, the function sending a complex number s to u raised to the power s is analytic at every point of the complex plane.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/AnalyticAtDslope.lean:31",
+  "gold": [
+   [
+    "analyticAt_cpow",
+    "Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/AnalyticAtDslope.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q029",
+  "type": "find_theorem",
+  "fact": "If K and M are CM number fields with M an extension of K, then every intermediate field between K and M is a CM field.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If K and M are CM number fields with M an extension of K, then every intermediate field between K and M is a CM field.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SphericalGaloisCompatibility/ToralDeRham/WeaklyAttachedToralOfCmLift.lean:506",
+  "gold": [
+   [
+    "isCMField_intermediate",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SphericalGaloisCompatibility/ToralDeRham/WeaklyAttachedToralOfCmLift.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q030",
+  "type": "find_theorem",
+  "fact": "If all natural powers of a real number are bounded above by a fixed constant, then the number is at most one.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If all natural powers of a real number are bounded above by a fixed constant, then the number is at most one.",
+  "card": "rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/UnitaryQuotientCompactness/IsCompactInterUnitBox.lean:16",
+  "gold": [
+   [
+    "le_one_of_pow_le",
+    "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/UnitaryQuotientCompactness/IsCompactInterUnitBox.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q031",
+  "type": "find_theorem",
+  "fact": "For a doubly indexed family of endomorphisms of a vector space and distinct indices a and b, the value of the corresponding endomorphism at any vector lies in the supremum of the ranges of the endomorphisms over all pairs of distinct indices.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a doubly indexed family of endomorphisms of a vector space and distinct indices a and b, the value of the corresponding endomorphism at any vector lies in the supremum of the ranges of the endomorphisms over all pairs of distinct indices.",
+  "card": "rh-alpoge-0ca81d6:Formalism/ThetaLogCoordinates/TraceIsometryWeights/SchurTraceProofs/InvInv.lean:402",
+  "gold": [
+   [
+    "range_mem",
+    "Formalism/ThetaLogCoordinates/TraceIsometryWeights/SchurTraceProofs/InvInv.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q032",
+  "type": "find_theorem",
+  "fact": "A complex-valued pairing on two abelian groups that is multiplicative in each variable and trivial on a subgroup M of the first group induces an additive homomorphism from the second group to the additive characters of the quotient by M.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: A complex-valued pairing on two abelian groups that is multiplicative in each variable and trivial on a subgroup M of the first group induces an additive homomorphism from the second group to the additive characters of the quotient by M.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/DivisiblePontryaginAnnihilatorDuality.lean:15",
+  "gold": [
+   [
+    "exists_hom",
+    "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/DivisiblePontryaginAnnihilatorDuality.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q033",
+  "type": "find_theorem",
+  "fact": "If a subset spans a complex vector space and a property holds for zero and for elements of the subset and is preserved under addition and scalar multiplication, then it holds for every vector.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If a subset spans a complex vector space and a property holds for zero and for elements of the subset and is preserved under addition and scalar multiplication, then it holds for every vector.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/HodgeInnerProductOnSpan.lean:70",
+  "gold": [
+   [
+    "forall_of_span",
+    "Development/AutomorphicSpectrum/Proofs/GeometryProofs/HodgeInnerProductOnSpan.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q034",
+  "type": "find_theorem",
+  "fact": "For any ring homomorphism from a number field into the completed algebraic closure of the ℓ-adic numbers, the image of an algebraic integer has norm at most one.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For any ring homomorphism from a number field into the completed algebraic closure of the ℓ-adic numbers, the image of an algebraic integer has norm at most one.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/FlatDegreeHolds.lean:404",
+  "gold": [
+   [
+    "norm_le_one",
+    "Development/AutomorphicSpectrum/Proofs/GeometryProofs/FlatDegreeHolds.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q035",
+  "type": "find_theorem",
+  "fact": "For a fixed complex square matrix, the map sending a complex vector to its product with the matrix is analytic at every point.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a fixed complex square matrix, the map sending a complex vector to its product with the matrix is analytic at every point.",
+  "card": "rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/ElementarySymmetric/BergmanLerpSelf.lean:153",
+  "gold": [
+   [
+    "analyticAt_mulVec",
+    "GroundTheory/HeightsAndTheta/Heights/ElementarySymmetric/BergmanLerpSelf.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q036",
+  "type": "find_theorem",
+  "fact": "Given a family of scheme morphisms indexed by I whose composites with a fixed morphism factor through morphisms indexed by the classes of a function from I to B, the composite of the induced map from the coproduct with the fixed morphism equals the regrouped map into the coproduct over B followed by the induced map from that coproduct.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Given a family of scheme morphisms indexed by I whose composites with a fixed morphism factor through morphisms indexed by the classes of a function from I to B, the composite of the induced map from the coproduct with the fixed morphism equals the regrouped map into the coproduct over B followed by the induced map from that coproduct.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/FiniteEtaleModels/LiesAbsHolds.lean:509",
+  "gold": [
+   [
+    "desc_sq",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/FiniteEtaleModels/LiesAbsHolds.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q037",
+  "type": "find_theorem",
+  "fact": "In a discrete valuation ring, if the image of a natural number is associated to a power of an irreducible element, then that image is nonzero.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: In a discrete valuation ring, if the image of a natural number is associated to a power of an irreducible element, then that image is nonzero.",
+  "card": "rh-alpoge-0ca81d6:Formalism/DistinguishedUnitIdeals/DistinguishedOrderProofs/ThmEPrim.lean:1540",
+  "gold": [
+   [
+    "ell_ne",
+    "Formalism/DistinguishedUnitIdeals/DistinguishedOrderProofs/ThmEPrim.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q038",
+  "type": "find_theorem",
+  "fact": "For a finite sequence of natural numbers and indices b less than a, the sum of the first b terms plus the b-th term is at most the sum of the first a terms.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a finite sequence of natural numbers and indices b less than a, the sum of the first b terms plus the b-th term is at most the sum of the first a terms.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/BlockIndexMonotone.lean:21",
+  "gold": [
+   [
+    "partial_sum_succ_le",
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/BlockIndexMonotone.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q039",
+  "type": "find_theorem",
+  "fact": "If two morphisms of schemes are equal, then the maps on sections they induce from an open subset of the target to an open subset of the source contained in its preimage coincide.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If two morphisms of schemes are equal, then the maps on sections they induce from an open subset of the target to an open subset of the source contained in its preimage coincide.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/CommutativeAlgebra/IsFunctionFieldAndChartsOfIsCurveOfIsUnit.lean:657",
+  "gold": [
+   [
+    "appLE_congr'",
+    "Development/AutomorphicArithmetic/CommutativeAlgebra/IsFunctionFieldAndChartsOfIsCurveOfIsUnit.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q040",
+  "type": "find_theorem",
+  "fact": "Over an algebraically closed field, any family of pairwise commuting endomorphisms of a finite-dimensional vector space has a common eigenvector in every nonzero subspace invariant under the whole family.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Over an algebraically closed field, any family of pairwise commuting endomorphisms of a finite-dimensional vector space has a common eigenvector in every nonzero subspace invariant under the whole family.",
+  "card": "rh-alpoge-0ca81d6:Development/WeilBound/SimpleEigenvalues/SimpleEigenvalueExtension/SimEig.lean:48",
+  "gold": [
+   [
+    "UpperTheory.V.LinAlg.simEig",
+    "Development/WeilBound/SimpleEigenvalues/SimpleEigenvalueExtension/SimEig.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q041",
+  "type": "find_theorem",
+  "fact": "If a complex-valued function on finite-dimensional complex coordinate space is analytic at a point, then the real Fréchet derivative of its real part there equals the real part of its complex Fréchet derivative.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If a complex-valued function on finite-dimensional complex coordinate space is analytic at a point, then the real Fréchet derivative of its real part there equals the real part of its complex Fréchet derivative.",
+  "card": "rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/OfListTailLog.lean:494",
+  "gold": [
+   [
+    "fderiv_re_analytic",
+    "GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/OfListTailLog.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q042",
+  "type": "find_theorem",
+  "fact": "If the maximal ideal of a local ring is finitely generated, then the adic completion of the ring at its maximal ideal is a Noetherian ring.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If the maximal ideal of a local ring is finitely generated, then the adic completion of the ring at its maximal ideal is a Noetherian ring.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsIndEtaleOfEtaleOfIsIndEtale.lean:95",
+  "gold": [
+   [
+    "isNoetherianRing_completion",
+    "Development/AbelianVarietyTheory/Proofs/SatakeParameters/IsIndEtaleOfEtaleOfIsIndEtale.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q043",
+  "type": "find_theorem",
+  "fact": "For a weight function into an additive commutative monoid and an additive homomorphism, the weight of a finitely supported multi-index computed with the composed weights equals the homomorphism applied to its original weight.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a weight function into an additive commutative monoid and an additive homomorphism, the weight of a finitely supported multi-index computed with the composed weights equals the homomorphism applied to its original weight.",
+  "card": "rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PBlowUpModel.lean:25",
+  "gold": [
+   [
+    "weight_comp_addMonoidHom_apply",
+    "GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/PBlowUpModel.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q044",
+  "type": "find_theorem",
+  "fact": "If a biadditive pairing of abelian groups B and B' with values in the integers modulo n has trivial right kernel and B is finite, then the cardinality of B' is at most that of B.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If a biadditive pairing of abelian groups B and B' with values in the integers modulo n has trivial right kernel and B is finite, then the cardinality of B' is at most that of B.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsDualSelmerClassNotKilledStatement.lean:171",
+  "gold": [
+   [
+    "card_le_of_right",
+    "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsDualSelmerClassNotKilledStatement.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q045",
+  "type": "find_theorem",
+  "fact": "For a multivariate polynomial of positive total degree over a commutative ring, each partial derivative has strictly smaller total degree.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a multivariate polynomial of positive total degree over a commutative ring, each partial derivative has strictly smaller total degree.",
+  "card": "rh-alpoge-0ca81d6:ReciprocityTheory/SemistableReduction/AlgebraicIndependentOfDerivations.lean:33",
+  "gold": [
+   [
+    "totalDegree_pderiv_lt",
+    "ReciprocityTheory/SemistableReduction/AlgebraicIndependentOfDerivations.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q046",
+  "type": "find_theorem",
+  "fact": "The quotient of the ring of integers of a number field by a nonzero prime ideal is finite.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: The quotient of the ring of integers of a number field by a nonzero prime ideal is finite.",
+  "card": "rh-alpoge-0ca81d6:Formalism/LocalRingCardinality/SpanPowerMembership/LocAtA.lean:27",
+  "gold": [
+   [
+    "finite_quot",
+    "Formalism/LocalRingCardinality/SpanPowerMembership/LocAtA.lean"
+   ],
+   [
+    "finite_res",
+    "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/LocalUnitaryOrbits/EtaVCases.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q047",
+  "type": "find_theorem",
+  "fact": "For every natural number a there is a rational polynomial of degree at most a+1 whose difference between its values at x and x-1 equals x to the power a for all rational x.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For every natural number a there is a rational polynomial of degree at most a+1 whose difference between its values at x and x-1 equals x to the power a for all rational x.",
+  "card": "rh-alpoge-0ca81d6:GroundTheory/HeightsAndTheta/Heights/FieldsOfNumbers/PPolyOfDiffs.lean:34",
+  "gold": [
+   [
+    "exists_pow_antideriv",
+    "GroundTheory/HeightsAndTheta/Heights/FieldsOfNumbers/PPolyOfDiffs.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q048",
+  "type": "find_theorem",
+  "fact": "A complex-linear map between finite-dimensional complex vector spaces of the same dimension is bijective if its range contains a set that spans the target over the real numbers.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: A complex-linear map between finite-dimensional complex vector spaces of the same dimension is bijective if its range contains a set that spans the target over the real numbers.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/ExistsEqCexpQuadraticOfEquivalentFactors.lean:110",
+  "gold": [
+   [
+    "bijective_of_image_range_eq",
+    "Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/ExistsEqCexpQuadraticOfEquivalentFactors.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q049",
+  "type": "find_theorem",
+  "fact": "If each of finitely many vectors is a linear combination of another family with coefficients in a subring, then the span of the first family over the subring is contained in the span of the second.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If each of finitely many vectors is a linear combination of another family with coefficients in a subring, then the span of the first family over the subring is contained in the span of the second.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/LatticeGlueOverPrimes.lean:105",
+  "gold": [
+   [
+    "span_le_of_coeff",
+    "Development/AutomorphicSpectrum/Proofs/GeometryProofs/LatticeGlueOverPrimes.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q050",
+  "type": "find_theorem",
+  "fact": "Near the point one, the logarithmic derivative of the L-function of a Dirichlet character equals an analytic function plus a simple pole term with residue minus one if the character is trivial and zero otherwise.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Near the point one, the logarithmic derivative of the L-function of a Dirichlet character equals an analytic function plus a simple pole term with residue minus one if the character is trivial and zero otherwise.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/AnalyticAtDslope.lean:73",
+  "gold": [
+   [
+    "logDeriv_LFunction_one",
+    "Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/AnalyticAtDslope.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q051",
+  "type": "find_theorem",
+  "fact": "For a finitely generated algebra R over a domain o, if the fraction field of each quotient of R by a minimal prime contains d elements algebraically independent over o, then the quotient of the generic fibre by any of its minimal primes has Krull dimension at least d.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a finitely generated algebra R over a domain o, if the fraction field of each quotient of R by a minimal prime contains d elements algebraically independent over o, then the quotient of the generic fibre by any of its minimal primes has Krull dimension at least d.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/ModuliProofs/LeRingKrullDimThetaFamilyGenericFibre.lean:178",
+  "gold": [
+   [
+    "le_ringKrullDim_of_independent",
+    "Development/AbelianVarietyTheory/Proofs/ModuliProofs/LeRingKrullDimThetaFamilyGenericFibre.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q052",
+  "type": "find_theorem",
+  "fact": "For a finite place of a number field and any nonzero element of the value group with zero, there is a positive natural number whose valuation at that place is smaller than the given element.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a finite place of a number field and any nonzero element of the value group with zero, there is a positive natural number whose valuation at that place is smaller than the given element.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsOfBalanced.lean:120",
+  "gold": [
+   [
+    "exists_nat_val_lt",
+    "Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsOfBalanced.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q053",
+  "type": "find_theorem",
+  "fact": "For nonzero complex numbers whose conjugates equal given multiples of themselves, the absolute value of the product of their 2k-th powers divided by that product equals the product of the k-th powers of the multipliers.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For nonzero complex numbers whose conjugates equal given multiples of themselves, the absolute value of the product of their 2k-th powers divided by that product equals the product of the k-th powers of the multipliers.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/OddEqOfEven.lean:147",
+  "gold": [
+   [
+    "norm_div_prod",
+    "Development/AbelianVarietyTheory/Proofs/FoundationProofs/OddEqOfEven.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q054",
+  "type": "find_theorem",
+  "fact": "For a measurable nonnegative function F, the iterated integral over Euclidean spaces of dimensions a and b of F applied to the sum of the squared norms equals the integral over Euclidean space of dimension a+b of F applied to the squared norm.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a measurable nonnegative function F, the iterated integral over Euclidean spaces of dimensions a and b of F applied to the sum of the squared norms equals the integral over Euclidean space of dimension a+b of F applied to the squared norm.",
+  "card": "rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/JacConstBHModel.lean:24",
+  "gold": [
+   [
+    "euclid_prod",
+    "Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/JacConstBHModel.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q055",
+  "type": "find_theorem",
+  "fact": "For a finitely supported function with natural number values and a map into a commutative monoid, the product of the map over the associated multiset equals the product over the support of the values raised to the multiplicities.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a finitely supported function with natural number values and a map into a commutative monoid, the product of the map over the associated multiset equals the product over the support of the values raised to the multiplicities.",
+  "card": "rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/IdealCycleValues/ProdMapToMultiset.lean:75",
+  "gold": [
+   [
+    "prod_map_toMultiset",
+    "Development/WeilBound/CoreStatements/IdealCycleValues/ProdMapToMultiset.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q056",
+  "type": "find_theorem",
+  "fact": "If every endomorphism in a list maps a subspace into itself, then the product of the list also maps that subspace into itself.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If every endomorphism in a list maps a subspace into itself, then the product of the list also maps that subspace into itself.",
+  "card": "rh-alpoge-0ca81d6:Formalism/SharpRestriction/GrowthBounds/RootWeights/IsotypicProjectionCommutesOperators.lean:110",
+  "gold": [
+   [
+    "list_prod_preserves_stable_alt",
+    "Formalism/SharpRestriction/GrowthBounds/RootWeights/IsotypicProjectionCommutesOperators.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q057",
+  "type": "find_theorem",
+  "fact": "The sum over all choice functions of the determinants of matrices whose i-th row is selected by the i-th choice equals the determinant of the matrix whose i-th row is the sum of all available rows for that index.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: The sum over all choice functions of the determinants of matrices whose i-th row is selected by the i-th choice equals the determinant of the matrix whose i-th row is the sum of all available rows for that index.",
+  "card": "rh-alpoge-0ca81d6:Formalism/ThetaLogCoordinates/ResidueClassEstimates/FinalT.lean:134",
+  "gold": [
+   [
+    "sum_det",
+    "Formalism/ThetaLogCoordinates/ResidueClassEstimates/FinalT.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q058",
+  "type": "find_theorem",
+  "fact": "For a cochain complex of modules indexed by the natural numbers, the projection from cycles to homology in degree zero is injective.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a cochain complex of modules indexed by the natural numbers, the projection from cycles to homology in degree zero is injective.",
+  "card": "rh-alpoge-0ca81d6:GroundTheory/ProfiniteCohomology/InflationRestriction/Higher.lean:25",
+  "gold": [
+   [
+    "homologyπ_zero_injective",
+    "GroundTheory/ProfiniteCohomology/InflationRestriction/Higher.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q059",
+  "type": "find_theorem",
+  "fact": "For a real number x with 0 ≤ x < 1, the logarithm of one over x squared is nonnegative.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a real number x with 0 ≤ x < 1, the logarithm of one over x squared is nonnegative.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/PeriodGramComparisonBound.lean:394",
+  "gold": [
+   [
+    "logBound_term_nonneg",
+    "Development/AutomorphicSpectrum/Proofs/GeometryProofs/PeriodGramComparisonBound.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q060",
+  "type": "find_theorem",
+  "fact": "If a map between modules that is semilinear over a ring homomorphism sends a basis to a basis with the same index set, then the coordinates of the image of an element are obtained by applying the ring homomorphism to its coordinates.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If a map between modules that is semilinear over a ring homomorphism sends a basis to a basis with the same index set, then the coordinates of the image of an element are obtained by applying the ring homomorphism to its coordinates.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinIndMapRangeField.lean:104",
+  "gold": [
+   [
+    "repr_of_basis",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinIndMapRangeField.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q061",
+  "type": "find_theorem",
+  "fact": "If a complex linear automorphism of coordinate space maps vectors with coordinates in the image of a field K under an embedding to such vectors, then it is induced by a K-linear automorphism whose determinant maps to the determinant of the original.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If a complex linear automorphism of coordinate space maps vectors with coordinates in the image of a field K under an embedding to such vectors, then it is induced by a K-linear automorphism whose determinant maps to the determinant of the original.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExistsStandardIsometryFourthPowerSplitPrime.lean:731",
+  "gold": [
+   [
+    "linearEquiv_descends_of_preserves_image",
+    "Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExistsStandardIsometryFourthPowerSplitPrime.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q062",
+  "type": "find_theorem",
+  "fact": "A family of finitely supported functions that is linearly independent over a field F remains linearly independent over an extension field K after mapping the coefficients into K.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: A family of finitely supported functions that is linearly independent over a field F remains linearly independent over an extension field K after mapping the coefficients into K.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinIndMapRangeField.lean:65",
+  "gold": [
+   [
+    "linInd_mapRange_field",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinIndMapRangeField.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q063",
+  "type": "find_theorem",
+  "fact": "If an additive map is injective on a submodule and sends an element of the submodule to zero, then that element is zero.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If an additive map is injective on a submodule and sends an element of the submodule to zero, then that element is zero.",
+  "card": "rh-alpoge-0ca81d6:Formalism/HarderNarasimhan/HarderNarasimhanProofs/SlopeIneqMean.lean:253",
+  "gold": [
+   [
+    "eq_zero_of_injOn",
+    "Formalism/HarderNarasimhan/HarderNarasimhanProofs/SlopeIneqMean.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q064",
+  "type": "find_theorem",
+  "fact": "For nonzero complex Y, a unit q and tuples of units α and integers d indexed by half of n, the product of powers of Y times the product over reversed indices of Y times a power of q divided by α raised to negative exponents equals the product of α times an inverse power of q raised to the exponents d.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For nonzero complex Y, a unit q and tuples of units α and integers d indexed by half of n, the product of powers of Y times the product over reversed indices of Y times a power of q divided by α raised to negative exponents equals the product of α times an inverse power of q raised to the exponents d.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/TwistedOperators/SatakeTransformEqAtThetaLiftOfVacuumEq.lean:1382",
+  "gold": [
+   [
+    "prodId1",
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/SatakeTransformEqAtThetaLiftOfVacuumEq.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q065",
+  "type": "find_theorem",
+  "fact": "The zero element of the ring of integers of a number field maps to zero in the field.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: The zero element of the ring of integers of a number field maps to zero in the field.",
+  "card": "rh-alpoge-0ca81d6:Formalism/LocalToGlobal/Divisibility/JetBounds/JetBoundsProofs/NormEqOneOfNotMem.lean:23",
+  "gold": [
+   [
+    "cZero",
+    "Formalism/LocalToGlobal/Divisibility/JetBounds/JetBoundsProofs/NormEqOneOfNotMem.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q066",
+  "type": "find_theorem",
+  "fact": "The product of a finite sum of square matrices with a vector equals the sum of the products of the individual matrices with the vector.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: The product of a finite sum of square matrices with a vector equals the sum of the products of the individual matrices with the vector.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/JacquetRallisBorderedMatrixNormalFormInvariants.lean:66",
+  "gold": [
+   [
+    "sum_mulVec'",
+    "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/JacquetRallisBorderedMatrixNormalFormInvariants.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q067",
+  "type": "find_theorem",
+  "fact": "Every value of a complex-valued additive character of a finite field has absolute value one.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Every value of a complex-valued additive character of a finite field has absolute value one.",
+  "card": "rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/NormCorePsiNatEquiv.lean:85",
+  "gold": [
+   [
+    "norm_addChar",
+    "Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/NormCorePsiNatEquiv.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q068",
+  "type": "find_theorem",
+  "fact": "The Gram matrix of a finite family of vectors in a complex inner product space is positive definite when the family is linearly independent, and its Hermitian quadratic form at a coefficient vector equals the inner product of the corresponding linear combination with itself.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: The Gram matrix of a finite family of vectors in a complex inner product space is positive definite when the family is linearly independent, and its Hermitian quadratic form at a coefficient vector equals the inner product of the corresponding linear combination with itself.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/GeometryProofs/LieMetricHeightBound.lean:173",
+  "gold": [
+   [
+    "core_gram",
+    "Development/AutomorphicSpectrum/Proofs/GeometryProofs/LieMetricHeightBound.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q069",
+  "type": "find_theorem",
+  "fact": "Given a pushout square of commutative rings with corners P, Q, R₀ and R, a linear map that exhibits a module as the base change from R₀ to R also exhibits it, viewed as a P-linear map, as the base change from P to Q.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Given a pushout square of commutative rings with corners P, Q, R₀ and R, a linear map that exhibits a module as the base change from R₀ to R also exhibits it, viewed as a P-linear map, as the base change from P to Q.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ExistsTheta.lean:407",
+  "gold": [
+   [
+    "isBaseChange_of_pushout",
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ExistsTheta.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q070",
+  "type": "find_theorem",
+  "fact": "For a finite module killed by an element c and an ideal J generated by c and another element, the submodule of elements annihilated by J has the same cardinality as the quotient of the module by J times the module.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a finite module killed by an element c and an ideal J generated by c and another element, the submodule of elements annihilated by J has the same cardinality as the quotient of the module by J times the module.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ThetaLiftHypothesesOfNonvanishing.lean:224",
+  "gold": [
+   [
+    "card_torsion_eq",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ThetaLiftHypothesesOfNonvanishing.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q071",
+  "type": "find_theorem",
+  "fact": "A sum over triples consisting of a Boolean and two indices equals the double sum of the terms with the Boolean false plus the double sum of the terms with the Boolean true.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: A sum over triples consisting of a Boolean and two indices equals the double sum of the terms with the Boolean false plus the double sum of the terms with the Boolean true.",
+  "card": "rh-alpoge-0ca81d6:Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/MinorFormulas/SPrimeOfMinor.lean:186",
+  "gold": [
+   [
+    "sum_bool_fin",
+    "Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/MinorFormulas/SPrimeOfMinor.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q072",
+  "type": "find_theorem",
+  "fact": "For a nonzero real q and a natural number M at least one, q^(2M-1) minus q^(M-1) equals q^(2M-1) times one minus q to the power minus M.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a nonzero real q and a natural number M at least one, q^(2M-1) minus q^(M-1) equals q^(2M-1) times one minus q to the power minus M.",
+  "card": "rh-alpoge-0ca81d6:Formalism/GL3MeanSquares/GenusMeanAsymptotics/UnimodularClassRepresentatives/NormRepCountEqEulerFacInert.lean:43",
+  "gold": [
+   [
+    "split_alg",
+    "Formalism/GL3MeanSquares/GenusMeanAsymptotics/UnimodularClassRepresentatives/NormRepCountEqEulerFacInert.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q073",
+  "type": "find_theorem",
+  "fact": "Over an algebraically closed field, a matrix representation of a group has no nontrivial proper invariant subspaces if and only if the matrices in its image span the whole matrix algebra.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Over an algebraically closed field, a matrix representation of a group has no nontrivial proper invariant subspaces if and only if the matrices in its image span the whole matrix algebra.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/IrrIffSpan.lean:40",
+  "gold": [
+   [
+    "UpperTheory.Reformulated.B.Qe4.irrIffSpan",
+    "Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/IrrIffSpan.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q074",
+  "type": "find_theorem",
+  "fact": "A Noetherian local ring whose maximal ideal is generated by as many elements as its Krull dimension is integrally closed.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: A Noetherian local ring whose maximal ideal is generated by as many elements as its Krull dimension is integrally closed.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/EtaleIntegralClosureOfIsArtinianRing.lean:459",
+  "gold": [
+   [
+    "integrallyClosed",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/EtaleIntegralClosureOfIsArtinianRing.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q075",
+  "type": "find_theorem",
+  "fact": "For a module over a discrete valuation ring with uniformizer ϖ, if a scalar annihilates a nonzero element of the quotient of the module by ϖ times the module, then the scalar is divisible by ϖ.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a module over a discrete valuation ring with uniformizer ϖ, if a scalar annihilates a nonzero element of the quotient of the module by ϖ times the module, then the scalar is divisible by ϖ.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ModelStatementOfFrameGalois.lean:1422",
+  "gold": [
+   [
+    "dvd_of_smul_eq_zero",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ModelStatementOfFrameGalois.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q076",
+  "type": "find_theorem",
+  "fact": "Every finitely generated module over a local ring admits a surjection from a finite free module whose kernel consists of vectors with all coordinates in the maximal ideal.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Every finitely generated module over a local ring admits a surjection from a finite free module whose kernel consists of vectors with all coordinates in the maximal ideal.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SelmerPresentationMatrixOfGaloisCohomology.lean:652",
+  "gold": [
+   [
+    "tower_minimal_presentation",
+    "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/SelmerPresentationMatrixOfGaloisCohomology.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q077",
+  "type": "find_theorem",
+  "fact": "For a Schwartz function on Euclidean space and any natural number k, the product of (1 + ‖x‖)^k with the norm of the function is bounded by a constant.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a Schwartz function on Euclidean space and any natural number k, the product of (1 + ‖x‖)^k with the norm of the function is bounded by a constant.",
+  "card": "rh-alpoge-0ca81d6:CompanionTheory/ThickeningEstimates/LieGroupReduction/HasDerivAtSchwartzToL2.lean:29",
+  "gold": [
+   [
+    "exists_decay",
+    "CompanionTheory/ThickeningEstimates/LieGroupReduction/HasDerivAtSchwartzToL2.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q078",
+  "type": "find_theorem",
+  "fact": "In a complete nontrivially normed field of characteristic zero, for a positive integer p and a nonzero element y, the set of nonzero elements of the form y times a p-th power is a neighbourhood of y.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: In a complete nontrivially normed field of characteristic zero, for a positive integer p and a nonzero element y, the set of nonzero elements of the form y times a p-th power is a neighbourhood of y.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/PowCountPlacesNotLocalPowerLeIndex.lean:39",
+  "gold": [
+   [
+    "mul_pow_mem_nhds",
+    "Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/PowCountPlacesNotLocalPowerLeIndex.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q079",
+  "type": "find_theorem",
+  "fact": "In a discrete valuation ring with uniformizer ϖ, an element lying in the ideal generated by ϖ^e but not in the ideal generated by ϖ^(e+1) has additive valuation e.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: In a discrete valuation ring with uniformizer ϖ, an element lying in the ideal generated by ϖ^e but not in the ideal generated by ϖ^(e+1) has additive valuation e.",
+  "card": "rh-alpoge-0ca81d6:Formalism/DistinguishedUnitIdeals/DistinguishedOrderProofs/ThmEPrim.lean:221",
+  "gold": [
+   [
+    "addVal_eq_of_mem_span_pow_not_mem_succ",
+    "Formalism/DistinguishedUnitIdeals/DistinguishedOrderProofs/ThmEPrim.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q080",
+  "type": "find_theorem",
+  "fact": "For a finite-dimensional vector space over a number field, the rank of any submodule over the ring of integers is at most the dimension of the space over the field.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a finite-dimensional vector space over a number field, the rank of any submodule over the ring of integers is at most the dimension of the space over the field.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/DiscNResNeZero.lean:352",
+  "gold": [
+   [
+    "finrank_le",
+    "Development/AbelianVarietyTheory/Proofs/FlagMeasures/DiscNResNeZero.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q081",
+  "type": "find_theorem",
+  "fact": "If β and Δ are r by r+1 matrices over a star field such that β has a right inverse R annihilated on the left by Δ and Δ* β + β* Δ = 0, then Δ is zero.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If β and Δ are r by r+1 matrices over a star field such that β has a right inverse R annihilated on the left by Δ and Δ* β + β* Δ = 0, then Δ is zero.",
+  "card": "rh-alpoge-0ca81d6:Formalism/PeriodIntegrals/UnitaryGroupMassFormula/CountingFormula/OFRepFin.lean:39",
+  "gold": [
+   [
+    "delta_zero",
+    "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/CountingFormula/OFRepFin.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q082",
+  "type": "find_theorem",
+  "fact": "In a commutative ring that is adically complete with respect to the ideal generated by p, a sequence whose consecutive differences are divisible by increasing powers of p has a limit to which it is congruent modulo each power of p.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: In a commutative ring that is adically complete with respect to the ideal generated by p, a sequence whose consecutive differences are divisible by increasing powers of p has a limit to which it is congruent modulo each power of p.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/UntiltAdicComplete.lean:13",
+  "gold": [
+   [
+    "exists_lim_of_dvd",
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/UntiltAdicComplete.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q083",
+  "type": "find_theorem",
+  "fact": "For a point τ of the upper half-plane and a natural number n, the modulus of the exponential of 2πinτ equals the exponential of minus 2π times the imaginary part of τ raised to the power n.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a point τ of the upper half-plane and a natural number n, the modulus of the exponential of 2πinτ equals the exponential of minus 2π times the imaginary part of τ raised to the power n.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/ModularFormCoeffSeqLinearStructure.lean:15",
+  "gold": [
+   [
+    "norm_term",
+    "Development/AbelianVarietyTheory/Proofs/FoundationProofs/ModularFormCoeffSeqLinearStructure.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q084",
+  "type": "find_theorem",
+  "fact": "For an injective function on a finite type and natural numbers all bounded by a constant, the sum of those numbers over the indices mapping to a fixed value is at most the constant.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For an injective function on a finite type and natural numbers all bounded by a constant, the sum of those numbers over the indices mapping to a fixed value is at most the constant.",
+  "card": "rh-alpoge-0ca81d6:Formalism/SharpRestriction/GrowthBounds/MonomialFactorials/BlockValuationOverZpHolds.lean:799",
+  "gold": [
+   [
+    "sum_ite_inj_le",
+    "Formalism/SharpRestriction/GrowthBounds/MonomialFactorials/BlockValuationOverZpHolds.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q085",
+  "type": "find_theorem",
+  "fact": "For any ring homomorphism from a field into the completion of the algebraic closure of the q-adic numbers, the image of an element integral over the integers has norm at most one.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For any ring homomorphism from a field into the completion of the algebraic closure of the q-adic numbers, the image of an element integral over the integers has norm at most one.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExistsStandardIsometryFourthPowerSplitPrime.lean:109",
+  "gold": [
+   [
+    "norm_le_one_of_int",
+    "Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExistsStandardIsometryFourthPowerSplitPrime.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q086",
+  "type": "find_theorem",
+  "fact": "For a module M over a semiring, the operation that prepends a zero entry to an n-tuple of elements of M is given by a linear map into (n+1)-tuples.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a module M over a semiring, the operation that prepends a zero entry to an n-tuple of elements of M is given by a linear map into (n+1)-tuples.",
+  "card": "rh-alpoge-0ca81d6:Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/LocFacts.lean:246",
+  "gold": [
+   [
+    "exists_linearMap_eq_cons_zero",
+    "Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/LocFacts.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q087",
+  "type": "find_theorem",
+  "fact": "If twice a plus two is at most n, then n minus two minus a plus p is less than n for p equal to zero or one, using truncated subtraction of natural numbers.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If twice a plus two is at most n, then n minus two minus a plus p is less than n for p equal to zero or one, using truncated subtraction of natural numbers.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/UnitarySwapReduction.lean:463",
+  "gold": [
+   [
+    "UpperTheory.Reformulated.B.AntidiagonalWeylElement.zero_contDiffOn_supported",
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/UnitarySwapReduction.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q088",
+  "type": "find_theorem",
+  "fact": "For a real-valued function and finite sets A contained in U, the absolute difference between its products over U and over A is at most the sum, over subsets D of U not contained in A, of the product over D of the absolute values of the function minus one.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a real-valued function and finite sets A contained in U, the absolute difference between its products over U and over A is at most the sum, over subsets D of U not contained in A, of the product over D of the absolute values of the function minus one.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicSpectrum/Proofs/BlockDecomposition/MeanValueFormula.lean:215",
+  "gold": [
+   [
+    "abs_prod_sub_prod_le_sum_powerset",
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/MeanValueFormula.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q089",
+  "type": "find_theorem",
+  "fact": "For natural numbers with 1 ≤ j ≤ r, exponents bounded in terms of r, and a real M at least one, a specific product of powers of π, r and M is bounded above by (4r)^(4r²) times M^(8r²).",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For natural numbers with 1 ≤ j ≤ r, exponents bounded in terms of r, and a real M at least one, a specific product of powers of π, r and M is bounded above by (4r)^(4r²) times M^(8r²).",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FlagMeasures/FlagUnipotentGramNullAndFibreVolumeNormalForm.lean:1530",
+  "gold": [
+   [
+    "box_volume_arith",
+    "Development/AbelianVarietyTheory/Proofs/FlagMeasures/FlagUnipotentGramNullAndFibreVolumeNormalForm.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q090",
+  "type": "find_theorem",
+  "fact": "A submodule of a number field over its ring of integers that contains a nonzero element spans the whole field as a vector space over the field.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: A submodule of a number field over its ring of integers that contains a nonzero element spans the whole field as a vector space over the field.",
+  "card": "rh-alpoge-0ca81d6:Formalism/GL3MeanSquares/GenusMeanAsymptotics/UnimodularClassRepresentatives/ExistsNeZeroOfIsLattice.lean:33",
+  "gold": [
+   [
+    "span_eq_top_of_ne_zero",
+    "Formalism/GL3MeanSquares/GenusMeanAsymptotics/UnimodularClassRepresentatives/ExistsNeZeroOfIsLattice.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q091",
+  "type": "find_theorem",
+  "fact": "Every ring homomorphism from the field of algebraic numbers inside the complex numbers to the completed algebraic closure of the q-adic numbers extends to a ring isomorphism from the complex numbers.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Every ring homomorphism from the field of algebraic numbers inside the complex numbers to the completed algebraic closure of the q-adic numbers extends to a ring isomorphism from the complex numbers.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/JetHarmonics/MkLeContinuumOfDenseRange.lean:77",
+  "gold": [
+   [
+    "exists_ringEquiv_extending",
+    "Development/AbelianVarietyTheory/Proofs/JetHarmonics/MkLeContinuumOfDenseRange.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q092",
+  "type": "find_theorem",
+  "fact": "Adding one at any coordinate of a finitely supported multi-index yields the same total degree regardless of which coordinate is chosen.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Adding one at any coordinate of a finitely supported multi-index yields the same total degree regardless of which coordinate is chosen.",
+  "card": "rh-alpoge-0ca81d6:Formalism/MahlerMeasure/MahlerMeasureProofs/FreezeY.lean:439",
+  "gold": [
+   [
+    "degree_add_single_one_eq",
+    "Formalism/MahlerMeasure/MahlerMeasureProofs/FreezeY.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q093",
+  "type": "find_theorem",
+  "fact": "A scalar multiple of the identity matrix indexed by a disjoint union of two copies of a finite type has diagonal blocks equal to the scalar times the identity and zero off-diagonal blocks.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: A scalar multiple of the identity matrix indexed by a disjoint union of two copies of a finite type has diagonal blocks equal to the scalar times the identity and zero off-diagonal blocks.",
+  "card": "rh-alpoge-0ca81d6:Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/LocalWeilOperators/StepNC.lean:30",
+  "gold": [
+   [
+    "one_blocks",
+    "Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/LocalWeilOperators/StepNC.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q094",
+  "type": "find_theorem",
+  "fact": "If two ring homomorphisms from a field into the algebraic closure of the l-adic numbers induce the same norm and one has dense range, then there is an automorphism of the algebraic closure over the l-adic numbers carrying one to the other.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If two ring homomorphisms from a field into the algebraic closure of the l-adic numbers induce the same norm and one has dense range, then there is an automorphism of the algebraic closure over the l-adic numbers carrying one to the other.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FiniteDimensionalAdjoinRange.lean:144",
+  "gold": [
+   [
+    "exists_algEquiv",
+    "Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FiniteDimensionalAdjoinRange.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q095",
+  "type": "find_theorem",
+  "fact": "Given doubly indexed integer and natural sequences where each active step shifts the second index while not increasing T and preserving S, and each inactive step does the same without shifting, an initial bound of T by S minus a constant persists at later stages with the index shifted by the number of active steps.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: Given doubly indexed integer and natural sequences where each active step shifts the second index while not increasing T and preserving S, and each inactive step does the same without shifting, an initial bound of T by S minus a constant persists at later stages with the index shifted by the number of active steps.",
+  "card": "rh-alpoge-0ca81d6:Formalism/ThetaLogCoordinates/ResidueClassEstimates/FinalT.lean:1201",
+  "gold": [
+   [
+    "deficit_persists_of_active_inactive_recursion",
+    "Formalism/ThetaLogCoordinates/ResidueClassEstimates/FinalT.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q096",
+  "type": "find_theorem",
+  "fact": "For a subgroup of the integral special linear group of degree two, if one matrix is plus or minus a subgroup element times another, then the second is plus or minus a subgroup element times the first.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a subgroup of the integral special linear group of degree two, if one matrix is plus or minus a subgroup element times another, then the second is plus or minus a subgroup element times the first.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIndexOfGammaLe.lean:192",
+  "gold": [
+   [
+    "exists_mem_mul_or_neg_mul_symm",
+    "Development/AbelianVarietyTheory/Proofs/FoundationProofs/FiniteIndexOfGammaLe.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q097",
+  "type": "find_theorem",
+  "fact": "For a function on an abelian group that is invariant under translation by a subgroup of finite index, the sum of its values over translated coset representatives equals the sum over the coset representatives themselves.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For a function on an abelian group that is invariant under translation by a subgroup of finite index, the sum of its values over translated coset representatives equals the sum over the coset representatives themselves.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/FoundationProofs/IntegralDensEqZero.lean:24",
+  "gold": [
+   [
+    "sum_out_shift",
+    "Development/AbelianVarietyTheory/Proofs/FoundationProofs/IntegralDensEqZero.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q098",
+  "type": "find_theorem",
+  "fact": "If the localization of a module away from an element f is free of rank d, then for every maximal ideal not containing f the fibre of the module over the residue field has dimension d.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: If the localization of a module away from an element f is free of rank d, then for every maximal ideal not containing f the fibre of the module over the residue field has dimension d.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToroidalCompactificationFanLogKodairaSpencerIso.lean:832",
+  "gold": [
+   [
+    "finrank_fibre",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToroidalCompactificationFanLogKodairaSpencerIso.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q099",
+  "type": "find_theorem",
+  "fact": "For extended nonnegative reals with a finite and nonzero, S nonzero and v finite, the inequalities βI ≤ av, JS = I, v ≤ mS and N ≤ J/m, together with I vanishing whenever v does, imply that β is at most a divided by N.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: For extended nonnegative reals with a finite and nonzero, S nonzero and v finite, the inequalities βI ≤ av, JS = I, v ≤ mS and N ≤ J/m, together with I vanishing whenever v does, imply that β is at most a divided by N.",
+  "card": "rh-alpoge-0ca81d6:Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BergmanKernelThickPartEstimate.lean:121",
+  "gold": [
+   [
+    "le_div_of_mean",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BergmanKernelThickPartEstimate.lean"
+   ]
+  ]
+ },
+ {
+  "id": "q100",
+  "type": "find_theorem",
+  "fact": "A morphism of schemes into Z factors through a closed immersion into Z provided every point of the source has an open neighbourhood on which the restriction factors through it.",
+  "question": "Which theorem of the proof states the following fact? Give the Lean name of one such theorem and the file it is in. A theorem that states the fact in a more general form counts too. Fact: A morphism of schemes into Z factors through a closed immersion into Z provided every point of the source has an open neighbourhood on which the restriction factors through it.",
+  "card": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/HasDualRepresentativeOfRelAmpleNoetherianStatement.lean:152",
+  "gold": [
+   [
+    "exists_factor_closedImmersion_of_locally",
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/HasDualRepresentativeOfRelAmpleNoetherianStatement.lean"
+   ]
+  ]
+ }
+]

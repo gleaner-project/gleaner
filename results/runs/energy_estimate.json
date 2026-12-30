@@ -19,8 +19,8 @@
   "physics_cost_ratio_low": 10.6,
   "physics_cost_ratio_high": 11.3,
   "us_household_kwh_per_year": 10500,
-  "gleaner_description_output_tokens": 8600000.0,
-  "gleaner_descriptions": 81300
+  "gleaner_description_output_tokens": 6400000.0,
+  "gleaner_descriptions": 81025
  },
  "scenarios": [
   {
@@ -35,5 +35,6 @@
    "id": "navier_stokes_tokens",
    "what": "as many output tokens as the Navier-Stokes run"
   }
- ]
+ ],
+ "note_on_the_descriptions": "The output tokens of the descriptions are computed from the cost of the calls at list price and the mean length of a request, 345 tokens."
 }

@@ -25,6 +25,7 @@ Writes results/runs/bridge_full_statements.jsonl (one line per need) and results
 import argparse
 import collections
 import concurrent.futures
+import csv
 import glob
 import json
 import os
@@ -263,10 +264,14 @@ def check(args):
 
 def summary(args):
     rows = [json.loads(line) for line in open(os.path.join(OUT, 'bridge_full_statements.jsonl'), encoding='utf-8')]
+    # The bridges were attempted for the needs that had a full statement at the time; count those that still have one.
+    needs = csv.DictReader(open(os.path.join(os.path.dirname(os.path.dirname(PACKS)), 'tags', 'field_needs.csv'), encoding='utf-8'))
+    full = {(r['field'], r['need']) for r in needs if r['best_answer'] == 'direct'}
+    attempted, rows = len(rows), [r for r in rows if (r['field'], r['need']) in full]
     ok = [r for r in rows if r['compiles']]
     verdict = collections.Counter((r.get('judgement') or {}).get('verdict', 'not judged') for r in ok)
     out = {'what': __doc__.split('\n')[0].replace(' This step calls models.', ''),
-           'needs': len(rows), 'bridge_compiles': len(ok),
+           'needs_attempted': attempted, 'needs': len(rows), 'bridge_compiles': len(ok),
            'bridge_compiles_without_card': sum(1 for r in ok if r.get('card_unused')),
            'bridge_compiles_using_card': sum(1 for r in ok if not r.get('card_unused')),
            'no_bridge': len(rows) - len(ok),

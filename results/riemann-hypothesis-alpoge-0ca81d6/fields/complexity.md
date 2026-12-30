@@ -2,7 +2,7 @@
 
 **In short:** Of the 30 facts on this list, the proof holds a full statement for 0 and a special case for 1. For 7 it holds only general lemmas, and for 22 no match was found. Of the published results the proof relies on, both models name none that the field uses. The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
 | a full statement | 0 | 0 |
 | a special case | 1 | 2 |
@@ -64,7 +64,7 @@ One of the two models named 15 more; they are in `packs/complexity.route.jsonl`.
 
 | Need | Theorem | Relation | Judged by | Base library | Proof needs only the base library |
 |---|---|---|---|---|---|
-| G1 | [`exists_eval_ne_zero_of_totalDegree_lt`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Formalism/LocalToGlobal/CMDeterminantIdeals/CMIdealValuations/LargeResidueExtensionLemma.lean#L30) | special case | both models | in the base library: follows in a few lines from `MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero` (a proof compiled) | yes |
+| G1 | [`exists_eval_ne_zero_of_totalDegree_lt`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Formalism/LocalToGlobal/CMDeterminantIdeals/CMIdealValuations/LargeResidueExtensionLemma.lean#L30) | special case | stronger models, against the Lean statement and its conditions | in the base library: follows in a few lines from `MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero` (a proof compiled) | yes |
 
 ## Every fact on the list
 
@@ -204,7 +204,7 @@ Note on the sentence above: two stronger models that checked it find it imprecis
 
 Answer: a special case.
 
-- [`exists_eval_ne_zero_of_totalDegree_lt`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Formalism/LocalToGlobal/CMDeterminantIdeals/CMIdealValuations/LargeResidueExtensionLemma.lean#L30) (a special case; judged by both models; in the base library: follows in a few lines from `MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero` (a proof compiled)): Let k be a field and σ a finite set of variables, and let p be a nonzero multivariate polynomial over k. If S is a finite subset of k whose cardinality exceeds the total degree of p, then there exists an assignment x of the variables σ to elements of k at which p does not vanish.
+- [`exists_eval_ne_zero_of_totalDegree_lt`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Formalism/LocalToGlobal/CMDeterminantIdeals/CMIdealValuations/LargeResidueExtensionLemma.lean#L30) (a special case; stronger models, against the Lean statement and its conditions; in the base library: follows in a few lines from `MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero` (a proof compiled)): Let k be a field, σ a finite set indexing the variables, and p a nonzero polynomial over k in those variables. If S is a finite subset of k whose cardinality exceeds the total degree of p, then there is an assignment x from σ to k at which p is nonzero.
 - Lemmas that a proof could use (1): [`card_le_natDegree_of_eval_eq_zero`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/StabilizerOrbitVolume/LocDensFFIn.lean#L57). Descriptions are in the pack.
 
 **G2:** Q(f) >= deg~(f)/2, where deg~ is the approximate degree (Beals et al.).

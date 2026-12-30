@@ -188,8 +188,9 @@ def correct(q, answer):
         nums = [float(x) for x in re.findall(r'-?\d+(?:\.\d+)?', a.replace(',', ''))]
         return any(abs(x - gold) <= 0.051 for x in nums)
     if q['type'] == 'find_theorem':
-        said = set(re.findall(r'[A-Za-z_][A-Za-z0-9_.\']*', a))
-        return any(g in said or g.split('.')[-1] in said for g in q['gold'])
+        # names are compared by their last component, so that a name with its full namespace counts
+        said = {t.strip('.').split('.')[-1] for t in re.findall(r"[A-Za-z_«][\w.'«»₀-ₜ]*", a)}
+        return any(g.split('.')[-1] in said for g in q['gold'])
     if q['type'] == 'card_location':
         return q['gold']['file'].lower() in a.lower() and re.search(rf'\b{q["gold"]["line"]}\b', a) is not None
     low = a.lower().replace('-', ' ')
@@ -276,6 +277,10 @@ def cost_of(r):
 
 def summarise(runs, questions):
     kind = {q['id']: ('number' if q['type'] == 'number' else 'lookup') for q in questions}
+    by_id = {q['id']: q for q in questions}
+    for r in runs:
+        if by_id[r['question']]['type'] == 'find_theorem':  # graded again from the recorded answer
+            r['correct'] = not r['not_found'] and correct(by_id[r['question']], r['answer'])
     answerable = {q['id'] for q in questions if q['type'] in ('find_theorem', 'card_location')}
     out = []
     groups = collections.defaultdict(list)

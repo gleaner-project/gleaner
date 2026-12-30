@@ -2,7 +2,7 @@
 
 **In short:** Of the 29 facts on this list, the proof holds a full statement for 0 and a special case for 1. For 11 it holds only general lemmas, and for 17 no match was found. On its route, the proof relies on 1 published results that the field uses itself and 4 about objects the field works with, by the judgement of two models; see "On the route of the proof". The page does not say whether a theorem is new: most full statements are textbook facts, and what they gain here is a machine-checked formal version.
 
-| Needs with | Both models agree, or the Lean statement was read | One model is enough |
+| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |
 |---|---|---|
 | a full statement | 0 | 0 |
 | a special case | 1 | 4 |
@@ -71,7 +71,7 @@ One of the two models named 49 more; they are in `packs/quantum-computing.route.
 
 | Need | Theorem | Relation | Judged by | Base library | Proof needs only the base library |
 |---|---|---|---|---|---|
-| C3 | [`UpperTheory.V.Ws.H5.fourier`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/TwistedFourierKernels/LcOfKer.lean#L69) | special case | both models | not found in the base library by the checks | yes |
+| C3 | [`UpperTheory.V.Ws.H5.fourier`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/TwistedFourierKernels/LcOfKer.lean#L69) | special case | stronger models, against the Lean statement and its conditions | not found in the base library by the checks | yes |
 
 ## Every fact on the list
 
@@ -155,7 +155,7 @@ Answer: no match found.
 
 Answer: a special case.
 
-- [`UpperTheory.V.Ws.H5.fourier`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/TwistedFourierKernels/LcOfKer.lean#L69) (a special case; judged by both models; not found in the base library by the checks): Let K be an algebraically closed field of characteristic zero and Q a finite abelian group. If an element a of the group algebra of Q over K satisfies, for every group homomorphism from Q to the multiplicative group of K, that its image under the induced evaluation map vanishes, then a is zero.
+- [`UpperTheory.V.Ws.H5.fourier`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/TwistedFourierKernels/LcOfKer.lean#L69) (a special case; stronger models, against the Lean statement and its conditions; not found in the base library by the checks): Let K be an algebraically closed field of characteristic zero, Q a finite abelian group, and a an element of the group algebra K[Q]. If the K-algebra homomorphism induced by each character χ: Q → K× sends a to zero, then a = 0.
 - Lemmas that a proof could use (3): [`alg_sum`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Definitions/NonGaloisDescent/DetCharacterMemPrincipalCongruenceFixedVectors.lean#L93), [`natCast_mul_sum_trace_conj_eq_mul_trace`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PassIn3AtRealTStatement.lean#L135), [`nonempty_iso_of_character`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/CuspParamOfGreenParametrisation.lean#L99). Descriptions are in the pack.
 
 **C4:** When Fourier sampling is applied to a coset state of a subgroup H of a finite Abelian group G, the resulting character chi is distributed uniformly over the annihilator H^perp of H in the dual group of G.
@@ -206,7 +206,7 @@ Answer: no match found.
 
 Answer: only a lemma that a proof of it could use.
 
-- Lemmas that a proof could use (5): [`bwp_sepPoly`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/SemistableReduction/LatAll.lean#L118), [`bwp_sepPoly_fin`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/SemistableReduction/LatAll.lean#L84), [`multi_poly`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/RealAdelicFockSpace/PolyGaussOfLines.lean#L532), [`multilinear_diag_poly`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/SchroedingerFunctionFockVectorPolynomialGaussian.lean#L110) and 1 more. Descriptions are in the pack.
+- Lemmas that a proof could use (4): [`bwp_sepPoly_fin`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/ReciprocityTheory/SemistableReduction/LatAll.lean#L84), [`multi_poly`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/RealAdelicFockSpace/PolyGaussOfLines.lean#L532), [`multilinear_diag_poly`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/SchroedingerFunctionFockVectorPolynomialGaussian.lean#L110), [`natDegree_aeval_le_totalDegree_of_natDegree_le_one`](https://github.com/leanprover-community/riemann-hypothesis/blob/0ca81d6329f57a9987329221c974350bdc370e4d/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FieldDegreeLeChowFormDegreeAlgebraicPoint.lean#L58). Descriptions are in the pack.
 
 **E3:** Ambainis adversary bound: for a relation R between f^{-1}(0) and f^{-1}(1) with m, m' minimum degrees and l, l' maximum degrees by index i, Q(f) = Omega(sqrt(m m'/(l l'))).
 

@@ -82,7 +82,7 @@ def page(field):
     out = [f"# What the proof holds for {o['name'][0].lower() + o['name'][1:]}", '',
            '**In short:** ' + short + ' The page does not say whether a theorem is new: most full statements are textbook facts, '
            'and what they gain here is a machine-checked formal version.', '',
-           '| Needs with | Both models agree, or the Lean statement was read | One model is enough |', '|---|---|---|']
+           '| Needs with | The models agree, or the pair was judged against the Lean statement | One model is enough |', '|---|---|---|']
     out += [f"| {A[k]} | {strict[k]} | {loose[k]} |" for k in RANK]
     out += ['', 'Quote the first column. The second shows how much more the screening touched.', '', '| Area | Facts | Full statement | Special case | Lemma only | No match found |', '|---|---|---|---|---|---|']
     areas = collections.OrderedDict()
@@ -175,7 +175,7 @@ def page(field):
             m = 'claude-opus-5.5: '
             out += [f"Note on the sentence above: two stronger models that checked it find it {ck[m + 'verdict']} as written. {ck[m + 'problem']}"
                     + (f" A precise statement, proposed by a model: {ck[m + 'precise_statement']}" if ck[m + 'precise_statement'] else '')
-                    + ' Not yet confirmed by a person of the field.', '']
+                    + ('' if reviews.get(('need', x['need'])) else ' Not yet confirmed by a person of the field.'), '']
         rs = sorted((r for r in by_need.get(x['need'], []) if r['relation_judged_by'] != 'one model of two' and r['relation'] in RANK), key=lambda r: (RANK[r['relation']], r['theorem']))
         shown = [r for r in rs if r['relation'] != 'lemma only']
         for r in shown:
@@ -202,8 +202,9 @@ def main():
            'Find your field, open its page, and read the first paragraph: it says whether the proof holds a machine-checked statement of the '
            'facts your field relies on. Or give your AI assistant the pack of your field (`packs/README.md` says how) and ask it.', '',
            'Each page lists mathematical facts that the field relies on and, for each, the answer of the catalogue: a full statement, '
-           'a special case, only a lemma that a proof could use, or no match found. The counts below take the weaker answer of two judging '
-           'models; a theorem that a model called a full statement was read against its Lean statement. The last column counts a fact as '
+           'a special case, only a lemma that a proof could use, or no match found. Two small models judged every candidate, and the weaker '
+           'answer counts. Every full statement and special case was then judged by stronger models of different vendors against the Lean statement and the '
+           'conditions that its file declares before it. The last column counts a fact as '
            'soon as one model saw a full statement or a special case. "On the route" counts the published results that the proof relies on and that '
            'both models say the field uses itself (results) or works with the objects of (theory); see the section of that name on each page.', '',
            '| Field | Facts | Full statement | Special case | Lemma only | No match found | Full statement or special case, one model enough | On the route: results, theory | Pack |',

@@ -74,9 +74,9 @@
  },
  "needs_by_best_answer": {
   "both_models_or_read_against_the_statement": {
-   "special case": 4,
-   "lemma only": 17,
-   "no match found": 9
+   "lemma only": 18,
+   "no match found": 9,
+   "special case": 3
   },
   "one_model_is_enough": {
    "special case": 7,
@@ -90,7 +90,7 @@
    "need": "A1",
    "area": "Approximation and interpolation",
    "text": "Every continuous real-valued function on a closed bounded interval [a, b] can be uniformly approximated to any desired accuracy by a polynomial.",
-   "answer": "special case",
+   "answer": "lemma only",
    "answer_if_one_model_is_enough": "special case",
    "check_of_the_sentence": {
     "flagged_by": "none",

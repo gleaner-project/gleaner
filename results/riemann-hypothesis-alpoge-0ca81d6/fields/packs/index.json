@@ -30,22 +30,22 @@
    "records": 114,
    "theorems": 92,
    "by_relation": {
-    "lemma only": 34,
+    "lemma only": 38,
     "lemma only (one model of two)": 47,
-    "special case": 23,
+    "special case": 18,
     "unrelated": 4,
-    "full statement": 1
+    "full statement": 2
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "lemma only": 12,
-     "special case": 6,
+     "lemma only": 13,
+     "special case": 5,
      "no match found": 11,
      "full statement": 1
     },
     "one_model_is_enough": {
-     "lemma only": 15,
-     "special case": 8,
+     "lemma only": 16,
+     "special case": 7,
      "no match found": 6,
      "full statement": 1
     }
@@ -57,7 +57,7 @@
    "theorems_not_found_in_base_library": 86,
    "theorems_whose_proof_needs_only_base_library": 86,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 275796
+   "bytes": 275577
   },
   "coding-theory": {
    "name": "Coding theory",
@@ -91,7 +91,7 @@
    "theorems_not_found_in_base_library": 72,
    "theorems_whose_proof_needs_only_base_library": 55,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 191795
+   "bytes": 189650
   },
   "complexity": {
    "name": "Computational complexity and pseudorandomness",
@@ -123,7 +123,7 @@
    "theorems_not_found_in_base_library": 29,
    "theorems_whose_proof_needs_only_base_library": 19,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 91478
+   "bytes": 91099
   },
   "computer-algebra": {
    "name": "Computer algebra and computational number theory",
@@ -131,22 +131,22 @@
    "records": 169,
    "theorems": 153,
    "by_relation": {
-    "special case": 27,
-    "lemma only": 54,
-    "unrelated": 19,
+    "lemma only": 60,
+    "unrelated": 21,
     "lemma only (one model of two)": 62,
+    "special case": 19,
     "full statement": 5
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "special case": 16,
-     "lemma only": 7,
+     "lemma only": 11,
+     "special case": 12,
      "full statement": 4,
      "no match found": 3
     },
     "one_model_is_enough": {
-     "special case": 19,
-     "lemma only": 4,
+     "special case": 17,
+     "lemma only": 6,
      "full statement": 4,
      "no match found": 3
     }
@@ -158,7 +158,7 @@
    "theorems_not_found_in_base_library": 148,
    "theorems_whose_proof_needs_only_base_library": 104,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 416393
+   "bytes": 416587
   },
   "control": {
    "name": "Control theory and dynamical systems",
@@ -190,7 +190,7 @@
    "theorems_not_found_in_base_library": 80,
    "theorems_whose_proof_needs_only_base_library": 63,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 239673
+   "bytes": 239333
   },
   "cryptography": {
    "name": "Cryptography, including post-quantum cryptography",
@@ -198,23 +198,23 @@
    "records": 394,
    "theorems": 352,
    "by_relation": {
-    "lemma only": 159,
-    "unrelated": 26,
+    "lemma only": 160,
+    "unrelated": 27,
     "lemma only (one model of two)": 106,
-    "special case": 85,
-    "full statement": 17
+    "special case": 81,
+    "full statement": 19
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
      "lemma only": 27,
-     "special case": 29,
+     "special case": 30,
      "no match found": 6,
-     "full statement": 7
+     "full statement": 6
     },
     "one_model_is_enough": {
      "lemma only": 26,
-     "special case": 35,
-     "full statement": 7,
+     "special case": 36,
+     "full statement": 6,
      "no match found": 1
     }
    },
@@ -229,7 +229,7 @@
     "P2",
     "P3"
    ],
-   "bytes": 1010113
+   "bytes": 1011016
   },
   "crystallography": {
    "name": "Crystallography and solid-state physics",
@@ -237,10 +237,10 @@
    "records": 138,
    "theorems": 121,
    "by_relation": {
-    "lemma only": 58,
+    "lemma only": 59,
     "lemma only (one model of two)": 62,
-    "unrelated": 8,
-    "special case": 9
+    "unrelated": 9,
+    "special case": 7
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
@@ -261,7 +261,7 @@
    "theorems_not_found_in_base_library": 120,
    "theorems_whose_proof_needs_only_base_library": 62,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 372416
+   "bytes": 369300
   },
   "economics": {
    "name": "Economics and game theory",
@@ -269,20 +269,20 @@
    "records": 77,
    "theorems": 57,
    "by_relation": {
-    "special case": 8,
-    "unrelated": 2,
+    "unrelated": 3,
     "lemma only (one model of two)": 36,
-    "lemma only": 26
+    "lemma only": 27,
+    "special case": 6
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "special case": 3,
-     "lemma only": 14,
-     "no match found": 13
+     "no match found": 14,
+     "lemma only": 15,
+     "special case": 1
     },
     "one_model_is_enough": {
-     "special case": 4,
-     "lemma only": 20,
+     "lemma only": 21,
+     "special case": 3,
      "no match found": 6
     }
    },
@@ -293,7 +293,7 @@
    "theorems_not_found_in_base_library": 56,
    "theorems_whose_proof_needs_only_base_library": 44,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 190244
+   "bytes": 189007
   },
   "formal-verification": {
    "name": "Formal verification and computer arithmetic",
@@ -302,21 +302,21 @@
    "theorems": 77,
    "by_relation": {
     "lemma only (one model of two)": 32,
-    "lemma only": 28,
-    "special case": 19,
+    "lemma only": 30,
+    "special case": 15,
     "full statement": 1,
-    "unrelated": 7
+    "unrelated": 9
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
      "no match found": 17,
-     "lemma only": 5,
-     "special case": 7,
+     "lemma only": 7,
+     "special case": 5,
      "full statement": 1
     },
     "one_model_is_enough": {
-     "lemma only": 14,
-     "special case": 9,
+     "lemma only": 15,
+     "special case": 8,
      "full statement": 1,
      "no match found": 6
     }
@@ -328,7 +328,7 @@
    "theorems_not_found_in_base_library": 72,
    "theorems_whose_proof_needs_only_base_library": 65,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 220228
+   "bytes": 220283
   },
   "geometry-graphics-robotics": {
    "name": "Computational geometry, computer graphics and robotics",
@@ -358,7 +358,7 @@
    "theorems_not_found_in_base_library": 60,
    "theorems_whose_proof_needs_only_base_library": 36,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 172057
+   "bytes": 170550
   },
   "high-dimensional-statistics": {
    "name": "High-dimensional statistics and random matrices",
@@ -390,7 +390,7 @@
    "theorems_not_found_in_base_library": 52,
    "theorems_whose_proof_needs_only_base_library": 32,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 168674
+   "bytes": 168189
   },
   "high-energy-theory": {
    "name": "High-energy theory",
@@ -398,23 +398,20 @@
    "records": 117,
    "theorems": 101,
    "by_relation": {
-    "full statement": 1,
+    "special case": 4,
     "lemma only": 45,
     "lemma only (one model of two)": 61,
-    "unrelated": 6,
-    "special case": 3
+    "unrelated": 6
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "full statement": 1,
+     "special case": 3,
      "lemma only": 15,
-     "no match found": 11,
-     "special case": 2
+     "no match found": 11
     },
     "one_model_is_enough": {
-     "full statement": 1,
+     "special case": 7,
      "lemma only": 21,
-     "special case": 6,
      "no match found": 1
     }
    },
@@ -425,7 +422,7 @@
    "theorems_not_found_in_base_library": 97,
    "theorems_whose_proof_needs_only_base_library": 61,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 303813
+   "bytes": 299780
   },
   "imaging": {
    "name": "Image processing and tomography",
@@ -460,7 +457,7 @@
    "theorems_not_found_in_base_library": 78,
    "theorems_whose_proof_needs_only_base_library": 43,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 290911
+   "bytes": 288877
   },
   "information-theory": {
    "name": "Information theory",
@@ -469,9 +466,9 @@
    "theorems": 44,
    "by_relation": {
     "lemma only (one model of two)": 27,
-    "lemma only": 22,
+    "lemma only": 23,
     "unrelated": 3,
-    "full statement": 2,
+    "full statement": 1,
     "special case": 1
    },
    "needs_by_best_answer": {
@@ -494,7 +491,7 @@
    "theorems_not_found_in_base_library": 44,
    "theorems_whose_proof_needs_only_base_library": 32,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 142748
+   "bytes": 141525
   },
   "integer-programming": {
    "name": "Operations research and integer programming",
@@ -504,9 +501,9 @@
    "by_relation": {
     "lemma only (one model of two)": 48,
     "lemma only": 32,
-    "special case": 7,
-    "unrelated": 4,
-    "full statement": 1
+    "special case": 5,
+    "unrelated": 5,
+    "full statement": 2
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
@@ -529,7 +526,7 @@
    "theorems_not_found_in_base_library": 66,
    "theorems_whose_proof_needs_only_base_library": 43,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 227887
+   "bytes": 224866
   },
   "machine-learning": {
    "name": "Machine learning theory",
@@ -537,20 +534,18 @@
    "records": 89,
    "theorems": 80,
    "by_relation": {
-    "lemma only": 28,
+    "lemma only": 29,
     "lemma only (one model of two)": 51,
-    "unrelated": 4,
-    "special case": 1
+    "unrelated": 4
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "lemma only": 13,
-     "no match found": 16,
-     "special case": 1
+     "lemma only": 14,
+     "no match found": 16
     },
     "one_model_is_enough": {
-     "lemma only": 20,
-     "special case": 5,
+     "lemma only": 21,
+     "special case": 4,
      "no match found": 5
     }
    },
@@ -561,7 +556,7 @@
    "theorems_not_found_in_base_library": 78,
    "theorems_whose_proof_needs_only_base_library": 55,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 228687
+   "bytes": 226763
   },
   "networks": {
    "name": "Network science and spectral graph theory",
@@ -590,7 +585,7 @@
    "theorems_not_found_in_base_library": 56,
    "theorems_whose_proof_needs_only_base_library": 45,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 162761
+   "bytes": 161820
   },
   "numerical-analysis": {
    "name": "Numerical analysis and scientific computing",
@@ -598,16 +593,16 @@
    "records": 125,
    "theorems": 106,
    "by_relation": {
-    "special case": 13,
-    "lemma only": 52,
+    "lemma only": 53,
     "lemma only (one model of two)": 56,
-    "unrelated": 2
+    "special case": 11,
+    "unrelated": 3
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "special case": 4,
-     "lemma only": 17,
-     "no match found": 9
+     "lemma only": 18,
+     "no match found": 9,
+     "special case": 3
     },
     "one_model_is_enough": {
      "special case": 7,
@@ -622,7 +617,7 @@
    "theorems_not_found_in_base_library": 103,
    "theorems_whose_proof_needs_only_base_library": 76,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 318245
+   "bytes": 316829
   },
   "optics": {
    "name": "Optics and wave physics",
@@ -654,7 +649,7 @@
    "theorems_not_found_in_base_library": 103,
    "theorems_whose_proof_needs_only_base_library": 54,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 359702
+   "bytes": 354650
   },
   "optimization": {
    "name": "Optimization",
@@ -662,8 +657,8 @@
    "records": 79,
    "theorems": 58,
    "by_relation": {
-    "special case": 3,
-    "lemma only": 33,
+    "special case": 2,
+    "lemma only": 34,
     "lemma only (one model of two)": 38
    },
    "needs_by_best_answer": {
@@ -685,7 +680,7 @@
    "theorems_not_found_in_base_library": 58,
    "theorems_whose_proof_needs_only_base_library": 45,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 186848
+   "bytes": 185325
   },
   "quantum-chemistry": {
    "name": "Quantum chemistry and molecular symmetry",
@@ -693,23 +688,23 @@
    "records": 158,
    "theorems": 118,
    "by_relation": {
-    "special case": 15,
-    "lemma only": 74,
+    "special case": 8,
+    "lemma only": 78,
     "lemma only (one model of two)": 59,
-    "full statement": 3,
+    "full statement": 6,
     "unrelated": 6
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "special case": 6,
+     "special case": 3,
      "full statement": 2,
-     "lemma only": 12,
+     "lemma only": 15,
      "no match found": 10
     },
     "one_model_is_enough": {
-     "special case": 12,
+     "special case": 11,
      "full statement": 2,
-     "lemma only": 15,
+     "lemma only": 16,
      "no match found": 1
     }
    },
@@ -720,7 +715,7 @@
    "theorems_not_found_in_base_library": 115,
    "theorems_whose_proof_needs_only_base_library": 60,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 394959
+   "bytes": 391616
   },
   "quantum-computing": {
    "name": "Quantum computing and quantum algorithms",
@@ -728,8 +723,8 @@
    "records": 82,
    "theorems": 69,
    "by_relation": {
-    "unrelated": 2,
-    "lemma only": 30,
+    "unrelated": 3,
+    "lemma only": 29,
     "lemma only (one model of two)": 40,
     "special case": 1
    },
@@ -752,7 +747,7 @@
    "theorems_not_found_in_base_library": 68,
    "theorems_whose_proof_needs_only_base_library": 42,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 193611
+   "bytes": 190727
   },
   "quantum-error-correction": {
    "name": "Quantum error correction",
@@ -760,23 +755,18 @@
    "records": 110,
    "theorems": 93,
    "by_relation": {
-    "unrelated": 9,
+    "unrelated": 11,
     "lemma only (one model of two)": 56,
-    "lemma only": 35,
-    "full statement": 1,
-    "special case": 5
+    "lemma only": 39
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
      "no match found": 14,
-     "lemma only": 10,
-     "full statement": 1,
-     "special case": 4
+     "lemma only": 15
     },
     "one_model_is_enough": {
-     "lemma only": 17,
-     "special case": 7,
-     "full statement": 1,
+     "lemma only": 19,
+     "special case": 6,
      "no match found": 4
     }
    },
@@ -787,7 +777,7 @@
    "theorems_not_found_in_base_library": 91,
    "theorems_whose_proof_needs_only_base_library": 65,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 281530
+   "bytes": 277714
   },
   "quantum-mechanics": {
    "name": "Quantum mechanics and mathematical physics",
@@ -795,11 +785,11 @@
    "records": 137,
    "theorems": 95,
    "by_relation": {
-    "special case": 24,
+    "special case": 21,
     "lemma only (one model of two)": 52,
     "lemma only": 46,
-    "unrelated": 9,
-    "full statement": 4
+    "unrelated": 11,
+    "full statement": 5
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
@@ -822,7 +812,7 @@
    "theorems_not_found_in_base_library": 93,
    "theorems_whose_proof_needs_only_base_library": 39,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 342351
+   "bytes": 342083
   },
   "quasi-monte-carlo": {
    "name": "Quasi-Monte Carlo methods and pseudorandom numbers",
@@ -830,21 +820,21 @@
    "records": 99,
    "theorems": 86,
    "by_relation": {
-    "lemma only": 35,
+    "lemma only": 36,
     "lemma only (one model of two)": 51,
-    "unrelated": 7,
-    "special case": 4
+    "unrelated": 9,
+    "special case": 1
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "lemma only": 14,
+     "lemma only": 15,
      "no match found": 13,
-     "special case": 2
+     "special case": 1
     },
     "one_model_is_enough": {
-     "lemma only": 21,
+     "lemma only": 22,
      "no match found": 3,
-     "special case": 5
+     "special case": 4
     }
    },
    "on_the_route_of_the_proof": {
@@ -854,7 +844,7 @@
    "theorems_not_found_in_base_library": 85,
    "theorems_whose_proof_needs_only_base_library": 41,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 250467
+   "bytes": 247506
   },
   "signal-processing": {
    "name": "Signal processing and time-frequency analysis",
@@ -862,17 +852,17 @@
    "records": 139,
    "theorems": 92,
    "by_relation": {
-    "special case": 9,
-    "lemma only": 58,
+    "special case": 8,
+    "lemma only": 59,
     "lemma only (one model of two)": 65,
     "unrelated": 2,
     "full statement": 2
    },
    "needs_by_best_answer": {
     "both_models_or_read_against_the_statement": {
-     "special case": 4,
+     "special case": 3,
      "no match found": 9,
-     "lemma only": 15,
+     "lemma only": 16,
      "full statement": 2
     },
     "one_model_is_enough": {
@@ -889,7 +879,7 @@
    "theorems_not_found_in_base_library": 90,
    "theorems_whose_proof_needs_only_base_library": 48,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 343071
+   "bytes": 340933
   },
   "statistical-mechanics": {
    "name": "Statistical mechanics",
@@ -919,7 +909,7 @@
    "theorems_not_found_in_base_library": 61,
    "theorems_whose_proof_needs_only_base_library": 37,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 182362
+   "bytes": 180338
   },
   "statistics": {
    "name": "Statistics",
@@ -949,7 +939,7 @@
    "theorems_not_found_in_base_library": 80,
    "theorems_whose_proof_needs_only_base_library": 53,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 240388
+   "bytes": 236531
   },
   "wireless": {
    "name": "Wireless communication",
@@ -981,7 +971,7 @@
    "theorems_not_found_in_base_library": 98,
    "theorems_whose_proof_needs_only_base_library": 55,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 301496
+   "bytes": 299067
   },
   "zero-knowledge": {
    "name": "Zero-knowledge proofs and blockchain protocols",
@@ -1016,7 +1006,7 @@
    "theorems_not_found_in_base_library": 71,
    "theorems_whose_proof_needs_only_base_library": 53,
    "needs_that_assume_the_riemann_hypothesis": [],
-   "bytes": 232363
+   "bytes": 231279
   }
  }
 }
