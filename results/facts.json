@@ -1417,14 +1417,14 @@
   },
   {
    "id": "human_reviews.notes",
-   "value": 26,
+   "value": 56,
    "unit": "notes",
    "definition": "Notes of people of a field on the page of their field.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/reviews.csv"
   },
   {
    "id": "human_reviews.fields",
-   "value": 3,
+   "value": 4,
    "unit": "fields",
    "definition": "Fields whose page a person of the field has read.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/fields/reviews.csv"
@@ -3480,7 +3480,7 @@
   },
   {
    "id": "corrections.records",
-   "value": 8,
+   "value": 27,
    "unit": "records",
    "definition": "Records in the file of corrections.",
    "source": "results/riemann-hypothesis-alpoge-0ca81d6/corrections.csv"
