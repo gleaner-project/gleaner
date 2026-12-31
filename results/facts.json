@@ -4342,6 +4342,166 @@
    "script": "scripts/agent_lookup_test.py"
   },
   {
+   "id": "usefulness.full_statement.gpt-6.2-sol.proved_with",
+   "value": 21,
+   "unit": "facts",
+   "definition": "Of 23 facts of applied fields for which the catalogue has a full statement, those that gpt-6.2-sol proves in Lean with the theorem of the catalogue.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.gpt-6.2-sol.proved_without",
+   "value": 15,
+   "unit": "facts",
+   "definition": "Of 23 facts of applied fields for which the catalogue has a full statement, those that gpt-6.2-sol proves in Lean with Mathlib alone.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.gpt-6.2-sol.only_with",
+   "value": 8,
+   "unit": "facts",
+   "definition": "Of 23 facts of applied fields for which the catalogue has a full statement, those that gpt-6.2-sol proves only with the theorem.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.gpt-6.2-sol.only_without",
+   "value": 2,
+   "unit": "facts",
+   "definition": "Of 23 facts of applied fields for which the catalogue has a full statement, those that gpt-6.2-sol proves only without it.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.gpt-6.2-sol.p",
+   "value": 0.109,
+   "unit": "p value",
+   "definition": "Exact McNemar test on these pairs.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.claude-haiku-5.5.proved_with",
+   "value": 13,
+   "unit": "facts",
+   "definition": "Of 23 facts of applied fields for which the catalogue has a full statement, those that claude-haiku-5.5 proves in Lean with the theorem of the catalogue.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.claude-haiku-5.5.proved_without",
+   "value": 9,
+   "unit": "facts",
+   "definition": "Of 23 facts of applied fields for which the catalogue has a full statement, those that claude-haiku-5.5 proves in Lean with Mathlib alone.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.claude-haiku-5.5.only_with",
+   "value": 4,
+   "unit": "facts",
+   "definition": "Of 23 facts of applied fields for which the catalogue has a full statement, those that claude-haiku-5.5 proves only with the theorem.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.claude-haiku-5.5.only_without",
+   "value": 0,
+   "unit": "facts",
+   "definition": "Of 23 facts of applied fields for which the catalogue has a full statement, those that claude-haiku-5.5 proves only without it.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.full_statement.claude-haiku-5.5.p",
+   "value": 0.125,
+   "unit": "p value",
+   "definition": "Exact McNemar test on these pairs.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.gpt-6.2-sol.proved_with",
+   "value": 19,
+   "unit": "facts",
+   "definition": "Of 30 facts of applied fields for which the catalogue has a special case, those that gpt-6.2-sol proves in Lean with the theorem of the catalogue.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.gpt-6.2-sol.proved_without",
+   "value": 18,
+   "unit": "facts",
+   "definition": "Of 30 facts of applied fields for which the catalogue has a special case, those that gpt-6.2-sol proves in Lean with Mathlib alone.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.gpt-6.2-sol.only_with",
+   "value": 2,
+   "unit": "facts",
+   "definition": "Of 30 facts of applied fields for which the catalogue has a special case, those that gpt-6.2-sol proves only with the theorem.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.gpt-6.2-sol.only_without",
+   "value": 1,
+   "unit": "facts",
+   "definition": "Of 30 facts of applied fields for which the catalogue has a special case, those that gpt-6.2-sol proves only without it.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.gpt-6.2-sol.p",
+   "value": 1,
+   "unit": "p value",
+   "definition": "Exact McNemar test on these pairs.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.claude-haiku-5.5.proved_with",
+   "value": 10,
+   "unit": "facts",
+   "definition": "Of 30 facts of applied fields for which the catalogue has a special case, those that claude-haiku-5.5 proves in Lean with the theorem of the catalogue.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.claude-haiku-5.5.proved_without",
+   "value": 11,
+   "unit": "facts",
+   "definition": "Of 30 facts of applied fields for which the catalogue has a special case, those that claude-haiku-5.5 proves in Lean with Mathlib alone.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.claude-haiku-5.5.only_with",
+   "value": 0,
+   "unit": "facts",
+   "definition": "Of 30 facts of applied fields for which the catalogue has a special case, those that claude-haiku-5.5 proves only with the theorem.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.claude-haiku-5.5.only_without",
+   "value": 1,
+   "unit": "facts",
+   "definition": "Of 30 facts of applied fields for which the catalogue has a special case, those that claude-haiku-5.5 proves only without it.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
+   "id": "usefulness.special_case.claude-haiku-5.5.p",
+   "value": 1,
+   "unit": "p value",
+   "definition": "Exact McNemar test on these pairs.",
+   "source": "results/usefulness_test/summary.json",
+   "script": "scripts/usefulness_test.py"
+  },
+  {
    "id": "reprove.base_only.theorems",
    "value": 77301,
    "unit": "theorems",
@@ -5707,7 +5867,7 @@
   },
   {
    "id": "facts.count",
-   "value": 725,
+   "value": 745,
    "unit": "facts",
    "definition": "Facts in this file, this one included.",
    "source": "results/facts.json",

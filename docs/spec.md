@@ -476,6 +476,7 @@ The scripts call language models through OpenRouter, a service with an OpenAI-co
 | Evaluation: proving theorems again | `anthropic/claude-haiku-5.5` in attempts 1 and 2, `anthropic/claude-sonnet-5.5` in attempts 3 and 4 | record of the run: `results/runs/reprove_measured.json` |
 | Evaluation: AI agents | `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna` | `agent_lookup_test.py`, `agent_reading_test.py` |
 | Evaluation: judging the theorems that agents name | `anthropic/claude-opus-5.5` and `openai/gpt-6.2-sol` | `agent_lookup_test.py` |
+| Evaluation: does a theorem fit the problem of a reader | `openai/gpt-6.2-sol` writes the statements, `anthropic/claude-opus-5.5` judges them; `openai/gpt-6.2-sol` and `anthropic/claude-haiku-5.5` prove | `usefulness_test.py`, `usefulness_lean.py` |
 | Evaluation: bridge check of the full statements | `openai/gpt-6.2-sol` writes, `anthropic/claude-opus-5.5` judges | `bridge_full_statements.py` |
 
 ## Evaluation
@@ -497,6 +498,10 @@ The scripts call language models through OpenRouter, a service with an OpenAI-co
 The lookup test (`agent_lookup_test.py`, `results/agent_lookup_test/`) asks an agent for a theorem that states a given fact. The facts are theorems drawn at random from the cards, each described in one or two sentences by a model that saw the statement with its name hidden; none of them is a need of a field, so no page of the catalogue answers a question directly. Each model answers each question under two conditions, with at most 20 turns: with the entry file of the catalogue and the query tool, and with the source of the artifact and tools that search it with regular expressions and read lines. An answer is right when it names the theorem that was drawn, or another theorem that two stronger models of different vendors judge to state the fact; these judges read the statement with its conditions and do not see the condition of the test. Reported per model and condition: right answers with a 95% interval, answers "not found", wrong answers, tool calls and cost per question.
 
 The reading test (`agent_reading_test.py`, `results/agent_test/`) has questions about numbers of the paper or the catalogue and a few lookup questions, and adds the condition with the paper alone.
+
+### Does a theorem fit the problem of a reader
+
+The theorems of an artifact are written for its own proof, and their wording often differs from the wording of a field, so a theorem that was found still has to be connected to the problem at hand. The test (`usefulness_test.py`, `results/usefulness_test/`) measures whether that works. A model plays the reader. The fact is first written in Lean in the wording of the field, by a model that does not see the catalogue; the statement counts when it compiles and a second model judges it faithful to the sentence. The model then proves it twice, with the same request and at most 6 attempts: with the base library alone, and with the theorems that the catalogue lists for the fact as well. The difference is what the theorem adds. Facts with a full statement and facts with a special case only are reported apart: facts proved under each condition, facts proved under one condition only, with an exact McNemar test, attempts and cost.
 
 ### Proving a theorem again
 

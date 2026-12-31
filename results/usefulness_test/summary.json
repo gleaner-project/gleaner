@@ -1,0 +1,92 @@
+{
+ "what": "Test whether a theorem found in the catalogue helps to prove a fact of an applied field in Lean.",
+ "attempts_at_most": 6,
+ "rows": [
+  {
+   "facts_have": "full statement",
+   "model": "openai/gpt-6.2-sol",
+   "facts": 23,
+   "proved_with": 21,
+   "proved_without": 15,
+   "proved_only_with": [
+    "cryptography:I8",
+    "cryptography:L2",
+    "cryptography:L5",
+    "cryptography:L8",
+    "imaging:B2",
+    "quantum-mechanics:C1",
+    "signal-processing:B2",
+    "zero-knowledge:A4"
+   ],
+   "proved_only_without": [
+    "coding-theory:D1",
+    "cryptography:L3"
+   ],
+   "mcnemar_exact_p": 0.109,
+   "proofs_that_use_the_theorem": 11,
+   "attempts_with": 54,
+   "attempts_without": 80,
+   "cost_usd_with": 2.09,
+   "cost_usd_without": 3.88
+  },
+  {
+   "facts_have": "full statement",
+   "model": "anthropic/claude-haiku-5.5",
+   "facts": 23,
+   "proved_with": 13,
+   "proved_without": 9,
+   "proved_only_with": [
+    "cryptography:I8",
+    "cryptography:L5",
+    "cryptography:L8",
+    "integer-programming:C3"
+   ],
+   "proved_only_without": [],
+   "mcnemar_exact_p": 0.125,
+   "proofs_that_use_the_theorem": 6,
+   "attempts_with": 86,
+   "attempts_without": 101,
+   "cost_usd_with": 0.39,
+   "cost_usd_without": 0.33
+  },
+  {
+   "facts_have": "special case",
+   "model": "openai/gpt-6.2-sol",
+   "facts": 30,
+   "proved_with": 19,
+   "proved_without": 18,
+   "proved_only_with": [
+    "cryptography:F5",
+    "high-dimensional-statistics:R2"
+   ],
+   "proved_only_without": [
+    "cryptography:I11"
+   ],
+   "mcnemar_exact_p": 1,
+   "proofs_that_use_the_theorem": 3,
+   "attempts_with": 114,
+   "attempts_without": 110,
+   "cost_usd_with": 7.26,
+   "cost_usd_without": 6.82
+  },
+  {
+   "facts_have": "special case",
+   "model": "anthropic/claude-haiku-5.5",
+   "facts": 30,
+   "proved_with": 10,
+   "proved_without": 11,
+   "proved_only_with": [],
+   "proved_only_without": [
+    "computer-algebra:D2"
+   ],
+   "mcnemar_exact_p": 1,
+   "proofs_that_use_the_theorem": 1,
+   "attempts_with": 146,
+   "attempts_without": 142,
+   "cost_usd_with": 0.63,
+   "cost_usd_without": 0.56
+  }
+ ],
+ "cost_usd_statements": 1.03,
+ "cost_usd": 22.99
+}

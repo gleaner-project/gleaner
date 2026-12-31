@@ -341,6 +341,19 @@ def add_all(root, cards, facts, add, share, quoted):
             add(fid + '.tool_calls_per_question', r['tool_calls_per_question'], 'calls', f'Searches and reads per question of {m}, given {w}.', p, me)
             add(fid + '.cost_per_question_usd', r['cost_usd_per_question'], 'US dollars', f'Cost per question of {m}, given {w}.', p, me)
 
+    p = 'results/usefulness_test/summary.json'
+    if has(p):
+        me = 'scripts/usefulness_test.py'
+        for r in J(p)['rows']:
+            m, g = r['model'].split('/')[-1], r['facts_have']
+            fid = f'usefulness.{g.replace(" ", "_")}.{m}'
+            what = f'Of {r["facts"]} facts of applied fields for which the catalogue has a {g}'
+            add(fid + '.proved_with', r['proved_with'], 'facts', f'{what}, those that {m} proves in Lean with the theorem of the catalogue.', p, me)
+            add(fid + '.proved_without', r['proved_without'], 'facts', f'{what}, those that {m} proves in Lean with Mathlib alone.', p, me)
+            add(fid + '.only_with', len(r['proved_only_with']), 'facts', f'{what}, those that {m} proves only with the theorem.', p, me)
+            add(fid + '.only_without', len(r['proved_only_without']), 'facts', f'{what}, those that {m} proves only without it.', p, me)
+            add(fid + '.p', r['mcnemar_exact_p'], 'p value', 'Exact McNemar test on these pairs.', p, me)
+
     # Proving again: classes, measured costs, extrapolation, 200 people
     p, q = FIRST_DIR + '/reprove_classes.json', RUNS + '/reprove_measured.json'
     if has(p) and has(q):

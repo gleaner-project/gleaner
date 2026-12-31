@@ -10,11 +10,13 @@ The first version of the paper (arXiv:2612.18066v1) describes version 1.0.0, so 
 
 **Search and AI agents.** Search by meaning was tested again on the new descriptions: 78% of the targets are ranked first and 95% among the first ten (version 1.0.0: 75% and 95%). A new and larger test asks AI agents for 100 theorems drawn at random (`results/agent_lookup_test/`). With the catalogue Claude Haiku 5.5 and GPT-6 Luna find 77 and 81, after about two tool calls per question; with the source and a search tool they find 78 and 32, after about seven and eight. It replaces the comparison with the source in the first version of the paper, which had 20 questions, most of them needs of the fields that the catalogue answers directly. The grading of that earlier test counted a right name as wrong when the agent gave it with its full namespace; with this corrected, the agents answer 9 and 6 of the 20 from the source (first version of the paper: 8 and 4), and 15 and 14 with the catalogue as before.
 
+**Does a theorem fit the problem of a reader?** The theorems were written for the proof, often in another wording than a field uses. A new test (`results/usefulness_test/`) writes the 23 facts with a full statement in Lean in the wording of their field and lets two models prove them, by themselves and with the theorem of the catalogue at hand. GPT-6.2 Sol proves 15 by itself and 21 with the theorem, Claude Haiku 5.5 proves 9 and 13. On 30 facts that have only a special case the theorem makes no difference.
+
 **Cost.** With the stronger models, building the whole catalogue costs about 200 US dollars (version 1.0.0: about 68).
 
 **Reviews by people of a field.** Junhao Chen reviewed optimization and Anas Bedraoui reviewed imaging and tomography. Their notes are on the pages of the two fields.
 
-**Scripts.** `describe_with_conditions.py` and `agent_lookup_test.py` are new. `referee.py` has the command `ask-counted`.
+**Scripts.** `describe_with_conditions.py`, `agent_lookup_test.py`, `usefulness_test.py` and `usefulness_lean.py` are new. `referee.py` has the command `ask-counted`.
 
 ## Version 1.0.0 (13 December 2026)
 

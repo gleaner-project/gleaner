@@ -127,6 +127,7 @@
  "evaluations_not_counted": {
   "agent_test": 0.516,
   "re_proving_200_theorems": 10.13,
-  "agent_lookup_test": 2.06
+  "agent_lookup_test": 2.06,
+  "usefulness_test": 22.99
  }
 }
