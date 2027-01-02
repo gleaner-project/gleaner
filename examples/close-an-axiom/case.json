@@ -1,0 +1,41 @@
+{
+ "title": "One search turns the only axiom of a machine-learning project into a theorem",
+ "summary": "A Lean project on JEPA world models accepts Hadamard's inequality as an axiom. The Gleaner catalogue holds it as a theorem of the Lean proof of the Riemann Hypothesis. With the theorem in place of the axiom, all 37 theorems of the project rest on Lean's three standard axioms alone.",
+ "project": {
+  "paper": "https://arxiv.org/abs/2607.13612",
+  "authors": ["Fabio Arnez", "Alexandra Gomez-Villa"],
+  "repository": "https://github.com/FabioArnez/sigreg-vfe-correspondence-lean",
+  "commit": "f413148",
+  "licence": "MIT",
+  "lean": "v4.32.0",
+  "mathlib": "v4.32.0"
+ },
+ "axiom": {
+  "name": "hadamard_det_le_prod_diag",
+  "file": "SIGRegAIF/Axioms.lean",
+  "line": 49,
+  "fact": "The determinant of a real positive semidefinite matrix is at most the product of its diagonal entries.",
+  "statement": "{n : ℕ} (A : Matrix (Fin n) (Fin n) ℝ) (hA : A.PosSemidef) : A.det ≤ ∏ i, A i i"
+ },
+ "search": {
+  "command": "python scripts/gleaner_axioms.py <folder of the project>",
+  "card_with_the_same_statement": "rh-alpoge-0ca81d6:Development/AbelianVarietyTheory/Proofs/DivisorProofs/CongruentTupleUnimodularImageOrLarge.lean:170",
+  "rank_of_this_card": 1
+ },
+ "replacement": {
+  "file": "examples/close-an-axiom/HadamardDiag.lean",
+  "theorem": "Gleaner.det_le_prod_diag_of_posSemidef",
+  "taken_from": "https://github.com/lsernau/grh-lean at commit 72fead1, New.hadamard_det_inequality",
+  "licence": "Apache-2.0",
+  "compiles_with": ["v4.32.0", "v4.35.0"]
+ },
+ "result": {
+  "theorems_of_the_project": 37,
+  "on_the_standard_axioms_alone_before": 36,
+  "on_the_standard_axioms_alone_after": 37,
+  "source": "examples/close-an-axiom/result.json",
+  "script": "examples/close-an-axiom/reproduce.py"
+ },
+ "done_by": "The Gleaner authors, in a copy of the project, January 2027",
+ "cite": ["arXiv:2612.18066", "arXiv:2607.13612"]
+}

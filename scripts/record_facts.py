@@ -353,6 +353,34 @@ def add_all(root, cards, facts, add, share, quoted):
             add(fid + '.only_with', len(r['proved_only_with']), 'facts', f'{what}, those that {m} proves only with the theorem.', p, me)
             add(fid + '.only_without', len(r['proved_only_without']), 'facts', f'{what}, those that {m} proves only without it.', p, me)
             add(fid + '.p', r['mcnemar_exact_p'], 'p value', 'Exact McNemar test on these pairs.', p, me)
+    p = 'results/usefulness_test/repeats_summary.json'
+    if has(p):
+        r, me = J(p), 'scripts/usefulness_repeats.py'
+        m, n, fid = r['model'].split('/')[-1], r['runs_per_fact_and_condition'], 'usefulness.repeats'
+        for c, words in (('with', 'with the theorem of the catalogue'), ('without', 'with Mathlib alone')):
+            what = f'{m} proves each of the {r["difference"]["facts"]} facts with a full statement {n} times {words}'
+            add(f'{fid}.runs_proved_{c}', r['runs_that_prove_the_fact'][c], 'runs', f'{what}: runs that succeed, of {r["runs"][c]}.', p, me)
+            add(f'{fid}.share_{c}', r['share_percent'][c], 'percent', f'{what}: share of the runs that succeed.', p, me)
+            add(f'{fid}.at_least_once_{c}', r['facts_proved_at_least_once'][c], 'facts', f'{what}: facts proved in at least one run.', p, me)
+            add(f'{fid}.every_time_{c}', r['facts_proved_every_time'][c], 'facts', f'{what}: facts proved in every run.', p, me)
+            add(f'{fid}.cost_{c}', r['cost_usd'][c], 'US dollars', f'{what}: cost of the runs.', p, me)
+        d = r['difference']
+        add(f'{fid}.difference', d['mean_difference_points'], 'percentage points', 'Mean over the facts of the share of runs that succeed with the '
+            'theorem minus the share with Mathlib alone.', p, me)
+        add(f'{fid}.difference_low', d['interval_95_points'][0], 'percentage points', 'Lower end of its 95% bootstrap interval over the facts.', p, me)
+        add(f'{fid}.difference_high', d['interval_95_points'][1], 'percentage points', 'Upper end of its 95% bootstrap interval over the facts.', p, me)
+        add(f'{fid}.p', d['sign_flip_p'], 'p value', 'Two-sided sign-flip test on these differences.', p, me)
+        add(f'{fid}.cost_saved', round(100 * (1 - r['cost_usd']['with'] / r['cost_usd']['without'])), 'percent', 'Cost of the runs with the theorem, '
+            'compared with the runs with Mathlib alone: how much less.', p, me)
+
+    p, me = 'examples/close-an-axiom/result.json', 'examples/close-an-axiom/reproduce.py'
+    if has(p):
+        r = J(p)
+        what = f'Theorems of the Lean project of arXiv:2607.13612 ({r["project"]}, commit {r["commit"]})'
+        add('case.close_an_axiom.theorems', r['theorems_of_the_project'], 'theorems', f'{what} that its own audit lists.', p, me)
+        for k, words in (('before', 'with its axiom'), ('after', 'with the theorem in place of the axiom')):
+            add(f'case.close_an_axiom.standard_axioms_alone_{k}', r['rest_on_the_standard_axioms_alone'][k], 'theorems',
+                f'{what} that rest on the three standard axioms of Lean alone, {words}.', p, me)
 
     # Proving again: classes, measured costs, extrapolation, 200 people
     p, q = FIRST_DIR + '/reprove_classes.json', RUNS + '/reprove_measured.json'

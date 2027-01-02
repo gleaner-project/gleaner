@@ -476,7 +476,7 @@ The scripts call language models through OpenRouter, a service with an OpenAI-co
 | Evaluation: proving theorems again | `anthropic/claude-haiku-5.5` in attempts 1 and 2, `anthropic/claude-sonnet-5.5` in attempts 3 and 4 | record of the run: `results/runs/reprove_measured.json` |
 | Evaluation: AI agents | `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna` | `agent_lookup_test.py`, `agent_reading_test.py` |
 | Evaluation: judging the theorems that agents name | `anthropic/claude-opus-5.5` and `openai/gpt-6.2-sol` | `agent_lookup_test.py` |
-| Evaluation: does a theorem fit the problem of a reader | `openai/gpt-6.2-sol` writes the statements, `anthropic/claude-opus-5.5` judges them; `openai/gpt-6.2-sol` and `anthropic/claude-haiku-5.5` prove | `usefulness_test.py`, `usefulness_lean.py` |
+| Evaluation: does a theorem fit the problem of a reader | `openai/gpt-6.2-sol` writes the statements, `anthropic/claude-opus-5.5` judges them; `openai/gpt-6.2-sol` and `anthropic/claude-haiku-5.5` prove | `usefulness_test.py`, `usefulness_repeats.py`, `usefulness_lean.py` |
 | Evaluation: bridge check of the full statements | `openai/gpt-6.2-sol` writes, `anthropic/claude-opus-5.5` judges | `bridge_full_statements.py` |
 
 ## Evaluation
@@ -502,6 +502,8 @@ The reading test (`agent_reading_test.py`, `results/agent_test/`) has questions 
 ### Does a theorem fit the problem of a reader
 
 The theorems of an artifact are written for its own proof, and their wording often differs from the wording of a field, so a theorem that was found still has to be connected to the problem at hand. The test (`usefulness_test.py`, `results/usefulness_test/`) measures whether that works. A model plays the reader. The fact is first written in Lean in the wording of the field, by a model that does not see the catalogue; the statement counts when it compiles and a second model judges it faithful to the sentence. The model then proves it twice, with the same request and at most 6 attempts: with the base library alone, and with the theorems that the catalogue lists for the fact as well. The difference is what the theorem adds. Facts with a full statement and facts with a special case only are reported apart: facts proved under each condition, facts proved under one condition only, with an exact McNemar test, attempts and cost.
+
+A model that proves a fact once may fail the next time, so the share of runs that succeed is measured with repeats (`usefulness_repeats.py`). One model proves each fact with a full statement five times under each condition. For each fact the difference of the two shares is taken, and the result is the mean of these differences over the facts, with a bootstrap interval over the facts and a two-sided sign-flip test.
 
 ### Proving a theorem again
 

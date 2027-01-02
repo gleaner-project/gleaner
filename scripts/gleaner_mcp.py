@@ -1,4 +1,4 @@
-"""MCP server for the Gleaner results: five tools an agent can call. No model, no GPU.
+"""MCP server for the Gleaner results: tools that an agent can call. No model, no GPU.
 
 MCP (Model Context Protocol) is the common way for an agent to call outside tools. This server
 speaks it over standard input and output and wraps gleaner_query.py.
@@ -19,6 +19,7 @@ except ImportError:                     # mcp 1.x, where the class is called Fas
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gleaner_query import Catalogue  # noqa: E402
+import gleaner_axioms  # noqa: E402
 
 server = MCPServer('gleaner')
 catalogue = Catalogue()
@@ -32,6 +33,14 @@ def search_cards(query: str, k: int = 10) -> dict:
     "determinant bounded by product of row norms". The result also lists the needs of applied fields that match
     the words, each with its best answer and the theorems that answer it."""
     return catalogue.find(query, k=min(max(k, 1), 25))
+
+
+@server.tool()
+def find_axioms(project_folder: str, k: int = 5) -> dict:
+    """The facts that a Lean project on this machine assumes without proof (its `axiom` declarations), each with the
+    theorems of the catalogue that match it best, and the steps to replace an axiom by a theorem. The project is read
+    and not changed."""
+    return gleaner_axioms.look_up(project_folder, min(max(k, 1), 25), catalogue)
 
 
 @server.tool()

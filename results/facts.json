@@ -4502,6 +4502,150 @@
    "script": "scripts/usefulness_test.py"
   },
   {
+   "id": "usefulness.repeats.runs_proved_with",
+   "value": 106,
+   "unit": "runs",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with the theorem of the catalogue: runs that succeed, of 115.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.share_with",
+   "value": 92.2,
+   "unit": "percent",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with the theorem of the catalogue: share of the runs that succeed.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.at_least_once_with",
+   "value": 23,
+   "unit": "facts",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with the theorem of the catalogue: facts proved in at least one run.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.every_time_with",
+   "value": 19,
+   "unit": "facts",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with the theorem of the catalogue: facts proved in every run.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.cost_with",
+   "value": 12.61,
+   "unit": "US dollars",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with the theorem of the catalogue: cost of the runs.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.runs_proved_without",
+   "value": 91,
+   "unit": "runs",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with Mathlib alone: runs that succeed, of 115.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.share_without",
+   "value": 79.1,
+   "unit": "percent",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with Mathlib alone: share of the runs that succeed.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.at_least_once_without",
+   "value": 21,
+   "unit": "facts",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with Mathlib alone: facts proved in at least one run.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.every_time_without",
+   "value": 14,
+   "unit": "facts",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with Mathlib alone: facts proved in every run.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.cost_without",
+   "value": 19.1,
+   "unit": "US dollars",
+   "definition": "gpt-6.2-sol proves each of the 23 facts with a full statement 5 times with Mathlib alone: cost of the runs.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.difference",
+   "value": 13.0,
+   "unit": "percentage points",
+   "definition": "Mean over the facts of the share of runs that succeed with the theorem minus the share with Mathlib alone.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.difference_low",
+   "value": 0.0,
+   "unit": "percentage points",
+   "definition": "Lower end of its 95% bootstrap interval over the facts.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.difference_high",
+   "value": 27.8,
+   "unit": "percentage points",
+   "definition": "Upper end of its 95% bootstrap interval over the facts.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.p",
+   "value": 0.107,
+   "unit": "p value",
+   "definition": "Two-sided sign-flip test on these differences.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "usefulness.repeats.cost_saved",
+   "value": 34,
+   "unit": "percent",
+   "definition": "Cost of the runs with the theorem, compared with the runs with Mathlib alone: how much less.",
+   "source": "results/usefulness_test/repeats_summary.json",
+   "script": "scripts/usefulness_repeats.py"
+  },
+  {
+   "id": "case.close_an_axiom.theorems",
+   "value": 37,
+   "unit": "theorems",
+   "definition": "Theorems of the Lean project of arXiv:2607.13612 (https://github.com/FabioArnez/sigreg-vfe-correspondence-lean, commit f413148) that its own audit lists.",
+   "source": "examples/close-an-axiom/result.json",
+   "script": "examples/close-an-axiom/reproduce.py"
+  },
+  {
+   "id": "case.close_an_axiom.standard_axioms_alone_before",
+   "value": 36,
+   "unit": "theorems",
+   "definition": "Theorems of the Lean project of arXiv:2607.13612 (https://github.com/FabioArnez/sigreg-vfe-correspondence-lean, commit f413148) that rest on the three standard axioms of Lean alone, with its axiom.",
+   "source": "examples/close-an-axiom/result.json",
+   "script": "examples/close-an-axiom/reproduce.py"
+  },
+  {
+   "id": "case.close_an_axiom.standard_axioms_alone_after",
+   "value": 37,
+   "unit": "theorems",
+   "definition": "Theorems of the Lean project of arXiv:2607.13612 (https://github.com/FabioArnez/sigreg-vfe-correspondence-lean, commit f413148) that rest on the three standard axioms of Lean alone, with the theorem in place of the axiom.",
+   "source": "examples/close-an-axiom/result.json",
+   "script": "examples/close-an-axiom/reproduce.py"
+  },
+  {
    "id": "reprove.base_only.theorems",
    "value": 77301,
    "unit": "theorems",
@@ -5867,7 +6011,7 @@
   },
   {
    "id": "facts.count",
-   "value": 745,
+   "value": 763,
    "unit": "facts",
    "definition": "Facts in this file, this one included.",
    "source": "results/facts.json",

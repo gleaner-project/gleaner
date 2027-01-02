@@ -1,0 +1,389 @@
+{
+ "project": "https://github.com/FabioArnez/sigreg-vfe-correspondence-lean",
+ "commit": "f413148",
+ "lean": "leanprover/lean4:v4.32.0",
+ "theorems_of_the_project": 37,
+ "rest_on_the_standard_axioms_alone": {
+  "before": 36,
+  "after": 37
+ },
+ "rest_on_another_axiom_before": [
+  "SIGRegAIF.gapII_nonpos_matrix"
+ ],
+ "rest_on_another_axiom_after": [],
+ "axioms_before": {
+  "SIGRegAIF.gaussKL_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gaussKL_sub_const": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.bridgeConst_nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.bridgeConst_self": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gaussKL_le_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.pragmatic_exact": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.risk_identity": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gap_decomposition": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gapII_nonpos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gapII_nonpos_matrix": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound",
+   "hadamard_det_le_prod_diag"
+  ],
+  "SIGRegAIF.boundtype_sub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boundtype_lb_preserves": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boundtype_ub_reverses": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.graceful_degradation_abs": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.partition_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boltzmann_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boltzmann_sum_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.log_boltzmann": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.klDisc_boltzmann": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.policy_kl_completion": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.klDisc_self": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.klDisc_nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.policy_argmin": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.affine_le_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.teacherForced_kl_mse": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.compounding_error_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.planMSE_decomposition": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.executed_trajectory_exact": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.ranking_fidelity": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.sigreg_zero_gap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.isotropy_maximises": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.isotropy_attains": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.correspondence_single_step": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.mainText_constant_offset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.state_epistemic_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.ambiguity_const": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.multistep_correspondence": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ]
+ },
+ "axioms_after": {
+  "SIGRegAIF.gaussKL_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gaussKL_sub_const": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.bridgeConst_nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.bridgeConst_self": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gaussKL_le_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.pragmatic_exact": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.risk_identity": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gap_decomposition": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gapII_nonpos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.gapII_nonpos_matrix": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boundtype_sub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boundtype_lb_preserves": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boundtype_ub_reverses": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.graceful_degradation_abs": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.partition_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boltzmann_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.boltzmann_sum_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.log_boltzmann": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.klDisc_boltzmann": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.policy_kl_completion": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.klDisc_self": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.klDisc_nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.policy_argmin": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.affine_le_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.teacherForced_kl_mse": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.compounding_error_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.planMSE_decomposition": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.executed_trajectory_exact": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.ranking_fidelity": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.sigreg_zero_gap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.isotropy_maximises": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.isotropy_attains": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.correspondence_single_step": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.mainText_constant_offset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.state_epistemic_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.ambiguity_const": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SIGRegAIF.multistep_correspondence": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ]
+ }
+}

@@ -499,6 +499,7 @@ This file says where things are. Every number of the case study is in the facts 
 
 - "Does the proof hold anything my field relies on?" (cryptography, control, coding theory, quantum computing and 26 more): the page of the field under `fields/`, first paragraph; then the pack of the field
 - "Has this lemma already been proved, and can I use it in Lean?": `gleaner_query.py search`, then `statement`, then `gleaner_take.py`
+- "My Lean project assumes a fact with `axiom` because Mathlib does not have it. Does the catalogue hold it?": `gleaner_axioms.py <folder of the project>`, then [the worked case](examples/close-an-axiom/README.md)
 - "How does the proof reach its conclusion, and which published results does it use?": the main line and the named published results
 - "Which facts does the proof need that the checks did not find in Mathlib?": `library_gaps.md`
 - "What is a number of the paper, and how was it computed?": `facts.json`, or `gleaner_query.py fact <words>`
@@ -518,7 +519,9 @@ This file says where things are. Every number of the case study is in the facts 
 - [Query tool](scripts/gleaner_query.py): `python scripts/gleaner_query.py search "<plain words>"`, `card <name or id>`, `fields`, `field <field>`, `fact <id or words>`, `published <words>`, `mainline`; no model, no graphics processor
 - Lean statement of a card: `python scripts/gleaner_query.py statement <name or id>` fetches it from the source repository (the catalogue holds no source text). A search result carries `match`: when `good_match` is false, the catalogue probably does not hold the fact
 - Take a theorem out with its proof: `python scripts/gleaner_take.py <address or folder of the source> <file> <line> --mathlib <built Mathlib>`
-- [MCP server](scripts/gleaner_mcp.py): the same operations as tools for an agent (`search_cards`, `get_card`, `get_statement`, `list_fields`, `get_field`, `get_fact`, `list_tags`, `search_published`, `get_main_line`)
+- [Axioms of a project](scripts/gleaner_axioms.py): `python scripts/gleaner_axioms.py <folder of a Lean project>` lists every fact that the project accepts as an `axiom` and the cards that match it
+- [A worked case](examples/close-an-axiom/README.md): a machine-learning project replaces its only axiom by a theorem of the catalogue, and all 37 theorems then rest on the standard axioms of Lean alone; [the case in fixed fields](examples/close-an-axiom/case.json), [the theorem as a file to copy](examples/close-an-axiom/HadamardDiag.lean)
+- [MCP server](scripts/gleaner_mcp.py): the same operations as tools for an agent (`search_cards`, `find_axioms`, `get_card`, `get_statement`, `list_fields`, `get_field`, `get_fact`, `list_tags`, `search_published`, `get_main_line`)
 - [Card schema](results/riemann-hypothesis-alpoge-0ca81d6/schema.json): one sentence per field of a card
 - [Cards as Parquet](results/riemann-hypothesis-alpoge-0ca81d6/cards.parquet): for SQL, the query language of databases
 - [Cards as JSON lines](results/riemann-hypothesis-alpoge-0ca81d6/cards.jsonl.gz): the same records, one per line
@@ -567,7 +570,18 @@ Gleaner is a set of Python scripts with results on one case study, the Lean 4 pr
 - A theorem: `python scripts/gleaner_query.py search "<plain words>" -k 10`. The first call builds the index in a few seconds. A card gives the Lean name, a plain-language description, a link to the source line, what must come along, whether the checks found the fact in Mathlib, and the fields whose needs it answers. When `good_match` is false, say that the catalogue probably does not hold the fact.
 - A field: `python scripts/gleaner_query.py field cryptography` lists the needs of the field and the theorems that answer them. For a longer conversation, read `fields/packs/README.md` and the two files of the field.
 - The Lean statement of a card: `python scripts/gleaner_query.py statement <name>`. Give the reader the statement together with the description, because the descriptions and the field tags were written by language models.
+- The axioms of a Lean project: `python scripts/gleaner_axioms.py <folder>` lists each fact that the project accepts without proof, with the cards that match it. The next section says what to do with a match.
 - Novelty: the catalogue does not judge whether a result is new. It records whether the checks found the fact in Mathlib.
+
+## Replacing an axiom of a Lean project by a theorem
+
+`examples/close-an-axiom/` is a complete example: the theorem to copy, a script that repeats the case, and its result.
+
+1. Run `python scripts/gleaner_axioms.py <folder of the project>`. If no card fits an axiom, search again with the fact in one sentence: `python scripts/gleaner_query.py search "<sentence>"`.
+2. Read the Lean statement of the card with `python scripts/gleaner_query.py statement <id>` and compare it with the axiom: the same objects, the same hypotheses, the same conclusion.
+3. Get a proof. `scripts/gleaner_take.py` takes the theorem out of the source with its proof. That version of the proof has no licence, so for a public project look for the same fact in `results/grh-lean-72fead1/standalone_statements.csv`, the readable edition under the Apache License 2.0, and keep its notice.
+4. Replace `axiom` by `theorem` with the same name and statement, and prove it from the theorem you took. Keep the versions of Lean and Mathlib that the project pins; a lemma of Mathlib can have another name there.
+5. Build the project and run `#print axioms` on its theorems before and after. Report both.
 
 ## Running
 
