@@ -23,6 +23,12 @@ python scripts/gleaner_take.py <address or folder of the source> <file> <line> -
 
 Search says so when nothing matches well. `statement` fetches the Lean statement to your machine. `gleaner_take.py` writes a theorem with its own proof into a file that imports Mathlib alone and says whether it compiles; it works for the 58,143 cards with `proof_standalone` true. `library_gaps.md` lists the theorems that the checks did not find in Mathlib, most used first.
 
+Does your Lean project assume a fact with `axiom`? This command lists the axioms of a project and the cards that match each of them, and [this case](https://github.com/gleaner-project/gleaner/blob/main/examples/close-an-axiom/README.md) shows how a theorem takes the place of an axiom:
+
+```bash
+python scripts/gleaner_axioms.py <folder of your Lean project>
+```
+
 ## How far to trust each thing
 
 | What you read | Who produced it | How far to trust it |
@@ -30,7 +36,7 @@ Search says so when nothing matches well. `statement` fetches the Lean statement
 | A theorem exists, where it is, what it needs | computed from the proof | exact |
 | It can be stated with Mathlib alone; its proof compiles on Mathlib alone; its axioms | the Lean compiler | exact, for the commit of Mathlib named in `version.json` |
 | "Not found in the base library" | the Lean compiler, by search | a lower bound: the fact can be in Mathlib in another form |
-| The description of a theorem | a small model, checked by a second | 89% judged faithful; read the Lean statement before you rely on it |
+| The description of a theorem | GPT-6.2 Sol, checked by a model of another vendor | on a random sample of 500, a stronger model judges 99.4% faithful to the statement and its conditions; read the Lean statement before you rely on it |
 | The sentence of a fact your field relies on | drafted by a model | written to search with; two stronger models found 4 in 10 imprecise or incorrect as written, and where they did the page gives a precise statement that a model proposed |
 | "Full statement", "special case", "lemma only" | two small models; then every full statement and special case by stronger models of different vendors against the Lean statement and its conditions | a screening; confirmed by people of the field where a page says so |
 | Links to the route of the proof | two models, from titles and descriptions that a model wrote | pointers for where to read; whether a formal statement matches the published result is for a reader of the literature to judge |

@@ -41,6 +41,7 @@ configs:
 | A researcher or engineer in an applied field: cryptography, control, coding theory, quantum computing and 26 more | Does the proof hold anything that my field relies on? | `fields/README.md`, then the page of your field; its first paragraph gives the answer |
 | The same, working with an AI assistant | The same, with follow-up questions | `fields/packs/README.md` and the two files of your field, `<field>.needs.json` and `<field>.jsonl` |
 | A person who works in Lean | Has the lemma I need already been proved, and can I take it? | search the cards (below), read the Lean statement behind the link, take the theorem out with `gleaner_take.py` |
+| A person whose Lean project assumes a fact with `axiom` | Is the fact already proved? | `gleaner_axioms.py` of the Gleaner repository lists the axioms of a project and the cards that match them; [a case](https://github.com/gleaner-project/gleaner/blob/main/examples/close-an-axiom/README.md) where a machine-learning project replaced its only axiom by a theorem |
 | A maintainer of Mathlib | Which facts does the proof use again and again that the checks did not find in Mathlib? | `library_gaps.md` |
 | A mathematician | How does the proof reach its conclusion, and which published results does it use? | the main line and the named published results in [the tables of the first release](https://huggingface.co/datasets/gleaner-project/riemann-hypothesis-first-release-core) |
 | An AI agent | Where is what, and how do I query it? | `llms.txt` and `AGENTS.md` in [the Gleaner repository](https://github.com/gleaner-project/gleaner); the search addresses below |
@@ -134,6 +135,8 @@ The lists of facts behind these pages were drafted and reviewed by language mode
 **How large is the proof, and what do the cards cover?** The first release of the Lean proof of the Riemann Hypothesis has 175,187 Lean files, 1,062,453 declarations and 825,378 theorems. These cards cover the 81,025 theorems of the consolidated branch whose statement needs only Mathlib; the proofs of 58,143 of them need only Mathlib as well.
 
 **How do I find a theorem?** Describe it in plain words, with `datasets` and `filter` as above, with `search_cards.py`, or with the search endpoint of the dataset viewer: `https://datasets-server.huggingface.co/search?dataset=gleaner-project/riemann-hypothesis-cards&config=default&split=train&query=<words>&offset=0&length=10`.
+
+**Can a card replace an axiom in my Lean project?** Yes, when the proof holds the fact. A Lean project on world models in machine learning ([arXiv:2607.13612](https://arxiv.org/abs/2607.13612)) accepts Hadamard's inequality as an axiom. The card `posSemidef_real_det_le_prod_diag` has the same statement, and with a proof of it in place of the axiom all 37 theorems of the project rest on Lean's standard axioms alone. [The case](https://github.com/gleaner-project/gleaner/blob/main/examples/close-an-axiom/README.md) shows how, with a text that you can give to an AI agent.
 
 **Does Mathlib already have a theorem of the proof?** The field `overlap` says whether library search or one step of automation proves the statement from Mathlib (9.4% of the cards), and `library_match` gives the 72 cards that a deeper lookup certified. Otherwise the checks did not find the fact, which is not a proof that Mathlib lacks it.
 
